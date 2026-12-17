@@ -1,0 +1,44 @@
+# Kings of Israel: series bible
+
+Faceless, serialized short-form history series: 60–90 second vertical episodes for YouTube Shorts, Reels, TikTok and Facebook, over AI-generated cinematic visuals. Finished arcs are stitched into 20–40 minute long-form YouTube episodes.
+
+This repo is the single source of truth. When an episode and the bible disagree, the bible wins. Fix the bible first, then the episode.
+
+## Charter (locked 2026-12-17)
+
+| Decision | Locked as |
+|---|---|
+| Series | Kings of Israel: end of Judges, then Saul, David, Solomon, the divided kingdom |
+| Audience | Believers and history fans. The history is the door into the Bible. |
+| Priority | **The text comes first.** Archaeology, ancient Near East sources and scholarship fill in the context but never override what the text says happened. |
+| Format | Narration and drama, not Bible reading. Short scripture quotes on screen where they hit hardest. |
+| Voice | 80% Cody narrating in his own voice; 20% AI character voices (1–2 peak lines an episode) |
+| Translation | KJV for the iconic lines people know. WEB where the KJV wording would lose a modern viewer. Both are public domain. Note: the WEB writes the divine name as "Yahweh"; the KJV writes "the LORD". Pick one per episode and don't mix them. |
+| The core idea | These were real people living in a real time. Show the dust, the smell, the fear, the jokes. |
+| Tone | Dark when the story is dark, funny when it's funny. Don't soften the horror. |
+| Violence | Atrocities are **referenced, never shown.** Cut away on the blow and show the aftermath, the reaction or the sound. |
+| God | Never a human face. Shown through light, fire, wind, storm, silence and nature. |
+| Workflow | As much AI as possible. Cody spends 30–60 min a day and uses Claude, ChatGPT and free/open-source tools. |
+| Order | Research, then the world bible (the "sets"), then pilot plan, then scripts. Build the world before producing. |
+
+## Truth tags (every bible entry carries one)
+
+- **DOCUMENTED**: stated in scripture (cite book:chapter:verse) or in a contemporary primary source (an inscription or ancient record; cite it).
+- **PLAUSIBLE**: fills a gap using archaeology, ancient Near East context, or later tradition such as Josephus or rabbinic sources. Name the basis. Later tradition is never tagged DOCUMENTED.
+- **DRAMATIZED**: imagined dialogue, a composite character, or a staged moment. Allowed only where it doesn't change what the text says happened.
+
+Hard rule: never change an event or an ending the text gives, and never present a DRAMATIZED beat as fact. Every episode gets a pinned "What's Real" comment.
+
+## Files
+
+| File | Status |
+|---|---|
+| `00-master-plan.md` | Whole-era plan: seasons, world layers, build order, who does what (draft) |
+| `research/era-context.md` | Whole-era context: neighbouring kingdoms, king list, chronology, debates, anachronism traps |
+| `01-research-map.md` | Step 1: sources, where to read them free, 15 under-told stories |
+| `bible/timeline.md` | Step 2: not started |
+| `bible/places.md` | Step 2: not started |
+| `bible/daily-life.md` | Step 2: not started |
+| `bible/cast.md` | Step 2: not started |
+| `bible/visual-voice-guide.md` | Step 2: not started |
+| `pilot-plan.md` | Step 3: not started |
