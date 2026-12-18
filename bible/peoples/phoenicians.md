@@ -96,5 +96,5 @@ Per type, add:
 
 All production choices [DRAMA] unless tagged.
 
-- Still open (default until reviewed): no Phoenicians on screen before David except traders and goods in markets.
+- **Decided (by the evidence):** the text names no dealings with Tyre until Hiram and David [DOC: 2 Sam 5:11]; Sidon appears earlier only as a distant power [DOC: Judg 10:12; 18:7]. So before David, Phoenicians appear only as traders and goods (purple cloth, cedar, fine wares) in markets.
 - **Voice:** if heard, the northern accent group (`levant-culture.md` §21).

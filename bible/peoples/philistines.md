@@ -132,4 +132,4 @@ All production choices [DRAMA] unless tagged.
 - **Dagon:** a large seated stone human figure, bearded, stern. Never a fish.
 - **Feather headdress:** elite and ceremonial only.
 - **Voice:** the Philistine accent group (`levant-culture.md` §21).
-- Still open (default until reviewed): Philistine women's hair loose or bound with jewellery, uncovered.
+- **Decided (by the evidence):** Philistine women's hair is uncovered: long, dressed in curls or braids, bound with bands and jewellery. Basis: the Aegean world they came from shows women's hair dressed and uncovered, and nothing Philistine shows a veil [PLAUS: Aegean parallels; no direct Philistine evidence]. By Saul's day they had mixed with locals for generations, so ordinary women in Philistine villages may follow local custom; uncovered hair is kept for city and elite women, where it also marks them as foreign on screen [DRAMA].

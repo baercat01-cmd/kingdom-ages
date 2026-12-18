@@ -97,4 +97,4 @@ All production choices [DRAMA] unless tagged.
 
 - **Doeg:** a trusted insider who blends in among Saul's servants, so the betrayal lands harder.
 - **Voice:** the desert accent group (`levant-culture.md` §21).
-- Still open (default until reviewed): the Faynan copper world stays offstage in Season 1, beyond one establishing shot if needed.
+- **Decided (by the evidence):** the Faynan copper industry was real and growing in this period [PLAUS: Levy and Ben-Yosef's Khirbat en-Nahas excavations, 11th–10th c.], but the text never ties it to Saul's Edom war [DOC: 1 Sam 14:47]. So in Season 1 it gets one establishing shot of smelting smoke in the Arabah, with narration flagged as archaeology, not story.
