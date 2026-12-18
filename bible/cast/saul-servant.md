@@ -80,6 +80,8 @@ All `[DRAMA]`. Must read instantly as **not Saul's family**: no amber eyes, shor
 
 ## 11. AI prompt block
 
+**Approved reference, Cody 2026-12-18: `concept-art/ep01/servant-ref-v1.png`.** Face model set: `training/saul-servant/`.
+
 > Kish's servant, Iron Age Israelite household lad about seventeen, round boyish face with wide cheeks, bright round dark brown eyes, thick mobile dark brows, snub upturned nose, wide quick grin, dark olive skin sunburnt across the nose, short unruly black hair with a cowlick at the crown, first fuzz on the jaw, short wiry body, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
 
 ## 12. Open questions

@@ -110,6 +110,8 @@ If Kish appears at Saul's crowning or court (not in the text, so `[DRAMA]` cameo
 
 ## 11. AI prompt blocks
 
+**Approved reference (elder stage), Cody 2026-12-18: `concept-art/ep01/kish-ref-v1.png`.** Solo, knees up, face from `saul-combined-v3.png`, hair corrected to thinning with a receding hairline. Face model set: `training/kish-elder/`.
+
 Shared identity core:
 > Kish, elderly Iron Age Israelite landowner of Benjamin, tall big-framed broad-shouldered old man, broad square face lined and fleshy at the jaw with a deep cleft chin, wide-set amber-brown eyes with the left upper eyelid drooping half over the eye, bushy white-grey brows, broad strong nose bulbous at the tip, thin wide mouth turned down, leathery sun-spotted deep olive-brown skin, thinning short white hair with a receding hairline, full square-cut white beard, big arthritic hands on a herdsman's staff
 
