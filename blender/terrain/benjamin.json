@@ -1,0 +1,29 @@
+{
+ "area": "benjamin",
+ "source": "Copernicus GLO-30 DSM tile N31 E035 (ESA, (c) DLR/Airbus, free licence)",
+ "bounds_deg": {
+  "s": 31.78,
+  "n": 31.93,
+  "w": 35.09,
+  "e": 35.32
+ },
+ "pixel_centres": "first/last pixel centres sit on the bounds",
+ "size_px": [
+  829,
+  541
+ ],
+ "pixel_deg": 0.0002777777777777778,
+ "pixel_m": [
+  26.26,
+  30.71
+ ],
+ "extent_m": [
+  21747.4,
+  16586.1
+ ],
+ "elev_min_m": 189.0,
+ "elev_max_m": 913.0,
+ "png": "16-bit grey, 0 = elev_min_m, 65535 = elev_max_m",
+ "masked_fraction": 0.525,
+ "masking": "OSM built-up areas opened to street level; OSM roads, barrier, quarries refilled; leftover bumps >6 m on gentle ground refilled (tools/terrain/dem.py)"
+}

@@ -1,0 +1,29 @@
+{
+ "area": "michmash",
+ "source": "Copernicus GLO-30 DSM tile N31 E035 (ESA, (c) DLR/Airbus, free licence)",
+ "bounds_deg": {
+  "s": 31.845,
+  "n": 31.885,
+  "w": 35.245,
+  "e": 35.305
+ },
+ "pixel_centres": "first/last pixel centres sit on the bounds",
+ "size_px": [
+  217,
+  145
+ ],
+ "pixel_deg": 0.0002777777777777778,
+ "pixel_m": [
+  26.26,
+  30.71
+ ],
+ "extent_m": [
+  5672.6,
+  4423.0
+ ],
+ "elev_min_m": 274.0,
+ "elev_max_m": 777.0,
+ "png": "16-bit grey, 0 = elev_min_m, 65535 = elev_max_m",
+ "masked_fraction": 0.45,
+ "masking": "OSM built-up areas opened to street level; OSM roads, barrier, quarries refilled; leftover bumps >6 m on gentle ground refilled (tools/terrain/dem.py)"
+}

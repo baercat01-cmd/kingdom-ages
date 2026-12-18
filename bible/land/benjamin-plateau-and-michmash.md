@@ -54,7 +54,19 @@ All the landscape verses: `1-samuel-landscape-verses.md` §2.
 | Wadi Suweinit floor between them | ~500–520 | coarse profiles; possibly lower in the actual channel; resample |
 | Bethel (Beitin) | ~830 | |
 
-**Sight lines** [PLAUS: GLO-90; check with a GLO-30 viewshed]: from Tell el-Ful the eye runs north along the plateau to Ramah and Mizpah and northeast toward Geba. A coarse profile from Tell el-Ful's summit to modern Mukhmas just clips intervening ground (~7 m above the line); toward Kh. el-Hara el-Fauqa the result differs. Saul's watchmen saw "the multitude melted away" [DOC: 14:16]; a post nearer Geba would make it easier (one reason some scholars put Gibeah at Geba; §8), but that is unproven. **Run viewsheds from several posts to both Michmash candidates** before blocking the scene.
+**Sight lines** [PLAUS: GLO-30, cleaned of modern buildings, roads and quarries; `tools/terrain/dem.py --sight`, 2026-12-18; eye 1.7 m, target 1.7 m, Earth curvature and refraction included; observers stand on the highest ground within 250 m of each atlas point]. GLO-30's vertical error is a few metres, so margins under ~4 m are **borderline**, not yes or no.
+
+| From → to | Distance | Result |
+|---|---|---|
+| Gibeah (Tell el-Ful, ~830 m) → Ramah (al-Ram, ~790 m) | 3.5 km | **Clear.** |
+| Mizpah (Tell en-Nasbeh) → Gibeah | 7.0 km | Clear. |
+| Mizpah → Ramah | 3.7 km | Clear. |
+| Nob (Ras el-Mesharif) → Gibeah | 3.7 km | Clear. |
+| Gibeah → Geba | 4.9 km | Clear. |
+| Geba (~683 m) → Michmash (~609 m), across the gorge | 2.2 km | **Clear.** From Geba the eye sees ~80% of the ground within 600 m of Michmash. The gorge floor between them is hidden below the rim. |
+| Gibeah → Michmash (14:16, the watchmen) | 7.1 km | **Blocked by ~2.6 m at the Geba ridge (borderline)**; ~1.3 m still short from a 6 m tower or roof. From Gibeah the eye sees only ~25% of the ground within 600 m of Michmash, mostly the higher slopes north of the village. |
+
+**What this means for 14:16.** From Tell el-Ful the watchmen can see part of the camp area 7 km away, the higher ground behind Michmash, but not the village and its approaches; at that range a host "melting away" reads as moving dust and dark masses, not men. A post at or near Geba sees the camp area almost whole at 2.2 km [PLAUS]. We keep Gibeah at Tell el-Ful (decided) and stage the watchmen's view as the far slopes moving, with the dust rising out of the gorge; a lookout sent forward to the Geba rim is an option for the edit [DRAMA].
 
 ## 4. Vegetation then
 
@@ -114,7 +126,7 @@ Flocks on the plateau and down the desert slopes; ploughing oxen; donkeys [PLAUS
 > Medium-wide shot in a sunlit oak and terebinth woodland on a slope, exhausted soldiers in dusty tunics walking through, a wild honeycomb dripping golden honey from a hollow in a low tree onto the leaf litter, bees in the shafts of light, afternoon. {GLOBAL SUFFIX}
 
 ## 13. Blender notes
-- **Terrain:** GLO-30 tile N31/E035, clipped 31.78–31.93 N, 35.09–35.32 E. Heavy masking: Jerusalem's northern neighbourhoods, Ramallah, the barrier, Route 443/60 cuts, quarries.
+- **Terrain:** GLO-30 tile N31/E035, clipped 31.78–31.93 N, 35.09–35.32 E. Heavy masking: Jerusalem's northern neighbourhoods, Ramallah, the barrier, Route 443/60 cuts, quarries. **Built 2026-12-18:** `blender/terrain/benjamin.blend` (55 m mesh) and `michmash.blend` (28 m mesh), from 16-bit heightmaps made by `tools/terrain/dem.py`; masking uses OpenStreetMap outlines of the built-up areas, main roads, the barrier and the quarries, and the ancient mounds are protected. Markers at the atlas points, plus Bozez and Seneh placed on the steepest facing pair of cliffs ~3 km ESE of Geba (31.8533 N, 35.2926 E / 31.8522 N, 35.2928 E; our reconstruction). At 30 m the gorge reads in aerial and mid-distance shots only; eye-level and crag shots still need the hand-sculpt below.
 - **Hand-sculpt:** the Michmash gorge at 1–2 m detail for the Jonathan sequence, from photographs and the GLO-30 base; model the two crags as tooth-like spurs, one on each wall, near a crossing path. Tell el-Ful's summit (Gibeah). Michmash in two versions: modern Mukhmas and Kh. el-Hara el-Fauqa.
 - **Scatter:** cultivated set on the plateau; garrigue on rocky ground; thickets (shrub maquis) in the gorge and wadis; oak–terebinth woodland on the western and northwestern slopes for the honey scene.
 - **Rock:** cliff assets with caves and clefts; hyrax and vulture props for life.
