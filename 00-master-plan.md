@@ -53,6 +53,8 @@ Pace check: at 3 shorts a week that's a little over 2 years of releases; at 5 a 
 - **Cadence:** one arc every 2–3 weeks, with 2 finished arcs banked before launch. Commit publicly to Season 1 only.
 - **Funnel:** Short → episode → a free companion page (sources, map, discussion guide) → email list.
 
+**Where the build starts (decided 2026-12-17): Samuel, then Saul.** The world is built in story order from 1 Samuel 1 onward: Shiloh, Eli, Samuel, the Ark and the Philistines, then Saul's rise and fall. Everything later is built on that context. Which episode is *released* first is still open; the market research favoured David and Goliath, and that's the very next story after Saul's rejection.
+
 Release order isn't locked. Season 1 or 2 is the natural pilot, but a pilot could also be one standout story pulled from any season, such as Rizpah or the pim.
 
 ## 3. The structure that makes it ours: throne line + ground line
