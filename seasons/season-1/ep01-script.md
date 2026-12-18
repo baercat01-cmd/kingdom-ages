@@ -146,7 +146,7 @@ They had good names.
 
 **NARR:** They came to Samuel at his home in Ramah. All of them. // And they knew exactly what they were going to say. [DRAMA]
 
-**ELDER (AI):** *(old, formal, respectful, and not backing down)* Look at you. You're old now, / and your sons don't walk in your ways. // So give us a king to judge us, / like all the nations have. [8:5]
+**ELDER (AI):** *(old, formal, respectful, and not backing down)* You are old now, / and your sons do not walk in your ways. // Give us a king to judge us, / like all the nations. [8:5]
 
 **PICTURE:** Samuel's face. Hold for 4 seconds. No narration.
 
@@ -178,35 +178,35 @@ And God answered him.
 
 **NARR:** So Samuel came back out, / and he told them exactly what a king would cost them.
 
-**SAMUEL (AI):** *(light Ephraimite accent; old, steady, not shouting; each line lands like a bill coming due)* This is how the king who reigns over you will treat you. [8:11]
+**SAMUEL (AI):** *(light Ephraimite accent; old, steady, not shouting; each line lands like a bill coming due)* This is how the king who reigns over you will deal with you. [8:11]
 
 **MONTAGE BEGINS.** The music starts low. Each line of Samuel's gets one shot. The look shifts slightly richer and colder: cleaner cloth, more metal, the same faces' sons and daughters. A future we haven't reached yet. [DRAMA staging of DOC: 8:11–17]
 
-**SAMUEL (AI):** He'll take your sons / and make them his own: / for his chariots, / for his horses, / running in front of his chariots. [8:11]
+**SAMUEL (AI):** He will take your sons / and make them his own: / for his chariots, / for his horses, / running in front of his chariots. [8:11]
 
 **PICTURE:** A young man in a farmer's tunic, now running beside a chariot wheel in dust, out of breath, while someone else rides.
 
-**SAMUEL (AI):** He'll make some of them captains over thousands, and over fifties. / He'll set the rest to plough *his* ground, / and reap *his* harvest, / and make his weapons, / and the gear for his chariots. [8:12]
+**SAMUEL (AI):** He will make some of them captains over thousands, and over fifties. / He will set the rest to plough *his* ground, / and reap *his* harvest, / and make his weapons, / and the gear for his chariots. [8:12]
 
 **PICTURE:** Rows of men ploughing a field that isn't theirs, with a man with a staff watching. Then sparks: young men at a forge, hammering spearheads.
 
-**SAMUEL (AI):** He'll take your daughters / to make his perfumes, / and cook his food, / and bake his bread. [8:13]
+**SAMUEL (AI):** He will take your daughters / to make his perfumes, / and cook his food, / and bake his bread. [8:13]
 
 **PICTURE:** A palace kitchen, hot, crowded: girls grinding, kneading, mixing perfume in small jars. One girl looks up at the camera, then back down.
 
-**SAMUEL (AI):** He'll take your fields, your vineyards, your olive groves, / the *best* of them, / and give them to his own men. [8:14]
+**SAMUEL (AI):** He will take your fields, your vineyards, your olive groves, / the *best* of them, / and give them to his own men. [8:14]
 
 **PICTURE:** A family's vineyard. A man in fine clothes walks the rows with a scribe. The scribe marks a tablet. The family watches from the wall.
 
-**SAMUEL (AI):** He'll take a tenth of your grain, and of your vineyards, / and give it to his officials and his servants. [8:15]
+**SAMUEL (AI):** He will take a tenth of your grain, and of your vineyards, / and give it to his officials and his servants. [8:15]
 
 **PICTURE:** Grain poured out on a threshing floor and measured: one basket in ten goes onto an official's cart.
 
-**SAMUEL (AI):** He'll take your servants, men and women, / your finest young men, / and your donkeys, / and put them all to work for himself. [8:16]
+**SAMUEL (AI):** He will take your servants, men and women, / your finest young men, / and your donkeys, / and put them all to work for himself. [8:16]
 
 **PICTURE:** A string of donkeys led away down a road. (Keep this shot. It sets up the cut in Act 3.)
 
-**SAMUEL (AI):** He'll take a tenth of your flocks. // [8:17]
+**SAMUEL (AI):** He will take a tenth of your flocks. // [8:17]
 
 **PICTURE:** Sheep driven out through a village gate. **The music cuts out on the last word.**
 
@@ -214,7 +214,7 @@ And God answered him.
 
 **PICTURE:** Back to the courtyard. Silence. Samuel's face.
 
-**SAMUEL (AI):** And on that day you'll cry out / because of the king you chose for yourselves. // And the LORD / will not answer you / on that day. [8:18]
+**SAMUEL (AI):** And on that day you will cry out / because of the king you chose for yourselves. // And the LORD / will not answer you / on that day. [8:18]
 
 **PICTURE:** Hold on the crowd. A few elders look at the ground. Most don't.
 
@@ -274,7 +274,7 @@ And a son.
 
 **PICTURE:** Saul looks at the empty pen. Kish turns to him.
 
-**KISH (AI):** *(Benjamin accent; gruff, fond)* Take one of the servants with you. / Get up, / go and find the donkeys. [9:3]
+**KISH (AI):** *(Benjamin accent; gruff, fond)* Take one of the servants with you. / Arise. / Go, and find the donkeys. [9:3]
 
 **PICTURE:** A servant (`person/saul-servant`), younger, wiry and quick-eyed, already shouldering a bag. He grins at Saul.
 
@@ -290,17 +290,17 @@ One day, / all Israel would know / that boy's name.
 
 **PICTURE:** Ahinoam folds three loaves into a cloth and presses the bundle into the servant's bag, not Saul's. She knows which of them will remember to eat. That's the bread that runs out on Day B.
 
-**AHINOAM (AI):** *(dry, warm; a woman who runs the house)* Three loaves. / That's two days, / if you don't feed half of Benjamin on the way. [DRAMA]
+**AHINOAM (AI):** *(dry, warm; a woman who runs the house)* Three loaves. / Two days, / if you do not feed half of Benjamin on the way. [DRAMA]
 
 **PICTURE:** Saul crosses to Jonathan. The young man stands; his head comes to his father's shoulder. Saul's big hand lands on it.
 
-**SAUL (AI):** *(easy, fond)* Help your grandfather with the flocks while I'm gone. / And keep your mother's jar full. [DRAMA]
+**SAUL (AI):** *(easy, fond)* Help your grandfather with the flocks while I am gone. / And keep your mother's jar full. [DRAMA]
 
-**JONATHAN (AI):** *(eighteen; trying to sound older)* Go in peace, Father. [DRAMA; the farewell formula of 1 Sam 1:17; 20:42]
+**JONATHAN (AI):** *(eighteen; trying to sound older)* Go in peace, my father. [DRAMA; the farewell formula of 1 Sam 1:17; 20:42]
 
 **PICTURE:** Saul scoops Merab up, holds her over his head (she shrieks with delight), and hands her back.
 
-**SAUL (AI):** We'll be back by tomorrow night. [DRAMA: dramatic irony. He comes home three days later, anointed (10:1, 14–16)]
+**SAUL (AI):** We will be home by tomorrow night. [DRAMA: dramatic irony. He comes home three days later, anointed (10:1, 14–16)]
 
 **PICTURE:** Ahinoam watches the two men go out through the lane gate. Kish, behind her, already back at the empty pen.
 
@@ -323,7 +323,7 @@ The first king of all Israel / is about to go looking / for some.
 
 **PICTURE:** Saul sits on a rock. He looks back the way they came, toward home.
 
-**SAUL (AI):** *(Benjamin accent; tired, not complaining; a good son)* Come on. / Let's go back. / Or my father will stop worrying about the donkeys / and start worrying about us. [9:5]
+**SAUL (AI):** *(Benjamin accent; tired, not complaining; a good son)* Come. / Let us turn back, / before my father stops worrying about the donkeys / and starts worrying about us. [9:5]
 
 **NARR:** Those are the first words Saul ever says in the Bible. // He's thinking about his father. / That his father will stop worrying about the donkeys, / and start worrying about *them*. //
 
@@ -331,21 +331,21 @@ I like him already. // Keep that in mind, / later.
 
 **PICTURE:** The servant isn't sitting. He's looking at the town on the hill above them.
 
-**SERVANT (AI):** *(eager; full of it)* Wait. / There's a man of God in this town. / A man people respect: / everything he says comes true. // Let's go there. / Maybe he can tell us which way to go. [9:6]
+**SERVANT (AI):** *(eager; full of it)* Wait. / There is a man of God in this town, / a man held in honour. / Everything he says comes true. // Let us go to him. / Perhaps he can show us the way. [9:6]
 
 **PICTURE:** Saul looks up at the town. Then down at himself: dust, an empty bag.
 
-**SAUL (AI):** But if we go, / what do we bring him? / The bread in our bags is gone. / We've no gift for the man of God. / What have we got? [9:7]
+**SAUL (AI):** And if we go, / what do we bring him? / The bread in our bags is gone. / We have no gift for the man of God. / What do we have? [9:7]
 
 **PICTURE:** The servant smiles, reaches into his belt, and holds up a small scrap of hacked silver between two fingers. It glints.
 
-**SERVANT (AI):** Look. / I've got a quarter-shekel of silver, / right here. / I'll give it to the man of God, / and he'll tell us our way. [9:8]
+**SERVANT (AI):** See. / I have a quarter-shekel of silver, / here. / I will give it to the man of God, / and he will tell us our way. [9:8]
 
 **PICTURE:** Saul looks at the silver. Then at the servant. A long beat.
 
 **NARR:** So, / to recap. // The servant knows where the prophet is. / The servant has the plan. / The servant / has the money.
 
-**SAUL (AI):** Good. / Come on, let's go. [9:10]
+**SAUL (AI):** Well said. / Come, let us go. [9:10]
 
 **PICTURE:** The two men start up the hill path.
 
@@ -359,7 +359,7 @@ I like him already. // Keep that in mind, / later.
 
 **PICTURE:** The women stop. A glance among them. Then they all answer at once, tumbling over each other, pointing up the hill.
 
-**GIRLS (AI, overlapping, quick):** He is! / He's just ahead of you. / Hurry, he only came to town today, / because the people have a sacrifice at the high place today. // As soon as you're in town / you'll find him, / before he goes up to the high place to eat. / The people won't eat till he comes, / because he blesses the sacrifice; / then the guests eat. // Go on up. / You'll find him right about now. [9:12–13]
+**GIRLS (AI, overlapping, quick):** He is! / He is just ahead of you. / Hurry: he came to the town today, / for the people have a sacrifice on the high place. // As soon as you enter the town / you will find him, / before he goes up to the high place to eat. / The people will not eat until he comes, / for he blesses the sacrifice; / then the guests eat. // Go up now. / You will find him about this time. [9:12–13]
 
 **PICTURE:** During this: one girl keeps looking at Saul; another elbows her. The third rolls her eyes and keeps pointing. [DRAMA, light]
 
