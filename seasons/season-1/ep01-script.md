@@ -132,7 +132,7 @@ They had good names.
 
 **NARR:** The judges of Israel / were for sale.
 
-**PICTURE:** Dust on a ridge road at morning. Groups of old men, some on donkeys, converging from different directions. Different tribal dress: Ephraim, Judah, Benjamin, Manasseh (`peoples/tribes-of-israel.md`). They're all walking toward one hilltop town.
+**PICTURE:** Dust on a ridge road at morning. Groups of old men, some on donkeys, converging from different directions. No uniform tribal dress (tribes-of-israel §11): the men differ by wealth, work and home region (a herder's goat-hair cloak, a few dyed bands, pale southern dust on a hem), from Ephraim, Judah, Benjamin and Manasseh (`peoples/tribes-of-israel.md`). They're all walking toward one hilltop town.
 
 **NARR:** And the elders of Israel had noticed.
 
