@@ -1,7 +1,7 @@
 # S1 Ep 2: "The Lost Donkeys": script
 
-Text: 1 Samuel 9:15–10:16, ending on the summons of 10:17 (thread: Gen 35:16–20).
-**Draft 6, 2026-12-18: the script-doctor pass** (`research/reviews/2026-12-18-codex-ep02-draft5-doctor.md`, applied) on the split draft 5. The spine: Saul makes a choice at every turn; the servant is the journey's second lead; the episode builds to the cost of going home. The Mizpah half (10:17–27) is the proposed Ep 3 (`ep03-script.md`, draft 0). Calendar: `ep01-continuity.md` "Draft 7". Earlier drafts are in git history.
+Text: 1 Samuel 9:15–10:27, with the 4QSam-a prologue to 1 Sam 11 (threads: Gen 35:16–20; Judg 20–21).
+**Draft 7, 2026-12-18: Mizpah rejoined.** Split at the summons, the episode ran about 19 minutes, under the 22-minute floor; the whole of 9:15–10:27 fits the 22–30 range, so the split was undone (Cody: "what will be the best, do that") and the season plan stands, with Ep 3 as Jabesh. Acts 1–3 are draft 6 (the script-doctor pass, `research/reviews/2026-12-18-codex-ep02-draft5-doctor.md`). Act 4, Mizpah, is rewritten to the same standard. The spine: Saul makes a choice at every turn; the servant is the journey's second lead; going home costs him; and the secret anointing becomes the public choosing. Calendar: `ep01-continuity.md` "Draft 7". Earlier drafts are in git history.
 
 **How to read this script:** as Ep 1. `### SLUGLINE`; **CARD:** the small place and time card for a jump; plain paragraphs are action; **NAME** *(delivery)* is on camera (lip-sync) unless (V.O.); **NARRATOR (V.O.)** is Cody; **GOD (V.O.)** is God's words in Cody's voice, the sound dropped out, never seen, in our close literal rendering checked against the Hebrew. Text lines keep every element and the meaning (verse in brackets); invented lines are [DRAMA]. `/` short pause, `//` long pause. "(under the line)" plays under speech.
 
@@ -543,6 +543,215 @@ Then we go. [DRAMA]
 
 Jonathan is already moving toward the house. Saul looks at Ahinoam. She takes the travelling bag down from its peg. [DRAMA]
 
+---
+
+## ACT 4: AMONG THE STUFF
+
+### EXT. MIZPAH – THE BAGGAGE LINES – LATE AFTERNOON
+
+MATCH CUT from Ahinoam taking the bag down to Saul setting it down, among hundreds of others. Pull back: the baggage lines at the edge of a camp spread round a broad hilltop on the ridge road a few miles north of Gibeah, with tents, cooking smoke and donkeys tethered in lines. [DOC: 10:17 Samuel called the people together to the LORD at Mizpeh; PLAUS: Tell en-Nasbeh as Mizpeh; DRAMA: the camp, its scale, the bag, the cut] (5 seconds)
+
+**CARD:** Mizpah.
+
+### EXT. THE BENJAMIN CAMP – NIGHT
+
+A family fire among Benjamin's fires. Kish, the uncle, Jonathan; Saul a little apart, in shadow. Across the narrow space between the tribes, men at the next fire, not of Benjamin, are looking this way. [DRAMA throughout]
+
+**JONATHAN**
+They keep looking at us. [DRAMA]
+
+**UNCLE**
+Let them. [DRAMA]
+
+Jonathan looks back at the men. One of them holds his gaze.
+
+**JONATHAN**
+Is this where they swore it? [DRAMA; DOC: Judg 21:1]
+
+The uncle looks at Kish.
+
+**UNCLE**
+Here. [DRAMA]
+
+**JONATHAN**
+That none of them would give us a wife? [DRAMA; DOC: Judg 21:1]
+
+**UNCLE**
+Not one of their daughters. [DRAMA]
+
+**JONATHAN**
+What had we done to them? [DRAMA]
+
+**UNCLE**
+They asked for the men who did that thing in Gibeah. // We would not give them up. [DRAMA: the speaker; DOC: Judg 20:12–14]
+
+Kish turns a stick in the fire.
+
+**KISH**
+Six hundred men got away to the rock of Rimmon. [DRAMA: the speaker; DOC: Judg 20:47]
+
+Silence. In the shadow, Saul gets up and walks away from the fire. [DRAMA]
+
+### EXT. THE BAGGAGE LINES – NIGHT
+
+The camp's fires dying. Saul sitting among the packs at the edge of the camp, the donkeys dozing in their lines. Up the hill, one fire still burning where Samuel is. Jonathan finds him and lowers himself down beside him. [DRAMA throughout]
+
+**SAUL**
+Your grandfather will be looking for you. [DRAMA]
+
+Jonathan settles his mantle round his shoulders. He isn't going anywhere.
+
+**SAUL**
+Jonathan. [DRAMA]
+
+The young man gets up. Saul watches him walk back to the fires. [DRAMA]
+
+### EXT. MIZPAH – THE HILLTOP – MORNING
+
+Samuel on a rise above the crowd, the people below him by tribes. [DOC: 10:18–20; DRAMA: the staging, the hour]
+
+**SAMUEL** *(the voice carries; no shouting)*
+Thus says the LORD, the God of Israel: [10:18]
+
+Samuel goes on speaking to the assembly; we see his lips form the words throughout. For us, his voice gives way to God's. The people hear Samuel. [DOC: 10:18, Samuel delivers the oracle; DRAMA: the sound transition]
+
+**GOD (V.O.)**
+I brought Israel up out of Egypt, / and I delivered you from the hand of the Egyptians, / and from the hand of all the kingdoms / that oppressed you. [10:18; our close rendering of the Hebrew]
+
+**SAMUEL**
+But you, / today, / have rejected your God, / who himself saves you from all your troubles and distresses. / You said to him, / "You must set a king over us." // So now, / present yourselves before the LORD, / tribe by tribe, / and by your thousands. [10:19; "thousands" are divisions within a tribe. We give the rebuke to Samuel because the Hebrew shifts to speaking of God in the third person; the quotation boundary is interpretive. Masoretic "to him" (lo), not the variant "no" (lo')]
+
+The tribes come near one by one, to a slow drum. We never see how the choice is made, only faces: Judah; Ephraim, the Ephraim elder from Ep 1 a step ahead of his people; then the rest in movement and sound. We keep coming back to the Ephraim elder, to Kish watching the others go forward, and to Jonathan finding the men from last night's fire. Benjamin comes forward last. Samuel waits. The drum stops. [DOC: 10:20, all the tribes brought near; the method isn't stated, so no instrument is shown; DRAMA: the drum, the order, the faces, Benjamin last, the pause, the individual dress, no uniform tribal costume] (About 12 seconds)
+
+**SAMUEL**
+Benjamin. [DRAMA: the spoken announcement; DOC: 10:20 "the tribe of Benjamin was taken"]
+
+A murmur rolls across the hill. Across the narrow space between the tribes, the men from the next fire turn to look at Kish's family. [DRAMA]
+
+Samuel calls the families of Benjamin forward, one by one. The family groups separate. Kish brings his household forward with their kin. [DOC: 10:21, Benjamin brought near by its families; DRAMA: the arrangement]
+
+**SAMUEL**
+The family of Matri. [DRAMA: the spoken announcement; DOC: 10:21]
+
+Closer. Kish's face. [DRAMA]
+
+**SAMUEL**
+Saul, / the son of Kish. [DRAMA: the spoken announcement; DOC: 10:21]
+
+The family turns to where he should be standing. He isn't there. Men search between the family groups and come back empty-handed. Kish looks toward the edge of the camp. [DOC: 10:21, they sought him and could not find him; DRAMA: the reactions, the search]
+
+**KISH** *(to the uncle, low)*
+Where is he? [DRAMA]
+
+The uncle turns toward the place where Saul ought to be standing. For once, he has no answer. [DRAMA]
+
+The people turn back to Samuel. They inquire of the LORD again. [DOC: 10:22; DRAMA: Samuel voices the inquiry for them]
+
+**SAMUEL** *(head bowed)*
+Has the man come here yet? [10:22; the question is difficult in Hebrew]
+
+**SOUND:** Silence.
+
+**GOD (V.O.)**
+Look, / he has hidden himself among the baggage. [10:22; our close rendering of the Hebrew]
+
+**ON SCREEN:** "…Behold he hath hid himself among the stuff." 1 SAMUEL 10:22 (KJV)
+
+A single startled laugh somewhere in the crowd. [DRAMA]
+
+Jonathan is already running. Men run after him to the edge of the camp, the baggage lines. Packs and sacks lifted. Jonathan sees his mother's bag and goes straight to it. His father is sitting beside it among the packs, already looking at him. [DOC: 10:23, they ran and fetched him from there; DRAMA: the packs, the bag, Jonathan finding him]
+
+**JONATHAN**
+Father. [DRAMA]
+
+Saul holds his son's gaze. Then he gets to his feet. Eye-level camera in the crowd at the height of an ordinary man: his chest, his shoulders, and then the camera has to tilt to find his face. Around him the heads of the crowd come to his shoulders. The murmur dies away. [DOC: 10:23 "he was higher than any of the people from his shoulders and upward"; DRAMA: the framing]
+
+The people part as he walks to Samuel, one man a head above all of them. [DOC: 10:23; DRAMA: the walk] (4 seconds)
+
+Samuel beside him, reaching about to his shoulder. [DRAMA: Samuel's relative height and position]
+
+**SAMUEL**
+Do you see the one the LORD has chosen? / There is no one like him / among all the people. [10:24]
+
+A beat of silence. Then one voice from somewhere in the crowd, then all of them. [DRAMA: the pause, the first voice]
+
+**CROWD** *(many voices)*
+God save the king! [10:24, shouted by all; the KJV anchor. DRAMA: overlapping voices repeat it]
+
+Jonathan is shouting with the others. Saul finds him in the crowd. Jonathan is still shouting. [DRAMA] (4 seconds)
+
+Samuel speaking to the people. The reed moving over a scroll across his knees. The scroll laid up before the LORD. [DOC: 10:25; PLAUS: scroll, ink and reed pen; DRAMA: the place and handling] (under the line)
+
+**NARRATOR (V.O.)**
+Samuel explained to the people / the rules of kingship, / wrote them in a book, / and laid it before the LORD. // Then he sent all the people away, / each to his own home. [10:25; the contents of the book aren't given]
+
+The camp breaking up over the last words. [DOC: 10:25] (under the line)
+
+### EXT. THE ROAD SOUTH TO GIBEAH – EVENING
+
+Saul walking home, Ahinoam's bag over his shoulder. Behind him, men who have never met him before, armed with what farmers have. [DOC: 10:26; DRAMA: the time, the bag, the men's prior unfamiliarity, their clothing and equipment] (5 seconds)
+
+**NARRATOR (V.O.)**
+Saul went home to Gibeah. / With him went men of valour / whose hearts God had touched. [10:26]
+
+The uncle drops back until he's walking beside Saul. He doesn't look up at him. [DRAMA throughout: the uncle on the road and every line]
+
+**UNCLE** *(dry, to the road ahead)*
+"He told us plainly / that the donkeys had been found." [DRAMA: repeating Saul's earlier answer, from 10:16]
+
+**SAUL**
+They were found. [DRAMA]
+
+The uncle grunts. They walk on. Then, quietly, still not looking at him:
+
+**UNCLE**
+God save the king. [DRAMA; echoing 10:24]
+
+At the roadside, three men leaning on a wall, watching him pass. One laughs. [DRAMA: their number, the place, the laughter and the timing; DOC: 10:27]
+
+**MAN AT THE WALL** *(not quietly)*
+How shall this man save us? [10:27; the KJV anchor]
+
+**NARRATOR (V.O.)**
+These were worthless men. / They despised him, / and brought him no gift. [10:27]
+
+Saul walks past them. Jonathan turns toward the wall. Saul's hand on his shoulder turns him back to the road: the second restraining hand, after Kish's at the pen. [DRAMA]
+
+**ON SCREEN:** "But he held his peace." 1 SAMUEL 10:27
+
+**SOUND:** Their footsteps on the road.
+
+---
+
+## END HOOK
+
+### EXT. BEYOND THE JORDAN – EVENING (THE 4QSAM-A ACCOUNT)
+
+The atlas map drifts east across the Jordan valley onto the high country: Gilead, the lands of Gad and Reuben.
+
+**CARD:** Beyond the Jordan. From the longer account in a Dead Sea scroll (4QSam-a).
+
+**NARRATOR (V.O.)**
+A damaged Hebrew scroll found near the Dead Sea / tells what had been happening across the Jordan.
+
+Live: a stony upland village (`land/gilead-and-jabesh`). Village men in a line at the edge of the firelight, Ammonite soldiers around them, in silhouette. A big man watching from a stool by a fire, in bronze scale, a gold band on his head, a scar across his face: NAHASH. [TEXTUAL VARIANT: 4QSam-a, a reconstructed account of Nahash's oppression of Gad and Reuben and the seven thousand fugitives; DRAMA: this village, the line, the fire, the soldiers, and Nahash's presence at this particular incident]
+
+**NARRATOR (V.O.)**
+In the surviving account, / as scholars have reconstructed it, / Nahash, king of the Ammonites, / had been oppressing the tribes of Gad and Reuben. // It says he put out the right eyes / of the Israelites across the Jordan, / except for seven thousand men. // They escaped the Ammonites / and reached Jabesh-gilead.
+
+`[YT]` Soldiers in silhouette move toward the line. Cut to the fire before any contact: a log cracks. Witnesses at a distance. No wound on screen. (3 seconds)
+
+`[UNCUT]` The act itself is still not shown (`cast/nahash.md` §11). After: men of Gad against a wall at human distance, right eyes bound with cloth gone dark with blood.
+
+Night. A small walled hilltop town. Exhausted men coming in through its gate by torchlight, helping each other, both eyes intact on every face (`cast/nahash.md`). [TEXTUAL VARIANT: 4QSam-a, the seven thousand reach Jabesh; DRAMA: the night, the gate, the torches] (4 seconds)
+
+**NARRATOR (V.O.)**
+The scroll and the ancient Greek version / both speak of about a month. // Then Nahash came up / against Jabesh.
+
+Dawn. From Jabesh's wall: a dust cloud on the road, then an army spreading out round the hill. Nahash on his stool outside a tent, looking up at the town. [DOC: 11:1, the encampment; DRAMA: the dawn, the dust, the stool]
+
+**ON SCREEN:** "Then Nahash the Ammonite came up, and encamped against Jabeshgilead: …" 1 SAMUEL 11:1
+
 Cut to black.
 
 ---
@@ -552,7 +761,7 @@ Cut to black.
 Cody's segment (show-look §8): maps, artifact and site photos, simple on-screen text with the chips "The text / The evidence / Our reconstruction". Calm music.
 
 **NARRATOR (V.O.)**
-Three questions about this episode.
+Four questions about this episode.
 
 The map: the traditional site on the Bethlehem road, and the proposed alternative north of Jerusalem near the Benjamin border. (3 seconds)
 
@@ -562,41 +771,49 @@ Where was Rachel buried? Genesis says "in the way to Ephrath, which is Bethlehem
 The map: Gibeah (proposed site: Tell el-Ful) and Geba (proposed site: Jaba). (3 seconds)
 
 **NARRATOR (V.O.)**
-Was there really a Philistine post in Saul's home town? First Samuel says the Philistines had *netsivim*, a plural word, at "the hill of God": soldiers stationed there, officials, or marker pillars. Among the proposed sites for the hill are Gibeah itself and Geba. We put the post on Saul's own road home, and the soldier who searched his bag was ours.
+Was there really a Philistine post in Saul's home town? First Samuel says the Philistines had *netsivim* at "the hill of God". It may mean Philistine troops or officials; some have even understood it as pillars marking Philistine control. Among the proposed sites for the hill are Gibeah itself and Geba. We put the post on Saul's own road home; the soldier who searched his bag was ours.
+
+A diagram: Joshua 7, tribe to clan to household to man; 1 Samuel 10, the tribe of Benjamin, the family of Matri, Saul son of Kish. (3 seconds)
 
 **NARRATOR (V.O.)**
-What happened on the roof that night? The Hebrew text says Samuel talked with Saul on the roof. The ancient Greek version gives a different detail: a bed spread for him there, and sleep. We showed both. // God's words in this episode are our own close translation of the Hebrew. And First Samuel gives us Kish's words through two men on the road; we chose when and where to show Kish saying them, and how the donkeys came home.
+How was Saul chosen at Mizpah? First the tribe of Benjamin was "taken", then the family of Matri, then Saul. The same Hebrew verb is used when Achan is singled out in Joshua. Many think lots were cast; some have suggested the Urim and Thummim. Samuel doesn't tell us how it was done, so we left it out of sight.
 
-**Our reconstruction** (card 1): the donkeys' return and its timing; Samuel's morning errand; the reserved portion being prepared. (3 seconds)
+Short graphics over the footage: **SHA'UL: "asked for"** and **YECHI HAMMELEKH: "may the king live"** (the King James says "God save the king"). (4 seconds)
 
-**Our reconstruction** (card 2): the travellers' conversations; the Philistine soldier; Gibeah as the hill of God. (3 seconds)
+**NARRATOR (V.O.)**
+Which text did we follow? On the roof, the Hebrew has Samuel talking with Saul; the ancient Greek version gives a different detail, a bed spread for him there. We showed both. At the end of chapter ten, the traditional Hebrew text says Saul held his peace. The ancient Greek version instead speaks of about a month passing. A damaged Hebrew scroll from Qumran preserves a longer account of Nahash's attacks, and it has the month reading too. We kept Saul's silence and drew on the longer account for what came next. God's words in this episode are our own close translation of the Hebrew.
 
-**Our reconstruction** (card 3): Saul's family life; his talk with Ahinoam; the messenger at the gate. (3 seconds)
+**Our reconstruction** (card 1): the donkeys' return; Kish saying the words of 10:2; Samuel's errand; the portion prepared. (4 seconds) The full inventory is in the pinned comment.
+
+**Our reconstruction** (card 2): the travellers' talk; the Philistine soldier; Gibeah as the hill of God; Saul lingering above his home. (4 seconds)
+
+**Our reconstruction** (card 3): Saul's family life; the messenger; the night at Mizpah; Jonathan finding Saul beside the family bag; the uncle on the road. (4 seconds)
 
 **NARRATOR (V.O.)**
 Every verse is in the pinned comment, / with the map. // See you next time.
 
-**END CARD:** Next: *Among the Stuff* / Season playlist.
+**END CARD:** Next: *Jabesh* / Season playlist.
 
 ---
 
 ## Notes for production
 
-- **The split** (depth first; Codex and the table read agreed): Ep 2 covers 9:15–10:16 plus the summons; Mizpah and Jabesh make the proposed Ep 3. The outline's episode plan is a proposal for Cody.
-- **Acts** (doctor note 25):
+- **One episode, 9:15–10:27** (draft 7): the split at the summons was undone. Ep 2 alone ran about 19 minutes; the whole fits 22–30. The season plan stands, with Ep 3 as Jabesh.
+- **Acts:**
   - **1, The Guest:** Samuel prepares for a stranger; ends when Saul learns the portion was kept before he came.
   - **2, Another Man:** the roof, the anointing, the signs; ends with Saul above his own home, not going down.
-  - **3, Home:** who he tells, and what his silence costs; ends with Ahinoam taking down the bag for Mizpah.
+  - **3, Home:** who he tells, and what his silence costs; ends with Ahinoam taking down the bag.
+  - **4, Among the Stuff:** the public choosing; ends at the wall on "How shall this man save us?" and "But he held his peace". Jabesh answers that question.
+  - Then the Nahash hook.
 - **The devices (`writing.md`):**
   - **Cold open out of time:** the oil in Saul's eye.
-  - **Reframes of Ep 1:**
-    - the midday road;
-    - the night of the passing feet: the she-asses come home, the gate is held open for two more, and Kish says the words;
-    - "And the king?" with the empty road behind the elder.
-  - **The gate from Samuel's side:** Saul's two sidesteps, matched to Ep 1.
-  - **Two roofs:** pulled away on Samuel's, close on Ahinoam's.
-  - **Reversals:** the jar and the bag, Saul to Jonathan and back; the servant giving Saul the smaller piece of bread.
-  - **The bag:** packed by Ahinoam in Ep 1, carried by Saul, searched by a Philistine, caught by the servant, opened by Jonathan, and taken down again for Mizpah, where Ep 3's baggage waits.
+  - **Reframes of Ep 1:** the midday road; the night the donkeys come home; "And the king?".
+  - **The gate from Samuel's side.**
+  - **Two roofs.**
+  - **Reversals:** the jar and the bag; the bread divided the other way.
+  - **The bag:** packed by Ahinoam in Ep 1, carried and searched on the road, taken down again for Mizpah, set among the baggage at Mizpah, and the bag Jonathan recognises when he finds his father; carried home over Saul's shoulder.
+  - **"Plainly":** Saul's word to his uncle ("He told us plainly"), quoted back by the uncle on the road home.
+  - **Two restraining hands:** Kish stops Jonathan going after his missing father (Night B); Saul stops Jonathan going after the men who mock him (the wall).
 - **Character under pressure** (doctor note 54):
   - Samuel makes someone wait, then gives an instruction.
   - Saul attends to someone else.
@@ -605,6 +822,7 @@ Every verse is in the pinned comment, / with the map. // See you next time.
   - Ahinoam keeps working while she notices.
   - Jonathan moves before he's asked.
   - The uncle asks one person and watches another.
-- **Lip-sync:** every line not marked (V.O.) is on camera.
-- **Cody:** the narrator and GOD (V.O.). **Voices (AI):** Samuel, Saul, the servant, Kish, Ahinoam, Jonathan, the uncle, the Ephraim elder (one line, from Ep 1), the cook, a guest, two men at the tomb, the man with the bread, the Philistine soldier, a neighbour, two townsmen, an old man, the messenger.
-- **Shorts:** the oil in his eye; the donkeys come home by themselves; asking Samuel for directions to Samuel (both sidesteps); "Is Saul also among the prophets?"; "There were two."
+- **The selection at Mizpah:** never show the selection instrument or mechanism; the text doesn't identify it.
+- **Lip-sync:** every line not marked (V.O.) is on camera. At Mizpah, Samuel's lips move under the GOD (V.O.) of 10:18: the people hear Samuel.
+- **Cody:** the narrator and GOD (V.O.). **Voices (AI):** Samuel, Saul, the servant, Kish, Ahinoam, Jonathan, the uncle, the Ephraim elder (from Ep 1), the cook, a guest, two men at the tomb, the man with the bread, the Philistine soldier, a neighbour, two townsmen, an old man, the messenger, the crowd (layered), the man at the wall.
+- **Shorts:** the oil in his eye; the donkeys come home by themselves; asking Samuel for directions to Samuel; "Is Saul also among the prophets?"; "There were two"; the king among the baggage.

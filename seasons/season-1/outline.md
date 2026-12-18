@@ -22,19 +22,9 @@ David never appears. The last frame of the season is the setup for him (16:1).
 - If an episode's material runs longer, **split it at a natural cliffhanger** and renumber. Season 1 can grow beyond 7 episodes (8–12 is fine).
 - The episode list below is therefore a **plan, not a count**: it moves as scripts are written and timed (`tools/tableread/`).
 
-## Episode plan: proposed re-split (2026-12-18, for Cody)
+## Episode plan (2026-12-18)
 
-Writing Ep 2 as a drama at full depth ran about 34 minutes, so the old Ep 2 splits after the summons. The episodes below **Ep 2 are not renamed in the sections further down yet**; this table is the proposal.
-
-| New | Text | Title (working) | Status |
-|---|---|---|---|
-| Ep 1 | 8:1–9:14 | Give Us a King | Draft 7 (`ep01-script.md`) |
-| Ep 2 | 9:15–10:16, ending on the summons (10:17) | The Lost Donkeys | Draft 5 (`ep02-script.md`) |
-| Ep 3 | 10:17–11:15: Mizpah; the Nahash prologue; Jabesh; the kingdom renewed at Gilgal | Among the Stuff | Draft 0, Mizpah half only (`ep03-script.md`) |
-| Ep 4 | 12: Samuel's farewell; thunder in wheat harvest | (old Ep 3's second half) | To time: it may stand alone or join Ep 5 |
-| Ep 5–8 | 13; 14:1–23; 14:24–52; 15 | Seven Days; The Cliff; The Oath; To Obey | As the old Ep 4–7 below |
-
-If Cody approves, the plants-and-payoffs references to "Ep 4" onward shift by one.
+Ep 2 was briefly split at the summons; split, it ran about 19 minutes, under the 22-minute floor, so it was rejoined (decision delegated by Cody: "what will be the best, do that"). Ep 2 covers 9:15–10:27 with the Nahash prologue as its hook, and the plan below stands as written: Ep 3 is Jabesh (11–12).
 
 ## Shape
 

@@ -2,7 +2,18 @@
 
 Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18; updated to script draft 2 after the Codex fact-check, research/reviews/2026-12-18-codex-ep02-script.md; and to script draft 3: four new scenes, long holds).
 
-## Draft 5 (2026-12-18): split, and the master calendar (supersedes the draft 4 table below)
+## Draft 7 (2026-12-18): Mizpah rejoined
+
+Ep 2 again runs through 10:27 and the Nahash hook. Acts 1–3 follow the "Draft 5" list below. Act 4 (Mizpah) follows the old Sc 29–41 logs further down, with these changes:
+- **Ahinoam stays home.** Saul carries **her travelling bag** (`prop/ahinoam-travelling-bag`: the Ep 1 bread bag, with one distinctive repair, clearly visible when Jonathan opens it at home in Act 3) from the summons to Mizpah. He sets it in the baggage lines on the first evening (a match cut from Ahinoam taking it off its peg), and is found sitting beside it by Jonathan, who recognises it. He carries it home over his shoulder.
+- **Night at Mizpah:** Saul sits among the packs; Jonathan sits down beside him, and Saul sends him back. The shot doesn't single out the bag's position (the morning's discovery stays a surprise).
+- **Cut in draft 7:** the morning after (old Sc 38). The act ends at the wall on the road home.
+- **The Benjamin fire:** men at the next fire (another tribe) looking over; Kish, the uncle and Jonathan; Saul apart.
+- **The selection:** never show the selection instrument or mechanism. The Ephraim and Manasseh elders from Ep 1 appear in the tribes' procession. Benjamin's families separate; men search between the family groups.
+- **At 10:18,** Samuel's lips move throughout under the GOD (V.O.).
+- **Jonathan** speaks at the Mizpah fire, at the baggage lines and when he finds his father. (This replaces the old Sc 25–28 note "No line".)
+
+## Draft 5 (2026-12-18): Acts 1–3, and the master calendar (supersedes the draft 4 table below)
 
 **Ep 2 now ends on the summons**; Mizpah (old Sc 29–41) moves to the proposed Ep 3 (`ep03-script.md`). Calendar and light as `ep01-continuity.md` "Draft 7". New or changed for the shot list:
 - **Cold open:** the servant waits far down the path (no look back). Saul bends his head "the way he bends to hear his father" (the motif from Ep 1).
