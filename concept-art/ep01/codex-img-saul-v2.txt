@@ -1,0 +1,6 @@
+Two reference images are attached.
+Image 1 (codex-saul-doorway.png): use THIS TALL MAN'S FACE, BUILD AND HAIR: the broad square big-boned face, heavy brow, cleft chin, thick wavy shoulder-length black-brown hair, squared beard, broad powerful shoulders, easy half-smile. Make him a little more weathered and less polished: a working farmer's son, sun-creased, with rougher skin. Use THIS OLD MAN'S FACE for Kish (the frowning white-bearded father).
+Image 2 (gemini-saul-doorway.png): use THIS WARDROBE, SET AND FRAMING: full-body medium-wide shot, both men barefoot; Saul's brown tunic tied with a wrapped leather sash (NO buckle, no metal); the stone house doorway with a wooden lintel; the clay oven; the woven wattle pen gate standing open; terraced olive hills.
+Height: Kish's head reaches only Saul's SHOULDER; Saul is a full head and shoulders taller than him.
+Saul has a faint, thin, long-healed crescent scar on his RIGHT cheekbone, barely visible and subtle.
+Generate one photorealistic cinematic film still, 16:9 or closest landscape, natural grain, soft rather than over-sharp, muted earthy colours, no text. Save it in the current directory as saul-combined-v3.png.

@@ -183,6 +183,8 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 
 ## 11. AI prompt blocks
 
+**Reference image (chosen stage), 2026-12-18:** `concept-art/ep01/saul-combined-v3.png`. Codex's face and build, Gemini's wardrobe (wrapped sash, no buckle) and set, with Kish at shoulder height. Kish's face is from Codex's version. Use it as a reference for the chosen-stage face model (LoRA) set; the scar is too subtle to show at this distance, so add close-ups for the set.
+
 Shared identity core (paste into every Saul prompt):
 > Saul, Iron Age Israelite king of Benjamin, a head taller than every man around him, broad square big-boned face with a heavy brow ridge, strong square jaw with a deep cleft chin, large wide-set warm amber-brown eyes, thick straight dark brows set low, straight broad-bridged strong nose, wide full-lipped mouth, a faint thin long-healed crescent scar on the right cheekbone, barely visible, deeply sun-darkened olive-brown skin, thick wavy black-brown shoulder-length hair, full thick beard squared at the bottom, broad-shouldered long-limbed powerful body, very large scarred hands
 
