@@ -33,7 +33,7 @@ Truth tags follow `bible/_templates.md`. Style rules (lenses, grade, fonts) are 
 
 ---
 
-## 2. Camera language
+## 2. Camera language, editing and pacing
 
 ### 2.1 The virtual camera
 
@@ -54,16 +54,16 @@ Prompt every shot as if shot on a full-frame cinema camera with spherical prime 
 - Default: **eye level of a standing adult, about 1.5 m.** We are a person in the scene.
 - Children's scenes (Samuel at Shiloh): drop to the child's eye height.
 - Low angle only for power that the text gives a person, and sparingly: Saul head and shoulders above the people [DOC: 1 Sam 9:2; 10:23]. Never as a default "epic" angle.
-- High angle only from a real place someone could stand: a roof, a wall, a ridge, a tell. **No drone shots inside the story.** True aerials belong to the map layer (section 8), where they are clearly maps.
+- High angle from a real place someone could stand (a roof, a wall, a ridge, a tell), or a crane rise up to about roof or wall height (6–8 m). **No drone shots inside the story.** True aerials belong to the map layer (section 8), where they are clearly maps.
 - Never a Dutch angle as decoration. One permitted use: Saul's torment under the evil spirit [DOC: 1 Sam 16:14], and even then barely.
 
 ### 2.3 Movement
 
-The video model sets the limits. Wan 2.2 has the best image quality but the weakest camera direction of the open models tested (tools report). So:
-- **One move per clip, and a simple one:** locked-off, slow push-in, slow pull-out, slow pan, slow lateral track, or gentle handheld drift. No orbit, crane-up-and-over or whip pan in a single generation.
-- **Locked-off is the default.** Stillness is the show's signature, and it is also the most reliable thing the model does.
-- Handheld only for chaos: battle, panic, the night of the Philistine camp. Subtle sway, not shaky-cam.
-- Slow push-in is reserved for beats where something is about to be understood: the call, a verdict, a betrayal.
+**Cody's direction (2026-12-17): dynamic and cinematic, never choppy, never amateur.** The camera moves most of the time, and every move has a reason (2.7). The tools set limits: Wan 2.2 has the best image quality but the weakest camera direction of the open models tested (tools report). So precise moves come from Blender camera paths and first/last-frame control, not from hoping a text prompt lands.
+- **Motivated movement is the default:** drift, push, pull, track, follow, crane, tilt, pan, each tied to what the shot is about (table in 2.7).
+- **Within one generated clip, one move**, at a steady speed. Complex moves (a track that turns into a crane) are built from chained clips or a Blender camera path (2.7).
+- **Locked-off is for stillness that means something:** God scenes, verdicts, grief, a held reaction. There, stillness is the effect.
+- Handheld only for chaos: battle, panic, the panic in the Philistine camp [DOC: 1 Sam 14:15–20]. Subtle sway, not shaky-cam.
 - Every video shot starts from an approved still (image-to-video), never text-to-video (tools report).
 - **Clip unit: 81 frames at 16 fps = 5 s** (Wan 2.2 I2V-A14B reference). Frame count always travels with its frame rate: 81 frames played at 24 fps is only 3.4 s and plays too fast. Conform to the 24 fps timeline by frame interpolation, not by retiming. (The TI2V-5B model is 121 frames at 24 fps.) Longer moments are built from cuts, not longer generations.
 - **No slow motion as style.** Real-time only. An exception needs a reason in the shot list.
@@ -87,12 +87,150 @@ The video model sets the limits. Wan 2.2 has the best image quality but the weak
 
 Cody's voice carries the episode; the picture has to support it, not compete with it.
 - **One idea per shot.** If the narration says "the lamp of God had not yet gone out", the picture is the lamp.
-- **Shot length 4–8 s** under narration; holds of 10 s and more only for the beats that need silence.
+- **Shot length follows the rhythm table in 2.9**: under narration, most shots run 6–10 s and move.
 - **The sequence pattern:** establish the place (wide), find the person (medium), show what they do with their hands (insert), land the beat on the face (close-up), then let the land breathe (wide or long lens) before the next movement.
 - **Faces carry the 20% of dialogue.** When an AI character voice speaks, hold a 50 or 85 mm shot on the speaker; when the narrator paraphrases, cut away to hands, place or listener.
 - **Show the evidence plainly.** When narration cites a real artifact or site (the ʿIzbet Sartah ostracon, Medinet Habu, Tel Shiloh today), use a licensed or public-domain **real photograph**, labelled. Never generate an AI image of a real artifact and present it as a photo. A reconstruction is labelled as one.
 - **The picture never puts words in the text's mouth.** A staging device (a still flame, a gust of wind) is `[DRAMA]`; the narration keeps the verse's own wording over it.
 - Repeating coverage: every recurring place gets a fixed establishing angle (from its place entry's film-set notes) used every episode, like a sitcom exterior, so the audience learns the geography.
+
+### 2.7 Not choppy: flowing shots from 5-second clips
+
+**The problem.** AI video comes in clips of about 5 seconds, so most AI channels cut every 5 seconds whatever the story needs. Every clip starts still, does one random move and settles, and nothing connects to the next. That's what reads as "chopped up" and amateur. **The rule: the edit decides shot length, not the generator.** A shot lasts as long as its beat needs, and long shots are built from several clips.
+
+**Ways to build a long, flowing shot**, best first:
+1. **Blender camera path + VACE restyle** (sets and landscapes). Design the move in Blender at real scale (a track along the sanctuary wall, a crane up from the threshing floor to the valley), render it as one long depth + line pass, then restyle it in overlapping 81-frame windows, feeding the same location reference stills to every window. Blender holds the path and the geometry far better than a text prompt can, but VACE is still generating, so framing and shapes can drift: check each window against the Blender render. The stock ComfyUI VACE node takes one control video, so depth and line together need a combined control pass or a custom workflow (verify). Best for crane, track and reveal moves.
+2. **Keyframe chain with first/last-frame control** (people and action). Generate the keyframe stills first (A, B, C) with the same character LoRA, references and wording, then generate A→B and B→C with Wan 2.2's first-last-frame mode. Each clip is steered to end on the frame the next one starts from, so the move carries across the join. It is close, not pixel-exact: check every join, drop the duplicated boundary frame, and smooth any speed change in the edit. Design keyframes as a sequence: same lens, same light, the camera a step further along the move in each.
+3. **Last-frame continuation** (fastest). Feed the last frame of clip 1 as the first frame of clip 2. Colour, face and detail drift a little at every hop, so **two hops at most**, then return to an approved still. Colour-match the joins in the grade.
+4. **Camera-control models** for moves the prompt can't hold: Wan 2.2's camera-control variant, or LTX-2.5 on a rented GPU for sweeping moves (it led one September 2026 comparison on camera direction: tools report; Lightricks documents 32 GB VRAM as the minimum, against 16 GB in the tools report, so rent a card with 32 GB or more). Test both before relying on them (verify).
+
+**Hiding the joins:**
+- **Constant speed:** the same speed words in every segment's prompt ("very slow, steady"); retime in the edit so the speed matches across the join.
+- **Trim the settle:** where playback shows a clip easing in or out of its motion, trim the settling frames (often around half a second) so the cut happens *inside* movement. Don't trim blindly: in a first/last-frame chain the end frames are the conditioned keyframes.
+- **Join on an occluder:** a figure crossing close to the lens, a pillar or tree trunk passing in the foreground, a gust of dust or smoke. The join hides behind it.
+- **Short overlap dissolve** (4–8 frames) at a join, only where both sides line up closely.
+
+**Motivated moves (what each is for):**
+
+| Move | Motivation | Use |
+|---|---|---|
+| **Drift** (very slow float, barely noticed) | Keeps narration shots alive | The default under narration; feels cinematic without calling attention |
+| **Slow push-in** | Something is being understood; tension rising | The call, a verdict, a betrayal, a decision |
+| **Pull-out / reveal** | Isolation, consequence, what's around | Saul alone after the rejection; the army behind the ridge |
+| **Lateral track** | Moving with life; parallax | Past villagers at work; along a wall or a line of men |
+| **Follow** (behind or beside) | We go where a person goes | A runner on the road, Samuel walking to Ramah, the boy to Eli's bed |
+| **Crane / rise** (to roof height) | From the person to the land, from the intimate to scale | Ends of scenes; transitions (2.11) |
+| **Tilt** | Ground to sky, or up a wall or a man | Storm building; looking up at Goliath (once) |
+| **Pan** | Following action; scanning a landscape | Slow, never whip |
+| **Handheld** | Chaos | Battle, panic only |
+| **Arc / orbit** | A still subject at a peak beat | Rare; via Blender + VACE only |
+
+**Foreground parallax** is what makes a move feel like a film: put something near the lens (an olive branch, a doorframe, a shoulder, a jar) and move past it. Ask for it in the still ("olive branch out of focus in the near foreground").
+
+**Never:** a zoom on a still image (the "Ken Burns" push on a photo is the clearest amateur tell), a different random move on every clip, snap zooms, spins, moves that start and stop without a reason, a move that fights the action's direction.
+
+**When a hard cut is right:**
+- A change of place or time that's *meant* to jolt (feast to battlefield, prayer to massacre).
+- Consequence and shock: in `[YT]`, the cut *is* the blow (section 7).
+- Action and dialogue: cut on the motion (a turn, a rise, a swing) or on a look (cut to what the person sees).
+- Smash cut to silence after noise.
+- Inside a sequence, cuts are clean and on motion. The flow comes from movement within shots and sound across the cuts, not from avoiding cuts.
+
+**Screen direction:** keep the 180° line inside a scene; once a side is set it never flips. Where the real geography allows, set sides by the map with the camera facing north: the coast and Philistia to screen left, the Jordan to screen right, so the maps and the drama agree.
+
+### 2.8 Holds: fewer, longer
+
+- Story beats get **long holds: 8–20 s.** The call, the verdict, the grief, the decision.
+- A long hold works when **something changes inside it**: a slow push, light shifting, a face changing, a sound arriving. A hold where nothing changes is dead air.
+- A shot is cut when it has said its piece, not when the clip runs out.
+
+### 2.9 Editing rhythm
+
+Average shot length (ASL) targets by scene type:
+
+| Scene type | Average shot length | Notes |
+|---|---|---|
+| Narration / exposition | 6–10 s | Moving shots (drift, track); cut at the end of a narration phrase or on the key word |
+| Establishing a place | 8–15 s | One long move, often a chained one |
+| Dialogue (AI voices) | 4–8 s | Speaker and listener; cut on the look |
+| Quiet / emotional / God | 10–25 s | Holds (2.8) |
+| Tension build | 8 s shortening toward the beat | The rhythm itself speeds up, then stops dead |
+| Action / battle | 1.5–3 s in bursts | Each burst broken by one long held wide so the geography is clear |
+| Montage (journeys, seasons, years) | 2–4 s, on the music | |
+
+- **Vary the rhythm**: long, long, short-short-short, long. Never more than about a minute at one rhythm. After a fast stretch, give a long hold; after a slow stretch, a sharp change.
+- **J and L cuts everywhere.** Sound leads the picture: we hear the next scene (rain, a crowd, a horn) 0.5–2 s before we see it (J cut), or a voice carries over the new picture (L cut). Narration rarely starts exactly on a cut. Picture and sound cut at the same frame only for effect.
+- **Match cuts** (shape, motion, sound) are the show's signature transitions: 1–3 an episode, so they stay special (examples in 2.11).
+- **Cut on motion** to hide cuts inside the action: a hand rises in one shot and finishes rising in the next.
+
+### 2.10 Not too sharp: a filmic image
+
+The AI look is too crisp: every hair, stone and pore at the same razor sharpness, then made worse by upscaler "crunch". Film is softer, and that softness reads as real and expensive.
+
+- **In prompts:** "soft natural lens rendering, gentle focus falloff, 35mm film". **Never** write "ultra sharp", "8k", "hyperdetailed", "highly detailed", "sharp focus" or "masterpiece".
+- **Lens character:** slightly softer edges and corners, gentle vignette, natural depth of field (2.5). No artificial bokeh.
+- **Motion blur at a 180° shutter feel:** generate at 16 fps, interpolate to 48 fps (RIFE or GIMM-VFI in ComfyUI, 3×), then blend each pair of frames down to 24 fps. This *approximates* film blur with two samples; fast motion can show doubled edges, so on fast shots use more samples (interpolate higher and blend more frames) or motion-vector blur. Never sharp, strobing motion.
+- **Highlight roll-off:** highlights ease into white (film shoulder), never clip with hard edges.
+- **Halation:** a faint warm red-orange glow around the hardest highlights (lamp flames, sun on a limestone edge). Subtle: noticed only if it's taken away.
+- **Grain:** fine to medium 35mm grain on everything, added last. YouTube's compression smears very fine grain, so judge grain on a YouTube test upload, not only on the timeline.
+- **No sharpening anywhere in the chain.** If an image needs sharpening, regenerate it.
+- Upscale and grade settings: 9.6.
+
+### 2.11 Scene transitions: smooth moves between scenes, places and times
+
+Cody's direction: smooth transitions between scenes. **A transition is planned in the shot list and built at generation time, not patched in the edit.** Every scene change in the shot list names its transition type and the last frame of the outgoing shot and the first frame of the incoming shot.
+
+**The transition toolkit**, most used first:
+
+1. **Sound and narration lead in** (J cut). The next scene's sound arrives first: the rain, the bleat of the flock, the Philistine camp's noise, Cody's next line, then the picture follows. This is the default transition and it is nearly invisible.
+2. **Sound carries out** (L cut). The last scene's sound (a lament, the fire, a voice) holds over the first picture of the next. Good after a big moment: the grief continues over the empty landscape.
+3. **The camera move that exits and enters.** The outgoing shot's move ends on something neutral (sky, a wall, a dark doorway, a passing foreground); the incoming shot starts on something matching and moves out of it. Examples: crane up from Shiloh to the sky → tilt down from a matching sky onto Ramah; push into the darkness of a doorway → pull out of darkness into a lamp-lit room elsewhere; track behind a tree trunk → emerge from behind a different trunk.
+4. **Match cut on shape:** the round lamp bowl → the full moon; the circle of the threshing floor → the circle of the sling's swing; smoke from the sanctuary altar → smoke from the burning camp.
+5. **Match cut on motion:** a hand raising the horn of oil → a hand raising a sword; a runner's stride → the next runner; a cloak swung on → a banner (or cloth) unfurling.
+6. **Match cut on sound:** thunder → a hammer on the anvil; a shout → a ram's horn; the lamp's hiss → wind.
+7. **Light and time bridges:** the same place across time with the light changing (dusk to night to dawn) in one slow dissolve or one locked-off shot; or cut from a sunset in one place to the sunrise in another, the sun at the same position in frame.
+8. **Map moves between places.** The camera rises out of the live-action land into the map (the matching hillshade view from the same direction), travels the route along the real terrain, and descends into the next place's establishing shot from the same angle (section 8.3). Built from the atlas terrain and rendered as HyperFrames map animations; the live-action shots on either side are generated to match the map's camera angle and the episode's light.
+9. **Dissolves, sparingly**: only for time passing (seasons, years, a night going by), 1–2 s, a few per episode at most.
+10. **Fade to black**: for act ends and after deaths, with sound running out over the black. Fade up from black to open an act.
+
+**Planning transitions at generation time:**
+- **Write the handoff into the shot list:** `OUT: crane up to sky, clouds moving left · IN: tilt down from matching sky, clouds moving left`. Both shots are generated with that in mind.
+- **Generate the pair together:** make the incoming shot's first keyframe from the outgoing shot's last frame (same composition and colour), then let the new scene take over through first/last-frame control (2.7). For a match cut, generate both keyframes as a pair with the shape at the same size and position in frame.
+- **Match the movement:** if the outgoing shot moves right at a given speed, the incoming one starts moving right at that speed.
+- **Match the light and colour:** the exit frame and the entry frame have similar brightness and colour temperature, even if the places differ, so the eye doesn't jump.
+- **Keep the eye where it is:** the point of interest at the end of the outgoing shot sits in the same part of the frame as the point of interest at the start of the incoming one.
+- **Give every scene a clean exit and entry**: generate an extra 1–2 s at both ends of scene-ending and scene-opening shots for room to make the transition.
+
+**Avoid:** wipes, spins, page turns, cube or 3D transitions, zoom-blur and whip-pan transitions made in the edit, glitch effects, light leaks, film-burn overlays, flash-to-white, "dip to colour", and hard jumps between unrelated shots with no sound or motion to link them.
+
+### 2.12 What holds viewers (long-form YouTube craft)
+
+- **Cold open (first 30–90 s):** open on the most gripping moment of the episode, or the question it answers, in `[YT]`-safe form; title card after the hook lands. **The first 7 seconds:** one striking image and one line that raises a question (no gore: charter).
+- **Open loops:** raise a question early and pay it off later; keep at least one question open at all times. Each act ends on a turn or an unanswered question.
+- **A visual change every 20–40 seconds:** a new place, a new scale, a new light or time, a map, a real-artifact photo, a reveal. Never 40 seconds of the same room at the same size.
+- **Progressions:** enter new places establishing → medium → close; leave scenes close → wide (the pull-out that shows where we are and how small the person is).
+- **Reveals:** withhold, then show: a pull-out, a rise over a ridge to see the army, a rack of focus, a door opening.
+- **Scale shots:** a lone figure on a ridge, one runner on a long road, Saul small in a huge landscape. At least one an act.
+- **Silence before the big moment:** 1–3 s with the music out and ambience low before the blow, the voice, the verdict.
+- **Sound design is half the picture.** Layers: ambience (wind, insects, birds, distant flocks and dogs), foley (cloth, sandals on stone, grinding, fire), and the specific sounds of the story. Build it scene by scene: Wan clips come silent, and audio that LTX-2.5 generates with its picture is a draft at best.
+- **Music:** a score that swells under narration, hits on reveals and drops out for silence. **Not wall-to-wall**: let whole stretches play on sound alone. No generic trailer "braams" or stock epic choirs. Instruments the text names give the score its colour: lyre (*kinnor*), a plucked string instrument traditionally translated harp or psaltery (*nevel*, exact form disputed), frame drum (*tof*) and pipe (*halil*) with the band of prophets [DOC: 1 Sam 10:5], and the horn (*shofar*) Saul has blown to call Israel out [DOC: 1 Sam 13:3–4]. Use them as colour, not as a reconstruction of real ancient music, which is unknown [PLAUS].
+- **Chapters:** 4–6 acts per episode as YouTube chapters, each act ending on an open question.
+
+### 2.13 Reference films and series (what to take from each)
+
+| Reference | Take |
+|---|---|
+| *Lawrence of Arabia* (1962) | Scale: lone figures in vast land, patience, and one of cinema's most famous match cuts (the match blown out → desert sunrise) |
+| *Dune* (2021) and *Dune: Part Two* (2024) | A soft, filmic finish on a digital image; scale; silence before big moments; sound design carrying the story |
+| *The Assassination of Jesse James by the Coward Robert Ford* (2007) | Soft edges, lamp-lit interiors, melancholy holds, landscape passing behind people |
+| *The Revenant* (2015) and *Children of Men* (2006) | Long flowing takes that move with the action: the model for chained shots |
+| *No Country for Old Men* (2007) | Tension from silence and sound, almost no score |
+| *Shōgun* (FX, 2024) | A period series that is patient and gripping across many episodes; ritual, varied rhythm, a real culture played straight |
+| *Chernobyl* (HBO, 2019) | Dread through sound and restraint; horror through reactions |
+| *Planet Earth II* (BBC, 2016) | The closest model for narration-led film: moving camera, scale reveals, music hits timed to the story |
+| *The Civil War* (Ken Burns, 1990) | Narration and sound can hold viewers for hours. Take the voice, not the endless zoom on stills |
+
+**What the amateur AI look does wrong:** cuts every clip at 5 s; a slow zoom on everything; random moves with no reason; clips that start and stop dead; every image razor-sharp and over-detailed; plastic faces that morph between shots; no continuity of light, direction or costume; stock epic music wall to wall with no sound design; crossfades and flashy transitions between unrelated shots; no rhythm change, so the whole video feels the same speed.
 
 ---
 
@@ -156,7 +294,7 @@ The farming year's order is set by the text and by the Gezer Calendar, an inscri
 - **Natural, slightly warm, moderately low saturation, true blacks.** The image should look like well-exposed colour negative film printed with care, not like a phone HDR.
 - **No orange-and-teal split.** Shadows stay neutral to warm-brown, never cyan. Skies are pale blue, white-blue or dust-grey, not electric.
 - **Highlights roll off softly** (film shoulder); limestone in noon sun may bloom slightly but never clip to a flat white with halos.
-- **Grain:** fine, even film grain on everything, added **after** the upscale (section 9.6).
+- **Grain:** fine, even film grain on everything, added **after** the upscale (section 9.6). Softness, halation and motion blur: 2.10.
 - **One grade per era, small shifts per people** (4.2, 4.3). A scene's grade does not change for mood; the light changes.
 
 ### 4.2 Palette per era
@@ -356,7 +494,8 @@ All of these are modern typefaces; none claims ancient authenticity. They are ou
 - **Muted terrain colours** matching the grade: limestone hills light, valleys a touch greener, coastal plain sandy, desert pale ochre. No parchment, no fantasy-map sea monsters.
 - **Names:** the ancient name large (Inter SemiBold), the modern site name small and italic below (*Khirbet Seilun*).
 - **Identification confidence is visible:** certain = solid dot; likely = hollow dot; debated = hollow dot with "?" and the alternative sites shown faintly. This is the "What's Real" rule applied to geography.
-- **Movement:** routes drawn as a hand-paced line along real passes and ridges, never straight lines across mountains. Camera moves on maps are slow pushes and tilts from a high oblique angle that lands into the live-action establishing shot from the same direction.
+- **Movement:** routes drawn as a hand-paced line along real passes and ridges, never straight lines across mountains. Camera moves on maps are slow pushes and tilts from a high oblique angle that lands into the live-action establishing shot from the same direction (the map transition, 2.11).
+- **Built as HyperFrames animations** (HTML to MP4, written by Claude: master plan §6) over the atlas terrain, so every map in every episode shares one style, one set of place dots and one camera language. Titles, scripture cards and "What's Real" chips are built the same way.
 - A scale bar in kilometres and a north arrow on every map; a time stamp ("c. 1050 BCE") in the corner.
 
 ### 8.4 Scripture on screen
@@ -454,7 +593,31 @@ Fill the `{braces}` from the bible entries. `{char}` = the character's LoRA trig
 
 The still already holds the look; the video prompt describes **only motion and camera**, in one or two sentences. Keep to one subject action and one camera move. 81 frames at 16 fps.
 
-> {Camera: Static locked-off shot | Slow push in | Slow pan left | Slow lateral track right | Gentle handheld}. {Subject action, small and physical: e.g. the boy lifts his head and turns toward the doorway, the lamp flame burns perfectly still}. {Ambient motion: e.g. dust drifting in the light, cloth stirring in the wind}. Real-time natural motion, documentary realism.
+> {Camera move from the phrase bank}. {Subject action, small and physical: e.g. the boy lifts his head and turns toward the doorway, the lamp flame burns perfectly still}. {Ambient motion: e.g. dust drifting in the light, cloth stirring in the wind}. Real-time natural motion, natural motion blur, documentary realism.
+
+**Camera phrase bank** (Wan 2.2 responds to plain cinematography terms; the reliability column is a provisional guess until the test plan measures it (verify)). Always add speed words: *very slow, steady, smooth, constant speed*.
+
+| Move | Phrase | Reliability to expect |
+|---|---|---|
+| Static | "Static locked-off camera, the frame does not move." | High |
+| Drift | "The camera drifts very slowly forward, barely moving." | High |
+| Push in | "The camera slowly dollies in toward {subject}'s face." | High |
+| Pull out / reveal | "The camera slowly dollies back, revealing {what}." | Medium |
+| Track | "The camera tracks slowly to the right alongside {subject}, keeping pace with him." | Medium |
+| Follow | "The camera follows behind {subject} at walking pace as he walks toward {place}." | Medium |
+| Crane | "The camera slowly cranes up from {subject} to reveal {land}." | Low: prefer Blender + VACE |
+| Tilt | "The camera slowly tilts up from {low} to {high}." | Medium |
+| Pan | "The camera pans slowly left across {what}." | Medium |
+| Handheld | "Handheld camera with a gentle natural sway." | Medium |
+| Arc | "The camera arcs slowly around {subject}." | Low: Blender + VACE only |
+
+**Chained-shot segments** (2.7): every segment of one move repeats the same camera sentence and speed words; only the subject action changes. First/last-frame clips get the same prompt plus the end state: "…ending as {what the last keyframe shows}."
+
+**Keyframe stills for chains and transitions** (Z-Image Turbo / FLUX.2 klein, with the same LoRA, references and seed family): describe the camera position, not the move: "{lens}, camera positioned {where}, {subject} at {position in frame}, {foreground element} out of focus in the near foreground." For a match-cut pair, name the shared shape's size and frame position in both prompts ("a round dark shape filling the centre third of the frame").
+
+**LTX-2.5 (rented, sweeping moves):** one flowing paragraph that starts with the camera ("The camera glides low over…, then rises to reveal…"), describing the move in order with no cuts.
+
+**Wan VACE from Blender:** the camera move lives in the Blender pass, not in the words; the prompt describes only materials, light and life (template below).
 
 **Blender set restyle (Wan VACE, depth + line passes):**
 > Photoreal {place} matching the given layout exactly, {materials: rough grey limestone fieldstone walls, mud plaster, wooden beams and pillars, packed earth}, {season ground}, {time and light from the Blender sun position}, {people/animals if any}. {GLOBAL SUFFIX}
@@ -463,27 +626,64 @@ Feed the place's approved reference stills alongside the depth pass, because dep
 
 ### 9.6 Upscale and finish (SeedVR2)
 
-1. Upscale approved shots to 3840×2160 (3B model for volume, 7B for hero shots: tools report).
-2. **Check faces after upscaling** against the character sheet; upscalers can invent detail. Reject any frame where the face changes.
-3. Grade after upscaling.
-4. **Add film grain last**, after the upscale and grade, so grain is never enlarged into mush.
+Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → face check → soften if needed → grade → halation → grain.**
+
+**SeedVR2 starting settings** (to tune on the benchmark night; names follow the ComfyUI SeedVR2 v2.5 node (verify against the installed version)):
+- **Model:** 3B for volume, 7B for hero shots (tools report); GGUF builds on the laptop.
+- **Scale:** 720p → 2160p in one pass (3×).
+- **Batch size:** a 4n+1 frame count (5, 9, 13, 21…), as large as memory allows, with temporal overlap between batches (1–4 frames; the node defaults to 0), to reduce shimmer from frame to frame.
+- **Colour correction:** on (LAB or wavelet), to keep the upscale close to the input colours. Check anyway.
+- **Noise injection:** test `input_noise_scale` at 0, 0.1 and 0.2, and `latent_noise_scale` (the node's own suggestion for softening detail), on the same shot. Effects depend on the content.
+- **Never the "7B Sharp" checkpoints.** If a shot still looks crunchy, try the 3B model on it.
+
+**After the upscale:**
+1. **Check faces** against the character sheet; upscalers can invent detail. Reject any frame where the face changes.
+2. **If it's too sharp:** blend 25–40% of a plain Lanczos upscale of the same shot over the SeedVR2 result, or soften very slightly (DaVinci Resolve's Blur/Sharpen radius just above 0.5, e.g. 0.52–0.55, which softens). Never sharpen.
+
+**The grade (DaVinci Resolve, free version):**
+- **Midtone Detail** around −10 to −25: takes the digital edge off textures and skin.
+- **Contrast** with a soft-shouldered curve (highlights roll off, blacks true); **saturation** about 85–95% of the original (42–48 on Resolve's Primaries Saturation control, where 50 is neutral); skin tones protected (4.5).
+- **Halation** built by hand: key the brightest highlights, blur the key, tint it warm red-orange, add it back at 5–15%. (Resolve's built-in Halation, Film Grain and Motion Blur effects are Studio-only; the manual builds work in the free version.)
+- **Grain last:** a scanned 35mm grain plate (licence checked) laid over in Overlay or Soft Light at low opacity, or the Studio grain effect if we buy Studio. Check it on a private YouTube upload: grain that's too fine gets smeared away.
+- **Vignette:** barely there.
+- **Export** the 4K master at a high bitrate (well above YouTube's recommended 35–45 Mbps for 2160p SDR H.264) to give the re-encode the best source; it still can't guarantee the grain survives, so keep the private-upload test; 9:16 clips are reframed from the same graded master (2.4).
 
 ---
 
 ## 10. Open questions for Cody
 
+Recommendations given 2026-12-17, chosen for the filmic look, accuracy to the text and keeping viewers watching. **They are not decisions until Cody confirms them.**
+
+| # | Recommended |
+|---|---|
+| 1 | Peak line as on-screen scripture in silence; Cody reads the rest; never an AI voice |
+| 2 | A glimpse only (an old man's mantle in shadow), the woman's face carries it |
+| 3 | Simple lamp bowls on a stand |
+| 4 | "The text / The evidence / Our reconstruction" |
+| 6 | Keep one golden-hour sequence per episode |
+| 7 | Crop from the 4K master; regenerate native 9:16 only where the crop fails |
+| 8 | Approve the three free fonts; a wordmark only once the channel proves itself |
+| 9 | Public-domain and museum open-access photos first; stock licences only for must-have shots |
+| 10 | Licensed library music plus a few custom cues; no AI music for now |
+| 11 | Stay on free Resolve until the manual grain and halation builds prove too slow |
+| 12 | Yes, a handful of rented LTX-2.5 shots per episode, after the test plan |
+
 1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), who speaks? Options: Cody narrates them as quotation; on-screen scripture in silence; or a processed voice. Suggested: on-screen scripture in silence for the peak line, Cody reading the rest, never an AI character voice.
 2. **Samuel at Endor.** Show nothing (only the woman's face and her description), a glimpse (an old man's mantle in shadow), or Samuel plainly? The woman sees him; Saul knows him by her description [DOC: 1 Sam 28:12–14]. Suggested: a glimpse, never his full face lit.
 3. **The lamp of God at Shiloh.** A seven-lamp lampstand built from Exodus 25 (not the Arch of Titus), or simple lamp-bowls on a stand? 1 Samuel doesn't say.
 4. **The "What's Real" chip labels:** "The text / The evidence / Our reconstruction". Keep these, or show the bible's own words (Documented / Plausible / Dramatized)?
-5. **Film grain and a "35mm" look**, or a cleaner digital documentary look? Suggested: filmic, because it hides AI artefacts and reads as real.
+5. ~~Filmic or clean digital look?~~ Decided by Cody 2026-12-17: filmic, dynamic, not too sharp, not choppy (2.7–2.13).
 6. **Golden-hour budget:** is one golden-hour sequence per episode the right ceiling?
 7. **The 9:16 approach:** crop from the 4K master (one render), with a native 9:16 regenerate only where needed, as proposed? Or plan a native vertical version of every clip shot?
 8. **Fonts:** approve Cormorant Garamond / EB Garamond / Inter, or have a series wordmark designed?
 9. **Real-artifact photos:** we'll need licensed or public-domain photos (Medinet Habu, Tel Shiloh, museum pieces). Budget for stock licences, or public-domain and our own photos only?
+10. **The score:** where does the music come from: a composer, licensed library music, or AI music? The tools report flags that YouTube's payout rules for AI music are unclear.
+11. **DaVinci Resolve Studio** (one-time purchase) for its built-in film grain, halation and motion blur, or stay on the free version with the manual builds in 9.6?
+12. **Rented camera-move shots:** approve LTX-2.5 on a rented GPU for the big sweeping moves (a few per episode), after the test plan?
 
 ---
 
 ## Review log
 
 - **2026-12-17, Codex (gpt-6.3-astra), read-only fact-check.** 64 findings. Fixed: the Ark cart drawn by unyoked milk cows, not oxen (1 Sam 6:7–12); bans on glass, pillars, turbans, clean linen, "Greek" and buttons narrowed to their later or fake forms; bronze and horses no longer palace-only or Philistine-only; dye rules (natural dyes can be vivid; Judg 5:30 for embroidery; Hannah's robe has no stated colour); David's *kinnor* is a lyre; Dagon found by the people of Ashdod; no smoke at Nob; Goliath's head per 17:54, 57; dew, snow, summer rain, sharav and sun angles and azimuths corrected; Gezer Calendar tagged with care; tents and terraces corrected; wear, teeth and stature no longer absolute; Proto-Canaanite vs Phoenician script; CFG-1 negative-prompt behaviour, the 81-frame/16 fps unit, 832×480 drafts and a full-recipe save rule. Left as `(verify)`: adult stature figures; NAG behaviour on our setup.
+- **2026-12-17, Codex (gpt-6.3-astra), review of the cinematography, editing, transitions and finish rules (2.3, 2.7–2.13, 9.5, 9.6).** 17 findings. Fixed: VACE and first/last-frame joins are close, not exact; LTX-2.5 needs 32 GB per Lightricks; trim only where clips visibly settle; pair-blending only approximates a 180° shutter; LTX generates audio; *nevel* form disputed; shofar at 13:3–4; SeedVR2 overlap, noise and "7B Sharp" notes; Resolve saturation scale (50 = neutral); YouTube bitrate guidance; Studio-only effects confirmed. Phrase-bank reliability stays provisional until tested.
