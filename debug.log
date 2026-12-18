@@ -1,2 +1,0 @@
-[2026-12-17/ 20:19:07.439:INFO:browser_app_win.cc(301)] filePath to delete: NVIDIA App\UpdateFramework\status\nvapp\nvAppUpdate.json
-[2026-12-17/ 20:19:07.450:WARNING:browser_app_win.cc(527)] Unable to read protocol whitelist from registry, status 2
