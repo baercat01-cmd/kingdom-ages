@@ -185,6 +185,8 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 
 **Approved reference (chosen stage), Cody 2026-12-18: `concept-art/ep01/saul-ref-v1.png`.** Solo, knees up, made from `saul-combined-v3.png`; no scar (the cheekbone scar is a later effects overlay). This is the image the chosen-stage face model (LoRA) set is built from (`training/saul-chosen/`). Later stages are aged from this same face.
 
+**Aging lineup locked, Cody 2026-12-18: `concept-art/ep01/saul-aging-v1.png`** (about 37, 45, 52, 58, 63). Each later stage's reference is made from `saul-ref-v1.png` to match its panel here; bone structure never changes, only grey, lines, weight and eyes.
+
 **Reference image (chosen stage), 2026-12-18:** `concept-art/ep01/saul-combined-v3.png`. Codex's face and build, Gemini's wardrobe (wrapped sash, no buckle) and set, with Kish at shoulder height. Kish's face is from Codex's version. Use it as a reference for the chosen-stage face model (LoRA) set; the scar is too subtle to show at this distance, so add close-ups for the set.
 
 Shared identity core (paste into every Saul prompt):
