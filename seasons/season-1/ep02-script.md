@@ -122,7 +122,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **PICTURE:** A guest leans to his neighbour and whispers. The neighbour doesn't take his eyes off Saul. [DRAMA]
 
-**PICTURE:** Dusk. Samuel and Saul walk down from the high place into the town [DOC: 9:25]. The servant behind them carries the bag, heavier now: bread from the feast [DRAMA].
+**PICTURE:** Dusk. Samuel and Saul walk down from the high place into the town [DOC: 9:25]. The servant behind them, the empty bag over his shoulder.
 
 **PICTURE:** Night. Samuel's roof (`set/ramah-samuel-house` §6.4; `EP02_roof_bed`). Two figures sit by the parapet in moonlight, the old man talking, the young man listening. We stay too far away to hear. [DOC: 9:25 "Samuel communed with Saul upon the top of the house"]
 
