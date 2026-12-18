@@ -59,7 +59,8 @@ All `[DRAMA]`. **Family marker** with Eli (great-grandfather): the **heavy-lidde
 
 ## 5. Costume
 
-- `costume/ahiah-ephod`: white linen tunic and an ephod over it [DRAMA ensemble; the ephod is DOC: "wearing an ephod", 14:3; linen by analogy with 2:18, 22:18, PLAUS]. Its link to asking God is well supported [PLAUS: 23:6–12, 30:7–8]; a visible front pouch for lots is our design [DRAMA] (Exod 28:15–30 puts Urim and Thummim in Aaron's breastplate; their form is unknown). Dusty from the camp [DRAMA]. Open question: one ephod design as garment and oracle, or two (see `levant-culture.md` §11 on priestly inquiry).
+- `costume/ahiah-ephod`: white linen tunic and an ephod over it [DRAMA ensemble; the ephod is DOC: "wearing an ephod", 14:3; linen by analogy with 2:18, 22:18, PLAUS]. Its link to asking God is well supported [PLAUS: 23:6–12, 30:7–8]; a visible front pouch for lots is our design [DRAMA] (Exod 28:15–30 puts Urim and Thummim in Aaron's breastplate; their form is unknown). Dusty from the camp [DRAMA].
+- **Two ephods, two designs** (decided 2026-12-18, on the evidence): we distinguish two uses of the word [PLAUS] and give them two designs [DRAMA]. (1) The **linen ephod**, a girded garment: the boy Samuel [DOC: 2:18], the eighty-five priests of Nob [DOC: 22:18], David before the Ark [DOC: 2 Sam 6:14]. (2) An ephod used to ask God: Ahiah is "wearing an ephod" [DOC: 14:3]; Abiathar escapes Nob [DOC: 22:20] and comes down "with an ephod in his hand" [DOC: 23:6]; David calls for it [DOC: 23:9; 30:7]; at Nob a sword lies "behind the ephod" [DOC: 21:9]. Ahiah and Abiathar are both of Eli's house [PLAUS: 14:3; 22:20; 1 Kgs 2:27]. That (2) is **one heirloom prop**, `prop/shiloh-ephod`, passing from Eli's house to Ahiah and then Abiathar, is our choice [DRAMA]. Design [DRAMA]: a linen apron-panel on shoulder straps, with bands of blue and red wool woven in, and a front pouch holding two flat lots; no gold or gems (no Exod 28 vestments). Wool woven into linen is allowed here: the Torah forbids the mix for ordinary clothes (Deut 22:11) but prescribes it for the priestly ephod (Exod 28:6) [PLAUS]; red and blue dyed wool is attested at early Iron Age Timna [PLAUS: Sukenik et al. 2017, PLOS ONE]. Ahiah wears it over his linen tunic.
 
 ## 6–7. Wants, voice
 
@@ -85,5 +86,5 @@ All `[DRAMA]`. **Family marker** with Eli (great-grandfather): the **heavy-lidde
 
 ## 12. Open questions
 
-- Decided (Cody, 2026-12-18): 14:18 says "ark" in narration (KJV); on screen Ahiah has the ephod; the Greek reading goes in What's Real.
+- Decided (2026-12-18, on the evidence, at Cody's request): Saul's line follows the Greek: **"Bring hither the ephod"** (the KJV's own wording at 23:9; cf. 30:7). Reasons: the Ark most likely stays at Kirjath-jearim from its arrival until David moves it [PLAUS: 1 Sam 7:1–2; 1 Chr 13:5–7; 2 Sam 6:2–3]; Ahiah is introduced "wearing an ephod" [DOC: 14:3]; and "Withdraw thine hand" [DOC: 14:19] fits a priest consulting the ephod [PLAUS]. Neither narration nor dialogue says "ark" here. What's Real: "The Hebrew text here says 'ark of God'; the Greek says 'ephod'. We follow the Greek: the Ark was most likely still at Kirjath-jearim."
 - Decided (Cody, 2026-12-18): Ahiah is not Ahimelech; they are separate characters.

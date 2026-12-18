@@ -102,7 +102,7 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 - **Child:** soft, quick to answer: "Here am I" [DOC: 1 Sam 3:4]. A real child's voice, not a choir boy.
 - **Adult and old:** middle-to-low register, measured, economical. He pauses before a verdict and never raises his voice when he condemns. With age it becomes dry and slightly hoarse, quiet, but it carries.
-- **Accent approach:** clear, unaccented modern English with a slightly formal rhythm. No fake Middle Eastern accent (charter: clarity over imitation).
+- **Accent:** **Ephraimite** group, kept light (`levant-culture.md` §21) [DRAMA]. Levites take the accent of the place they grew up in, and Samuel grew up at Shiloh [DOC: 1 Sam 1:24–28; 2:11, 21, 26; 3:21], in the hill country of Ephraim (Judg 21:19) [PLAUS]. The softened "sh" stretches the one clue of Judg 12:6 [DRAMA]. Clear modern English with a slightly formal rhythm and only a faint softening of "sh" toward "s"; never a fake Middle Eastern accent (charter: clarity over imitation). It also sets the Ephraimite kingmaker against the Benjamite king, who speaks Southern.
 - **Signature lines (character-voice candidates):** "Here am I." · "To obey is better than sacrifice" [DOC: 1 Sam 15:22] · "The LORD hath rent the kingdom of Israel from thee this day" [DOC: 1 Sam 15:28].
 
 ## 8. Connections
@@ -149,5 +149,5 @@ Look rules: natural light, Iron Age hill country, documentary realism; no halos,
 
 - Resolved by Codex (2026-12-17): *me'il* in all three verses; 4QSam-a "Nazirite" at 1:22 (the LXX at 1:11 adds no wine *and strong drink*); Josephus gives age twelve.
 - Decided (Cody, 2026-12-18): Samuel's tribe. A Levite family living in Ephraim: 1:1 is where they lived, 1 Chr 6:33–38 is their descent (Levites lived among the tribes, Josh 21). One line in What's Real.
-- Decided (Cody, 2026-12-18): Samuel keeps his unaccented voice (§7); his sons follow him.
+- Decided (2026-12-18, on the evidence, at Cody's request): Samuel is **Ephraimite**, kept light (§7), per the locked rule that Levites take the accent of where they grew up (Shiloh). His sons follow his household. Replaces the earlier "unaccented" default.
 - Decided (Cody, 2026-12-18): Samuel's home Ramah is al-Ram in Benjamin. Ramathaim-zophim (1:1, his birthplace) stays in Ephraim, flashback only.

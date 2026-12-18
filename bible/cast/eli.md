@@ -80,4 +80,4 @@ Violence, if the death is shown in flashback [DOC: 4:18]: `[YT]` his face as the
 
 ## 12. Open questions
 
-- Decided (Cody, 2026-12-18): Samuel keeps his unaccented voice (`samuel.md` §7), and his sons follow him. Eli stays Ephraimite.
+- Decided (2026-12-18): Eli, Samuel and Samuel's sons all use the Ephraimite accent group (`samuel.md` §7) [DRAMA]; this says nothing about tribe.

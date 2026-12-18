@@ -14,7 +14,7 @@ family:
   brother: person/joel-son-of-samuel
 age_stages: [stage/abiah-judge]
 costumes: [costume/abiah-judge]
-voice: Thin, fast, defensive; unaccented, like Samuel and Joel
+voice: Thin, fast, defensive; Ephraimite, like Samuel and Joel
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
 ---
 
@@ -62,7 +62,7 @@ All `[DRAMA]`. **Family marker** with Samuel: Samuel's **long, lean, narrow face
 
 ## 6–7. Wants, voice
 
-- **Wants:** to keep up with his brother [DRAMA]. No recorded line. Voice thin and quick, defensive [DRAMA]; unaccented, like Samuel and Joel (decided 2026-12-18).
+- **Wants:** to keep up with his brother [DRAMA]. No recorded line. Voice thin and quick, defensive [DRAMA]; Ephraimite, kept light, like Samuel and Joel (decided 2026-12-18).
 
 ## 8. Connections
 
@@ -83,4 +83,4 @@ All `[DRAMA]`. **Family marker** with Samuel: Samuel's **long, lean, narrow face
 ## 12. Open questions
 
 - Decided (Cody, 2026-12-18): "Abiah" keeps the KJV spelling everywhere (`samuel.md` updated); the old ID `person/abijah-son-of-samuel` stays as an alias.
-- Decided (Cody, 2026-12-18): accent follows Samuel's, so unaccented, like Joel.
+- Decided (2026-12-18): accent follows Samuel's, so Ephraimite, like Joel.
