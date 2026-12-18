@@ -89,6 +89,9 @@ Per type, add:
 
 **Avoid:** pyramid-building, Ptolemaic dress, Hollywood gold everywhere.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- How much Egyptian flashback (plagues, Exodus) do we use in Season 0? (decision)
+All production choices [DRAMA] unless tagged.
+
+- **Flashbacks:** a few seconds at most (the plague memory in 1 Sam 4:8, 6:6). No extended Exodus sequences.
+- **Voice:** the Egyptian accent group (`levant-culture.md` §21).

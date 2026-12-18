@@ -80,6 +80,9 @@ Per type, add:
 
 **Avoid:** keffiyeh, rifles, modern Bedouin details.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Show Saul's warning to the Kenites as a scene? (decision; Season 1)
+All production choices [DRAMA] unless tagged.
+
+- **Saul's warning to the Kenites:** a short scene in Season 1 (ground-line material).
+- **Voice:** the desert accent group (`levant-culture.md` §21).

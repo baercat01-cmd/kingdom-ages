@@ -162,7 +162,7 @@ Its towns are listed "within the inheritance of the children of Judah" [DOC: Jos
 
 - **The shibboleth test:** the Gileadites hold the Jordan fords and make each fugitive say "Shibboleth"; Ephraimites say "Sibboleth", "for he could not frame to pronounce it right", and are killed [DOC: Judg 12:5–6]. Regional pronunciation was audible and could be deadly.
 - **Northern versus southern Hebrew:** later inscriptions show northern (Israelian) features, e.g. *yn* for "wine" in the Samaria ostraca against Judah's *yyn* [PLAUS: Samaria ostraca, 8th c.; Rendsburg, *Israelian Hebrew*]. That is 250 years after Saul, but it shows real north–south difference [PLAUS].
-- **For production:** Cody narrates, so dialect matters mainly in AI character voices [DRAMA]. Suggested rule: Judahites and Benjamites speak alike (one "southern" texture); Ephraimites and Gileadites slightly different from each other and from the south; never use modern accents that signal a modern nation [DRAMA; decision for Cody].
+- **For production (decided by Cody, 2026-12-17):** AI character voices get regional accent groups (Southern, Ephraimite with the softened "sh", Gileadite, Northern). The full table and the rules for keeping them consistent are in `levant-culture.md` §21 [DRAMA].
 
 ---
 
@@ -211,8 +211,10 @@ Add to the Israelite global suffix (`israelites-iron-i.md` §9):
 - **Levite:** "young Levite in a plain undyed wool tunic and mantle, carrying a small bundle, walking alone into a hill village at dusk"
 - **Serving priest:** "priest in a plain white linen tunic and short linen ephod, at a stone altar"
 
-## 14. Open questions
+## 14. Decisions (Cody, 2026-12-17)
 
-- Regional accents for AI voices: one southern texture and distinct northern ones, or none? (decision)
-- How visible is the Gibeah shame in Saul's story? We can hint at it (other tribes' sneers) or leave it (decision).
-- Samuel's tribe on screen: Ephraimite address, Levite lineage, or leave open (decision; see `bible/cast/samuel.md`).
+All production choices [DRAMA] unless tagged.
+
+- **Regional accents:** yes. Accent groups and how they're kept consistent are in `levant-culture.md` §21.
+- **The Gibeah shame:** one line of narration when Saul is chosen ("from Benjamin, the tribe that nearly died at Gibeah"). No sneering scenes.
+- **Samuel's tribe:** say "from the hill country of Ephraim" and leave it there.

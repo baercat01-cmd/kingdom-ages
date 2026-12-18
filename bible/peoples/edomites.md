@@ -91,7 +91,10 @@ Per type, add:
 
 **Avoid:** Petra, keffiyeh, Bedouin camel trains as standard.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Doeg's look: menacing outsider, or blending in as a trusted servant? (decision)
-- How much to use the Faynan copper world in Season 1 (decision; it's strong visual material but mostly offstage).
+All production choices [DRAMA] unless tagged.
+
+- **Doeg:** a trusted insider who blends in among Saul's servants, so the betrayal lands harder.
+- **Voice:** the desert accent group (`levant-culture.md` §21).
+- Still open (default until reviewed): the Faynan copper world stays offstage in Season 1, beyond one establishing shot if needed.

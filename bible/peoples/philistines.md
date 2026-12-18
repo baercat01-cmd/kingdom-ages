@@ -124,8 +124,12 @@ Per type, add:
 
 **Avoid:** Greek hoplite helmets, Roman armour, fantasy spikes, keffiyeh, the cliché fish-man Dagon costume.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Dagon's statue: human figure, style undecided (decision).
-- How far the feather headdress survives into 1050 (decision: elite and ceremonial only).
-- Do Philistine women cover their hair? Evidence is thin (decision).
+All production choices [DRAMA] unless tagged.
+
+- **Beards:** the elite and soldiers clean-shaven; ordinary men trimmed or shaven. Our strongest on-screen split from Israel.
+- **Dagon:** a large seated stone human figure, bearded, stern. Never a fish.
+- **Feather headdress:** elite and ceremonial only.
+- **Voice:** the Philistine accent group (`levant-culture.md` §21).
+- Still open (default until reviewed): Philistine women's hair loose or bound with jewellery, uncovered.

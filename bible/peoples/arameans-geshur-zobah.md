@@ -99,7 +99,9 @@ Per type, add:
 
 **Avoid:** Roman Damascus, Assyrian-style horned crowns, Hittite-empire armour, keffiyeh.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Do we show Saul's Zobah war at all? The text gives one line (decision).
-- Maacah of Geshur's look when David marries her (Season 3).
+All production choices [DRAMA] unless tagged.
+
+- **Voice:** the northern accent group (`levant-culture.md` §21).
+- Still open (default until reviewed): Saul's Zobah war stays a line of narration; Maacah of Geshur's look is set in Season 3.

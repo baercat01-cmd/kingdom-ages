@@ -95,7 +95,10 @@ Per type, add:
 
 **Avoid:** keffiyeh, agal, Arab horses, scimitars, turbans.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Agag: "delicately" or "in chains"? (decision; affects his staging in Season 1)
-- How many camels in background scenes? The escape needs 400; elsewhere keep few (decision).
+All production choices [DRAMA] unless tagged.
+
+- **Agag:** "delicately" (KJV), played as a man still hoping to live. "In chains" goes in the What's Real comment.
+- **Camels:** the 400 for the escape (1 Sam 30:17); almost none elsewhere.
+- **Voice:** the desert accent group (`levant-culture.md` §21).

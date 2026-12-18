@@ -107,7 +107,9 @@ Per type, add:
 
 **Avoid:** Temple Mount, domes, Roman columns, fantasy pagan costumes.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Saul's massacre of the Gibeonites: show it in Season 1 as a [DRAMA] reconstruction, or only report it in David's time as the text does? (decision)
-- Araunah as Jebus's last king: hint or not? (decision; Season 3–4)
+All production choices [DRAMA] unless tagged.
+
+- **Saul's Gibeonite massacre:** reported in David's time as the text does (2 Sam 21), with one short tagged flashback there. No invented Season 1 scene.
+- Still open (default until reviewed): Araunah shown as a dignified Jebusite elder, with no claim that he was king.

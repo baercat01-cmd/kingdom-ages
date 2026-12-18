@@ -92,6 +92,9 @@ Per type, add:
 
 **Avoid:** triremes, coins, Roman columns, Alexander's causeway.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Do we need Phoenicia on screen before David? Probably only as goods and traders in markets (decision).
+All production choices [DRAMA] unless tagged.
+
+- Still open (default until reviewed): no Phoenicians on screen before David except traders and goods in markets.
+- **Voice:** if heard, the northern accent group (`levant-culture.md` §21).

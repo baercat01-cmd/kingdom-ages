@@ -242,8 +242,38 @@ Behavioural suffixes to add to scene prompts:
 - **Hospitality:** "an old man welcoming a dusty traveller into a stone house courtyard at dusk, a woman bringing a clay bowl of water for his feet, a donkey tethered by the door"
 - **Women's victory song:** "women coming out of a hill town dancing and singing with round frame drums, linen and wool tunics, hair loose and bound, dust in the air"
 
-## 20. Open questions
+## 20. Decisions (Cody, 2026-12-17)
 
-- How much of Israelite law (Exodus–Deuteronomy) do we show as *practised* in Saul's day, versus ideal? Suggest: show what 1 Samuel shows, and treat other laws as background (decision).
-- Sabbath on screen in Season 0–2: show or omit? (decision)
-- Gesture for the self-curse oath (decision; pure staging).
+All production choices [DRAMA] unless tagged.
+
+- **Law as practised:** show only what 1 Samuel shows; other laws stay background.
+- **Sabbath:** no Sabbath scenes in Seasons 0–2.
+- **Oath gesture:** no special gesture; a raised hand.
+
+## 21. Voices and accents (decided by Cody, 2026-12-17)
+
+**What we actually know:** almost nothing about how anyone sounded. There are three real clues:
+- The shibboleth story: Ephraimites said "s" where Gileadites said "sh" [DOC: Judg 12:6].
+- Later northern inscriptions spell some words differently from southern ones [PLAUS: Samaria ostraca, 8th c.; Rendsburg, *Israelian Hebrew*].
+- Some early Philistine names look non-Semitic [PLAUS: see `philistines.md`].
+
+Everything below is **[DRAMA]**: a production choice to add range and help viewers tell people apart.
+
+**How we keep it consistent:**
+- Each accent group has a written description and **one locked reference recording**.
+- Every speaking character's voice is made once from their group's reference, saved under the character's ID (`voice/<person-id>`), and reused for every line. Never regenerate an accent from scratch.
+- Keep it light: a flavour, never a caricature. Avoid accents that instantly signal a modern country or region and pull viewers out of the scene.
+- Each character file's Voice section names its accent group.
+
+| Group | Who | Texture | Basis |
+|---|---|---|---|
+| **Southern** | Judah, Benjamin, Simeon | Neutral, warm, slightly rough: the baseline most of the main cast uses | [DRAMA]; Saul and David are both southern |
+| **Ephraimite** | Ephraim, Manasseh | Smoother and more refined; **"sh" softened toward "s"** | [DOC: Judg 12:6] for the "s"; the rest [DRAMA] |
+| **Gileadite** | Gilead, Gad, Reuben, Jabesh | Slower, deeper, rural, a bit gruff | [DRAMA]; frontier herders |
+| **Northern** | Dan, Galilee tribes; Arameans, Geshur, Phoenicians when heard | Lighter, quicker lilt | [DRAMA]; north–south difference [PLAUS: Rendsburg] |
+| **Philistine** | The five cities | Clearly foreign: light Mediterranean lilt, crisper consonants | [DRAMA]; Aegean roots [PLAUS] |
+| **Plateau** | Ammon, Moab | Close to Gileadite but harder-edged | [DRAMA]; kin languages [PLAUS] |
+| **Desert** | Amalek, Edom, Kenites | Dry, clipped, sparse | [DRAMA] |
+| **Egyptian** | Egyptians | Formal and distinct from everyone else | [DRAMA]; a different language family [PLAUS] |
+
+Narration (Cody) has no accent group. Levites speak with the accent of the place they grew up in.

@@ -34,7 +34,7 @@ For what Israelites share with everyone else in the region (kinship, honour, hos
 - Teeth: mature teeth should look used and worn [DRAMA]. Grit from stone-ground flour is a plausible cause, but no Iron I highland study is cited for it.
 
 **Women**
-- Long hair, braided or bound [DRAMA]. Head coverings vary: later Lachish reliefs show some Judahite women with shawls over the head, which can't establish an Iron I rule [PLAUS: Lachish reliefs, 701 BCE]. Production rule for consistency: a plain cloth over the hair outdoors for married women, with variation [DRAMA; see open questions].
+- Long hair, braided or bound [DRAMA]. Head coverings vary: later Lachish reliefs show some Judahite women with shawls over the head, which can't establish an Iron I rule [PLAUS: Lachish reliefs, 701 BCE]. Production rule (decided by Cody, 2026-12-17): married women wear a plain cloth over the hair outdoors, with variation; girls go bare-headed [DRAMA].
 - Jewellery: Rebekah receives "an earring" placed "upon her face" (often read as a nose ring) and bracelets [DOC: Gen 24:22, 24:47]; Gideon collects earrings from the Ishmaelite spoil [DOC: Judg 8:24–26]. That Iron I Israelite women of means wore earrings, nose rings and bracelets is a reasonable extension [PLAUS].
 - Strong arms and shoulders from grinding grain and carrying water [DRAMA]. Experimental estimates support hours of household grinding a day [PLAUS: domestic labour reconstructions], but no uniform physique can be assigned.
 
@@ -146,8 +146,11 @@ Per type, add:
 
 **Avoid:** keffiyeh, agal, turban, toga, robes with gold trim on commoners, glossy clean costumes, pigs, horses in villages, coins, chain mail.
 
-## 10. Open questions
+## 10. Decisions (Cody, 2026-12-17)
 
-- Women's head-covering practice in Iron I: evidence is thin. The rule in §2 is a placeholder (decision).
-- Men's headwear in Iron I: bare head versus headband versus wrap (decision for consistency).
-- How visible should household idols be in "faithful" homes (Michal's teraphim)? (decision)
+All production choices [DRAMA] unless tagged.
+
+- **Women's head coverings:** married women wear a plain cloth over the hair outdoors, with some variation; girls go bare-headed.
+- **Men's headwear:** mostly bare-headed; a cloth headband for work; a wrap in sun or travel. Nothing turban- or keffiyeh-like.
+- **Household idols:** shown only where the text puts them (Michal's teraphim, 1 Sam 19:13), not elsewhere in faithful homes.
+- **Voices:** see `levant-culture.md` §21 for accent groups.

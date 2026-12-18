@@ -95,7 +95,10 @@ Per type, add:
 
 **Avoid:** keffiyeh, Roman columns, Bedouin-style camel caravans, turbans.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Nahash's look: kingly but rough, or polished? (decision)
-- Use the 4QSamᵃ prologue (Gad and Reuben's eyes) in the episode? It's real but not in the KJV (decision).
+All production choices [DRAMA] unless tagged.
+
+- **Nahash:** rough, not polished: a hard war-king, more metal than finery.
+- **4QSamᵃ prologue:** mentioned in narration as "an ancient scroll adds...", and flagged in the What's Real comment.
+- **Voice:** the plateau accent group (`levant-culture.md` §21).

@@ -93,7 +93,9 @@ Per type, add:
 
 **Avoid:** keffiyeh, Crusader castles, Roman ruins, camel caravans as standard.
 
-## 11. Open questions
+## 11. Decisions (Cody, 2026-12-17)
 
-- Should Ruth's background in Seasons 0–2 flashbacks use the same Moab look? (decision)
-- How hostile is Moab in Saul's day versus welcoming to David? (decision on tone)
+All production choices [DRAMA] unless tagged.
+
+- **Voice:** the plateau accent group (`levant-culture.md` §21).
+- Still open (default until reviewed): Ruth flashbacks use this Moab look; Moab's tone in Saul's day is wary but not hostile (it shelters David's parents).
