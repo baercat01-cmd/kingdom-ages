@@ -89,7 +89,7 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
-| `stage/jonathan-youth` | ~17 | 1 Sam 9 (Ep 1, one silent shot at Gibeah) [DRAMA] | Beardless or first down; lanky, not yet filled out; same eyes and jaw | §3 |
+| `stage/jonathan-youth` | ~18 | 1 Sam 9 (Ep 1, the farewell at Gibeah) [DRAMA: 18 so he's of fighting age, 20+ (Num 1:3), by Geba in 13:2–3, about two years in] | Beardless or first down; lanky, not yet filled out; same eyes and jaw | §3 |
 | `stage/jonathan-michmash` | 20–24 | 1 Sam 13–14 | Light beard; very lean; hair knot; scraped hands and knees after the climb | §3 |
 | `stage/jonathan-covenant` | 28–34 | 1 Sam 18–20 | Fuller beard, still short; first sun lines | §3 |
 | `stage/jonathan-ziph` | 35–40 | 1 Sam 23 | Weathered; first grey hairs at the temples | §3 |

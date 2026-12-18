@@ -39,7 +39,7 @@ David never appears. The last frame of the season is the setup for him (16:1).
 
 **Voice:**
 - About 80% is your narration as storyteller: plain, warm, dry where it's funny, and never preachy.
-- Characters speak only the words the text gives them, in KJV or WEB. That's the 20% AI voice.
+- Characters speak the text's words faithfully in natural speech, and invented lines where the text is silent (README dialogue rule, Cody 2026-12-18). God's words stay verbatim scripture.
 - God's words come in your narration voice, with the peak line shown on screen as scripture (decided).
 
 **Tone:** dark where the text is dark (gouged eyes, Agag), funny where the text is funny. Examples:
@@ -164,6 +164,33 @@ David never appears. The last frame of the season is the setup for him (16:1).
   - Ep 1 about a week later;
   - then the regular cadence.
 - **Build order:** the seven cold opens are made first. Together they are the trailer's footage, the first seven Shorts, and a test of every major set and character before any full episode exists.
+
+## Plants and payoffs
+
+Every detail planted in a story episode gets a payoff, either inside the story (a line, a callback) or in a **Threads** episode. Log each one here when it's written.
+
+| Plant (where) | Payoff (where) |
+|---|---|
+| Jonathan, about 18, stringing a bow; "one day all Israel would know that boy's name" (Ep 1) | Geba and Michmash (Ep 4–5); the bow given to David (18:4); "the bow of Jonathan turned not back" (2 Sam 1:22) |
+| Ahinoam's three loaves; "two days" (Ep 1) | The bread runs out (9:7, Ep 1); Saul home after three days, anointed (Ep 2) |
+| "We'll be back by tomorrow night" (Ep 1) | He comes home a different man (Ep 2, 10:9–16) |
+| Samuel's list: "he'll take your donkeys" (Ep 1) | Saul sent to find donkeys (Ep 1); later kings take it all (Solomon's forced labour, 1 Kgs 5:13; 12:4): Threads |
+| Rachel's tomb as Samuel's first sign (Ep 2, 10:2) | Narration beat: Ben-oni, "son of my sorrow", renamed Benjamin (Gen 35:16–20); Threads: Rachel weeping in Ramah (Jer 31:15; Matt 2:18) and the debate over the tomb's location |
+| Gibeah (Ep 1–2) | Threads: Gibeah's dark history (Judg 19–20) |
+| Jabesh-gilead (Ep 3) | Threads: why Saul ran to Jabesh (Judg 21: Benjamin's wives came from Jabesh); payoff in 1 Sam 31 when Jabesh rescues Saul's body |
+| Agag spared (Ep 7) | Threads: Agag, Kish and Esther (Esth 2:5; 3:1; tradition and inference, flagged) |
+| Saul of Benjamin | Threads: the other Saul of Benjamin, Paul (Phil 3:5; Acts 13:21) |
+
+## Threads (companion episodes; proposal)
+
+10–15 minutes each, after each arc. Cody's narration over maps, archaeology and reused footage. They tie the planted details together across books, at about a third of a story episode's production effort.
+- **Candidates for Season 1:**
+  - Gibeah's dark history;
+  - why Saul ran to Jabesh;
+  - Rachel's tomb across three eras;
+  - the feud from Agag to Haman;
+  - the two Sauls of Benjamin;
+  - what Samuel's warning looked like under Solomon.
 
 ## Production reality
 

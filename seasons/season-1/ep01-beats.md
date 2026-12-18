@@ -5,7 +5,7 @@ Target length: about 25 minutes.
 Status: draft for Cody (2026-12-18).
 
 **Tags:** [DOC] = the text; [PLAUS] = research-based; [DRAMA] = our gap-fill.
-**Speakers:** NARR = Cody's narration. AI-voiced lines use only the text's own words.
+**Speakers:** NARR = Cody's narration. AI-voiced lines follow the README dialogue rule (faithful natural speech; gap lines tagged [DRAMA]).
 
 ---
 
