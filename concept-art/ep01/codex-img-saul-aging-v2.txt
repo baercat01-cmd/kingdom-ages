@@ -1,0 +1,8 @@
+Two images are attached. Image 1 (saul-face-mid.png): use ONLY the MIDDLE portrait, the director's chosen face for Saul. Image 2 (saul-aging-v1.png): Saul's previous aging lineup; copy its layout, ages, clothes, background, light and the way he ages, but with the chosen face.
+Make ONE image: five head-and-shoulders portraits of THIS SAME MAN side by side in a single row, same plain dark-grey studio background, same soft even light, same three-quarter angle, face large and clear. The face of the middle portrait at every age: strong but slightly lean cheekbones and jaw, deep cleft chin, heavy brow ridge, warm amber-brown eyes, thick low dark brows, straight nose, wide mouth, thick wavy shoulder-length hair, full beard squared at the bottom. Tall, athletic, never bulky.
+1. About 37: exactly the middle portrait; black-brown hair, no grey, open eager face, easy half-smile; plain brown wool tunic and grey-brown mantle.
+2. About 45 (the war king): harder, leaner face, first lines, no grey yet, set jaw, steady stare; plain brown wool tunic.
+3. About 52 (troubled): first grey at the temples and in the beard, red-rimmed sleepless eyes, deeper lines, a haunted look; deep madder-red wool mantle.
+4. About 58 (the hunter): grey streaking hair and beard, hollow cheeks, weathered, hard tired eyes; madder-red wool mantle.
+5. About 63 (the last night): grey-black hair and beard, gaunt and hollow-eyed, sunken cheeks, afraid; a dark goat-hair cloak with the hood down.
+No scars, no jewellery, no crowns, no armour, no buckles, no labels or text. Photorealistic, documentary realism, natural film grain, real skin texture. Wide landscape image. Save it in the current directory as saul-aging-v2.png.
