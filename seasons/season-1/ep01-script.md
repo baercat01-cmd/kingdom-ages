@@ -280,7 +280,7 @@ And a son.
 
 ### The farewell (about 60 s) [DRAMA throughout: the family is not in 9:1–3; Ahinoam and the children are named at 14:49–50]
 
-**PICTURE:** The shared courtyard, early light. At the charred clay oven (`set/gibeah-kish-compound`), a woman in her late thirties in a cream head cloth peels a curved, blistered loaf off the inner wall: Ahinoam (`person/ahinoam-wife-of-saul`). A small girl clings to her skirt: Merab (`person/merab`), about two. Across the yard a lean young man of about eighteen is stringing a bow against his knee: Jonathan (`person/jonathan-son-of-saul`).
+**PICTURE:** The shared courtyard, early light. At the charred clay oven (`set/gibeah-kish-compound`), a woman in her late thirties in a cream head cloth, **visibly pregnant** (with Michal, born later this year: timeline fix #10), peels a curved, blistered loaf off the inner wall: Ahinoam (`person/ahinoam-wife-of-saul`). A small girl clings to her skirt: Merab (`person/merab`), about two. Across the yard a lean young man of about eighteen is stringing a bow against his knee: Jonathan (`person/jonathan-son-of-saul`).
 
 **SOUND:** The oven crackling; the girl babbling; the bowstring creaking.
 
