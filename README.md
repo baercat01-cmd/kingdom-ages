@@ -47,3 +47,4 @@ Hard rule: never change an event or an ending the text gives, and never present 
 | `bible/cast.md` | Step 2: not started |
 | `bible/visual-voice-guide.md` | Step 2: not started |
 | `pilot-plan.md` | Step 3: not started |
+| `atlas/` | Interactive 3D atlas on real terrain (run the `atlas` preview, or `python -m http.server 8765 --directory atlas`); places from OpenBible.info, CC BY 4.0 |

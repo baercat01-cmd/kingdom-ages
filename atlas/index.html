@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kings of Israel atlas</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<style>
+:root{--bg:#f4efe6;--ink:#1d1a16;--panel:#fffdf8;--line:#d9cfbf;--accent:#9a2b1d}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:15px/1.45 system-ui,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+#app{display:grid;grid-template-columns:320px 1fr;height:100%}
+aside{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+header{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+h1{font:600 20px/1.1 Georgia,serif;margin:0 0 4px}
+header p{margin:0;font-size:13px;color:#6b6157}
+.controls{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;border-bottom:1px solid var(--line)}
+button,input{font:inherit;font-size:14px}
+button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer}
+button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;margin:10px 16px 6px;width:calc(100% - 32px)}
+ul{list-style:none;margin:0;padding:0 8px 16px;overflow:auto;flex:1}
+li{padding:8px 8px;border-radius:6px;cursor:pointer;display:flex;gap:8px;align-items:baseline}
+li:hover{background:#f1e9dc}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;transform:translateY(1px)}
+li small{display:block;color:#7a6f63;font-size:12px}
+#map{height:100%}
+.legend{position:absolute;bottom:28px;right:10px;background:rgba(255,253,248,.94);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.7}
+.legend span{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.maplibregl-popup-content{font:14px/1.45 system-ui,sans-serif;max-width:300px}
+.maplibregl-popup-content h3{margin:0 0 4px;font:600 16px Georgia,serif}
+.conf{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;background:#eee}
+@media(max-width:700px){#app{grid-template-columns:1fr;grid-template-rows:45% 55%}aside{order:2;border-right:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <header>
+      <h1>Kings of Israel Â· Atlas</h1>
+      <p>Samuel &amp; Saul era, c. 1100â€“1000 BCE Â· real terrain Â· places from OpenBible.info</p>
+    </header>
+    <div class="controls">
+      <button id="b-sat" class="on">Satellite</button>
+      <button id="b-topo">Topographic</button>
+      <button id="b-3d" class="on">3D terrain</button>
+      <button id="b-routes" class="on">Routes</button>
+    </div>
+    <input id="q" type="search" placeholder="Find a placeâ€¦" aria-label="Find a place">
+    <ul id="list"></ul>
+  </aside>
+  <div style="position:relative">
+    <div id="map"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div>
+
+<script src="places.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script>
+{
+const KIND = {
+  sanctuary:['#c9a227','Sanctuary'], town:['#3b6ea8','Town / village'], philistine:['#b23a2a','Philistine city'],
+  battle:['#6d2a8c','Battle / battlefield'], assembly:['#2e8b57','Assembly'], camp:['#d2691e','Camp / muster'],
+  refuge:['#4a6b3a','Davidâ€™s refuge'], region:['#777','Region']
+};
+// Places with a bible entry already written
+const BIBLE = { 'place/shiloh':'bible/places/shiloh.md' };
+const NOTES = {
+  'place/shiloh':'Eliâ€™s sanctuary; the Ark; Samuelâ€™s call (1 Sam 1â€“4).',
+  'place/ramah':'Samuelâ€™s home, altar and grave (1 Sam 7:17; 25:1). Identification disputed.',
+  'place/mizpah':'Assembly; Ebenezer victory; Saul chosen (1 Sam 7; 10).',
+  'place/gibeah':'Saulâ€™s home and royal seat (1 Sam 10:26).',
+  'place/michmash':'Jonathanâ€™s cliff attack (1 Sam 13â€“14).',
+  'place/ebenezer':'Israel defeated, the Ark captured (1 Sam 4).',
+  'place/aphek':'Philistine camp before the Ark battle (1 Sam 4:1); again before Gilboa (29:1).',
+  'place/kiriath-jearim':'The Ark stays twenty years (1 Sam 7:1â€“2).',
+  'place/beth-shemesh':'The Ark returns on the cow cart (1 Sam 6).',
+  'place/ashdod':'Dagon falls before the Ark (1 Sam 5).',
+  'place/gath':'Goliathâ€™s city; David feigns madness (1 Sam 17; 21).',
+  'place/ekron':'The Ark sent on; plague (1 Sam 5:10).',
+  'place/jabesh-gilead':'Saved by Saul; later rescues his body (1 Sam 11; 31).',
+  'place/beth-shan':'Saulâ€™s body hung on the wall (1 Sam 31:10).',
+  'place/mount-gilboa':'Saul and his sons die (1 Sam 31).',
+  'place/endor':'Saul visits the medium (1 Sam 28).',
+  'place/shunem':'Philistine camp before Gilboa (1 Sam 28:4).',
+  'place/bethlehem':'David anointed by Samuel (1 Sam 16).',
+  'place/valley-of-elah':'David and Goliath (1 Sam 17).',
+  'place/nob':'Priests massacred by Doeg (1 Sam 22).',
+  'place/gilgal':'Saul made king; rebuked; Agag (1 Sam 11; 13; 15). Location debated.',
+  'place/bezek':'Saul musters Israel to save Jabesh (1 Sam 11:8).',
+  'place/shaaraim':'Philistine retreat road after Goliath (1 Sam 17:52).'
+};
+const conf = s => s>=800?'high':s>=500?'medium':'low';
+const P = window.PLACES || [];
+
+const style = {
+  version:8,
+  glyphs:'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
+  sources:{
+    sat:{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:18,attribution:'Imagery Â© Esri'},
+    topo:{type:'raster',tiles:['https://a.tile.opentopomap.org/{z}/{x}/{y}.png'],tileSize:256,maxzoom:17,attribution:'Â© OpenTopoMap (CC-BY-SA), Â© OpenStreetMap'},
+    dem:{type:'raster-dem',tiles:['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],tileSize:256,encoding:'terrarium',maxzoom:14,attribution:'Terrain: Mapzen / AWS Terrain Tiles'}
+  },
+  layers:[
+    {id:'sat',type:'raster',source:'sat'},
+    {id:'topo',type:'raster',source:'topo',layout:{visibility:'none'}},
+    {id:'shade',type:'hillshade',source:'dem',paint:{'hillshade-exaggeration':0.35}}
+  ],
+  terrain:{source:'dem',exaggeration:1.4}
+};
+
+const map = new maplibregl.Map({container:'map',style,center:[35.15,31.85],zoom:8.2,pitch:50,bearing:-10,maxPitch:80,attributionControl:{compact:true}});
+map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
+map.addControl(new maplibregl.ScaleControl({unit:'metric'}));
+
+const byId = Object.fromEntries(P.map(p=>[p.id,p]));
+const line = ids => ids.map(i=>byId[i]).filter(Boolean).map(p=>[p.lon,p.lat]);
+const ROUTES = [
+  {name:'Samuelâ€™s yearly circuit (1 Sam 7:16â€“17)',color:'#2e8b57',coords:line(['place/ramah','place/bethel','place/gilgal','place/mizpah','place/ramah'])},
+  {name:'The runner: battle to Shiloh in one day (1 Sam 4:12), straight line, real route unknown',color:'#b23a2a',coords:line(['place/ebenezer','place/shiloh'])},
+  {name:'The Arkâ€™s journey (1 Sam 5â€“7), order of cities',color:'#c9a227',coords:line(['place/ebenezer','place/ashdod','place/gath','place/ekron','place/beth-shemesh','place/kiriath-jearim'])}
+];
+
+map.on('load',()=>{
+  map.addSource('routes',{type:'geojson',data:{type:'FeatureCollection',features:ROUTES.map(r=>({type:'Feature',properties:{name:r.name,color:r.color},geometry:{type:'LineString',coordinates:r.coords}}))}});
+  map.addLayer({id:'routes',type:'line',source:'routes',paint:{'line-color':['get','color'],'line-width':3,'line-dasharray':[2,1.5],'line-opacity':.9}});
+  map.on('click','routes',e=>new maplibregl.Popup().setLngLat(e.lngLat).setText(e.features[0].properties.name).addTo(map));
+});
+
+const markers = P.map(p=>{
+  const el=document.createElement('div');
+  const c=(KIND[p.kind]||KIND.region)[0];
+  el.style.cssText=`width:14px;height:14px;border-radius:50%;background:${c};border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);cursor:pointer`;
+  el.title=p.name;
+  const alts=(p.alternatives||[]).filter(Boolean);
+  const html=`<h3></h3><div class="site"></div><div style="margin:6px 0"><span class="conf"></span></div><p class="note" style="margin:6px 0"></p>${alts.length?'<p class="alts" style="margin:6px 0;font-size:12px;color:#666"></p>':''}<p class="bib" style="margin:6px 0;font-size:12px"></p>`;
+  const box=document.createElement('div'); box.innerHTML=html;
+  box.querySelector('h3').textContent=p.name;
+  box.querySelector('.site').textContent='Site: '+p.site;
+  box.querySelector('.conf').textContent='Identification: '+conf(p.score)+' ('+p.score+'/1000, OpenBible)';
+  box.querySelector('.note').textContent=NOTES[p.id]||'';
+  if(alts.length) box.querySelector('.alts').textContent='Other proposals: '+alts.join(', ');
+  box.querySelector('.bib').textContent=BIBLE[p.id]?('Bible entry: '+BIBLE[p.id]):'Bible entry: not written yet';
+  const m=new maplibregl.Marker({element:el}).setLngLat([p.lon,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setDOMContent(box)).addTo(map);
+  return {p,m};
+});
+
+const list=document.getElementById('list');
+const render=q=>{
+  q=(q||'').toLowerCase();
+  list.innerHTML='';
+  P.filter(p=>!q||p.name.toLowerCase().includes(q)||p.site.toLowerCase().includes(q)).sort((a,b)=>a.name.localeCompare(b.name)).forEach(p=>{
+    const li=document.createElement('li');
+    const d=document.createElement('span'); d.className='dot'; d.style.background=(KIND[p.kind]||KIND.region)[0];
+    const t=document.createElement('div'); t.textContent=p.name;
+    const s=document.createElement('small'); s.textContent=p.site+' Â· '+conf(p.score)+' confidence'; t.append(s);
+    li.append(d,t);
+    li.onclick=()=>{map.flyTo({center:[p.lon,p.lat],zoom:13.2,pitch:62,speed:1.2});markers.find(x=>x.p===p).m.togglePopup();};
+    list.append(li);
+  });
+};
+render();
+document.getElementById('q').addEventListener('input',e=>render(e.target.value));
+
+document.getElementById('legend').innerHTML=Object.values(KIND).map(([c,l])=>`<div><span style="background:${c}"></span>${l}</div>`).join('');
+
+const btn=id=>document.getElementById(id);
+btn('b-sat').onclick=()=>{map.setLayoutProperty('sat','visibility','visible');map.setLayoutProperty('topo','visibility','none');btn('b-sat').classList.add('on');btn('b-topo').classList.remove('on');};
+btn('b-topo').onclick=()=>{map.setLayoutProperty('topo','visibility','visible');map.setLayoutProperty('sat','visibility','none');btn('b-topo').classList.add('on');btn('b-sat').classList.remove('on');};
+btn('b-3d').onclick=()=>{const on=!btn('b-3d').classList.contains('on');map.setTerrain(on?{source:'dem',exaggeration:1.4}:null);map.easeTo({pitch:on?55:0});btn('b-3d').classList.toggle('on',on);};
+btn('b-routes').onclick=()=>{const on=!btn('b-routes').classList.contains('on');map.setLayoutProperty('routes','visibility',on?'visible':'none');btn('b-routes').classList.toggle('on',on);};
+}
+</script>
+</body>
+</html>
