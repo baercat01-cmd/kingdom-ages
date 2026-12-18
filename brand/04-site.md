@@ -1,6 +1,8 @@
 # 04 · The free companion page
 
-Status: **drafted, not published** (2026-12-18). Nothing has been signed up for, bought or deployed. Each step below needs Cody's go-ahead.
+Status: **drafted, not published** (2026-12-18).
+
+**Email list deferred (Cody, 2026-12-18):** launch without it. Once a few episodes are out, he'll decide whether this is long-term and whether people stick around, then add the email list. The signup box is in `index.html` but `hidden`; turning it on takes the Kit steps below plus removing `hidden`. When it comes back: every email needs a postal address in the footer (CAN-SPAM), so use a PO box or virtual mailbox, not home. Nothing has been signed up for, bought or deployed. Each step below needs Cody's go-ahead.
 
 Draft: `brand/site/`. Open `index.html` in a browser.
 
