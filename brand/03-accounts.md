@@ -21,7 +21,7 @@ Status: **ready for Cody** (2026-12-18). Cody does every sign-up himself. Claude
 | What | File | Size |
 |---|---|---|
 | Profile picture, all four platforms | `logo/avatar-800.png` | 800 × 800 |
-| YouTube banner | `banner/banner-1.jpg` | 2560 × 1440 |
+| YouTube banner | `banner/banner-1.png` (lossless; the .jpg is an older compressed copy) | 2560 × 1440 |
 | YouTube video watermark | `logo/watermark-150.png` | 150 × 150, transparent |
 | Facebook cover | `banner/facebook-cover-1640x624.jpg` | 1640 × 624 |
 
