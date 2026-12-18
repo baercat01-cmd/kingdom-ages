@@ -1,6 +1,6 @@
 # 01 · Channel name
 
-Status: **options for Cody** (2026-12-18). Nothing locked.
+Status: **LOCKED (Cody, 2026-12-18): The Kingdom Ages.** Channel and studio brand `The Kingdom Ages`, handle `@thekingdomages` (YouTube and TikTok checked free; Instagram and Facebook to confirm at sign-up), domain thekingdomages.com (free, not yet bought). Kings of Israel is its first show; Season 1 is Give Us a King. The rounds below are kept as the record of how we got here.
 
 ## Update (Cody, 2026-12-18): a studio brand, not a show name
 
