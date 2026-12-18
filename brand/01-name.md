@@ -106,3 +106,22 @@ Cody liked the grit of Iron & Clay but not two metals, and doesn't want a bare "
 | Threshing Floor | `@threshingfloorhistory` | Sorting grain from chaff (fact from legend); David buys Araunah's floor (2 Sam 24) | A ring of stones around grain. A round shape suits the round avatar. |
 
 **Recommendation: Feet of Clay.** It's a phrase people already know, which helps it stick. It's the show's thesis: great kings with a fatal flaw. It works for any era, and the footprint icon is simple, human and readable at 24 px. The reverent alternative is **Witness Stone**.
+
+## Round 4 (Cody, 2026-12-18): built from his brief
+
+None of round 3 landed. Cody's answers: **says what it is, a rough sound, a biblical hint only (not the word "Bible"), an epic tone, and a standalone brand.** No logos until the name is locked.
+
+| Name | Handles (checked 2026-12-18) | Biblical hint | Notes |
+|---|---|---|---|
+| **Kings of Dust** | YT `@kingsofdust` **free (bare)**; TikTok `@kingsofdusthistory` (bare taken); **kingsofdust.com free** | 1 Sam 2:8 (Hannah): "He raiseth up the poor out of the dust… to set them among princes". 1 Kgs 16:2 (God to a king): "I exalted thee out of the dust, and made thee prince". Gen 3:19: "unto dust shalt thou return" | Says what it is (rulers, history). Hard "K" and "dust", so it sounds rough. Epic. Any era: every king returns to dust. It also keeps the "Kings" from Kings of Israel. No game, film or band by this name found. |
+| How the Mighty Fell | `@howthemightyfellhistory` (TikTok bare free); .com free | 2 Sam 1:19, David's lament for Saul and Jonathan: "how are the mighty fallen!" | The most story-like. Longer. Echoes Jim Collins' business book *How the Mighty Fall*. |
+| Empires of Dust | `@empiresofdusthistory`; .com free | Gen 3:19 | Bigger scope (Egypt, Assyria, Babylon, Rome, medieval), but Israel itself isn't an "empire" |
+| Ancient Thrones | YT and TikTok `@ancientthrones` **free (bare)**; .com taken | (none, really) | The plainest and most searchable. The least rough and the least biblical. |
+| ~~Fallen Kingdoms~~ | `@fallenkingdomshistory` | "how are the mighty fallen" | Rejected: "Fallen Kingdom" is CaptainSparklez's Minecraft series (100M+ views), so it would collide in search |
+| ~~Iron Kingdoms~~ | free | Dan 2 | Rejected: an existing tabletop game franchise (trademark risk) |
+
+**Recommendation: Kings of Dust.** It's the one that meets all five of Cody's criteria, and its scripture hint is literally Saul's and David's story: nobodies raised from the dust to sit among princes.
+
+> **Kings of Dust** · channel
+> **Kings of Israel** · first show
+> **Season 1: Give Us a King**
