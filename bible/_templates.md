@@ -4,10 +4,10 @@ Every entry in `bible/` follows one of these templates. One file per entity. Con
 
 ## IDs
 
-- Form: `type/slug`, lowercase, hyphens: `person/samuel`, `place/shiloh`, `people/philistines`, `costume/samuel-priestly-robe`, `event/ark-captured-at-ebenezer`, `stage/samuel-child`.
+- Form: `type/slug`, lowercase, hyphens: `person/samuel`, `place/shiloh`, `people/philistines`, `kit/pillared-house`, `costume/samuel-priestly-robe`, `event/ark-captured-at-ebenezer`, `stage/samuel-child`.
 - An ID never changes once used in a script or shot list. If a name changes, keep the ID and add an alias.
 - Two people with the same name get a qualifier: `person/achish-of-gath`, `person/jonathan-son-of-saul`.
-- Folders: `bible/cast/`, `bible/places/`, `bible/peoples/`, `bible/costumes/`, `bible/events/`.
+- Folders: `bible/cast/`, `bible/places/`, `bible/peoples/`, `bible/kit/`, `bible/costumes/`, `bible/events/`.
 
 ## Truth tags (inline)
 
@@ -89,6 +89,13 @@ Sections: who they are, how they look (men, women, children, elite, soldiers), d
 
 Header: `id: costume/slug`, `wearer: person/...` or `people/...`, `stages`, `era`, status.
 Sections: the textual basis, the artifact basis, a layer-by-layer description (fabric, weave, colour and dye, fit, fastening, belt, headwear, footwear, jewellery, wear and dirt), variants (wet, battle, mourning), `[YT]` and `[UNCUT]` differences, AI prompt block, reference image filenames.
+
+## Kit piece (building kit)
+
+A reusable building or installation, the "standing set" pieces that places are assembled from. Folder: `bible/kit/`. Rules and the full list: `bible/kit/_index.md`.
+
+Header: `id: kit/slug`, `type: kit`, names (English, Hebrew where the text uses one), `used_by: [people/...]`, `period` (when the form is right, tagged), `scale` (key dimensions in metres), status.
+Sections: what the text says; what archaeology says; build spec (plan, dimensions, materials, in metres); variants and ageing (era, wealth, people, condition: new, lived-in, old, burned, ruined); life in it (who, when, light); film-set notes (camera positions, `[YT]` / `[UNCUT]`); anachronism traps; AI prompt block; open questions.
 
 ## Event
 
