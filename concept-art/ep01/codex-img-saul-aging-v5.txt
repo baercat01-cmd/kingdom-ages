@@ -1,0 +1,8 @@
+The attached image (saul-aging-v4.png) is Saul's aging lineup. The director says it still looks too PERFECT, like AI. Remake the same five ages of the same man (same face structure, hair colour and length, beards, clothes, slim neck), but as five candid documentary photographs of a real, imperfect person, the kind a war photographer or a National Geographic portrait photographer takes:
+- Imperfect face: noticeably ASYMMETRIC (one eye slightly smaller, one brow higher, nose slightly off-centre), uneven skin tone, sun spots, small blemishes, broken capillaries on the nose and cheeks, dry cracked lips, enlarged pores on the nose, crow's feet, a little redness, dust.
+- Hair and beard: uneven and patchy, unkempt, cowlicks, matted, grey hairs scattered irregularly, not combed, not sculpted, not symmetrical.
+- Expression: candid, caught mid-moment, not posing for the camera; slightly different head angles per panel.
+- Light: flat overcast daylight or a dim doorway, a little underexposed, uneven; not flattering.
+- Photography: real 35mm film, slightly soft focus, visible grain, a touch of motion blur in one panel, muted earthy colour, low contrast, slight lens imperfection. Natural off-white, slightly uneven teeth if visible.
+- Background: plain rough mud-plastered wall, out of focus.
+Avoid: glossy, plastic skin, airbrushed, beauty retouching, symmetrical model face, sculpted beard, perfect hair, HDR, oversharpened, oversaturated, CGI, 3D render, illustration, glowing, studio portrait. No scars, no jewellery, no crowns, no labels or text. Wide landscape image. Save it in the current directory as saul-aging-v5.png.
