@@ -1,0 +1,6 @@
+Two images are attached. Image 1 (jonathan-ref-v4.png): Jonathan, son of Saul, about eighteen. Image 2 (saul-jonathan-v2.png): the same Jonathan (the young man on the right) beside his father; the director says his arms, shoulders and neck in image 2 are exactly right.
+Keep image 1: his face, age, expression, hair, ears, pose, clothes, bow, quiver, background, light and framing. Change three things:
+1. TEETH: not so perfect. A natural off-white colour (not bright white), slightly uneven in size and alignment, like real teeth of a young man in the ancient world; healthy, not bad, not crooked. Keep only a tiny nick off the corner of his upper-left front tooth (the tooth on the right side of the picture).
+2. NECK: a normal healthy young man's neck, a little thicker than in image 1, as in image 2.
+3. ARMS and SHOULDERS: a touch fuller again, matching image 2: lean, wiry, healthy, clearly not skinny.
+Same size as image 1. No scars, no jewellery, no buckles or metal fittings, no text. Save it in the current directory as jonathan-ref-v5.png.

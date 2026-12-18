@@ -73,7 +73,7 @@ All `[DRAMA]` within the Israelite range. **Family marker** with Saul, Kish and 
 | Eyes | Saul's warm amber-brown, a little narrower, crinkled at the corners; quick, amused |
 | Brows | Dark, straight, more level and finer than Saul's |
 | Nose | Straight, narrow, long |
-| Mouth | Wide, mobile, quick to smile; **a tiny nick off the corner of the upper-left front tooth**, barely noticeable when he grins (no gap) |
+| Mouth | Wide, mobile, quick to smile; **a tiny nick off the corner of the upper-left front tooth**, barely noticeable when he grins (no gap). Teeth natural, not perfect: a natural off-white, a little uneven in size and alignment, never bad or crooked (Cody 2026-12-18) |
 | Ears | **Stand out slightly** from the head: noticeable with the hair tied back, never prominent, at every age |
 | Skin | Olive-brown, sun-darkened; fine lines at the eyes |
 | Hair | Dark brown, **sun-lightened at the ends**, long and **tied up in a knot at the back of the head** |
@@ -149,7 +149,7 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 **Reference candidate (youth stage, about 18), 2026-12-18: `concept-art/ep01/jonathan-ref-v2.png`** (lanky and scrawny, tooth nick and ears subtle per Cody), made from Saul's approved face. Aging check: `jonathan-aging-v2.png` (18, 22, 30, 37, 45); father-and-son check: `saul-jonathan-v2.png`.
 
 Shared identity core:
-> Jonathan son of Saul, Iron Age Israelite prince and archer of Benjamin, long rectangular face with high flat cheekbones and a smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth with a tiny nick off the corner of the upper-left front tooth, ears that stand out slightly, sun-darkened olive-brown skin, long dark brown hair sun-lightened at the ends tied up in a knot at the back of the head, short close-trimmed dark brown beard, tall lean archer's body with broad back and long arms, bowstring calluses on the right fingers
+> Jonathan son of Saul, Iron Age Israelite prince and archer of Benjamin, long rectangular face with high flat cheekbones and a smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth, natural off-white slightly uneven teeth with a tiny nick off the corner of the upper-left front tooth, ears that stand out slightly, sun-darkened olive-brown skin, long dark brown hair sun-lightened at the ends tied up in a knot at the back of the head, short close-trimmed dark brown beard, tall lean archer's body with broad back and long arms, bowstring calluses on the right fingers
 
 Per stage, add:
 - **michmash:** "young man about twenty-two, light beard, short undyed wool tunic girded high, quiver on his back, sword at his hip, climbing a steep limestone crag on hands and feet, scraped knees, his armour-bearer below him"
