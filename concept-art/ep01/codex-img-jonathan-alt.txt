@@ -1,0 +1,11 @@
+Two images are attached. Image 1 (jonathan-ref-v6.png): Jonathan, son of Saul, at eighteen. Image 2 (david-option-b2.png): David, his friend; the director wants to KEEP David exactly as he is, so make a VARIATION of Jonathan that looks clearly DIFFERENT from David (do not copy David).
+David has: warm auburn wavy hair worn loose, a broad grin, green-hazel eyes, a ruddy face. So Jonathan becomes:
+- Hair: very DARK, near-black brown, STRAIGHTER (only a slight wave), long, sleeked back and tied in a firm knot at the back of the head, sun-lightened only at the very tips. Like his father Saul's black-brown hair.
+- Face: keep his long, narrow, rectangular face, high flat cheekbones, smooth uncleft square jaw, long straight narrow nose, ears that stick out only slightly; make it a little more angular and lean.
+- Eyes: Saul's warm AMBER-brown, deep-set under level dark brows, with crinkles at the corners.
+- Skin: a deeper sun-darkened olive-brown than David's.
+- Expression: a quieter, knowing, closed-mouth half-smile (David is the big grinner).
+- Beard: short, close-trimmed, near-black.
+- Tall (about 182 cm), long-limbed, lean.
+Make ONE image: two portraits of the SAME man side by side on the same plain dark-grey studio background and soft even light: (1) about 18, head and shoulders, undyed wool tunic and plain leather vest, sparse first beard; (2) about 30, head and shoulders, deep indigo-blue wool robe with a red woven band, short close-trimmed beard.
+Natural, real-person handsome, masculine, natural off-white slightly uneven teeth, no freckles. No crowns, no jewellery, no scars, no buckles or metal fittings, no labels or text. Photorealistic, documentary realism, natural film grain, real skin texture. Wide landscape image. Save it in the current directory as jonathan-alt.png.
