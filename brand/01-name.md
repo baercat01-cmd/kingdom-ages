@@ -30,7 +30,17 @@ Taken, so not offered: Firelight History, Lamp & Stone, Strata, Lived History, E
 
 **Recommendation: Clay Lamp** (channel "Clay Lamp", show "Kings of Israel", Season 1 "Give Us a King"). Its one weak spot is search, and that doesn't matter: people find a channel through its video titles, and the titles lead with "Saul", "David" and "Goliath" anyway.
 
-The original single-show options follow for the record.
+### Round 2 (Cody, 2026-12-18): "something like Iron Age Bible, but not that specific"
+
+None of A–D landed. Cody likes the grit of *Iron Age Bible*: a hard material plus the Bible.
+
+| Name | Handle (free on YT, TikTok, .com) | Tagline | Notes |
+|---|---|---|---|
+| **Iron & Clay** | `@ironandclayhistory` (or `@ironandclayfilms`) | *Kingdoms rise. Kingdoms fall.* | Daniel 2:31–45: Nebuchadnezzar's statue of gold, silver, bronze, then iron mixed with clay, is the Bible's own picture of world kingdoms rising and falling down the ages. That's our story (a people "crushed between Egypt, Assyria and Babylon") and any future era. It keeps the Iron Age feel without the date limit. **Con:** a small Bible-prophecy channel already holds `@ironandclay`, so we need the suffix, and some viewers may expect prophecy content at first. |
+| Iron Age History | `@ironagehistory` | *Real people. Real dust.* | Drops "Bible", which loses the faith signal. Fits medieval only loosely. |
+| Iron Age Bible, renamed later | `@ironagebible` | *The Bible's world, as it really was.* | YouTube lets you change the channel name and handle at any time, and subscribers and videos stay. A rename costs nearly nothing under ~10K subscribers. Old `@` links stop working, but channel-ID links and video links never break. |
+
+**Recommendation: Iron & Clay.** Fallback: launch as Iron Age Bible and rename if and when a second era really happens.
 
 ## The problem with "Kings of Israel" as the channel name
 
