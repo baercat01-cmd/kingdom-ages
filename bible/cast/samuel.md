@@ -12,7 +12,7 @@ family:
   father: person/elkanah
   mother: person/hannah
   father_other_wife: person/peninnah
-  children: [person/joel-son-of-samuel, person/abijah-son-of-samuel]
+  children: [person/joel-son-of-samuel, person/abiah-son-of-samuel]
 age_stages: [stage/samuel-child, stage/samuel-young-prophet, stage/samuel-judge, stage/samuel-old]
 costumes: [costume/samuel-linen-ephod, costume/samuel-little-robe, costume/samuel-mantle, costume/samuel-travel]
 voice: Measured, few words, long pauses before a verdict; old age = dry, quiet, carries
@@ -112,8 +112,8 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 | person/hannah | Mother; the vow; the yearly robe | 1 Sam 1–2 |
 | person/elkanah | Father, of Ramathaim-zophim in Ephraim (geography). Chronicles traces the family to Kohath son of Levi (genealogy). Present both; worth a "What's Real" note | 1 Sam 1:1; 1 Chr 6:27–28, 6:33–38 (KJV: "Shemuel" v.33, "Vashni" v.28) |
 | person/eli | Master at Shiloh; "foster-father" is our reading [DRAMA]. Samuel delivers his doom | 1 Sam 2:11, 3:1–18 |
-| person/hophni, person/phinehas | Eli's corrupt sons; the boy grows up watching them | 1 Sam 2:12–25 |
-| person/joel-son-of-samuel, person/abijah-son-of-samuel | His sons, corrupt judges at Beersheba | 1 Sam 8:1–3 |
+| Hophni, Phinehas (no entries; flashback only, restorable from git 3c40452) | Eli's corrupt sons; the boy grows up watching them | 1 Sam 2:12–25 |
+| person/joel-son-of-samuel, person/abiah-son-of-samuel | His sons, corrupt judges at Beersheba | 1 Sam 8:1–3 |
 | person/saul | Anoints, presents, rebukes and rejects him; mourns him | 1 Sam 9–15 |
 | person/agag | Kills him at Gilgal | 1 Sam 15:32–33 |
 | person/david | Anoints him; shelters him at Naioth | 1 Sam 16, 19 |

@@ -64,7 +64,7 @@ Unknown [PLAUS]. Show nothing specific; a small portable cult object or standing
 ## 7. How they saw Israel, and how Israel saw them
 
 - **Amalek on Israel:** a target of opportunity [DRAMA from DOC: 1 Sam 30:1].
-- **Israel on Amalek:** the hereditary enemy under God's curse [DOC: Exod 17:14–16; Deut 25:17–19]. Samuel had already said Saul's kingdom would not continue [DOC: 1 Sam 13:13–14]; the Amalek failure brings Saul's personal rejection [DOC: 1 Sam 15:22–28]. Reading it as the single turning point is ours [PLAUS]. Esther calls Haman "the Agagite" [DOC: Esth 3:1]; tracing him to Agag and Amalek is later tradition [PLAUS: Josephus, *Antiquities* 11.209].
+- **Israel on Amalek:** the hereditary enemy under God's curse [DOC: Exod 17:14–16; Deut 25:17–19]. Samuel had already said Saul's kingdom would not continue [DOC: 1 Sam 13:13–14]; the Amalek failure brings Saul's personal rejection [DOC: 1 Sam 15:22–28]. Reading it as the single turning point is ours [PLAUS]. Esther calls Haman "the Agagite" [DOC: Esth 3:1]; tracing him to Agag and Amalek is later tradition [PLAUS: later Jewish tradition; Josephus, *Antiquities* 11.209 and the Talmud (Megillah 13a) (verify which says what)].
 
 ## 8. Anachronism traps
 
