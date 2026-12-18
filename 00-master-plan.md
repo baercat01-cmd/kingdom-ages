@@ -43,6 +43,8 @@ The source is 1 Samuel to 2 Kings: 102 chapters, plus Chronicles and the prophet
 
 Pace check: at 3 shorts a week that's a little over 2 years of releases; at 5 a week it's about 16 months. That's a good problem: the bible has to be built well enough to carry that long.
 
+**Story order is not release order.** The bible and the arc map follow the text, start to finish, because the world has to be consistent. What gets posted, in what order, how it's packaged (standalone vs numbered parts) and how Shorts feed long-form is a **separate release strategy**. That strategy is driven by what the market shows and by our own pilot numbers. It's still open; see the market research step.
+
 Release order isn't locked. Season 1 or 2 is the natural pilot, but a pilot could also be one standout story pulled from any season, such as Rizpah or the pim.
 
 ## 3. The structure that makes it ours: throne line + ground line
