@@ -5,7 +5,7 @@ names: [Kish, "Qish", "Cis" (Acts 13:21 KJV)]
 role: Saul's father; a Benjamite "mighty man of power" who loses his asses
 tribe_or_people: people/israelites-iron-i   # tribe of Benjamin
 home: place/gibeah   # (verify: the text names no town for Kish; his tomb is at Zelah, 2 Sam 21:14)
-lifespan: "Born c. 1115 BCE [DRAMA: about 62 when Saul is chosen, c. 1053 on our ages]"
+lifespan: "Born c. 1100 BCE [DRAMA: about 62 when Saul is chosen, c. 1038 on our ages; see saul.md §4]"
 first_text: 1 Sam 9:1
 last_text: 2 Sam 21:14 (his sepulchre)
 family:
