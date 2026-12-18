@@ -1,0 +1,23 @@
+# Showrunner status / handoff (2026-12-18, evening)
+
+## Where things stand
+- **Format (locked):** immersive drama, light narration; dialogue is faithful everyday speech; God's words are a close literal rendering. See README charter, `bible/style/writing.md`.
+- **Scripts:** Ep 1 draft 7 (about 25 min), Ep 2 draft 7 (about 27 min, includes Mizpah). Shot lists: `seasons/season-1/ep01-shots.csv` (258 shots, 99 lip-sync) and `ep02-shots.csv`. Table reads are in `C:\Users\baerc\KingsData\tableread\`. Depth over runtime; the season can grow beyond 7 episodes.
+- **YouTube:** The Kingdom Ages (@thekingdomages), live, phone-verified. TikTok, Instagram and Facebook are not yet signed up (Cody).
+- **Samuel face model:** trained (`C:\Users\baerc\ai-toolkit\output\samuel_old_v1\`). Use the step-1250 checkpoint on the **bf16** base (`z_image_turbo_bf16`, weight_dtype fp8_e4m3fn) at strength 0.7, 12 steps.
+- **Realism:** the realism prompt, the candid/imperfect block and the film finish all help (`training/samuel-old/realism-*.jpg`). Cody's latest notes:
+  - still too perfect;
+  - hair too thick, so the latest test has thinning hair and a sparse beard;
+  - remaining issues: a shirtless frame, the mantle reads like terrycloth, window frames.
+- **Next:**
+  1. Lock **Look v1** (one preset plus the film-finish script, documented in show-look) once Cody approves.
+  2. Make the cast session use it.
+  3. Retrain face models on Look v1 training images.
+  4. Then the cast LoRAs (Saul, Kish, servant, Jonathan, David, the four elders).
+- **GPU:** Runpod account connected (about $19 credit). Rebuild per rental with `tests/acting-test-01/pod_setup.sh`; no persistent storage (cheapest). Acting test 01: under-acted bodies, narrow voice emotion (`tests/acting-test-01/notes.md`).
+- **Rules:** no delete, terminate, overwrite, spend, push or publish without Cody's explicit go; show results first.
+- **Waiting on Cody:**
+  - Samuel realism sign-off;
+  - Saul lineup v5 or reference (cast session);
+  - David's reference;
+  - release day.
