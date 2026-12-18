@@ -1,0 +1,7 @@
+The attached image (saul-aging-v2.png) is Saul's aging lineup. The director likes the faces, ages and costumes but says it looks too FAKE, like AI portraits. Remake the SAME lineup (same five ages left to right, same man, same faces, expressions, hair, beards and clothes) so it looks like five real photographs of a real actor in makeup, taken on a film set:
+- Light: soft, natural daylight from one side, as from a large doorway, with gentle falloff into shadow; slightly different and natural on each panel, never glossy studio beauty light.
+- Skin: real, matte, uneven skin with natural colour variation, sun damage, pores visible but not exaggerated; NO waxy or plastic sheen, no airbrushing, no hyper-detailed crunchy texture.
+- Hair and beard: natural, soft, a few flyaway hairs, slightly untidy; not sculpted, not every strand sharp.
+- Photography: shot on 35mm film, a 50mm lens, gentle natural film grain, soft focus fall-off, slightly muted natural colour, low contrast; NOT oversharpened, NOT HDR, no clarity boost, no orange-and-teal.
+- Background: a plain, slightly textured neutral grey-brown backdrop, softly lit.
+Avoid: glossy, plastic skin, airbrushed, beauty retouching, veneer teeth, symmetrical model face, sculpted beard, HDR, oversharpened, oversaturated, CGI, 3D render, illustration, glowing, halo. No scars, no jewellery, no crowns, no labels or text. Wide landscape image. Save it in the current directory as saul-aging-v3.png.
