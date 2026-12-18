@@ -1,46 +1,66 @@
 # S1 Ep 2: shot list summary
 
-Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, including `lip_sync`). Built 2026-12-18 from `ep02-script.md` **draft 6** (commit 34b07bf), `ep02-continuity.md` ("Draft 5" and the scene logs), the shared master calendar (`ep01-continuity.md` "Draft 7"), the cast files and the Blender sets. Status: **draft for Cody's review**.
+Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, including `lip_sync`). **Rebuilt 2026-12-18 for script draft 7** (commit 93e16db, Mizpah rejoined as Act 4), from `ep02-script.md`, `ep02-continuity.md` ("Draft 7" for Act 4, "Draft 5" for Acts 1–3, and the scene logs), the shared master calendar (`ep01-continuity.md` "Draft 7"), the cast files and the Blender sets. Status: **draft for Cody's review**.
 
-**Scope:** Ep 2 as written, from the anointing to the summons. **There are no Mizpah shots.** The Mizpah material is in `ep03-script.md`, and its shot list waits for Cody to decide between keeping Ep 3 separate and folding Mizpah back into Ep 2.
-
-- **Rows:** 205 shots. There is no UNCUT alternate: Ep 2 has no violent beat.
-- **Runtime in the plan: 16:14.** Draft 6 sets no runtime target, so the table read sets the timing. Each spoken shot is at least as long as its line, at about 150 wpm plus the script's pauses.
-- **`lip_sync`:** `Y (NAME)` on **74 shots** (about 5.8 minutes of shot time). These are not lip-synced:
-  - GOD and the narrator (V.O.);
-  - Samuel's blessing at the altar, which is seen but out of earshot;
-  - the roof talk after the pull-back, which goes out of earshot;
-  - the prophets' voices, which are lost under the instruments;
-  - Saul prophesying: his voice is in the mix but the words are unintelligible, so his mouth movement needs to be loose, not word-synced.
-- **Place and time cards:** 11 shots carry the card text in `notes`. The Rachel flash is marked `MEMORY GRADE`.
+- **Scope:** the whole of 9:15–10:27, plus the 4QSam-a Nahash hook. Ep 3 stays Jabesh.
+- **Shot IDs:** 02-001 to 02-198 are as in the draft 6 list (Acts 1–3 unchanged, apart from the bag), and Act 4 continues from 02-199.
+- **Rows:** 290. That is 289 shots in the YT cut, plus 1 UNCUT alternate: 02-277U, the aftermath at the Gadite village. Even in UNCUT the act itself is never shown (`cast/nahash.md` §11).
+- **Runtime in the plan: 22:28.** That is inside the 22–30 minute range draft 7 aims for. Each spoken shot is at least as long as its line, at about 150 wpm plus the script's pauses, and the table read sets the final timing.
+- **`lip_sync`:** `Y (NAME)` on **100 shots** (about 7.4 minutes of shot time). The exceptions:
+  - **Under GOD's voice at 10:18:** Samuel's lips move throughout (02-224), but his own voice isn't heard.
+  - **Not lip-synced:** Samuel's blessing at the altar, the roof talk once it goes out of earshot, the prophets, Saul prophesying (loose mouth movement), and Samuel writing the scroll under the narrator.
+- **Place and time cards:** 13 shots carry the card text in `notes`. The 4QSam-a source card is on the first map shot of the hook.
 
 ## Shots per act
 
 | Act | Shots | Plan |
 |---|---|---|
 | Cold open: the anointing, the oil in his eye | 9 | 0:39 |
-| Act 1: The Guest (Day B road, the donkeys home, Day C to the feast) | 61 | 4:42 |
-| Act 2: Another Man (the roof, the signs, the high place above Gibeah) | 86 | 6:37 |
-| Act 3: Home (the uncle, the homecoming, Ahinoam's roof, the summons) | 42 | 2:13 |
-| What's Real | 7 | 2:03 |
-| **Total** | **205** | **16:14** |
+| Act 1: The Guest | 61 | 4:42 |
+| Act 2: Another Man | 86 | 6:37 |
+| Act 3: Home (ends on Ahinoam lifting the bag off its peg) | 42 | 2:13 |
+| Act 4: Among the Stuff (Mizpah, the road home, the wall) | 74 | 4:31 |
+| End hook: beyond the Jordan (4QSam-a), Nahash, Jabesh | 9 | 1:00 |
+| What's Real (four questions) | 8 | 2:46 |
+| **Total** | **289** | **22:28** |
+
+## The bag (`prop/ahinoam-travelling-bag`)
+- **What it looks like:** the Ep 1 bread bag, with one repair. The prop spec doesn't describe the repair yet; **the prompts propose a patch of darker brown wool stitched on with red thread at one corner.** Cody or the props file can change this, but every bag prompt must then change with it.
+- **Seen clearly:** when Jonathan opens it at home (02-177).
+- **Match cut:** from Ahinoam lifting it off its peg (02-198) to Saul setting it down among hundreds at Mizpah (02-199).
+- **Not singled out** on the night at the baggage lines (02-216–221), so the morning's discovery stays a surprise.
+- **Recognised** by Jonathan in the baggage lines (02-248), and carried home on Saul's shoulder (02-262).
+
+## Act 4 notes
+- **The selection:** the selection instrument or mechanism is never shown; this is in the negative notes. The tribes pass in order:
+  - Judah;
+  - Ephraim, with the Ep 1 Ephraim elder a step ahead;
+  - the rest in movement (the Ep 1 Manasseh elder among them);
+  - cutaways to Kish and Jonathan;
+  - Benjamin last, and the drum stops.
+- **The search:** men search between the family groups, and the uncle is silent.
+- **The reveal:** Saul stands up with an eye-level camera tilting to find his face, and nobody's head comes above his shoulder line (10:23). Jonathan shouts "God save the king"; Saul finds him in the crowd.
+- **The scroll:** three images under the narrator.
+- **At the wall:** Saul's hand turns Jonathan back, rhyming with Kish's hand on Night B.
+- **Nahash:** prompted from his cast file with **no scar in the prompt** (it is an overlay). The 7,000 at Jabesh have both eyes intact.
 
 ## Sources and GPU
 
-- **Sources:** 197 still→i2v; 6 title cards; 2 maps.
+- **Sources:** 279 still→i2v (278 YT, plus 1 UNCUT); 7 title cards; 4 maps.
   - There are no Blender→VACE moves. The hero-set cameras are listed as framing references for the stills: R7, R8 and R10 reversed, and G2, G6 and G8.
-  - The 1 SAMUEL 10:9, 10:12 and 10:16 cards sit over picture shots, noted in `notes`.
-- **V-safe:** 137 shots are marked V-safe.
-- **Short candidates:** 62 shots, covering the script's five shorts:
+  - The scripture cards (10:9, 10:12, 10:16, 10:22, 10:27, 11:1) sit over picture shots, noted in `notes`.
+- **V-safe:** 191 shots are marked V-safe.
+- **Short candidates:** 93 shots, covering the script's six shorts:
   - the oil in his eye;
   - the donkeys come home;
   - asking Samuel for directions to Samuel;
   - "Is Saul also among the prophets?";
-  - "There were two."
-- **Stills:** 197 shots × 4 candidates × about 8 s is about **1.75 hours**.
-- **Video:** **244 clip windows** of 5 s. The time per clip is not benchmarked yet.
-- **Lip-sync:** 74 shots.
-- **Upscale:** about 14 minutes of footage.
+  - "There were two.";
+  - the king among the baggage.
+- **Stills:** 279 shots × 4 candidates × about 8 s is about **2.5 hours**.
+- **Video:** **342 clip windows** of 5 s. The time per clip is not benchmarked yet.
+- **Lip-sync:** 100 shots.
+- **Upscale:** about 19.5 minutes of footage.
 
 ## Shots that must match Ep 1 (reuse Ep 1's saved recipes)
 
@@ -61,11 +81,13 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 | Who | Shots | Note |
 |---|---|---|
 | Ahinoam (visibly pregnant) | 15 | Speaks on Night B, at the homecoming and on the roof |
-| Saul's uncle | 5 | He has a cast file and prompt block, but no face model |
+| Saul's uncle | 18 | He has a cast file and prompt block, but no face model. Most of his shots are in Act 4 |
+| Nahash | 2 | He has a cast file, but no face model. His facial scar is an overlay |
+| The man at the wall | 3 | |
 | The cook | 4 | Also recurs at the feast |
 | The men at the tomb, the man with the bread | 3 each | |
 | The neighbour, the old man, townsmen 1 and 2, the soldier, the messenger, the displaced guest | 1–2 each | Speaking extras: one fixed reference each |
-| The Ephraim elder | 2 | The reference from Ep 1 |
+| The Ephraim and Manasseh elders | 4, 1 | The references from Ep 1 (at the gate, and in the tribes' procession) |
 | Merab | 1 | |
 | Silent recurring extras | | The wall-mender, the shepherd boy, the household boy, the prophet band (costume/crowd-prophet), the three Bethel worshippers. Animals: the grey she-ass and three brown-grey she-asses with dark shoulder crosses, and the three kids |
 
@@ -77,6 +99,8 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 | Gibeah's street, its high place and the Philistine post (`place/gibeath-elohim` = Gibeah) | 18 | Built so it reads as the top of Gibeah's own hill |
 | The oak of Tabor | 9 | |
 | Rachel's tomb (`prop/rachel-pillar`) on the plateau road | 15 | Terrain plus one standing stone: no dome, no building |
+| **Mizpah** (the camp, the baggage lines, the hilltop assembly) | 63 | **The biggest set in the episode.** Tell en-Nasbeh, a broad hilltop on the ridge road |
+| Gilead: an upland village and Jabesh (`land/gilead-and-jabesh`) | 8 | The hook |
 | The roof of Saul's house at Gibeah | 10 | The Gibeah set has the house but no roof dressing |
 | The fold below Ramah, the fork, the terrace wall | | Terrain |
 
@@ -94,4 +118,4 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 - **The Spirit at Gibeah:** no gust, no glow, no light effects. It is shown only in Saul's performance, on a locked-off camera.
 - **The kinnor** is a small lyre, never a triangular harp.
 - **Golden hour** is used only for the anointing.
-- **The bag:** packed by Ahinoam in Ep 1, then carried by Saul, searched by the soldier, caught by the servant, and opened by Jonathan. In the last shot she takes it down from its peg.
+- **The bag:** packed by Ahinoam in Ep 1, then carried by Saul, searched by the soldier, caught by the servant, opened by Jonathan, taken down from its peg by Ahinoam, set among the baggage at Mizpah, recognised by Jonathan, and carried home.
