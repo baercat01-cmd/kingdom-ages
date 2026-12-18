@@ -110,7 +110,7 @@ David never appears. The last frame of the season is the setup for him (16:1).
   - **Saul under a pomegranate tree** at Gibeah, with Ahiah and the ephod; he doesn't know his son is gone.
   - **Jonathan and the armour-bearer** go down into the gorge, between the crags Bozez and Seneh. Jonathan: "there is no restraint to the LORD to save by many or by few." The sign: "Come up to us."
 - **Act 2:** the climb on hands and feet; about 20 men fall in half an acre; the earthquake (decided: a real tremor); the panic as Philistines turn on each other; Saul's watchmen see the host "melting away."
-- **Act 3:** the roll call ("Jonathan… were not there"); "bring hither the ark" and then "withdraw thine hand"; the hidden Hebrews come out of the caves; the rout to Beth-aven.
+- **Act 3:** the roll call ("Jonathan… were not there"); "bring hither the ephod" (the Greek reading; the Hebrew's "ark" goes in What's Real) and then "withdraw thine hand"; the hidden Hebrews come out of the caves; the rout to Beth-aven.
 - **End hook:** "and Saul had adjured the people…" (14:24). The oath is already spoken.
 - **What's Real:**
   - the Wadi Suweinit today;

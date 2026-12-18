@@ -13,7 +13,7 @@ Cody approved every recommendation in this list on 2026-12-18. Each decision is 
 | 3 | Saul keeps the current stage ages (reign of about 25 years); no number on screen; What's Real on 13:1 and Acts 13:21 | `cast/saul.md` |
 | 4 | David and Jonathan: a major thread, text first, gaps filled [DRAMA], covenant brotherhood | `cast/jonathan-son-of-saul.md` |
 | 5 | God's voice: Cody's narration, the one peak line on screen as scripture as the sound drops; test on 1 Sam 8:7–9 | `style/show-look.md` §10.2 |
-| 6 | Samuel: a Levite family living in Ephraim; unaccented voice, and his sons follow him | `cast/samuel.md`, `cast/eli.md`, `cast/joel-son-of-samuel.md`, `cast/abiah-son-of-samuel.md` |
+| 6 | Samuel: a Levite family living in Ephraim; a light Ephraimite accent (revised on evidence by the cast session, fd413f9), and his sons follow him | `cast/samuel.md`, `cast/eli.md`, `cast/joel-son-of-samuel.md`, `cast/abiah-son-of-samuel.md` |
 | 7 | Michmash 14:15: a real tremor on screen, no cause given | `land/1-samuel-landscape-verses.md` |
 | 8 | Goliath: late spring or early summer; Qeiyafa left out, with a What's Real chip | `land/shephelah-and-valleys.md` |
 | 9 | Gilboa: late summer, thin waning moon; camp by Ein Harod, last stand on the ridge | `land/jezreel-valley-and-gilboa.md` |
