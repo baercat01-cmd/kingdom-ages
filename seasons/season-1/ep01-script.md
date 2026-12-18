@@ -1,15 +1,19 @@
 # S1 Ep 1: "Give Us a King": script
 
-Text: 1 Samuel 8:1–9:14 (backstory from 1 Sam 3–7 and Judges 8–9, told by the characters).
-**Draft 6, 2026-12-18: restructured for non-linear storytelling** per `bible/style/writing.md` (Cody: "good storytelling… nothing cheesy, basic or generic"). Same scenes and lines as draft 5 (all fact- and Hebrew-checked), now told as two households on the same nights: the elders at Ramah and Kish's family at Gibeah, cut against each other. Depth first: no runtime trims. Earlier drafts are in git history.
+Text: 1 Samuel 8:1–9:14 (backstory from 1 Sam 3–7 and Judges 8–9, carried by the characters).
+**Draft 7, 2026-12-18: the script-doctor pass** (`research/reviews/2026-12-18-codex-ep01-script-doctor.md`, applied) on the non-linear draft 6, per `bible/style/writing.md`. The elders' camp is now an argument, not a history lesson; the episode is about fathers, sons and the cost of responsibility; the devices are simplified. Every line quoted from the text keeps its fact- and Hebrew-checked wording. Depth first: no runtime trims. Earlier drafts are in git history.
 
-**The timeline choice** [DRAMA]: the text gives the demand at Ramah (ch. 8) and the lost donkeys (ch. 9) in sequence, without saying how far apart. We put them **in the same days**: the donkeys stray on the evening the elders camp below Ramah, and Saul searches for three days while Samuel hears the people and God. It contradicts nothing (9:15–16 has God speak to Samuel "a day before" Saul comes), and it lets the audience watch the king being asked for while the man who'll be king is out looking for donkeys. What's Real says so.
+**The timeline choice** [DRAMA]: First Samuel tells of the demand for a king and then of Saul searching for his father's donkeys, without saying how much time lay between them. We let the two stories unfold in the same days (master calendar below). Kish discovers the donkeys missing toward evening, before the first search day; when they actually strayed we don't know.
 
-**How to read this script (screenplay format):**
-- `### SLUGLINE`: the scene. **CARD:** is the small on-screen place and time card for every jump (`writing.md` §6). Plain paragraphs are action; "Hold for N seconds" is a deliberate hold; "(under the line)" plays under speech.
-- **NAME** *(delivery)*: a character speaks, AI-voiced, on camera (lip-sync) unless marked (V.O.) or (O.S.).
-- **NARRATOR (V.O.):** Cody. **GOD (V.O.):** God's words in Cody's voice, slower, the sound dropped out; never seen. Exactly what God said, in our close literal rendering checked against the Hebrew (README).
-- Text lines keep every element and the meaning (verse in brackets); invented lines are [DRAMA]. Truth tags are never spoken. `/` short pause, `//` long pause.
+| This episode | Ep 2 | Event |
+|---|---|---|
+| Night 0 | before the search | The donkeys found missing; the elders camp below Ramah |
+| Day 1 | Day A | Saul sets out; the elders' demand |
+| Day 2 | Day B | The warning; the refusal; about midday, God's word to Samuel outside the town (9:15–16, played in Ep 2) |
+| Day 3 | Day C | Samuel sends the elders home and leaves town on his own errand; returns; meets Saul at midday |
+| — | Day D | The anointing; the signs; home |
+
+**How to read this script:** `### SLUGLINE` scenes; **CARD:** the small on-screen place and time card for a new time, place or remembered event (`writing.md` §6); plain paragraphs are action; **NAME** *(delivery)* lines are spoken on camera (lip-sync) unless (V.O.) or (O.S.); **NARRATOR (V.O.)** is Cody; **GOD (V.O.)** is God's words in Cody's voice, the sound dropped out, never seen, in our close literal rendering checked against the Hebrew (README). Text lines keep every element and the meaning (verse in brackets); invented lines are [DRAMA]; tags are never spoken. `/` short pause, `//` long pause. "(under the line)" marks a picture that plays under speech.
 
 ---
 
@@ -17,46 +21,53 @@ Text: 1 Samuel 8:1–9:14 (backstory from 1 Sam 3–7 and Judges 8–9, told by 
 
 ### EXT. A RIDGE ROAD – FIRST LIGHT
 
-Blue-grey before sunrise. An old man's hand, flat on a rough standing stone, lichen on it. We don't see his face. Wind. (4 seconds) [DRAMA: this is Day 2, seen out of time; it plays in full in Act 2]
+Blue-grey. An old man's hand on a rough standing stone. His thumb moves over a shallow hollow in its face. He starts to take the hand away. Stops. Wind across the ridge. We don't see his face. (4 seconds) [DRAMA: Day 2, seen out of time]
 
-**NARRATOR (V.O.)** *(plain, warm; a storyteller)*
-About three thousand years ago, / in these hills, / lived a people with no king. // Israel. // God raised up judges / to lead them, / settle their disputes, / and save them from their enemies. // And down on the coastal plain / lived a people they feared: / the Philistines.
+**NARRATOR (V.O.)** *(plain, warm)*
+About three thousand years ago, Israel had no king. / In times of trouble, / God raised up judges to lead the people / and deliver them from their enemies. / Among those enemies were the Philistines, / down on the coastal plain.
 
-The atlas map, real terrain, drifting east from the sea: the coastal plain, five Philistine cities glowing faintly (Gaza, Ashkelon, Ashdod, Ekron, Gath), then up into rough hills scattered with villages. It finds Ramah, then slides south a long way, to the edge of the desert: Beersheba. (under the line)
+The atlas map carries the geography: the five Philistine cities, the hills, Ramah, then south to the edge of the desert. A man's voice is already rising under it, arguing. (under the line)
 
 **NARRATOR (V.O.)**
-Samuel had judged Israel / all his life. // Now he was old. // And he had made his sons judges over Israel, / down in Beersheba. [DOC: 7:15–17; 8:1–2]
+Samuel had judged Israel all his life. / Now he was old. / He had made his sons judges, / in Beersheba. [DOC: 7:15–17; 8:1–2]
 
 ### EXT. BEERSHEBA – THE OPEN PLACE AT THE SETTLEMENT'S EDGE – DAY
 
 **CARD:** Beersheba.
 
-Hard sun. A beaten-earth meeting place at the edge of a small settlement, not a stone city gate (`cast/joel-son-of-samuel.md` §5). Two brothers sit on a stone bench in good clean mantles, a gold signet ring on one hand: JOEL, about forty, and ABIAH, a little younger: Samuel's sons. A small crowd stands around. [DRAMA: ages and staging]
+Hard sun. A beaten-earth meeting place at the edge of a small settlement, not a stone city gate (`cast/joel-son-of-samuel.md` §5). Two brothers on a stone bench in good clean mantles, a gold signet ring on one hand: JOEL, about forty, pleasant; ABIAH, a little younger, who watches more than he speaks. Samuel's sons. [DRAMA: ages and staging; DOC: 8:3 they "took bribes, and perverted judgment"]
 
-A FARMER, sunburnt, his mantle patched, stands before them. Beside him, a well-fed man in a fine mantle, the RICH MAN, and behind him his servant. [DRAMA: the case; DOC: 8:3 they "took bribes, and perverted judgment"]
+Before them, a sunburnt FARMER in a patched mantle, and three men who have walked with him from his village. Beside him, a well-fed RICH MAN, and his servant. [DRAMA: the case]
 
-**FARMER** *(steady, a man who has rehearsed this)*
-My father dug that well. / The whole village knows it. / For three summers this man has watered his flocks there / without so much as asking. [DRAMA; well disputes: Gen 21:25–30; 26:18–22]
+**FARMER** *(steady; he has said this in his head all the way here)*
+My father dug that well. / He was still digging / when I was old enough to carry the earth away. [DRAMA; well disputes: Gen 21:25–30; 26:18–22]
+
+He turns and puts a hand on the oldest of his three men.
+
+**FARMER**
+Ask him. / He worked beside us. [DRAMA]
 
 **RICH MAN** *(smooth)*
-The ground is mine. / Let him show you who gave his father leave / to dig there. [DRAMA]
+The ground is mine. / Ask him who gave them leave to dig there. [DRAMA]
 
-While the farmer turns to point to his witnesses, the rich man's servant drifts past the bench and slips a small bag, heavy for its size, beneath the fold of Joel's mantle at his belt. Joel does not look down. Abiah sees it. Hold for 3 seconds.
+The old witness steps forward and opens his mouth. Below the line of anyone's sight, the rich man's servant slips a small bag, heavy for its size, under the fold of Joel's mantle at his belt. Abiah sees it. [DRAMA throughout the hearing: the witnesses, the payment, Abiah seeing it and both brothers' responses]
 
 **JOEL** *(pleasant, final)*
 The ground is his. / The well goes with the ground. [DRAMA]
 
-The farmer stares at him. The crowd murmurs. Abiah looks at the dust between his feet.
+The witness has hardly begun. He closes his mouth. The farmer turns, not to Joel, but to the younger brother.
 
 **FARMER**
-Your father would never have judged this way. [DRAMA]
+Abiah? [DRAMA]
 
-**JOEL** *(not unkindly; as if it settles it)*
-Our father is old. [DRAMA]
+Abiah looks up. For a moment the farmer thinks he will speak. Abiah turns to the next man waiting.
 
-The farmer looks from one brother to the other. Then he picks up his staff and turns away through the crowd, toward the road north. Hold on Joel's face. He settles his mantle over his belt. (4 seconds)
+**ABIAH** *(quietly)*
+Your case. [DRAMA]
 
-**ON SCREEN:** "And his sons walked not in his ways, but turned aside after lucre, and took bribes, and perverted judgment." 1 SAMUEL 8:3
+The farmer stays where he is. The next man has to go round him. Behind him, Abiah is already listening to a new dispute as the farmer pushes out through the crowd with his three witnesses. [DRAMA]
+
+**ON SCREEN** (over the farmer leaving): "And his sons walked not in his ways, but turned aside after lucre, and took bribes, and perverted judgment." 1 SAMUEL 8:3
 
 **TITLE:** KINGS OF ISRAEL
 **SUBTITLE:** Season 1 · Give Us a King
@@ -65,192 +76,261 @@ The farmer looks from one brother to the other. Then he picks up his staff and t
 
 ## ACT 1: TWO FIRES
 
-### EXT. A SPRING BELOW RAMAH – NIGHT (NIGHT 0)
+### EXT. A SPRING BELOW RAMAH – DUSK (NIGHT 0)
 
-**CARD:** Below Ramah. Night.
+**CARD:** Below Ramah. Dusk.
 
-A spring in a valley below a hill town. Donkeys hobbled. Three small fires: the elders of Israel, camped the night before they reach Samuel [DOC: 8:4, the elders gather and come to Ramah; DRAMA: the camp, the journeys, the costumes]. Different wealth, work and country show in their clothes (`peoples/tribes-of-israel.md` §11: no uniform tribal costume). Round the biggest fire, four men who will do the talking, and one who listens:
-- the EPHRAIM ELDER, formal, used to being listened to, a few dyed bands on his mantle;
-- the JUDAH ELDER, a blunt herdsman in a goat-hair cloak;
-- a BENJAMIN ELDER, from just up the ridge, who listens;
-- the MANASSEH ELDER, white-bearded, the oldest man there, both hands on his staff;
-- and, at the edge of the light, a sunburnt man in a patched mantle: **the farmer from Beersheba.** [DRAMA: the reframe; he is the SOUTHERN ELDER]
+The last light in a valley below a hill town. Donkeys hobbled; fires being lit. The elders of Israel, camped the night before they reach Samuel [DOC: 8:4, the elders gather and come to Ramah; DRAMA: the camp, the journeys]. Different wealth, work and country show in their clothes, not uniform tribal costume (`peoples/tribes-of-israel.md` §11). Round the biggest fire:
+- the EPHRAIM ELDER: careful, formal, a few dyed bands on his mantle; he speaks as a man who expects to answer for what the group says;
+- the JUDAH ELDER: a herdsman in a goat-hair cloak; wants a number, a time, an answer;
+- the BENJAMIN ELDER: from just up the ridge; measures danger by how soon it could reach his house;
+- the MANASSEH ELDER: white-bearded, the oldest man there, both hands on his staff; remembers people and sounds, not victories;
+- and, at the edge of the light, a sunburnt man in a patched mantle. We know him: the farmer from Beersheba. [DRAMA: the reframe; he is the SOUTHERN ELDER]
 
-**SOUND:** Fire. Donkeys shifting. A jackal, far off.
+We come in on an argument already going.
 
-The old Manasseh elder speaks without looking up from the fire. The others have heard this before. They let him tell it.
+**EPHRAIM ELDER**
+I will speak to him about his sons. [DRAMA]
+
+**JUDAH ELDER**
+And when he has heard you? [DRAMA]
+
+**EPHRAIM ELDER**
+He will judge the matter. [DRAMA]
+
+**JUDAH ELDER**
+And when he is dead? [DRAMA]
+
+Nobody answers. The Manasseh elder doesn't look up from the fire.
 
 **MANASSEH ELDER** *(slow, very old)*
-I was a young man / when we went out against the Philistines / and camped at Ebenezer. [DRAMA: his presence; DOC: 4:1]
+The last time I heard elders talk so sure of themselves, / we sent to Shiloh for the Ark. [DRAMA]
 
-His eyes on the flames. The fire becomes, in a dissolve, the dust of a battlefield. (2 seconds)
+**SOUND:** A jackal, far off.
 
-### EXT. EBENEZER – THE BATTLEFIELD – DAY (HIS MEMORY, DECADES EARLIER)
+### EXT. GIBEAH – KISH'S COMPOUND – DUSK (THE SAME EVENING)
 
-Warmer, softer, the past (`writing.md` §6). Fast and fragmentary, long lens, dust: an Israelite line on a slope; men running. `[YT]`: no wounds on screen. [DOC: 4:2, 4:10; DRAMA: the choreography] (under the line)
+**CARD:** Gibeah. The same evening.
+
+The same last light, a few miles away. A large household compound near the edge of a hilltop village: two stone houses, an oven, querns, a pen of fieldstone with a hurdle gate (`set/gibeah-kish-compound`) [PLAUS: large pillared-house analogue; DRAMA: Kish's compound]. The pen gate swings on its rope hinge. Hoofprints in the mud by the trough lead away. The pen is empty.
+
+**SOUND:** The same jackal, nearer. [DRAMA: the sound bridge]
+
+KISH, a man of standing in Benjamin, big-framed, a drooping left eyelid, staff in one hand, stares at the empty pen. [DOC: 9:1 "a mighty man of power"; DRAMA: age, appearance, the moment]
+
+**KISH** *(toward the house; not turning)*
+Saul! [DRAMA]
+
+In the doorway a man ducks his head under the lintel, still chewing, and straightens beside Kish: his father comes to his shoulder. SAUL (`stage/saul-chosen`), strikingly handsome, open-faced, a slight stoop. Kish points at the pen. Saul steps over the hurdle without moving it. [DOC: 9:2; DRAMA: age, stoop and manner]
+
+Saul crouches by the prints. He follows them with his eyes.
+
+**SAUL**
+Was the grey one first? [DRAMA]
+
+**KISH**
+Does it matter? [DRAMA]
+
+**SAUL**
+She always comes back for the barley. [DRAMA]
+
+**KISH**
+She has eaten it. [DRAMA]
+
+Saul looks at his father, then out at the darkening hills.
+
+### EXT. THE SPRING BELOW RAMAH – NIGHT
+
+Full dark now. The old man is still looking into the fire.
+
+**MANASSEH ELDER**
+I was a young man. / We camped beside Ebenezer; / the Philistines were at Aphek. / The first day, I helped carry a man back. / He was from my village. [DRAMA: his presence and memory; DOC: 4:1–2]
+
+**CARD:** Ebenezer, near Aphek. Decades earlier.
+
+### EXT. THE ISRAELITE CAMP AT EBENEZER – DAY (HIS MEMORY)
+
+Warmer, softer: the past (`writing.md` §6). Long lens, dust, a defeated camp; men carrying the wounded in. `[YT]`: no wounds on screen. [DOC: 4:2 about four thousand slain; DRAMA: the choreography] (under the line)
 
 **MANASSEH ELDER (V.O.)**
-We lost about four thousand men. // The elders said, / "Why has the LORD struck us down today / before the Philistines? / Let us bring the Ark of the covenant of the LORD / to us from Shiloh, / so that it may come among us / and save us from the hand of our enemies." [4:2–3]
+We lost about four thousand men. / And the elders said, / "Why has the LORD struck us down today / before the Philistines? / Let us bring the Ark of the covenant of the LORD / to us from Shiloh, / so that it may come among us / and save us from the hand of our enemies." [4:2–3]
 
-The Ark (show-look §6: never glowing), covered, carried on poles through a roaring camp. Two priests walk with it: Hophni and Phinehas, from behind. [DOC: 4:4–5] (under the line)
+The Ark (show-look §6: never glowing), covered, carried on poles into the camp. Two priests walk with it: Hophni and Phinehas, from behind. A YOUNG MAN of Manasseh shouting with everyone, his face full of relief. Beside him, a wounded man on a mat tries to stand up. [DOC: 4:4–5; DRAMA: the young Manasseh elder, the wounded man]
 
-**SOUND:** The camp's great shout. [DOC: 4:5 "so that the earth rang again"]
+**SOUND:** The camp drawing breath, then the great shout. [DOC: 4:5 "so that the earth rang again"]
 
 **MANASSEH ELDER (V.O.)**
 We shouted so loud / the ground rang. // When the Philistines fought us again, / thirty thousand of our foot soldiers fell. / Both Eli's sons were killed, / Hophni and Phinehas. / And the Philistines took the Ark. [4:5, 4:10–11]
 
 The Ark tipping as its bearers fall; foreign hands on the poles. Cut away. [DRAMA: the choreography] (under the line)
 
-### EXT. SHILOH – BY THE GATE – DAY (HIS MEMORY)
+**CARD:** Shiloh.
 
-An old, heavy, blind man on a seat by the road: ELI, from behind and the side. A runner, clothes torn, earth on his head, passes him. The town's wailing rises. Eli's face, listening. [DOC: 4:12–18] (under the line)
+### EXT. SHILOH – BY THE GATE – DAY (WHAT HE HEARD AFTERWARDS)
 
 **MANASSEH ELDER (V.O.)**
-Old Eli was sitting by the gate, / waiting for news. / Ninety-eight years old, / and blind. // A man of Benjamin brought it. / Israel had fled before the Philistines. / There had been a great slaughter among the people. / Both his sons were dead. // And when the man said the Ark was taken, / Eli fell backward off his seat, / broke his neck, / and died. [4:12–18]
+We heard afterwards / what happened at Shiloh. [DRAMA]
 
-The empty seat. Dust settling. (3 seconds)
-
-### EXT. GIBEAH – KISH'S COMPOUND – DUSK (THE SAME EVENING)
-
-**CARD:** Gibeah. The same evening.
-
-A few miles away. A hilltop village; a large household compound near its edge: two stone houses, an oven, querns, a pen of fieldstone with a hurdle gate (`set/gibeah-kish-compound`) [PLAUS: large pillared-house analogue; DRAMA: Kish's compound]. The pen gate swings open on its rope hinge. Hoofprints in the mud by the trough lead away. The pen is empty.
-
-**SOUND:** The gate creaking. The same jackal, nearer. [DRAMA: the sound bridge]
-
-KISH, a man of standing in Benjamin, big-framed, a drooping left eyelid, staff in one hand, stares at the empty pen. [DOC: 9:1 "a mighty man of power"; DRAMA: age, appearance, the moment]
-
-**KISH** *(calling toward the house; not turning)*
-Saul! [DRAMA]
-
-In the doorway, a hand on the doorframe. A man ducks his head under the lintel and comes out into the last of the light, and keeps straightening. We see him from Kish's eye level: his father comes to his shoulder. SAUL (`stage/saul-chosen`), strikingly handsome, taller than anyone around him, open-faced, a slight shy stoop. Hold for 8 seconds. [DOC: 9:2; DRAMA: age, stoop and manner]
-
-**ON SCREEN** (small, bottom): "…from his shoulders and upward he was higher than any of the people." 1 SAMUEL 9:2
-
-**SAUL** *(big, warm voice; easy)*
-What is it, my father? [DRAMA]
-
-**KISH**
-The she-asses. / All of them. [DRAMA; DOC: 9:3 the asses of Kish were lost]
-
-Saul comes to the pen and looks at the prints, then at the darkening hills. He isn't worried. His father is.
-
-**SAUL**
-They will come back. [DRAMA]
+An old, heavy, blind man on a seat by the road: ELI, from behind. A runner, clothes torn, earth on his head. The wailing of a town. Eli's face, listening. When the runner says the word "Ark", Eli goes over backward off the seat. Only the sound of the fall. [DOC: 4:12–18, Eli fell when the Ark was named, broke his neck and died; DRAMA: the staging] (5 seconds)
 
 ### EXT. THE SPRING BELOW RAMAH – NIGHT
 
-Back at the fire. Nobody speaks. Then the Judah elder snorts.
+Silence round the fire. Then the Judah elder.
 
-**JUDAH ELDER** *(the dark joke he always tells)*
+**JUDAH ELDER**
+You always stop there. [DRAMA]
+
+The Manasseh elder looks at him.
+
+**JUDAH ELDER** *(the story he always tells; he wants the old man to concede something)*
 And the Philistines put the Ark in their god's house, / in Ashdod. / Right beside Dagon. // In the morning, / Dagon was lying on his face before it. [5:2–3]
+
+**CARD:** Ashdod.
 
 ### INT. ASHDOD – THE TEMPLE OF DAGON – EARLY MORNING (THE STORY AS HE TELLS IT)
 
-Temple servants push open the doors and stop: the statue face-down on the floor before the Ark (`kit/philistine-temple`). Only the aftermath, never the fall (show-look §6.2). [DOC: 5:3, the people of Ashdod discover Dagon face-down before the Ark; DRAMA: temple servants opening the doors, their reactions] (under the line)
+Temple servants push open the doors and stop: the statue face-down on the floor before the Ark (`kit/philistine-temple`). Only the aftermath (show-look §6.2). [DOC: 5:3, the people of Ashdod discover Dagon face-down before the Ark; DRAMA: the servants, their reactions] (under the line)
 
 **JUDAH ELDER (V.O.)**
 So they stood him up again. // Next morning, / there he was on his face again. / His head and the palms of both his hands / had been cut off, / and there they lay on the threshold. [5:3–4]
 
-The trunk of the statue on the floor; head and palms on the threshold. A temple servant swallows. (under the line)
+The doors opening a second time. One of the temple servants is already trying not to laugh before he sees it; then he sees it. (under the line)
 
 ### EXT. THE SPRING BELOW RAMAH – NIGHT
 
-Laughter round the fire, short and tired. The farmer from Beersheba doesn't laugh. (2 seconds)
+Laughter round the fire, short and tired. The farmer from Beersheba doesn't laugh. The Manasseh elder smiles, and then doesn't. (3 seconds)
 
 ### EXT. KISH'S COMPOUND – NIGHT
 
-Laughter here too: the family eating together on mats round the glow of the oven, one lamp in the doorway [DOC: 14:49–50, the names and relationships; DRAMA: ages, pregnancy, household arrangements and all action tonight]:
+Laughter here too, for a different reason: the family eating together on mats round the glow of the oven, one lamp in the doorway [DOC: 14:49–50, the names and relationships; DRAMA: ages, pregnancy, household arrangements and all action tonight]:
 - AHINOAM, Saul's wife, visibly pregnant, lowering herself carefully;
 - MERAB, about two, asleep across her knees;
-- JONATHAN, about eighteen, examining a bowstring, turning it between his fingers;
+- JONATHAN, about eighteen, turning a bowstring between his fingers;
 - a young SERVANT of the house, eating fast at the edge.
 
-Kish is not sitting. He's at the pen gate in the dark, looking out at the hills. He comes back into the light, sits, gets up again.
-
-**KISH** *(fretting; to no one)*
-They have never gone off like this. / Not once. / All of them together. [DRAMA]
+Kish sits. Takes a mouthful. Rises, and goes to the pen gate.
 
 **AHINOAM** *(dry)*
-They are donkeys. / When they are hungry, / they will remember where the barley is. [DRAMA]
+Shall I take your supper to the gate? [DRAMA]
+
+Kish looks at her. She is quite prepared to do it. Saul laughs quietly into his bread.
 
 **KISH**
-And if someone else finds them first? [DRAMA]
+The road will be full of men before sunrise. [DRAMA]
 
-He goes back to the gate. Saul watches him go. Jonathan watches Saul.
+**JONATHAN** *(to his father, fast)*
+I can be ready before it is light. [DRAMA]
 
-### EXT. THE SPRING BELOW RAMAH – NIGHT
+**SAUL**
+Your grandfather will want you here. [DRAMA]
 
-**EPHRAIM ELDER** *(quieter)*
-Samuel told us, / if we were returning to the LORD with all our hearts, / to put away the foreign gods and the Ashtaroth, / set our hearts on the LORD, / and serve him alone, / and he would deliver us from the hand of the Philistines. / We did as Samuel said. // Then he called us to Mizpah. / I was there. / We fasted, and confessed our sin. // When the Philistines came against us, / we were afraid. / We begged Samuel not to stop crying out / to the LORD our God for us, / that he might save us from the hand of the Philistines. // He offered a suckling lamb / as a whole burnt offering to the LORD, / and cried out for Israel, / and the LORD answered him. / While he was offering it, / the Philistines came near to fight us. / And the LORD thundered against them. [DRAMA: the speaker; DOC: 7:3–10]
+**JONATHAN**
+He will want *you* here. [DRAMA]
 
-### EXT. MIZPAH – DAY (HIS MEMORY)
-
-A grey sky over a hilltop crowd. A man in his prime, crying out beside a burnt offering, a whole suckling lamb on the altar: SAMUEL in his middle years (`stage/samuel-judge`). On the plain below, a Philistine line advancing. [DOC: 7:9] (under the line)
-
-**SOUND:** Thunder, enormous, rolling across the hills. [DOC: 7:10]
-
-The Philistine line breaking in confusion; Israel pouring down the slope after them. Later, Samuel sets up a stone between Mizpah and Shen: the stone from the first shot of the episode, new. [DOC: 7:10–12; DRAMA: the terrain, the staging and the stone's look] (under the line)
-
-**EPHRAIM ELDER (V.O.)**
-He set up a stone between Mizpah and Shen, / and called it Ebenezer. [7:12]
-
-**SAMUEL** *(middle years; to the people, his hand on the stone)*
-Hitherto hath the LORD helped us. [7:12; the KJV anchor]
-
-**ON SCREEN:** "…Hitherto hath the LORD helped us." 1 SAMUEL 7:12
-
-### EXT. KISH'S COMPOUND – NIGHT
-
-**JONATHAN** *(low, to his father)*
-He will not sleep tonight. [DRAMA]
-
-**SAUL** *(low, fond)*
-No. / And he will keep the rest of us awake. [DRAMA]
+Saul looks across the yard at his father at the gate. (3 seconds)
 
 ### EXT. THE SPRING BELOW RAMAH – NIGHT
 
 **EPHRAIM ELDER**
-That is why we go to Samuel. / Not to his sons. [DRAMA]
+I saw Samuel at Mizpah. [DRAMA]
 
-The farmer from Beersheba, at the edge of the light, speaks for the first time.
+**JUDAH ELDER**
+So did I. [DRAMA]
 
-**SOUTHERN ELDER** *(bitter, tired)*
-His sons. // I brought a good case before them at Beersheba. / The other man brought silver. / The silver won. [DRAMA; built on 8:3]
+**EPHRAIM ELDER**
+Then you remember what we asked him to do. [DRAMA]
 
-**JUDAH ELDER** *(blunt)*
-And when Samuel is gone? // Look at our neighbours. / The Philistine cities have their lords. / Across the Jordan, Ammon has a king, / Nahash, / and he has come against us. [DRAMA: the speaker; DOC: 12:12, Samuel's retrospective account]
+**CARD:** Mizpah. Years later.
 
-The Manasseh elder looks into the fire. The others wait for him. (4 seconds)
+### EXT. MIZPAH – DAY (THEIR MEMORY)
 
-**MANASSEH ELDER**
-When Gideon saved our fathers from Midian, / they asked him to rule over them, / and his son, and his grandson after him. // He said, / "I will not rule over you. / Neither will my son. / The LORD shall rule over you." // Then his son Abimelech killed seventy of his brothers / on one stone. / Only the youngest, Jotham, escaped. / He hid himself. // Then all the men of Shechem / and all the house of Millo / gathered together / and made Abimelech king. [DRAMA: the speaker; DOC: Judg 8:22–23; 9:5–6]
+A grey sky. Brief images first: villagers carrying household figurines out of their houses and breaking them [DOC: 7:3–4 the foreign gods and Ashtaroth put away; DRAMA: the images]; a crowd fasting on a hilltop; water poured out [DOC: 7:6]. Then frightened men pressing toward a man in his prime: SAMUEL in his middle years (`stage/samuel-judge`). On the plain below, a Philistine line advancing. (under the line)
 
-Silence round the fire. A log settles. (4 seconds)
+**ISRAELITES AT MIZPAH** *(memory; many voices, young Ephraim among them)* [DRAMA: individual speakers and staging]
+Do not stop crying out / to the LORD our God for us, / that he may save us from the hand of the Philistines! [7:8]
 
-### EXT. KISH'S COMPOUND – THE PEN GATE – NIGHT
+Samuel takes a suckling lamb and offers it whole as a burnt offering, crying out to the LORD for Israel. While he is offering it, the Philistine line comes on. [DOC: 7:9–10]
 
-Saul gets up from the mat and stands beside his father at the gate, a head and shoulders above him, looking at the same dark hills. He puts a hand on the old man's shoulder.
+**SOUND:** Thunder, enormous, rolling across the hills. [DOC: 7:10 "the LORD thundered with a great thunder on that day upon the Philistines"]
 
-**SAUL**
-Come and sit, my father. / We can look for them at first light. [DRAMA]
+The Philistine line breaking in confusion; Israel pouring down the slope after them. Later: Samuel sets up a stone between Mizpah and Shen. It is the stone of the first shot, new. [DOC: 7:10–12; DRAMA: the terrain, the staging and the stone's look] (under the line)
 
-Kish doesn't move. Saul doesn't take his hand away. (4 seconds)
+**SAMUEL** *(middle years; his hand flat on the stone)*
+Hitherto hath the LORD helped us. [7:12; the KJV anchor]
+
+**ON SCREEN** (small): Ebenezer: "Stone of Help." 1 SAMUEL 7:12
 
 ### EXT. THE SPRING BELOW RAMAH – NIGHT
 
 **JUDAH ELDER**
-Gideon is dead. / The Philistines are not. [DRAMA]
-
-**SOUTHERN ELDER** *(to the fire)*
-Then we ask Samuel for a king. // Like all the nations. [DRAMA]
+And how long shall we give him / to put his house in order? [DRAMA]
 
 **EPHRAIM ELDER**
-Tomorrow we stand before him. / Together, then. / All of us. [DRAMA]
+As long as he needs. [DRAMA]
+
+**JUDAH ELDER**
+Will the Philistines give him as long? / Will Nahash? [DRAMA; DOC: 12:12, the threat from Nahash king of Ammon, in Samuel's later account]
+
+**BENJAMIN ELDER** *(quiet)*
+You can see the road from my roof. / When men come up it, / I have time to shut the gate. // Once. [DRAMA]
+
+The old Manasseh elder speaks to the fire.
+
+**MANASSEH ELDER**
+What did Gideon say, / when our fathers asked him, / his son and his grandson / to rule over them, / because he had saved them from Midian? [DRAMA: the speaker; DOC: Judg 8:22]
+
+Nobody answers. They all know.
+
+**MANASSEH ELDER**
+"I will not rule over you. / Neither will my son. / The LORD shall rule over you." [Judg 8:23]
+
+He turns to Judah.
+
+**MANASSEH ELDER**
+Gideon's son Abimelech killed seventy of his brothers / on one stone. / The youngest, Jotham, hid and escaped. // Then all the men of Shechem / and all the house of Millo / gathered, / and made Abimelech king. [DRAMA: his telling; DOC: Judg 9:5–6]
+
+Silence. A log settles. The farmer from Beersheba speaks for the first time.
+
+**SOUTHERN ELDER**
+I took three men to Beersheba. [DRAMA]
+
+The others look at him.
+
+**SOUTHERN ELDER**
+They walked two days / to speak for me. / His sons heard none of them. [DRAMA; built on 8:3]
+
+**JUDAH ELDER** *(to all of them)*
+Who will take his place? [DRAMA]
+
+The Ephraim elder looks at the farmer. A silence.
+
+**SOUTHERN ELDER**
+I have stood before the men he chose. [DRAMA]
+
+**JUDAH ELDER**
+Then ask him for a king. [DRAMA]
+
+The Ephraim elder looks up.
+
+**EPHRAIM ELDER**
+You ask him. [DRAMA]
+
+**JUDAH ELDER**
+He will hear it from you. [DRAMA]
+
+The Ephraim elder sits with that a long time. (4 seconds)
+
+**EPHRAIM ELDER**
+I will ask him. [DRAMA]
 
 ### EXT. KISH'S COMPOUND – THE PEN GATE – NIGHT
 
-Saul and his father at the gate, looking out at the dark. Somewhere out there, a few miles off, small fires in a valley. Neither of them notices. Hold for 8 seconds. [DRAMA: the dramatic irony; the fires' visibility is staging]
+Kish at the gate in the dark, looking out at the hills. Saul comes and stands beside him, a head and shoulders above him. He bends a little to hear what his father is muttering. He puts a hand on the old man's shoulder. [DRAMA]
+
+**SAUL**
+Come and sit, my father. / We can look for them at first light. [DRAMA]
+
+Kish stays where he is. Saul stays with him.
 
 ---
 
@@ -262,144 +342,172 @@ Saul and his father at the gate, looking out at the dark. Somewhere out there, a
 
 The empty pen. Kish at the gate, staff in hand, as if he never went to bed.
 
-**KISH** *(Benjamin accent; gruff, fond)*
+**KISH** *(gruff, fond)*
 Take one of the servants with you. / Get up, / and go look for the donkeys. [9:3]
 
-The young servant (`person/saul-servant`), wiry, quick-eyed, a cowlick at his crown, is already shouldering a bag. He grins at Saul.
+The young servant (`person/saul-servant`), wiry, quick-eyed, a cowlick at his crown, already has the bag. He checks a small knot at his belt, the way a man checks something he means to keep. [DRAMA]
 
-At the oven, Ahinoam peels a curved, blistered loaf off the inner wall, folds three loaves into a cloth, and pushes the bundle into the servant's bag, not Saul's. Merab clings to her skirt. [DRAMA throughout the farewell]
-
-**AHINOAM** *(dry, warm)*
-Three loaves. / Two days, / if you do not feed half of Benjamin on the way. [DRAMA]
-
-Saul crosses to Jonathan, who stands; the young man's head comes to his father's shoulder. Saul's big hand lands on it.
+Jonathan comes out of the house carrying his bow, ready to leave. [DRAMA throughout the farewell]
 
 **SAUL**
-Jonathan, / help your grandfather with the flocks while I am gone. / And keep your mother's jar full. [DRAMA]
+Who will help your grandfather? [DRAMA]
 
-**JONATHAN** *(trying to sound older)*
-Go in peace, my father. [DRAMA; the farewell formula of 1 Sam 1:17; 20:42]
+**JONATHAN**
+He has servants. [DRAMA]
 
-Saul scoops Merab up, holds her over his head (she shrieks with delight), and hands her back.
+**SAUL**
+He has you. [DRAMA]
+
+Saul takes the water jar from beside the oven and puts it in Jonathan's hands. Jonathan takes it. He doesn't put the bow down. [DRAMA]
+
+At the oven, Ahinoam peels a curved, blistered loaf off the inner wall, folds three into a cloth, and pushes the bundle into the servant's bag, not Saul's.
+
+**AHINOAM** *(dry, warm)*
+Three loaves. / Two days. [DRAMA]
+
+*(To the servant, closing the bag.)*
+
+You divide them. [DRAMA]
+
+Saul glances at her. She knows exactly why she has given them to the servant. Merab grabs at Saul's mantle; he scoops her up, holds her over his head until she shrieks, and hands her back.
 
 **SAUL**
 We will be home by tomorrow night. [DRAMA: dramatic irony]
 
-Ahinoam watches the two men go out through the lane gate. Behind her, Kish is already back at the empty pen. (3 seconds)
+The two men go out through the lane gate. Ahinoam watches. Jonathan, holding the jar, watches. Kish is already back at the empty pen. (3 seconds)
 
-### EXT. THE ROADS UP TO RAMAH – MORNING (DAY 1)
+### EXT. THE ROAD UP TO RAMAH – MORNING (DAY 1)
 
 **CARD:** Ramah.
 
-From the spring and from other roads, the elders climb toward the hill town. The farmer from Beersheba walks alone. (5 seconds) [DOC: 8:4]
+The elders climbing toward the hill town. The Ephraim elder walks ahead. He slows until the farmer from Beersheba catches up. They go in at the gate together. [DOC: 8:4; DRAMA: the staging]
 
 ### EXT. RAMAH – SAMUEL'S COURTYARD – MORNING (DAY 1)
 
-A small pillared house, the oven, a fig tree, a goat (`set/ramah-samuel-house`). The elders fill the yard and the lane beyond. The door opens. SAMUEL comes out: old now (`stage/samuel-old`), long grey hair combed back and tied at the nape, the cream mantle. The yard goes quiet. [DOC: 8:4, the elders come to Samuel at Ramah; DRAMA: the courtyard, the reactions, and the three-day timetable of this episode]
+A small pillared house, an oven, a fig tree, a goat (`set/ramah-samuel-house`). The elders fill the yard and the lane. The door opens and SAMUEL comes out: old now (`stage/samuel-old`), long grey hair combed back and tied at the nape, the cream mantle. [DOC: 8:4, the elders come to Samuel at Ramah; DRAMA: the courtyard, the reactions, the three-day timetable]
 
-He looks at them: so many, from so far. He knows some of their faces.
+His face opens in recognition. He goes straight to the Ephraim elder, touches his arm, and starts to draw him toward the house, an old friend come to visit. The elder stays where he is. Samuel looks past him at the men filling the lane. [DRAMA]
 
-**SAMUEL** *(light Ephraimite accent; warm, puzzled)*
-All of you. / From every tribe. // What has happened? [DRAMA]
+**SAMUEL** *(light Ephraimite accent)*
+Here, then. [DRAMA]
 
-The Ephraim elder steps forward.
-
-**EPHRAIM ELDER** *(formal, respectful, not backing down)*
+**EPHRAIM ELDER** *(careful; he has carried this up the hill)*
 Look, / you have grown old, / and your sons have not walked in your ways. // Now appoint a king for us / to judge us, / like all the nations. [8:5]
 
-Samuel's face. Hold for 8 seconds. [DOC: 8:6 "the thing displeased Samuel"]
+Samuel's face. [DOC: 8:6 "the thing displeased Samuel"] (4 seconds)
 
 **SAMUEL** *(slowly)*
 My sons. [DRAMA]
 
-The farmer from Beersheba pushes to the front.
+The farmer from Beersheba steps forward.
 
 **SOUTHERN ELDER**
-I stood before your sons at Beersheba. / I saw what silver bought. // I am not the only one. [DRAMA]
+They would not hear my witnesses. [DRAMA]
 
-Samuel looks at him for a long moment. Then at the rest of them.
+**SAMUEL** *(a judge, at once)*
+Where are they? [DRAMA]
+
+**SOUTHERN ELDER**
+At home. [DRAMA]
+
+*(A beat.)*
+
+I could not ask them to walk again. [DRAMA]
+
+Samuel takes that in: the remedy he reached for is already spent. (3 seconds)
 
 **SAMUEL** *(quiet)*
-Stay in Ramah tonight. // I will bring your words before the LORD. [DRAMA; DOC: 8:6 "Samuel prayed unto the LORD"]
+Stay tonight. [DRAMA; DOC: 8:6 "Samuel prayed unto the LORD"]
 
-He turns and goes into the house. The elders look at each other.
+He starts inside, and notices the farmer still standing in the sun. He steps aside and gestures him into the shade of the house. [DRAMA]
 
-### EXT. THE HILLS OF EPHRAIM – DAY 1 (MONTAGE)
+### EXT. THE HILLS – DAY 1
 
-About 12 seconds. [DOC: 9:4, the territories and their order; DRAMA: the timetable, the route] The map line leaves Gibeah and wanders north into the hills of Ephraim. The two men on a ridge path, the servant talking with his hands, Saul quiet. At midday they share the first of the three loaves. A farmer at a terrace wall shakes his head and points on, north. Map: the land of Shalisha. Nothing.
+**CARD:** The hills of Ephraim.
+
+The map line leaves Gibeah and goes north. The two men on a ridge path. At midday they share the first of the three loaves: the servant divides it. A farmer at a terrace wall points to two tracks: one near, one toward a far ridge. [DOC: 9:4, the territories in order; DRAMA: the route, the timetable]
+
+The servant starts down the near one. Saul studies the far ridge, then the light.
+
+**SAUL**
+We can reach the far one before dark. [DRAMA]
+
+The servant looks down at his sandal. The strap is starting to part. He follows. Map: the land of Shalisha. (3 seconds)
 
 ### INT. SAMUEL'S HOUSE – NIGHT (NIGHT 1)
 
 **CARD:** Ramah. Night.
 
-One clay lamp. Samuel on a mat, his back against the pillar. Outside the doorway, the courtyard full of sandal prints in the moonlight.
+One clay lamp. Samuel on a mat, his back against the pillar. He looks at the flame a long time.
 
-**SAMUEL** *(praying; low, not performing)*
-They have asked for a king. // All my life I have judged them. / Year after year, / from Bethel to Gilgal to Mizpah. // And now my sons… [DRAMA: the words of his prayer; DOC: 8:6 that he prayed; 7:15–17]
+MATCH CUT: another flame, in a lamp bowl on a stand, in the dark of a sanctuary.
 
-He stops. He can't finish it.
+**CARD:** Shiloh. When Samuel was a boy.
 
-**SOUND:** Everything drops out: insects, a dog, the flame. Silence for 2 seconds.
-
-**GOD (V.O.)**
-Listen to the voice of the people / in all that they say to you. // For it is not you they have rejected, / but me they have rejected / from being king over them. // According to all the deeds they have done / from the day I brought them up out of Egypt / to this day, / in that they have forsaken me / and served other gods, / so they are doing to you also. [8:7–8; our close rendering of the Hebrew]
-
-**ON SCREEN** (centered, scripture style, while the sound stays out): **"They have rejected me from being king over them."** 1 SAMUEL 8:7
-
-Close on the lamp flame. It stands perfectly still. MATCH CUT: another flame, in a lamp bowl on a stand, in the dark of a sanctuary: Shiloh, many years earlier (`stage/samuel-child`). A boy lying on a mat, his eyes opening. [DOC: 3:3, 9–10, Samuel lying down and the LORD calling his name twice, after Eli's instructions; DRAMA: the lamp's position, the eyes opening, the match cut] (4 seconds)
+A boy lying on a mat beside the lamp of God (`stage/samuel-child`). [DOC: 3:3, 9–10; DRAMA: the lamp's position, the eyes, the match cut]
 
 **GOD (V.O.)** *(barely audible)*
 Samuel, / Samuel. [3:10; DRAMA: the delivery]
 
-MATCH CUT back: the old man's eyes, in the same position as the boy's. Samuel draws a breath. His eyes fill. Hold for 6 seconds. [DRAMA: his reaction]
+The boy's eyes open. MATCH CUT to the old man's eyes, in the same place in the frame. Ordinary night sounds come back: insects, a dog.
+
+**SAMUEL** *(a long time before he speaks; low)*
+I made them judges. [DRAMA: the words of his prayer; DOC: 8:1, 8:6 that he prayed]
+
+He rubs the heel of his hand against his eyes.
+
+**SAMUEL**
+They have asked me for a king. [DRAMA]
+
+**SOUND:** Everything drops out: insects, the dog, the flame. Silence for 2 seconds.
 
 **GOD (V.O.)**
-Now listen to their voice. / Only, you must solemnly warn them, / and declare to them the ways of the king / who will reign over them. [8:9; our close rendering of the Hebrew]
+Listen to the voice of the people / in all that they say to you. // For it is not you they have rejected, / but me they have rejected / from being king over them. // According to all the deeds they have done / from the day I brought them up out of Egypt / to this day, / in that they have forsaken me / and served other gods, / so they are doing to you also. // Now listen to their voice. / Only, you must solemnly warn them, / and declare to them the ways of the king / who will reign over them. [8:7–9; our close rendering of the Hebrew]
+
+The whole speech plays on Samuel's face. Nothing else. (4 seconds)
 
 He reaches out and pinches out the lamp. Black. [DRAMA]
 
 ### EXT. A HOLLOW IN THE ROCKS – NIGHT (THE SAME NIGHT)
 
-**CARD:** The hills of Ephraim. The same night.
+**CARD:** The land of Shalisha. The same night.
 
-From black: a small fire striking up. The two men's mantles spread as blankets. The servant unwraps the two remaining loaves. [DRAMA throughout]
-
-**SERVANT** *(chatty)*
-Two left. / Your wife said two days. [DRAMA]
-
-**SAUL**
-Then we eat one tonight, / and one tomorrow. [DRAMA]
+From black: a small fire. The servant unwraps the two loaves. Saul reaches for one. The servant draws it back. [DRAMA throughout]
 
 **SERVANT**
-And the day after? [DRAMA]
+Your wife gave these to me. [DRAMA]
 
-**SAUL**
-By then, / we will be home. [DRAMA: the irony; DOC: 9:7 the bread runs out]
+He tears one and offers Saul the larger piece. Saul looks at the two halves, exchanges them, and takes the smaller.
 
-The servant tears the loaf and holds out the bigger half. Saul looks at the two halves, swaps them, and takes the smaller. (4 seconds)
+**SERVANT** *(not looking up)*
+She told me you would do that. [DRAMA]
 
-**SERVANT** *(lying back, talking at the sky)*
-A she-ass has more sense than a man. / She knows when there is work to be done, / and leaves the night before. [DRAMA]
+Saul laughs, tired. The servant works at his sandal strap.
 
-Saul laughs: the first time we've heard it.
+**SERVANT**
+When we find them, / I shall ride one home. [DRAMA]
+
+Saul looks at him.
+
+**SERVANT**
+Your father said to bring them back. / He did not say how. [DRAMA]
 
 **SOUND:** Jackals, close, then further off.
 
-**SERVANT** *(sleepy)*
-Or they are in Ephraim, / eating some other man's barley, / and laughing at us. [DRAMA]
-
-The servant asleep. Saul lies awake, his feet out past the edge of his mantle, looking up at the stars. Hold for 5 seconds.
+The servant asleep. Saul awake on his back, his feet out past the end of his mantle, looking up at the stars. (4 seconds)
 
 ### EXT. THE RIDGE ROAD NORTH OF RAMAH – FIRST LIGHT (DAY 2)
 
 **CARD:** Ramah. The next morning.
 
-Blue-grey before sunrise. Samuel walking alone, his mantle pulled round him. He stops at the standing stone: the stone of the first shot, the stone of the Mizpah memory, decades older now, lichen on its north face (`prop/ebenezer-stone`). He puts his hand flat on it. Now we see his face. [DOC: 7:12, between Mizpeh and Shen; DRAMA: its place on this road, its distance from Ramah, its look and Samuel's visit] Hold for 5 seconds.
+Samuel walking alone, his mantle pulled round him. The standing stone from the first shot and from the Mizpah memory, decades older, lichen on its north face (`prop/ebenezer-stone`). He puts his hand on it; his thumb finds the hollow. Now we see his face. [DOC: 7:12, between Mizpeh and Shen; DRAMA: its place, its look, the visit]
 
 **SAMUEL** *(barely aloud)*
 Hitherto. [DRAMA; echoing 7:12]
 
-He takes his hand away and turns back toward Ramah, the rising sun catching the side of his face. (5 seconds)
+He waits. Wind. This time he takes his hand away. (4 seconds)
+
+CUT TO: his hand on his own doorpost at Ramah.
 
 ### EXT. RAMAH – SAMUEL'S COURTYARD AND LANE – LATE MORNING (DAY 2)
 
@@ -408,78 +516,129 @@ Hard high light. More of them now: elders and townspeople packed into the yard a
 **NARRATOR (V.O.)**
 Samuel told the people who had asked him for a king / everything the LORD had said. [8:10]
 
-**SAMUEL** *(old, steady, not shouting; each line like a bill coming due)*
-You want a king. // These will be the ways of the king / who will reign over you. [8:11; "you want a king" is DRAMA framing]
+Samuel finds the Ephraim elder in the crowd and speaks to him first. [DRAMA]
 
-MONTAGE, intercut with the speech: a future we haven't reached yet, the same faces' sons and daughters, the look slightly richer and colder: cleaner cloth, more metal. [DRAMA: staging of DOC: 8:11–17] (under the line)
+**SAMUEL** *(not shouting; a judge reading out terms)*
+These will be the ways of the king / who will reign over you. [8:11]
+
+Under his words, the illustration: a few of the people in this yard, in a future we haven't reached, the look slightly richer and colder. These pictures illustrate the kinds of taking Samuel names; they are not a vision, and not a claim about these particular people [DRAMA: the illustration of DOC 8:11–17]. (under the line)
 
 **SAMUEL**
 He will take your sons / and put them in his own service: / some with his chariots, / some as his horsemen. / Some will run ahead of his chariots. [8:11]
 
-A young farmer running ahead of a chariot, the horses close behind him, his breath failing, while someone else rides. In the yard, a young man at the back grins at his friend: chariots. His father cuffs him. [DRAMA] (under the line)
+At the back of the yard a young man leans forward at "chariots". His father follows his gaze, then closes a hand round his son's wrist. In the illustration, the same young man runs ahead of a chariot, the horses close behind him, his breath failing. [DRAMA] (under the line)
 
 **SAMUEL**
 He will make some captains over thousands, / others over fifties. / He will put men to plough his ground, / and reap his harvest, / and make his weapons / and the fittings for his chariots. [8:12]
 
-Men ploughing a field that isn't theirs, an overseer with a staff. Sparks at a forge. (under the line)
-
 **SAMUEL**
 He will take your daughters / to be his perfumers, / his cooks, / and his bakers. [8:13]
 
-A palace kitchen, hot, crowded: girls grinding, kneading, mixing perfume in small jars. One looks up at the camera, then back down. In the yard, an elder looks at the ground. (under the line)
+The woman of Samuel's household who has been baking for the visitors since dawn; in the illustration, she kneads at a long royal trough among strangers, and her own oven at home stands cold. [DRAMA] (under the line)
 
 **SAMUEL**
 He will take your fields, / your vineyards, / your olive groves, / the best of them, / and give them to his servants. // He will take a tenth of your grain / and of the yield of your vineyards, / and give it to his officials and his servants. [8:14–15]
 
-A family's vineyard walked by a fine man and a scribe marking a potsherd. The family watches from the wall. Grain measured on a threshing floor: one basket in ten onto an official's cart. (under the line)
+In the illustration, an official walks a field with a scribe marking a potsherd; at the edge of the field, a well-head. The farmer from Beersheba, in the yard, watching Samuel. [DRAMA] (under the line)
 
-**JUDAH ELDER** *(under his breath, to the man beside him)*
-And what will the Philistines leave us / if they come again? [DRAMA]
+**JUDAH ELDER** *(to the man beside him, not quietly enough)*
+A tenth. // What did the Philistines leave your father? [DRAMA]
 
-**SAMUEL** *(he heard)*
-He will take your servants, men and women, / your finest young men, / and your donkeys, / and put them to work for himself. [8:16]
+Samuel waits until Judah looks at him. Then goes on.
 
-CUT TO: the hills, the same hour. Saul and the servant crouched over hoofprints in a dry stream bed. The servant shrugs: goats. Saul straightens and looks out at the empty country. (4 seconds) [DRAMA: the cut, the timetable; DOC: 9:4 the search]
+**SAMUEL**
+He will take your servants, / men and women… [8:16]
+
+CUT TO: the hills, the same hour. The servant kneels in a dry stream bed, studying hoofprints. Saul sees the raw place on his heel where the strap has worn through. [DRAMA: the cut, the timetable; DOC: 9:4 the search]
+
+**SAMUEL (V.O.)**
+…your finest young men, / and your donkeys, / and put them to work for himself. [8:16]
+
+Saul takes the bag off the servant's shoulder and carries it himself. The servant lets him. (3 seconds) [DRAMA]
 
 **SAMUEL** *(back in the yard)*
 He will take a tenth of your flocks. [8:17]
 
-Sheep driven out through a village gate. The music cuts out. (under the line)
+The young man's father still has his son's wrist.
 
 **SAMUEL**
 And you, / you will be his servants. [8:17; close rendering, echoing the KJV]
 
-Silence in the yard. (3 seconds)
+At "his servants", the son gently works his wrist free. (2 seconds) [DRAMA]
 
 **SAMUEL** *(quiet)*
 And on that day you will cry out / because of the king you chose for yourselves. // And the LORD / will not answer you / on that day. [8:18]
 
-Hold on the crowd. A few elders look at the ground. Most don't. Then the Ephraim elder lifts his chin. Another man does. The murmur rises into a roar.
+Silence in the yard. Then: [DRAMA: the distribution of the recorded speech among individual speakers, the pauses and reactions]
 
-**CROWD** *(many voices, building)*
-No! / But we will have a king over us! // Then we too will be like all the nations. // Our king will judge us, / go out ahead of us, / and fight our battles! [8:19–20]
+**JUDAH ELDER**
+No! [8:19]
 
-Samuel alone on his step in the noise. Then, for one second, the roar drops out completely: Samuel's head turns slightly, as if someone has spoken close to his ear. The roar comes back. Nobody else noticed. Hold for 4 seconds. [DRAMA: a planted beat; Ep 2 shows what he heard (9:15–16, "a day before Saul came")]
+A silence long enough for Samuel to find the speaker. Then Samuel looks at the Ephraim elder. The Ephraim elder holds his look.
 
-### EXT. THE HILLS – EVENING (DAY 2)
+**EPHRAIM ELDER**
+But we will have a king over us. [8:19]
 
-**CARD:** The land of Shalim. Evening.
+**SOUTHERN ELDER**
+Then we too will be like all the nations. [8:20]
 
-A small fire in the rocks. The servant tips the bread bag upside down over his palm. Crumbs. He shows Saul. Saul looks at the crumbs, then at the dark. (5 seconds) [DOC: 9:4, 9:7 the bread is spent; DRAMA: the moment]
+**VOICES** *(several, joining)*
+Our king will judge us… [8:20]
+
+**JUDAH ELDER**
+…go out ahead of us… [8:20]
+
+The yard draws breath, the same sound as the camp near Aphek. The old Manasseh elder is the only man whose mouth is closed. [DRAMA: the rhyme]
+
+**CROWD**
+…and fight our battles! [8:20]
+
+The roar. The Manasseh elder stands in it. Then he opens his mouth and joins them. [DRAMA] (3 seconds)
+
+### EXT. A ROAD OUTSIDE RAMAH – MIDDAY (DAY 2)
+
+The crowd's noise fading behind him, Samuel walks alone out along a road beyond the town, staff in hand, in full midday light. Wind in the grass. [DRAMA: the place; DOC: 9:15 "a day before Saul came"]
+
+**SOUND:** Everything drops out.
+
+Samuel stops.
+
+Cut away. [DRAMA: Ep 2 returns to this exact shot and plays 9:16]
+
+### EXT. THE LAND OF SHALIM – DAY 2
+
+**CARD:** The land of Shalim.
+
+The servant breaks the last curved loaf, gives Saul his half, folds the empty cloth and puts it back in the bag Saul is now carrying. [DOC: 9:4; DRAMA: the last loaf] (4 seconds)
+
+### EXT. A HILLSIDE – NIGHT (NIGHT 2)
+
+The servant shakes the last crumbs out of the cloth into his palm and eats them. Saul looks toward home. This is the night he said he would be there. [DOC: 9:7 the bread is spent; DRAMA: the moment] (3 seconds)
+
+### EXT. KISH'S COMPOUND – NIGHT (NIGHT 2)
+
+**CARD:** Gibeah.
+
+Jonathan brings the water jar, full, and sets it down by his mother. At the sound of feet in the lane, Ahinoam looks up. The feet pass. She turns the last loaf at the oven. [DRAMA throughout] (4 seconds)
 
 ### EXT. SAMUEL'S ROOF – NIGHT (NIGHT 2)
 
-Samuel alone at the parapet in the moonlight, facing the dark hill where the altar stands. [DRAMA: the setting; DOC: 8:21 "he rehearsed them in the ears of the LORD"]
+Samuel alone at the parapet in the moonlight. Below, men asleep in the courtyard and the lane. [DRAMA: the setting; DOC: 8:21 "he rehearsed them in the ears of the LORD"]
 
-**SAMUEL** *(low; repeating it exactly, like reading back a debt)*
-They said, / "No. / But we will have a king over us. // Then we too will be like all the nations. // Our king will judge us, / go out ahead of us, / and fight our battles." [DRAMA: the scene; DOC: 8:21, rehearsing 8:19–20]
+**SAMUEL** *(low; giving back their words, in the rhythms of the men who said them)*
+They said, / "No. / But we will have a king over us. // Then we too will be like all the nations. // Our king will judge us…" [DRAMA: the scene; DOC: 8:21, rehearsing 8:19–20]
+
+He stops. Below him, someone turns over on a mat. Samuel finishes.
+
+**SAMUEL**
+"…go out ahead of us, / and fight our battles." [8:21, rehearsing 8:20]
 
 **SOUND:** Silence.
 
 **GOD (V.O.)**
 Listen to their voice, / and make them a king. [8:22; our close rendering of the Hebrew]
 
-**ON SCREEN:** "Listen to their voice, and make them a king." 1 SAMUEL 8:22
+Hold on Samuel. Black.
 
 ---
 
@@ -489,7 +648,7 @@ Listen to their voice, / and make them a king. [8:22; our close rendering of the
 
 **CARD:** Ramah. The third morning.
 
-The episode's one golden-hour sequence: the sun a few degrees up through the dust. Samuel on the mounting stone by his gate, the elders below him.
+The episode's one golden-hour sequence. Samuel on the mounting stone by his gate. The elders below, their donkeys loaded.
 
 **SAMUEL**
 Go home. / Every man, to his own town. [8:22]
@@ -499,85 +658,108 @@ They wait for more. There isn't any.
 **EPHRAIM ELDER**
 And the king? [DRAMA]
 
-Samuel looks at him. A beat. He doesn't answer. Something in his face that the elder can't read. Hold for 4 seconds. The elder steps aside. [DRAMA: the unanswered question; Samuel's reasons are left unstated, until Ep 2]
+Behind him the others have stopped loading. They're waiting for him to bring them an answer. Samuel looks from the Ephraim elder to the waiting men. He puts his hand on the elder's arm, as he did when he first received him. This time the Ephraim elder draws his arm away. He turns to the men. He has nothing to tell them. [DRAMA: the unanswered question; Samuel's reasons are left unstated]
 
-The elders turn and go, loading donkeys, drifting down the lane and out of the town. Samuel walks down with them to the gate, and further, out onto the road, the way a host sees guests off. [DRAMA: he leaves the town with them, and comes back to it later that morning, 9:12] (5 seconds)
+The elders go. At the fork below the town, they turn toward their own country; Samuel, staff in hand, takes the other road, on some errand of his own. [DRAMA: he leaves the town this morning; he will come back to it before midday, 9:12] (4 seconds)
 
-The farmer from Beersheba is the last. He looks back once at the old man standing in the road. (3 seconds)
+### EXT. THE LAND OF BENJAMIN – FIRST LIGHT (DAY 3)
 
-The empty courtyard. The fig tree. Dust settling in the light. Hold for 9 seconds.
+**CARD:** The land of Benjamin.
 
-### EXT. THE LAND OF ZUPH – A ROCK BELOW A HILL TOWN – LATE MORNING (DAY 3)
+Another empty enclosure. The servant sits to retie his sandal. The map carries the route on into the land of Zuph. [DOC: 9:4–5; DRAMA: the bridge] (4 seconds)
 
-**CARD:** The land of Zuph. The third day.
+### EXT. THE LAND OF ZUPH – A ROCKY RISE BELOW A HILL TOWN – LATE MORNING (DAY 3)
 
-Two dusty, sunburnt men stopped on a rise above a hill town. Saul sits on a rock and looks back the way they came, toward home. The servant isn't sitting. He's looking up at the town. [DOC: 9:5; 9:20 the donkeys lost three days earlier]
+**CARD:** The land of Zuph.
 
-**SAUL** *(tired, not complaining; a good son)*
+Two dusty, sunburnt men on a lower shoulder of a hill. A town above them; the road home falling away behind. Saul has already turned down the homeward path. [DOC: 9:5; 9:20 the donkeys lost three days earlier]
+
+**SAUL** *(tired, not complaining)*
 Come. / Let us turn back, / before my father stops worrying about the donkeys / and starts worrying about us. [9:5]
 
-A flash, one second, no sound: Kish at the pen gate in the dark, staff in hand. [DRAMA: Saul's memory of Night 0]
+He walks. The servant has to follow him, talking, pointing back uphill.
 
-**SERVANT** *(eager; full of it)*
-Look, / there is a man of God in this town. / People respect him. / Everything he says / surely comes to pass. // Let us go to him now. / Perhaps he can tell us / about the road we have been travelling. [9:6]
+**SERVANT** *(walking fast to keep up)*
+Look, / there is a man of God in this town. / People respect him. / Everything he says / surely comes to pass. [9:6]
 
-Saul looks up at the town. Then down at himself: dust, the empty bag.
+That is the one argument he thinks will stop Saul. It does. Saul stops on the path.
+
+**SERVANT**
+Let us go to him now. / Perhaps he can tell us / about the road we have been travelling. [9:6]
+
+Saul looks up at the town. Then at himself: dust, the empty bag he is carrying for the servant.
 
 **SAUL**
 If we go, / what shall we bring him? / The bread in our bags is gone. / We have no gift for the man of God. // What have we left? [9:7]
 
-The servant smiles, reaches into his belt, and holds up a small scrap of cut silver between two fingers. It glints.
+The servant works the knot at his belt loose. It takes slightly longer than he expected. Saul watches him. Then the servant opens his palm in full daylight: a small scrap of cut silver. Saul can see exactly what he has. [DRAMA: the staging; the open hand answers the hidden one at Beersheba]
 
-**SERVANT**
+**SERVANT** *(plainly)*
 Look. / I have a quarter of a shekel of silver here. / I will give it to the man of God, / and he will tell us our way. [9:8]
 
-Saul looks at the silver. Then at the servant. A long beat: the servant has the plan, and the money. Saul starts to laugh, and gets up. (3 seconds)
+Saul looks at the silver. Then at the servant. And laughs, properly this time, the laugh of a man whose assumption has just been overturned.
 
 **SAUL**
 Well said. / Come, let us go. [9:10]
 
-**ON SCREEN** (small, bottom): "…for he that is now called a Prophet was beforetime called a Seer." 1 SAM 9:9 [KJV excerpt; enclosing parentheses omitted]
+They start uphill.
+
+**ON SCREEN** (small, over the climb, with the first sound of water jars ahead): "…for he that is now called a Prophet was beforetime called a Seer." 1 SAM 9:9 [KJV excerpt; enclosing parentheses omitted]
 
 ### EXT. THE SPRING BELOW THE TOWN – LATE MORNING
 
-Dappled shade by a spring below the walls (`kit/water-and-storage`). Three young women, GIRLS of the town, come down the path with water jars on their shoulders. One notices Saul first. [DOC: 9:11, young women going out to draw water; DRAMA: number, ages and reactions]
+Dappled shade by a spring below the walls (`kit/water-and-storage`). Three young women come down the path with water jars on their shoulders: a FIRST GIRL, who notices Saul first; a SECOND GIRL, practical; a THIRD, the youngest. [DOC: 9:11, young women going out to draw water; DRAMA: number, ages and reactions]
 
 **SAUL AND SERVANT** *(together, more or less)*
 Is the seer here? [9:11]
 
-A glance among the girls. Then they all answer at once, tumbling over each other, pointing up the hill.
+[DRAMA: the distribution of the recorded answer among the three, the pauses and reactions]
 
-**GIRLS** *(overlapping, quick)*
-He is! / Just ahead of you. / Hurry now! / For he came to town today, / because the people have a sacrifice at the high place today. // You will find him as soon as you enter the town, / before he goes up to the high place to eat. / The people will not eat until he comes. / He blesses the sacrifice first, / and then the invited guests eat. // Go up now, / for you will find him about this time. [9:12–13]
+**FIRST GIRL**
+He is! / Just ahead of you. [9:12]
 
-One girl lingers over the answer, looking at Saul. Another touches her arm and points up the hill. As the men climb on, the first girl watches them go. (3 seconds) [PLAUS: one interpretation in Talmud Berakhot 48b; DRAMA: the gestures]
+**SECOND GIRL**
+Hurry now! / For he came to town today, / because the people have a sacrifice at the high place today. [9:12]
 
-### EXT. THE TOWN GATE – MIDDAY
+The servant is already moving. Saul is still listening, courteously. The first girl takes a step alongside him.
 
-Midday heat. Saul and his servant step into the town gate.
+**FIRST GIRL**
+You will find him as soon as you enter the town, / before he goes up to the high place to eat. [9:13]
+
+**THIRD GIRL**
+The people will not eat until he comes. [9:13]
+
+**FIRST GIRL**
+He blesses the sacrifice first, / and then the invited guests eat. [9:13]
+
+The second girl takes her friend's arm.
+
+**SECOND GIRL**
+Go up now, / for you will find him about this time. [9:13]
+
+The servant is ten paces up the hill, waiting. Saul nods his thanks and goes. The first girl watches him go. [PLAUS: one interpretation in Talmud Berakhot 48b; DRAMA: the gestures] (3 seconds)
 
 ---
 
 ## END HOOK
 
-### EXT. THE STREET – CONTINUOUS
+### EXT. THE TOWN GATE AND STREET – MIDDAY (DAY 3)
 
-Through the gate's opening they see a narrow street, sun and shadow, and an old man in a cream mantle coming down it toward them, on his way to the high place: Samuel. [DOC: 9:14, 18; DRAMA: the blocking and costume]
+Midday heat. Saul and the servant step into the town gate. Through it, a narrow street, sun and shadow, and an old man in a cream mantle coming down toward them, on his way to the high place: Samuel. [DOC: 9:14, 18; DRAMA: the blocking]
 
 **SOUND:** The music drops out. Footsteps on stone.
 
-Samuel stops as he sees Saul. Saul stands just inside the gate. Eye level, a person in the street. The old prophet looks up, a long way up, into Saul's dusty face. Hold for 8 seconds.
+Samuel stops. His eyes travel up.
 
-**ON SCREEN:** "…and when they were come into the city, behold, Samuel came out against them, for to go up to the high place." 1 SAMUEL 9:14
+Saul sees an old man coming toward him in a narrow gate and steps aside to let him pass.
+
+Samuel doesn't pass. He stops in front of him.
+
+Saul moves a little further aside.
+
+Samuel is still looking at him.
 
 Cut to black.
-
-**SOUND:** One low note.
-
-**NARRATOR (V.O.)** *(over black, quiet)*
-Now the LORD had told Samuel in his ear / a day before Saul came, saying… [9:15; the narrator's words; God's speech begins at 9:16]
-
-A small clay flask of oil in an indistinct hand. (3 seconds) [DOC: 10:1, a vial of oil; DRAMA: material, lighting, the anticipatory image]
 
 ---
 
@@ -586,30 +768,27 @@ A small clay flask of oil in an indistinct hand. (3 seconds) [DOC: 10:1, a vial 
 Cody's segment (show-look §8): maps, artifact and site photos, simple on-screen text with the chips "The text / The evidence / Our reconstruction". Calm music.
 
 **NARRATOR (V.O.)**
-Here's what's real in this episode, / and what we filled in.
+Three questions about this episode.
 
-A map of the region; labels read "proposed site" for Ramah (al-Ram) and Gibeah (Tell el-Ful). (4 seconds)
-
-**NARRATOR (V.O.)**
-We've set this story around 1050 BC, though the exact dates are uncertain. First Samuel names five Philistine cities and speaks of their five lords. One common reconstruction of Israel at this time is a loose association of tribes in hill villages, without a royal capital or a permanent royal army.
-
-Photos of Tel Shiloh. (4 seconds)
+A map; labels read "proposed site" for Ramah (al-Ram) and Gibeah (Tell el-Ful). (3 seconds)
 
 **NARRATOR (V.O.)**
-The elders' stories come from Judges, and from First Samuel, chapters four to seven and twelve. Excavators found a major fire at Iron Age Shiloh; its date and cause remain uncertain, and First Samuel never says the Philistines burned the town.
+Where did Samuel meet Saul? First Samuel doesn't name the town. Samuel lived at Ramah, and for our map we chose al-Ram, one proposed location, a few kilometres from Saul's Gibeah. We chose to show the meeting there.
 
 **NARRATOR (V.O.)**
-For Samuel's Ramah we chose al-Ram, one proposed location. First Samuel does not name the town where Samuel first met Saul; we chose to show it as Ramah. The Bible tells the elders' demand and the lost donkeys one after the other, without saying how far apart; we put them in the same three days.
+Could these things have happened in the same days? First Samuel tells us of the demand for a king, and then of Saul searching for his father's donkeys. It doesn't tell us how much time lay between them. For this episode we let the two stories unfold together.
 
-Hacksilver from a hoard, with stone weights. (4 seconds)
-
-**NARRATOR (V.O.)**
-There were no coins here yet. Silver was weighed, often in cut pieces; a quarter-shekel was a few grams.
-
-On screen: a list. (3 seconds)
+Hacksilver from a hoard, with stone weights. (3 seconds)
 
 **NARRATOR (V.O.)**
-The Bible says Samuel's sons took bribes and that Samuel prayed; the case of the well and the words of the prayer were ours. So were the elders' camp, the farmer who joined them, Samuel's later return to the stone, the ages and circumstances of Saul's family, the farewell, and the nights in the hills; the route on our map is a reconstruction. God's words are our own close translation of the Hebrew. The girls' long answer is in the Bible; that they wanted to keep looking at Saul is one later Jewish interpretation. // Every verse is in the pinned comment, / with the map. // See you next time.
+What did a quarter-shekel look like? There were no coins here yet. Silver was weighed, often in cut pieces; a quarter-shekel was a few grams.
+
+**NARRATOR (V.O.)**
+The Bible says Samuel's sons took bribes, and that Samuel prayed; the case of the well and the words of the prayer were ours. God's words are our own close translation of the Hebrew. The main things we invented are on screen, / with more detail in the pinned comment. // And the young women's very long answer, / on their way to draw water? / That one's in the Bible.
+
+On screen, card 1 of 2, **Our reconstruction:** the well case and its witnesses; the elders' camp, their argument and their memories; the farmer who joined them; the stone's place on the road, and Samuel's return to it; the words and staging of Samuel's prayer. (5 seconds)
+
+Card 2 of 2: the ages and circumstances of Saul's family; the farewell and the missed night at home; the nights in the hills and the route; Samuel's road and his errand; the glances on the hillside (one later Jewish interpretation, Talmud Berakhot 48b). **The evidence:** Shiloh's Iron Age fire layer (date and cause uncertain; First Samuel never says the Philistines burned it); the Philistine city lords (1 Sam 6:16–18). (5 seconds)
 
 **END CARD:** Ep 2 *The Lost Donkeys* / Season playlist.
 
@@ -617,16 +796,29 @@ The Bible says Samuel's sons took bribes and that Samuel prayed; the case of the
 
 ## Notes for production
 
-- **Structure (draft 6, `writing.md`):**
-  - **The Ebenezer stone in three places:** the unexplained first shot (an old hand on a stone), its setting-up in the Mizpah memory, and Samuel's return to it on Day 2, when we finally see his face.
-  - **Two fires, one night (Act 1):** the elders' fire cut against Kish's oven, linked by sound bridges (a jackal, laughter) and ending on dramatic irony: the elders decide to ask for a king while the man who'll be king stands at a pen gate.
-  - **Two journeys, three days (Acts 2–3):** Samuel's days at Ramah against Saul's days in the hills. Samuel's "your donkeys" cuts to Saul searching for donkeys. The bread runs out on the night Samuel tells God what the people said.
-  - **Match cut:** Samuel's still lamp flame to the lamp of God at Shiloh, and the boy's eyes back to the old man's.
-  - **Reframes:** the Beersheba farmer turns up at the fire as the southern elder. **Planted for Ep 2:** the second's silence in the crowd's roar, and Samuel's unreadable face at "And the king?". Ep 2 shows that God had just told him a man was coming "about this time tomorrow" (9:16).
-  - **Cards** on every jump; the past graded warmer and softer (`writing.md` §6).
-  - **Flash-forward:** none in Ep 1. A Gilboa frame is held in reserve for later in the season.
+- **The devices (draft 7, `writing.md`):**
+  - **The stone:** the first shot (a hand that hesitates); its setting-up in the Mizpah memory; Samuel's return, when the hand finally lets go.
+  - **Two fires, one evening (Act 1):** five movements, cut at dusk:
+    1. the elders argue about the sons, and Manasseh invokes the Ark;
+    2. the donkeys go missing;
+    3. Judah answers with Dagon, and Ephraim defends Samuel through Mizpah;
+    4. Jonathan wants to go;
+    5. Abimelech, the farmer's grievance, and Ephraim agrees to ask; cut to Saul staying beside his father.
+  - **The shout rhyme:** the camp's breath before the shout near Aphek, the same breath in Samuel's yard, and the old man who joins in anyway.
+  - **Two journeys, three days:**
+
+    | Day | Samuel | Saul |
+    |---|---|---|
+    | 1 | Confronted with his sons' failure | Takes the far ridge |
+    | 2 | Warns Israel what a king will take | Carries his servant's bag |
+    | 2, night | Carries the people's words to God | Misses the night he promised to be home |
+    | 3 | Sends the elders home with no answer | Turns for home, and lets his servant turn him back |
+  - **Match cut:** lamp to lamp, and the boy's eyes to the old man's, **before** God's present speech, so the two times never blur.
+  - **Silver:** hidden at Beersheba, an open palm at Zuph.
+  - **Succession:** Jonathan is given responsibility; then the elders tell Samuel his sons have failed; then Samuel says "I made them judges".
+  - **Planted for Ep 2:** the road outside Ramah at midday on Day 2, where the sound drops and we cut away. Ep 2 resumes on that exact shot.
+  - **Removed after the doctor's notes:** the oil-flask teaser, the 9:15 line over black, the Kish flash at Zuph, the beat in the roar, the empty-courtyard hold, most timed holds and the duplicate scripture cards. **Flash-forward:** none; Gilboa stays in reserve.
 - **Cold open: A, the Beersheba bribe** (Cody, 2026-12-18).
-- **Lip-sync:** every line not marked (V.O.) or (O.S.) is on camera. The elders' memory lines are (V.O.) over the flashback picture.
-- **Cody:** the narrator and GOD (V.O.), including the childhood call. **Voices (AI):** Samuel (old, light Ephraimite accent; a middle-aged performance for the Mizpah memory), Saul, the servant, Kish, Ahinoam, Jonathan, Joel, the farmer / southern elder (one actor), the rich man, the Ephraim, Judah and Manasseh elders, three girls, the crowd (layered).
-- **Narration:** the context opening, 8:10, the line over black, and What's Real.
-- **Shorts:** the bribe at Beersheba; Dagon told round the fire; "what a king will take", cut to Saul looking for donkeys; the servant had the money; the girls.
+- **Lip-sync:** every line not marked (V.O.) is on camera. The elders' memory lines are (V.O.) over the memory picture; the Mizpah plea is spoken on camera in the memory.
+- **Cody:** the narrator and GOD (V.O.), including the childhood call. **Voices (AI):** Samuel (old, light Ephraimite accent; middle-aged for Mizpah); Saul; the servant; Kish; Ahinoam; Jonathan; Joel; Abiah; the farmer / southern elder (one actor); the rich man; the Ephraim, Judah, Benjamin and Manasseh elders; the Israelites at Mizpah (layered); three girls; voices and the crowd (layered).
+- **Shorts:** the bribe at Beersheba; Dagon, told round the fire; "what a king will take" against Saul carrying his servant's bag; the servant's silver; the girls.

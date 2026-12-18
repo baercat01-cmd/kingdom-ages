@@ -2,6 +2,27 @@
 
 Built from `ep01-script.md` (draft 2) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`. Status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md; updated for script draft 4; draft 5 restructure mapped in the first section).
 
+## Draft 7 (2026-12-18): the master calendar and what changed (supersedes the draft 5 table below where they differ)
+
+**Master calendar** (shared with Ep 2; all [DRAMA] staging of an unstated interval):
+
+| Ep 1 | Ep 2 | Event | Light |
+|---|---|---|---|
+| Night 0 (dusk) | before the search | The elders' camp below Ramah; Kish finds the pen empty | Both open at the same dusk, then night |
+| Day 1 | Day A | Saul sets out at dawn; the elders reach Ramah | Morning |
+| Night 1 | Night A | Samuel's lamp and Shiloh; the hollow in the rocks (Shalisha) | Night |
+| Day 2 | Day B | The stone at first light; the warning (late morning); **Samuel alone on a road outside Ramah at midday: God's word, 9:16** (Ep 2 plays it); the last loaf (Shalim) | Midday on the road matches the Day 3 meeting |
+| Night 2 | Night B | The crumbs; Ahinoam hears feet pass; the roof (8:21–22) | Night |
+| Day 3 | Day C | Dawn: "Go home" (golden hour); Samuel takes another road on an errand; first light in Benjamin; Zuph; the girls; **midday: the gate** | Dawn, then midday |
+| — | Day D | The anointing; the signs; home | — |
+
+**What's new for the shot list in draft 7:**
+- **Cold open:** the hand on the stone **hesitates** (the thumb in a hollow; it starts to lift, then stops). The same gesture completes on Day 2. At Beersheba, the farmer has **three witnesses** (`costume/crowd-villager` W3, D2); the oldest steps forward and is cut off; **Abiah** speaks one line ("Your case.").
+- **Act 1:** opens at **dusk** at both places, then night. In the Aphek memory, a **young Manasseh elder** (same actor, aged down; `costume/crowd-militia`) shouting at the Ark's arrival beside a wounded man trying to stand. Eli's fall is sound only. A second opening of the Dagon temple doors. At Mizpah, the foreign figurines carried out and broken, fasting, water poured, then the plea. At Kish's: Saul **still chewing** in the doorway, then **steps over the hurdle**; "Was the grey one first?" (**one she-ass is grey**: match in Ep 2); Ahinoam offers to take Kish's supper to the gate; Jonathan asks to go. The Benjamin elder now speaks.
+- **Act 2:** the servant checks the **knot at his belt** at the farewell. Jonathan comes out with his bow, and Saul puts the **water jar** in his hands. At Ramah, the Ephraim elder waits for the farmer and they enter together; Samuel touches his arm. At the warning, **the young man and his father** (wrist), and **the baking woman** of Samuel's household appear in the illustration; the illustrated field has a **well-head**. In the hills: the **two tracks**; the **sandal strap** parting (servant, right foot), then the **raw heel**; **Saul carries the bag from Day 2 onward**. The Day 2 midday **road outside Ramah** (Samuel W1–W2, staff). The last loaf on Day 2 at Shalim. **Night 2 at Gibeah:** Jonathan brings the full jar; Ahinoam looks up at footsteps that pass.
+- **Act 3:** at the gate, Samuel's hand on the Ephraim elder's arm, and the elder pulls away. Samuel takes the other road at the fork (`costume/samuel-travel`; he changes into the mantle before midday). First light in Benjamin, with an empty enclosure and the sandal retied. Zuph is now **a rocky rise below the town**, with Saul already on the homeward path. The silver is shown on an **open palm in daylight**. The girls are three distinct girls.
+- **Cut:** the oil flask, the line over black, the Kish flash, the beat in the roar, the empty-courtyard hold.
+
 ## Draft 5 (screenplay, 2026-12-18): what changed for continuity
 
 The script is now a drama (README Format row). **The scene logs below still hold for every scene that survives; this section lists the new order and what's new.** Scene numbers below are the existing ones.

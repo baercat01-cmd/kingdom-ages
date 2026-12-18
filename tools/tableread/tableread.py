@@ -28,7 +28,7 @@ VOICES = {
     "JONATHAN": [("am_liam", 1.05)], "UNCLE": [("bm_fable", 1.05)],
     "MAN AT THE TOMB": [("am_eric", 1.0)], "MAN WITH THE BREAD": [("am_echo", 1.0)],
     "TOWNSMAN": [("am_eric", 1.02)], "TOWNSMAN 2": [("am_adam", 1.0)], "OLD MAN": [("bm_daniel", 0.95)],
-    "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "COOK": [("am_fenrir", 0.95)], "MAN AT THE WALL": [("am_santa", 1.0)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
+    "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "COOK": [("am_fenrir", 0.95)], "MAN AT THE WALL": [("am_santa", 1.0)], "ABIAH": [("am_liam", 0.95)], "VOICES": [("am_adam", 1.0), ("am_eric", 0.97)], "ISRAELITES AT MIZPAH": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)], "YOUNG MAN": [("am_puck", 1.0)], "FIRST GIRL": [("af_bella", 1.05)], "SECOND GIRL": [("af_sky", 1.0)], "THIRD GIRL": [("af_nicole", 1.08)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
     "JOEL": [("am_echo", 0.98)], "RICH MAN": [("am_santa", 0.95)], "FARMER": [("am_eric", 0.93)], "HILL FARMER": [("am_adam", 1.05)],
     "EPHRAIM ELDER": [("bm_daniel", 0.95)], "SOUTHERN ELDER": [("am_eric", 0.93)], "BENJAMIN ELDER": [("am_adam", 0.97)],
     "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
