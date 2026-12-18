@@ -20,6 +20,10 @@ This repo is the single source of truth. When an episode and the bible disagree,
 | God | Never a human face. Shown through light, fire, wind, storm, silence and nature. |
 | Workflow | As much AI as possible. Cody spends 30–60 min a day and uses Claude, ChatGPT and free/open-source tools. |
 | Order | Research, then the world bible (the "sets"), then pilot plan, then scripts. Build the world before producing. |
+| Depth | Nearly scene by scene through the text: ~355 shorts in ~55 arcs across 12 seasons (decided 2026-12-17) |
+| Characters | **A character always looks like the same person.** Each main character gets a locked identity (face, build, marks, voice), then **age stages** and **costume changes** layered on top. The face never drifts. Every shot prompt names the character ID, age stage and costume ID. |
+| Reuse | Every person, place, people, costume and event gets a stable ID and a short header (dates, truth tag, sources), so the bible can feed an atlas, app or game later. |
+| Places | Maps and sets use **real terrain** and real site plans, at real size and scale, reconstructed from the Bible, ancient writers and archaeology. |
 
 ## Truth tags (every bible entry carries one)
 
