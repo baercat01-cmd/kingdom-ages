@@ -106,3 +106,5 @@ The recolour, keying and texture are done in Python/PIL from `seal-1024.png`. Th
 - **Banner 1 · plain:** seal and wordmark on dark stone grain with a warm glow.
 - **Banner 2 · city outline:** the same, plus a faint walled city with a gate on a low tell along a deep-red horizon, inside the strip desktop users actually see.
 - Subline for now: "KINGS OF ISRAEL · SEASON ONE: GIVE US A KING". Add a release day once the cadence is set.
+
+**LOCKED (Cody, 2026-12-18): Banner 1, plain.** He judged the city outline messy and less clear, so it's off the banner. The city idea is kept for the intro and the end screens, where it can be drawn properly. Upload `brand/banner/banner-1.jpg`.
