@@ -34,6 +34,17 @@ This repo is the single source of truth. When an episode and the bible disagree,
 
 Hard rule: never change an event or an ending the text gives, and never present a DRAMATIZED beat as fact. Every episode gets a pinned "What's Real" comment.
 
+## Production departments
+
+We track the show like a produced series. Each department has a home in the repo:
+
+| Department | Where it lives |
+|---|---|
+| Sets (building, dressing) | `bible/kit/` (standing pieces) + `bible/sets/` (hero sets and the general dressing checklist) |
+| Wardrobe | Costume IDs (`costume/...`) in each `bible/cast/*` §5 |
+| Hair, makeup and continuity | `bible/style/continuity-wear.md` (wear and body states) + `seasons/*/epNN-continuity.md` (per-scene logs) |
+| Props | Prop IDs (`prop/...`) in the cast files and each episode's continuity log |
+
 ## Files
 
 | File | Status |
@@ -41,6 +52,11 @@ Hard rule: never change an event or an ending the text gives, and never present 
 | `00-master-plan.md` | Whole-era plan: seasons, world layers, build order, who does what (draft) |
 | `research/era-context.md` | Whole-era context: neighbouring kingdoms, king list, chronology, debates, anachronism traps |
 | `01-research-map.md` | Step 1: sources, where to read them free, 15 under-told stories |
+| `bible/sets/_dressing-checklist.md` | Set dressing for any Israelite household or village scene (draft) |
+| `bible/sets/gibeah-kish-compound.md` | Hero set: Kish's compound at Gibeah, later Saul's household (draft) |
+| `bible/sets/ramah-samuel-house.md` | Hero set: Samuel's house and street at Ramah (draft) |
+| `bible/style/continuity-wear.md` | Wear, grime and grooming continuity for costumes and bodies (draft) |
+| `seasons/season-1/ep01-continuity.md` | Ep 1 continuity log, costume and prop lists (draft) |
 | `bible/timeline.md` | Step 2: not started |
 | `bible/places.md` | Step 2: not started |
 | `bible/daily-life.md` | Step 2: not started |
