@@ -54,10 +54,10 @@ Samuel's house front faces **east, about 100°** [DRAMA: chosen for the morning 
 
 | Element | Position (x, y in m) | Size | Notes |
 |---|---|---|---|
-| Samuel's house | x 0–9, y 0–8.5 | 8.5 × 9 m external, walls 0.7 m | Door centred in the east wall (x 9, y 4.25) |
-| Kin house | x 11–17, y 0–5 | 6 × 5 m | Door on its south side |
+| Samuel's house | x 0–9, y 0–8.5 | 8.5 × 9 m external, walls 0.7 m | Door in the east wall at y 5.7, centred on the central space, opening straight onto the courtyard (corrected in the Blender build, 2026-12-18: at y 4.25 it opened into the pillar row) |
+| Kin house | x 11–17, y 0–5 | 6 × 5 m | Door on its south side at x 15 |
 | Courtyard | x 9–18, y 5–13 | About 9 × 8 m | Beaten earth, sherds, ash; the fig tree in the north-east |
-| Tannur | x 10.5, y 6 | 0.7 m across | Just outside Samuel's door, on his right as he comes out (camera-left for a camera facing the house), in a stone windbreak |
+| Tannur | x 10.6, y 7.0 | 0.7 m across | Just outside Samuel's door, on his right as he comes out (camera-left for a camera facing the house), in a stone windbreak |
 | Quern | x 13, y 6 | One saddle quern | A modest house: one, not two |
 | Cistern mouth | x 11, y 10 | 0.6 m | Cover stone, rope grooves |
 | Pen | x 14–18, y 9–13 | 4 × 4 m | One donkey, four or five goats |
@@ -68,25 +68,26 @@ Samuel's house front faces **east, about 100°** [DRAMA: chosen for the morning 
 
 ### Samuel's house inside (8.5 × 9 m external; interior 7.1 × 7.6 m)
 
-Drawn with the door at the bottom; in the world the door faces east, so the broad room is at the west end and the aisle on the south side.
+Drawn with the door at the bottom; in the world the door faces east, so the broad room is at the west end and the aisle on the **north** side (moved from the south in the Blender build, 2026-12-18, so the door opens into the central space and straight onto the courtyard).
 
 ```
    +=====================================================+  back (west)
-   | BROAD ROOM 7.1 x 2.5: six jars, mats, a chest,     |
+   | BROAD ROOM 7.1 x 2.5: six jars, mats, a chest,      |
    | his staff and mantle on pegs; wall niche [lamp];    |
    | the oil horn and flask in the niche                 |
-   +======  ========= partition 0.5 m ===================+
-   | SIDE AISLE  |     CENTRAL SPACE 4.2 wide           |
-   | 2.4 wide;   o  <- the cold-open pillar (roofed half) |
-   | donkey and  |     back half roofed,                |
-   | goats in    o     front half open to the sky       |
-   | winter      |                                      |
-   +==========================[ DOOR 0.9 x 1.7 ]=======+  front (east)
+   +========  ======== partition 0.5 m ==================+
+   |     CENTRAL SPACE 4.2 wide            |  SIDE AISLE |
+   |     back half roofed           pillar o  2.4 wide;  |
+   |     (the cold-open pillar ->)         o  donkey and |
+   |     front half open to the sky        o  goats in   |
+   |                                       |  winter     |
+   +========[ DOOR 0.9 x 1.7 ]=============================+  front (east)
+   (south on the left, north on the right)
    width: 2.4 + 0.5 + 4.2 = 7.1 m; depth: 2.5 + 0.5 + 4.6 = 7.6 m
 ```
 
-- **Door:** 0.9 m wide × 1.7 m clear (kit standard). Samuel (165 cm) walks through upright.
-- **The cold-open spot:** Samuel's mat against the back pillar, under the roofed back half of the central space, **side-on to the door**: the lamp in front of him, the doorway off his right shoulder. A camera on his face then has the moonlit doorway in the background beside him; a separate angle from behind him looks out through it (§8, R1–R2).
+- **Door:** 0.9 m wide × 1.7 m clear (kit standard). Samuel (165 cm) walks through upright with 5 cm to spare. Saul (198 cm) is 28 cm too tall for it and bows lower here than at Kish's door (Ep 2, 9:25).
+- **The cold-open spot:** Samuel's mat against the back pillar, under the roofed back half of the central space, **side-on to the door**: he sits against the pillar's south face, facing south-west, the lamp in front of him, the doorway behind his left shoulder. A camera on his face (35 mm from the south-west corner of the central space) then has the moonlit doorway in the background beside him; the room is too small to frame both at 50 mm; a separate angle from behind him looks out through it (§8, R1–R2).
 
 ## 4. Elevation (east front)
 
@@ -176,6 +177,8 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 - Scale figures: Samuel 1.65 m, Saul 1.98 m, the servant 1.58 m, a donkey. Check the mounting stone sightline: Samuel on it should clear the heads of 1.65 m men in the street.
 - Dressing collections: `EP01_day1`, `EP01_night1`, `EP01_day2_packed`, `EP01_day3_empty`, `EP02_roof_bed`.
 - Crowds: 40 elders in the yard and about 40–60 more in the street on Day 2, as instanced figures for the depth pass; faces come from the stills.
+
+**Built (2026-12-18):** `blender/sets/ramah_samuel_house.py` makes `ramah_samuel_house.blend`: the house, kin house, compound, the street dropping about 4 m to the town gate, the high place on the skyline, 40 elders placed in the yard (they fit at about 0.7 m spacing, clear of the oven, quern, cistern, fig and door), cameras R1–R10 plus a top view, and collections per scene. Checks: Samuel on the mounting stone has his eyes about 0.39 m above the heads of 1.65 m men at the gate. The cold-open Samuel is a standing figure sunk to seated height (a placeholder). Previews: `blender/previews/ramah_*.jpg`.
 
 ## 10. AI prompt block (stills)
 

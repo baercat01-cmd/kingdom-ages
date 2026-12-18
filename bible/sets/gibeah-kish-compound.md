@@ -45,11 +45,11 @@ Drawn with the front of Kish's house facing **down the page**. In the world the 
         | yoke, sledge  ||   back 3 m (NNW end)       ||      |                  |
  y=8    +---------------+|                            ||      |  SAUL'S HOUSE    |
         .               ||                            ||      |  10 x 10 m ext.  |
-        .   DONKEY PEN  ||                            ||      | front faces yard |
+        .   DONKEY PEN  ||                            ||      |                  |
         .   8 x 8 m ext.||                            ||      |  upper room over |
-        .   dry-stone,  ||                            ||      D  its back        |
+        .   dry-stone,  ||                            ||      |  its back        |
         .   1.3 m high  ||                            ||      |                  |
- y=16   .   trough >    +==========[ DOOR ]============+      +==================+ y=16
+ y=16   .   trough >    +==========[ DOOR ]============+      +=====[ D ]========+ y=16
         .............G       bench   (T)      arbour  loom
         dung heap          quern x2  tannur   vine
                                 COURTYARD  (beaten earth, about 20 x 10 m)
@@ -63,9 +63,9 @@ Drawn with the front of Kish's house facing **down the page**. In the world the 
 | Element | Position (x, y in m) | Size | Notes |
 |---|---|---|---|
 | Kish's house | x 8–20, y 0–16 | 12 × 16 m external | Front (door) wall on y = 16; door centred at x 14 |
-| Saul's house | x 22–32, y 6–16 | 10 × 10 m external | `kit/pillared-house` standard; door on its plan-left wall at y 11, facing the courtyard (about 240°, west-south-west, in the world) |
+| Saul's house | x 22–32, y 6–16 | 10 × 10 m external | `kit/pillared-house` standard; door centred in its front wall (y 16, x 27), facing the courtyard like Kish's (about 150° in the world). Corrected in the Blender build (2026-12-18): a door on the plan-left wall at x 22 opened into the 2 m gap against Kish's east wall, not onto the courtyard |
 | Lean-to | x 0–8, y 0–8 | Brush roof on posts against Kish's west wall | Woodpile, tools, fuel (§6) |
-| Donkey pen | x 0–8, y 8–16 | 8 × 8 m external; about 6.8 × 6.8 m inside (0.6 m walls), Kish's side wall forming its fourth side | Gate **G** in its front wall near the courtyard corner (§5.4) |
+| Donkey pen | x 0–8, y 8–16 | 8 × 8 m external; about 7.4 × 6.8 m inside (0.6 m walls on three sides), Kish's side wall forming its fourth side | Gate **G** in its front wall near the courtyard corner (§5.4) |
 | Courtyard | x 0–32, y 16–26 | About 20 × 10 m usable | Beaten earth, bedrock showing, sherds and ash in the surface |
 | Tannur | x 12.5, y 18 | 0.7 m across, 0.8 m high | About 2.5 m from Kish's door (centre to centre), inside a low horseshoe windbreak of stones |
 | Querns | x 9–10, y 17 | Two saddle querns | Against the house front under the eaves; women kneel facing the yard |
@@ -140,7 +140,7 @@ External 12.0 × 16.0 m; walls 0.8 m; interior 10.4 × 14.4 m. All numbers are p
 
 - **Walls:** rough, irregular, uncut fieldstone of mixed sizes set in mud up to about 1.2 m; mudbrick above; the whole face mud-plastered, cracked and patched in two or three different ages of plaster, flaking to show stone and brick (`_dressing-checklist` §12). **Nothing squared, cut or coursed** (Cody, 2026-12-18: Gemini's stones were too straight and uniform).
 - **Door:** 1.0 m wide, **1.75 m clear** from the top of the threshold to the underside of a rough oak lintel beam about 0.2 m deep. The threshold is a single raised stone (+0.15 m), dished in the middle by wear. The door leaf is planks pegged to cross-battens, turning on a pin in a stone pivot socket inside, barred from within with a wooden beam [PLAUS: door sockets; DRAMA: construction]. 1.0 m wide so donkeys and oxen go in to the aisles in winter (decided: animals inside in winter, `kit/pillared-house` §9).
-- **Who fits:** a 1.65 m man walks through with 10 cm to spare; Kish (1.68 m) walks through with a few centimetres to spare; the servant (1.58 m) walks straight in; **Saul (1.98 m) bows his head and shoulders under the lintel and straightens outside. He does not crouch** (decided by Cody, 2026-12-18). Low doors keep heat in and are normal for the period [PLAUS].
+- **Who fits:** a 1.65 m man walks through with 10 cm to spare; Kish (1.68 m) walks through with a few centimetres to spare; the servant (1.58 m) walks straight in; **Saul (1.98 m) bows his head and shoulders under the lintel and straightens outside. He does not crouch** (decided by Cody, 2026-12-18). He is 23 cm taller than the opening, so a nod is not enough: with straight knees he has to bend about 45° at the hips (the Blender scale check, `blender/sets/gibeah_kish_compound.py`), or less if his knees give a little. It reads as a deep bow, not a crouch. Low doors keep heat in and are normal for the period [PLAUS].
 - **Roof:** beam ends protruding at about 2.1–2.3 m; the roof surface at about 2.6 m; brushwood and 25–30 cm of packed clay; a stone roller left near the stair head; a clay spout over the cistern channel.
 - **Parapet:** 0.6 m high, mud over brick [DOC: Deut 22:8 for the parapet; DRAMA: height].
 - **The upper room must read in wide shots.** Its front wall stands on the partition wall, about 11.6 m behind the face of the facade, and its parapet top is about 5.5 m up. With the camera at eye level (1.6 m), the facade parapet (3.2 m) hides it until the camera is about 8 m from the facade, measured straight out from it; at 10 m only about 0.4 m of it shows; **from about 14 m or more, nearly a metre shows** and it reads as a second, set-back block [PLAUS: simple sight-line geometry]. Any wide shot of the house must be at least 14 m from the facade or higher than eye level (the first concept images lost it). Check the silhouette in Blender.
@@ -198,8 +198,8 @@ Season for Ep 1: **late April** (barley ripening, the first of it cut on the war
 | G1 | Establishing: Gibeah on its summit from the slope below, smoke from ovens; Nabi Samwil behind only if the camera stands east of the village looking west | 85–135 mm, from about 300–500 m | The village's fixed establishing angle (`show-look` §2.6) |
 | G2 | **The empty pen:** the hurdle gate swinging on its rope hinge, hoofprints in the damp ground at the trough leading out | 35 mm, low, 0.5 m | The script's first frame of Act 3 |
 | G3 | Kish at the pen, hands on hips, the compound behind | 35–50 mm, eye level 1.6 m, from about 8 m | Two houses, the oven and clutter in frame |
-| G4 | **The doorway:** dark doorway, a hand on the jamb, Saul bows his head under the lintel and straightens outside; tilt up as he keeps rising | 35 mm from Kish's eye level (about 1.68 m), 3–4 m from the door | Saul bows, never crouches. The upper room is **not** visible at this distance (correct) |
-| G5 | Reverse: over Saul's shoulder looking down at Kish | 50 mm at Saul's eye level (about 1.78 m) | Sells the height without a word |
+| G4 | **The doorway:** dark doorway, a hand on the jamb, Saul bows his head under the lintel and straightens outside; tilt up as he keeps rising | 35 mm from Kish's eye level (about 1.57 m), 3–4 m from the door | Saul bows, never crouches. The upper room is **not** visible at this distance (correct) |
+| G5 | Reverse: over Saul's shoulder looking down at Kish | 50 mm at Saul's eye level (about 1.85 m) | Sells the height without a word |
 | G6 | Wide two-shot at the pen: Saul, Kish, the servant arriving with the bag | 35 mm, camera at least 14 m from the facade (measured straight out from it), or raised | **The upper room must show above the parapet** (§5) |
 | G7 | Insert: the servant shouldering the bread bag and water skin; the knotted cloth at his belt | 85 mm | Sets up the quarter-shekel (`prop/servant-quarter-shekel`) |
 | G8 | The two men leaving through the compound gate into the lane, Kish watching from the bench | 50 mm from inside the yard | The tannur and quern in the foreground; a woman grinding does not look up |
@@ -209,12 +209,14 @@ Height note: Decided (Cody, 2026-12-18): Saul recast at **198 cm** and Kish at *
 ## 10. Blender build note
 
 - **Terrain:** Tell el-Ful summit from GLO-30 (`land/benjamin-plateau-and-michmash` §13); the compound on the summit's south-east shoulder [DRAMA]; the village's other compounds as simpler kit instances around it.
-- **Modules:** `kit/pillared-house` parts at the large-house dimensions in §4; Saul's house is the kit standard, rotated to face west. The kit's origin rule (door facing −Y) applies before rotating to the real 150° facade.
+- **Modules:** `kit/pillared-house` parts at the large-house dimensions in §4; Saul's house is the kit standard, facing the courtyard like Kish's. The kit's origin rule (door facing −Y) applies before rotating to the real 150° facade.
 - **Scale figures:** 1.65 m, **1.68 m (Kish) and 1.98 m (Saul)** figures plus a 1.58 m servant and a donkey; check the doorway and the pen gate against them before any render.
 - **Pen gate:** a separate object hinged on the post with a rope-loop rig, so it can swing in G2.
 - **Dressing collections:** `EP01_farmhouse`, `EP03_after_oxen`, `EP04_kings_household`. Toggle collections, don't rebuild.
 - **Sun:** a Sun lamp set from the episode's date and time (§8); render the depth and line passes from the G-shot cameras (`kit/_index` §2.4).
 - **Plaster:** the mud plaster material with a vertex-colour mask for fresh (dark) and old (pale, cracked) patches, and a splash-zone mask at the wall base.
+
+**Built (2026-12-18):** `blender/sets/gibeah_kish_compound.py` makes `gibeah_kish_compound.blend` (Blender 5.3.1, `C:\Users\baerc\Blender\`). Geometry, flat colours, the four scale figures, cameras G1–G8 plus a top view and two check views, the Ep 1 sun, and empty `EP03`/`EP04` collections. Its checks: Kish clears the door by 7 cm, a 1.65 m man by 10 cm; Saul needs the ~45° bow above; Kish's head (1.68 m) is 6 cm above Saul's shoulder (1.62 m), so it reads as "at his shoulder"; the hurdle covers the 1.2 m opening with 5 cm each side; the upper room shows 0.44 m above the parapet from 10 m and 0.97 m from 14 m. Previews: `blender/previews/gibeah_*.jpg`.
 
 ## 11. AI prompt block (stills)
 
