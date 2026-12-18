@@ -25,7 +25,7 @@ Draft 3, 2026-12-18: dialogue in natural speech under the new dialogue rule (REA
 
 **GOD:** Hearken unto the voice of the people / in all that they say unto thee: // for they have not rejected thee, / but *they have rejected me*, / that I should not reign over them.
 
-**ON SCREEN** (centered, scripture style, while the sound stays out): **they have rejected me.** 1 SAMUEL 8:7
+**ON SCREEN** (centered, scripture style, while the sound stays out): **they have rejected me** 1 SAMUEL 8:7
 
 **PICTURE:** Samuel's eyes, very close. Hard cut, 2 seconds: a boy's eyes opening in the dark. A different lamp, low and flickering. Shiloh. (`person/samuel`, child stage) [DOC: 3:3–4]
 
@@ -146,7 +146,7 @@ They had good names.
 
 **NARR:** They came to Samuel at his home in Ramah. All of them. // And they knew exactly what they were going to say. [DRAMA]
 
-**ELDER (AI):** *(old, formal, respectful, and not backing down)* You are old now, / and your sons do not walk in your ways. // Give us a king to judge us, / like all the nations. [8:5]
+**ELDER (AI):** *(old, formal, respectful, and not backing down)* You are old, / and your sons do not follow your example. // Now appoint a king to judge us, / like all the nations. [8:5]
 
 **PICTURE:** Samuel's face. Hold for 4 seconds. No narration.
 
@@ -154,7 +154,7 @@ They had good names.
 
 Israel already had a king. / The Bible says it again and again: / the LORD was their king. // And to the man standing in front of them, the man who'd heard God's voice in the dark when he was a boy, / it must have sounded like he was being replaced.
 
-**ON SCREEN** (small, bottom): "But the thing displeased Samuel." 1 SAM 8:6
+**ON SCREEN** (small, bottom): "But the thing displeased Samuel…" 1 SAM 8:6
 
 **PICTURE:** Night. The cold-open room again: the lamp, the old man, the pillar. [DRAMA: night setting]
 
@@ -178,27 +178,27 @@ And God answered him.
 
 **NARR:** So Samuel came back out, / and he told them exactly what a king would cost them.
 
-**SAMUEL (AI):** *(light Ephraimite accent; old, steady, not shouting; each line lands like a bill coming due)* This is how the king who reigns over you will deal with you. [8:11]
+**SAMUEL (AI):** *(light Ephraimite accent; old, steady, not shouting; each line lands like a bill coming due)* This is what you can expect from the king who will rule over you. [8:11]
 
 **MONTAGE BEGINS.** The music starts low. Each line of Samuel's gets one shot. The look shifts slightly richer and colder: cleaner cloth, more metal, the same faces' sons and daughters. A future we haven't reached yet. [DRAMA staging of DOC: 8:11–17]
 
-**SAMUEL (AI):** He will take your sons / and make them his own: / for his chariots, / for his horses, / running in front of his chariots. [8:11]
+**SAMUEL (AI):** He will take your sons / to serve in his chariots, / and as his horsemen. / Some will run ahead of his chariots. [8:11]
 
 **PICTURE:** A young man in a farmer's tunic, now running beside a chariot wheel in dust, out of breath, while someone else rides.
 
-**SAMUEL (AI):** He will make some of them captains over thousands, and over fifties. / He will set the rest to plough *his* ground, / and reap *his* harvest, / and make his weapons, / and the gear for his chariots. [8:12]
+**SAMUEL (AI):** He will make some captains over thousands, / others over fifties. / He will put men to work ploughing *his* ground, / reaping *his* harvest, / making his weapons, / and fitting out his chariots. [8:12]
 
 **PICTURE:** Rows of men ploughing a field that isn't theirs, with a man with a staff watching. Then sparks: young men at a forge, hammering spearheads.
 
-**SAMUEL (AI):** He will take your daughters / to make his perfumes, / and cook his food, / and bake his bread. [8:13]
+**SAMUEL (AI):** He will take your daughters / to be his perfumers, / his cooks, / and his bakers. [8:13]
 
 **PICTURE:** A palace kitchen, hot, crowded: girls grinding, kneading, mixing perfume in small jars. One girl looks up at the camera, then back down.
 
-**SAMUEL (AI):** He will take your fields, your vineyards, your olive groves, / the *best* of them, / and give them to his own men. [8:14]
+**SAMUEL (AI):** He will take your fields, your vineyards, your olive groves, / the *best* of them, / and give them to his servants. [8:14]
 
 **PICTURE:** A family's vineyard. A man in fine clothes walks the rows with a scribe. The scribe marks a tablet. The family watches from the wall.
 
-**SAMUEL (AI):** He will take a tenth of your grain, and of your vineyards, / and give it to his officials and his servants. [8:15]
+**SAMUEL (AI):** He will take a tenth of what you grow in your fields and vineyards, / and give it to his officials and his servants. [8:15]
 
 **PICTURE:** Grain poured out on a threshing floor and measured: one basket in ten goes onto an official's cart.
 
@@ -210,7 +210,7 @@ And God answered him.
 
 **PICTURE:** Sheep driven out through a village gate. **The music cuts out on the last word.**
 
-**SAMUEL (AI):** And you, / you will be his servants. [8:17]
+**SAMUEL (AI):** And you, / you will be his servants. [8:17; kept as the KJV anchor. Hebrew *'avadim* can mean slaves: What's Real note]
 
 **PICTURE:** Back to the courtyard. Silence. Samuel's face.
 
@@ -224,7 +224,7 @@ And God answered him.
 
 **SOUND:** The crowd.
 
-**CROWD (AI, many voices, building):** No! / We *will* have a king over us! // So we can be like all the nations, // so our king can judge us, / and go out ahead of us, / and fight our battles! [8:19–20]
+**CROWD (AI, many voices, building):** No! / We *will* have a king over us! // Then we too will be like all the nations. // Our king will judge us, / and lead us out, / and fight our battles! [8:19–20]
 
 **PICTURE:** Samuel alone in the noise.
 
@@ -274,7 +274,7 @@ And a son.
 
 **PICTURE:** Saul looks at the empty pen. Kish turns to him.
 
-**KISH (AI):** *(Benjamin accent; gruff, fond)* Take one of the servants with you. / Arise. / Go, and find the donkeys. [9:3]
+**KISH (AI):** *(Benjamin accent; gruff, fond)* Take one of the servants with you. / Get up, / and go look for the donkeys. [9:3]
 
 **PICTURE:** A servant (`person/saul-servant`), younger, wiry and quick-eyed, already shouldering a bag. He grins at Saul.
 
@@ -331,7 +331,7 @@ I like him already. // Keep that in mind, / later.
 
 **PICTURE:** The servant isn't sitting. He's looking at the town on the hill above them.
 
-**SERVANT (AI):** *(eager; full of it)* Wait. / There is a man of God in this town, / a man held in honour. / Everything he says comes true. // Let us go to him. / Perhaps he can show us the way. [9:6]
+**SERVANT (AI):** *(eager; full of it)* Wait. / There is a man of God in this town. / People respect him. / Everything he says comes true. // Let us go to him now. / Perhaps he can tell us which way to go. [9:6]
 
 **PICTURE:** Saul looks up at the town. Then down at himself: dust, an empty bag.
 
@@ -339,7 +339,7 @@ I like him already. // Keep that in mind, / later.
 
 **PICTURE:** The servant smiles, reaches into his belt, and holds up a small scrap of hacked silver between two fingers. It glints.
 
-**SERVANT (AI):** See. / I have a quarter-shekel of silver, / here. / I will give it to the man of God, / and he will tell us our way. [9:8]
+**SERVANT (AI):** Look. / I have a quarter of a shekel of silver, / here. / I will give it to the man of God, / so he can tell us which way to go. [9:8]
 
 **PICTURE:** Saul looks at the silver. Then at the servant. A long beat.
 
@@ -355,11 +355,11 @@ I like him already. // Keep that in mind, / later.
 
 **PICTURE:** The path below the town. A spring or well below the walls (`kit/water-and-storage`). Three young women coming down with water jars on their shoulders. They see the two strangers. The tall one first.
 
-**SAUL (AI):** Is the seer here? [9:11]
+**SAUL (AI):** Is the seer here? [9:11; the text says "they" asked: giving it to Saul is DRAMA]
 
 **PICTURE:** The women stop. A glance among them. Then they all answer at once, tumbling over each other, pointing up the hill.
 
-**GIRLS (AI, overlapping, quick):** He is! / He is just ahead of you. / Hurry: he came to the town today, / for the people have a sacrifice on the high place. // As soon as you enter the town / you will find him, / before he goes up to the high place to eat. / The people will not eat until he comes, / for he blesses the sacrifice; / then the guests eat. // Go up now. / You will find him about this time. [9:12–13]
+**GIRLS (AI, overlapping, quick):** He is! / Just ahead of you. / Hurry! He came to town today, / because the people have a sacrifice at the high place today. // You will find him as soon as you enter the town, / before he goes up to the high place to eat. / No one eats until he comes. / He blesses the sacrifice first, / and then the invited guests eat. // Go up now. / This is just the time to find him. [9:12–13]
 
 **PICTURE:** During this: one girl keeps looking at Saul; another elbows her. The third rolls her eyes and keeps pointing. [DRAMA, light]
 
