@@ -137,7 +137,7 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | Character | Stage | Costume | Wear | Body | Props | Marks | Notes |
 |---|---|---|---|---|---|---|---|
 | person/kish | stage/kish-elder | costume/kish-householder | W2 | D1 H1 S0 | `prop/kish-staff` | drooping left eyelid | Grips Saul's arm |
-| person/ahinoam-wife-of-saul | stage/ahinoam-wife | costume/ahinoam-household | W2 (flour, ash) | D2 (forearms sooty from the evening bake) | a loaf in her hand | white streak, left temple (under the head cloth edge) | Head cloth on. **Her eyeline in Sc 27 is to the crown of his head and the collar** as he bends to set Merab down: the oil at O2 must read in her POV |
+| person/ahinoam-wife-of-saul | stage/ahinoam-wife | costume/ahinoam-household | W2 (flour, ash) | D2 (forearms sooty from the evening bake) | a loaf in her hand | white streak, left temple (under the head cloth edge) | **Visibly pregnant (Michal), as Ep 1** (`ahinoam-wife-of-saul` §4, timeline fix #10); prompt and negative notes as the Ep 1 shot list. Head cloth on. **Her eyeline in Sc 27 is to the crown of his head and the collar** as he bends to set Merab down: the oil at O2 must read in her POV |
 | person/jonathan-son-of-saul | stage/jonathan-youth | costume/jonathan-youth | W2 | D1 H1 S1 | takes `prop/saul-bread-bag`; takes out the two loaves | — | Barefoot (`costume/jonathan-youth`). No line |
 | person/merab | stage/merab-child | costume/merab-child | W2 | D2 | — | — | Runs into his legs; picked up |
 | Saul | stage/saul-chosen | costume/saul-farmer | W3 | D3 **H2 +oil O2** S1 | staff | | First smile of the day at "I know" |
@@ -213,7 +213,7 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 
 - Saul is home at Gibeah, working with the herd [DOC: 11:5 "came after the herd out of the field"]: **costume/saul-farmer W2**, D2 (field), the O3 collar ghost still there (it never fully goes on this tunic [DRAMA]).
 - The she-asses in the pen; a yoke of oxen by the lean-to (gone after 11:7: `gibeah-kish-compound` §7).
-- Jonathan still `stage/jonathan-youth`. Ahinoam, Merab as Ep 2.
+- Jonathan still `stage/jonathan-youth`. Ahinoam still pregnant (Michal born later in the year, `timeline/master-timeline.md`); Merab as Ep 2.
 - Nahash and his camp as Sc 41.
 
 ---

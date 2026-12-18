@@ -314,7 +314,7 @@ Either way, / it stuck. / It became a saying in Israel: / "Is Saul also among th
 
 **PICTURE:** Merab runs across the yard and hits Saul's legs. He picks her up. Jonathan (`stage/jonathan-youth`) comes from the oven side and takes the bag off the servant's shoulder.
 
-**PICTURE:** Ahinoam at the oven, straightening, a loaf in her hand. She looks at her husband for a long moment.
+**PICTURE:** Ahinoam at the oven, straightening, a loaf in her hand, one hand at the small of her back: visibly pregnant, as in Ep 1 (with Michal: timeline fix #10) [DRAMA]. She looks at her husband for a long moment.
 
 **AHINOAM (AI):** *(dry)* Tomorrow night, you said. [DRAMA; payoff of "We will be home by tomorrow night", Ep 1]
 
