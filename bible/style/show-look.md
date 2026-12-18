@@ -3,7 +3,7 @@ id: style/show-look
 type: style
 scope: whole series; tuned first for Seasons 0–2 (Samuel and Saul, c. 1100–1000 BCE)
 inherited_by: every image, video, restyle and upscale prompt; every map, title and lower-third
-status: draft (Codex fact-check applied 2026-12-17; awaiting Cody)
+status: draft (Codex fact-check applied; Cody's decisions of 2026-12-17 in section 10; God's voice still open)
 ---
 
 # Show look: the director of photography's rulebook
@@ -213,7 +213,7 @@ Cody's direction: smooth transitions between scenes. **A transition is planned i
 - **Scale shots:** a lone figure on a ridge, one runner on a long road, Saul small in a huge landscape. At least one an act.
 - **Silence before the big moment:** 1–3 s with the music out and ambience low before the blow, the voice, the verdict.
 - **Sound design is half the picture.** Layers: ambience (wind, insects, birds, distant flocks and dogs), foley (cloth, sandals on stone, grinding, fire), and the specific sounds of the story. Build it scene by scene: Wan clips come silent, and audio that LTX-2.5 generates with its picture is a draft at best.
-- **Music:** a score that swells under narration, hits on reveals and drops out for silence. **Not wall-to-wall**: let whole stretches play on sound alone. No generic trailer "braams" or stock epic choirs. Instruments the text names give the score its colour: lyre (*kinnor*), a plucked string instrument traditionally translated harp or psaltery (*nevel*, exact form disputed), frame drum (*tof*) and pipe (*halil*) with the band of prophets [DOC: 1 Sam 10:5], and the horn (*shofar*) Saul has blown to call Israel out [DOC: 1 Sam 13:3–4]. Use them as colour, not as a reconstruction of real ancient music, which is unknown [PLAUS].
+- **Music:** licensed library music plus a few custom cues; no AI music for now (10.1). A score that swells under narration, hits on reveals and drops out for silence. **Not wall-to-wall**: let whole stretches play on sound alone. No generic trailer "braams" or stock epic choirs. Instruments the text names give the score its colour: lyre (*kinnor*), a plucked string instrument traditionally translated harp or psaltery (*nevel*, exact form disputed), frame drum (*tof*) and pipe (*halil*) with the band of prophets [DOC: 1 Sam 10:5], and the horn (*shofar*) Saul has blown to call Israel out [DOC: 1 Sam 13:3–4]. Use them as colour, not as a reconstruction of real ancient music, which is unknown [PLAUS].
 - **Chapters:** 4–6 acts per episode as YouTube chapters, each act ending on an open question.
 
 ### 2.13 Reference films and series (what to take from each)
@@ -245,7 +245,7 @@ Period facts behind the sources:
 - **No recognizable wax or tallow candles.** We have no secure evidence of wick-core candles in Iron I Levantine homes or sanctuaries [PLAUS: absence of evidence; lamp typology]. Where the KJV says "candle", the Hebrew *ner* means an oil lamp (e.g. Job 29:3, Prov 20:27).
 - **Torches exist:** Gideon's men carry torches hidden in jars [DOC: Judg 7:16, 20]; Samson ties torches between pairs of foxes [DOC: Judg 15:4–5].
 - **Glass:** no glazed windows, glass lanterns, drinking glasses or bottles. Small glass beads and inlays did exist as luxuries [PLAUS: Iron I glass from Tel Dor].
-- **The "lamp of God"** at Shiloh had not yet gone out when Samuel was called [DOC: 1 Sam 3:3]. The tabernacle law has the lamps tended from evening to morning [DOC: Exod 27:20–21; Lev 24:2–4]; that the call came toward dawn is a reasonable inference, not a statement [PLAUS]. 1 Samuel doesn't describe the lamp's form. Exodus prescribes a lampstand with seven lamps [DOC: Exod 25:31–40]. **Never the Arch of Titus menorah** (a Roman-era image a thousand years later). Default: simple lamp-bowls on a stand; the form is open question 3.
+- **The "lamp of God"** at Shiloh had not yet gone out when Samuel was called [DOC: 1 Sam 3:3]. The tabernacle law has the lamps tended from evening to morning [DOC: Exod 27:20–21; Lev 24:2–4]; that the call came toward dawn is a reasonable inference, not a statement [PLAUS]. 1 Samuel doesn't describe the lamp's form. Exodus prescribes a lampstand with seven lamps [DOC: Exod 25:31–40]. **Never the Arch of Titus menorah** (a Roman-era image a thousand years later). **Decided: simple lamp bowls on a stand** (10.1).
 
 ### 3.2 The land and the sun
 
@@ -399,7 +399,7 @@ Not a sand desert. Hill country of rocky ridges, scrub oak and terebinth woodlan
 - Night, toward dawn [PLAUS], the sanctuary dark, the "lamp of God" not yet gone out [DOC: 1 Sam 3:3]. The lamp is the key light.
 - When the voice comes: **the flame stops flickering** and stands still; ambient sound (crickets, a sheep, Eli's breathing) drops out [DRAMA]. Locked-off camera, slow push in on the boy's face as he listens.
 - The text says the LORD "came, and stood, and called" [DOC: 1 Sam 3:10]. Keep those words in the narration; show no figure; let the stillness and the boy's face carry it. The flame is our device, not the text's.
-- The voice itself: not a booming reverb. See open question 1.
+- The voice itself: not a booming reverb and not an AI voice; how it's done is still open (10.2).
 
 **Judgment** (thunder at Mizpah [DOC: 1 Sam 7:10]; thunder and rain at wheat harvest [DOC: 1 Sam 12:17–18]; the earth trembling at Michmash [DOC: 1 Sam 14:15]; Dagon fallen [DOC: 1 Sam 5:3–4]; the tumours on Ashdod [DOC: 1 Sam 5:6]):
 - **Real weather at the wrong moment.** Wheat harvest is the start of the dry season; a storm then, called down by Samuel's prayer, is the sign. Shoot the clear sky first, then the storm building fast over the ridge, the harvesters looking up, the sheaves soaked.
@@ -420,7 +420,7 @@ Not a sand desert. Hill country of rocky ridges, scrub oak and terebinth woodlan
 - Saul asking and getting nothing, by dreams, Urim or prophets [DOC: 1 Sam 28:6]: long locked-off wide, Saul small in the frame, no sound but his breath.
 - The evil spirit is **never a figure or shadow-creature.** It is Saul's body (shaking, sweating, eyes unfocused), sound design (a high ringing, distorted ambience) and darkened interiors. David's playing brings relief [DOC: 1 Sam 16:23]. **The instrument is a *kinnor*, a lyre, not a harp** (KJV and WEB say "harp"): a small portable wooden lyre with a soundbox, two arms, a crossbar and a few strings [PLAUS: ancient Levantine lyre iconography]. Never a triangular or Celtic harp.
 
-**Endor** (1 Sam 28:11–20) is a special case: what rises is Samuel, not God. The woman sees him [DOC: 28:12–13]; Saul recognizes him from her description of an old man covered with a mantle (KJV; "robe" in WEB) [DOC: 28:14]. The text doesn't say whether Saul then sees him, and describes no glow or transparency. How much of Samuel we show is open question 2.
+**Endor** (1 Sam 28:11–20) is a special case: what rises is Samuel, not God. The woman sees him [DOC: 28:12–13]; Saul recognizes him from her description of an old man covered with a mantle (KJV; "robe" in WEB) [DOC: 28:14]. The text doesn't say whether Saul then sees him, and describes no glow or transparency. **Decided: a glimpse only**, an old man's mantle in shadow, never his full face lit; her face carries the scene (10.1).
 
 ---
 
@@ -650,36 +650,27 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 
 ---
 
-## 10. Open questions for Cody
+## 10. Decisions and open questions
 
-Recommendations given 2026-12-17, chosen for the filmic look, accuracy to the text and keeping viewers watching. **They are not decisions until Cody confirms them.**
+### 10.1 Decided by Cody (2026-12-17)
 
-| # | Recommended |
-|---|---|
-| 1 | Peak line as on-screen scripture in silence; Cody reads the rest; never an AI voice |
-| 2 | A glimpse only (an old man's mantle in shadow), the woman's face carries it |
-| 3 | Simple lamp bowls on a stand |
-| 4 | "The text / The evidence / Our reconstruction" |
-| 6 | Keep one golden-hour sequence per episode |
-| 7 | Crop from the 4K master; regenerate native 9:16 only where the crop fails |
-| 8 | Approve the three free fonts; a wordmark only once the channel proves itself |
-| 9 | Public-domain and museum open-access photos first; stock licences only for must-have shots |
-| 10 | Licensed library music plus a few custom cues; no AI music for now |
-| 11 | Stay on free Resolve until the manual grain and halation builds prove too slow |
-| 12 | Yes, a handful of rented LTX-2.5 shots per episode, after the test plan |
+| # | Question | Decision |
+|---|---|---|
+| 2 | Samuel at Endor | **A glimpse only:** an old man's mantle in shadow, never his full face lit; the woman's face carries the scene (6.2) |
+| 3 | The lamp of God at Shiloh | **Simple lamp bowls on a stand** (3.1). Not a seven-lamp lampstand, never the Arch of Titus menorah |
+| 4 | "What's Real" chip labels | **"The text / The evidence / Our reconstruction"** on screen; the bible's own tags stay internal (8.5) |
+| 5 | Look | **Filmic, dynamic, not too sharp, not choppy** (2.7–2.13) |
+| 6 | Golden hour | **At most one golden-hour sequence per episode** (3.2) |
+| 7 | Vertical clips | **Crop from the 4K master; regenerate native 9:16 only where the crop fails** (2.4) |
+| 8 | Fonts | **Cormorant Garamond, EB Garamond and Inter approved** (8.1); a designed wordmark only once the channel proves itself |
+| 9 | Real-artifact photos | **Public-domain and museum open-access photos first; stock licences only for must-have shots** (2.6) |
+| 10 | Music | **Licensed library music plus a few custom cues; no AI music for now** (2.12) |
+| 11 | Editing software | **Free DaVinci Resolve**, with the manual grain and halation builds (9.6); buy Studio only if those prove too slow |
+| 12 | Sweeping camera moves | **Yes to a handful of rented LTX-2.5 shots per episode**, once the test plan passes (2.7, 9.5) |
 
-1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), who speaks? Options: Cody narrates them as quotation; on-screen scripture in silence; or a processed voice. Suggested: on-screen scripture in silence for the peak line, Cody reading the rest, never an AI character voice.
-2. **Samuel at Endor.** Show nothing (only the woman's face and her description), a glimpse (an old man's mantle in shadow), or Samuel plainly? The woman sees him; Saul knows him by her description [DOC: 1 Sam 28:12–14]. Suggested: a glimpse, never his full face lit.
-3. **The lamp of God at Shiloh.** A seven-lamp lampstand built from Exodus 25 (not the Arch of Titus), or simple lamp-bowls on a stand? 1 Samuel doesn't say.
-4. **The "What's Real" chip labels:** "The text / The evidence / Our reconstruction". Keep these, or show the bible's own words (Documented / Plausible / Dramatized)?
-5. ~~Filmic or clean digital look?~~ Decided by Cody 2026-12-17: filmic, dynamic, not too sharp, not choppy (2.7–2.13).
-6. **Golden-hour budget:** is one golden-hour sequence per episode the right ceiling?
-7. **The 9:16 approach:** crop from the 4K master (one render), with a native 9:16 regenerate only where needed, as proposed? Or plan a native vertical version of every clip shot?
-8. **Fonts:** approve Cormorant Garamond / EB Garamond / Inter, or have a series wordmark designed?
-9. **Real-artifact photos:** we'll need licensed or public-domain photos (Medinet Habu, Tel Shiloh, museum pieces). Budget for stock licences, or public-domain and our own photos only?
-10. **The score:** where does the music come from: a composer, licensed library music, or AI music? The tools report flags that YouTube's payout rules for AI music are unclear.
-11. **DaVinci Resolve Studio** (one-time purchase) for its built-in film grain, halation and motion blur, or stay on the free version with the manual builds in 9.6?
-12. **Rented camera-move shots:** approve LTX-2.5 on a rented GPU for the big sweeping moves (a few per episode), after the test plan?
+### 10.2 Still open
+
+1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), how do they reach the viewer? Options so far: Cody narrates them as quotation; the words appear on screen as scripture while the sound drops away; a treated voice; or a mix (on-screen text for the one peak line, Cody for the rest). Fixed so far: never an AI character voice, never a booming reverb, and never a face (charter). **Cody wants to work this out later**, ideally by testing the options on the Samuel call scene (1 Sam 3).
 
 ---
 
