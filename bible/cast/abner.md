@@ -141,6 +141,6 @@ Violence:
 
 ## 12. Open questions
 
-- **Cousin or uncle?** Default cousin (1 Sam 14:51); Chronicles in What's Real.
-- **Rizpah.** Did he take her? The text gives only the accusation and his fury [DOC: 3:7–8]. Default: leave it unanswered on screen.
-- **Abner at Gilboa?** The text is silent. Default: not shown at the battle; he reappears at Mahanaim.
+- Decided (Cody, 2026-12-18): Abner is Saul's cousin (1 Sam 14:51); Chronicles in What's Real.
+- Decided (Cody, 2026-12-18): Rizpah. Whether he took her stays unanswered on screen; the text gives only the accusation and his fury [DOC: 3:7–8].
+- Decided (Cody, 2026-12-18): Abner is not shown at Gilboa (the text is silent); he reappears at Mahanaim.

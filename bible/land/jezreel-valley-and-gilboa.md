@@ -4,7 +4,7 @@ type: region
 names: [The valley of Jezreel, Esdraelon, the Harod valley, the Beth-shan valley; Mount Gilboa, the Hill of Moreh]
 extent: "about 32.40–32.75 N, 35.15–35.60 E for Saul's end: the eastern Jezreel valley and the Harod valley from Jezreel town to Beth-shan and the Jordan, with Gilboa on the south and the Hill of Moreh (Shunem, En-dor) on the north"
 elevation_m: "western valley floor ~50–100 m; Harod valley falling east from about sea level near the spring of Harod to ~−125 at Beth-shan's natural hill and ~−260 at the Jordan; Gilboa ridge to 538 m (Mount Malkishua); Hill of Moreh 517 m; Shunem ~120; En-dor ~120 (GLO-90 samples; KKL-JNF summit figures; site reports)"
-places: [place/shunem, place/endor, place/mount-gilboa, place/beth-shan, the spring "in Jezreel" (Harod or Ein Yizre'el)]
+places: [place/shunem, place/endor, place/mount-gilboa, place/beth-shan, the spring "in Jezreel" (Ein Harod)]
 eras: [season-2 end (main: En-dor, Gilboa, Beth-shan; 1 Sam 28–31), season-3 (Ish-bosheth's claim over Jezreel, 2 Sam 2:9), later (Ahab's Jezreel, Jehu)]
 status: fact-checked (Codex, 2026-12-17)
 ---
@@ -66,7 +66,7 @@ Selected 1 Samuel landscape verses: `1-samuel-landscape-verses.md` §8.
 Cattle and sheep on the valley grazing; plough oxen; donkeys [PLAUS]. Philistine chariots and horsemen are in the text as the Amalekite reports them: "the chariots and horsemen followed hard after him" [DOC: 2 Sam 1:6; his account differs from 1 Sam 31:1–6]; Philistine chariots and horsemen in general [DOC: 1 Sam 13:5]. Placing horses and chariots in the Shunem camp and in specific battle moves is reconstruction [PLAUS]. Wild: gazelles on the plain, wild boar in the marshes, jackals, wolves [PLAUS]; a seasonal passage of migrating storks and cranes is plausible, numbers unknown [PLAUS: the Levant flyway]. Carrion birds after a battle: the text speaks of "the fowls of the air" [DOC: 1 Sam 17:44, 46, as a threat]; we show **griffon vultures**, which nested on Gilboa historically [PLAUS: KKL-JNF Gilboa wildlife].
 
 ## 6. Water
-- **"A fountain which is in Jezreel"** [DOC: 29:1]. The Hebrew *'ayin* is "spring" and gives no name. Two candidates: the **spring of Harod** ('Ein Jalud / Ein Harod) at Gilboa's northwest foot, where Gideon camped [DOC: Judg 7:1], and **Ein Yizre'el**, the spring just northeast of ancient Jezreel [PLAUS: ISBE "Harod, Well of"; Jezreel archaeology]. **We provisionally choose Ein Harod.** It flows from a cave at the foot of the escarpment [PLAUS: Israel Nature and Parks Authority]; for 1050 BCE show a natural outlet, a brook and marshy margins, not the modern park's big pool and managed channels.
+- **"A fountain which is in Jezreel"** [DOC: 29:1]. The Hebrew *'ayin* is "spring" and gives no name. Two candidates: the **spring of Harod** ('Ein Jalud / Ein Harod) at Gilboa's northwest foot, where Gideon camped [DOC: Judg 7:1], and **Ein Yizre'el**, the spring just northeast of ancient Jezreel [PLAUS: ISBE "Harod, Well of"; Jezreel archaeology]. **We choose Ein Harod** (decided 2026-12-18). It flows from a cave at the foot of the escarpment [PLAUS: Israel Nature and Parks Authority]; for 1050 BCE show a natural outlet, a brook and marshy margins, not the modern park's big pool and managed channels.
 - **The Harod stream** runs east to Beth-shan and the Jordan; the Beth-shan basin has many strong springs [PLAUS].
 - **The Kishon** drains the western valley and floods in winter [PLAUS: regional hydrology]; it once swept Sisera's forces away [DOC: Judg 5:21].
 - On Gilboa itself: limited dependable water on the ridge; cisterns possible where settlement evidence supports them [PLAUS].
@@ -83,9 +83,9 @@ Cattle and sheep on the valley grazing; plough oxen; donkeys [PLAUS]. Philistine
 - Many settlements sat on raised sites and the better-drained margins; how many small sites were on the valley floor is uncertain [PLAUS: Jezreel valley archaeology].
 
 ## 9. By season and time of day
-- **The month of Gilboa is not given.** Dry-season campaigning was an advantage [PLAUS]. Our chosen season: **late spring–early summer** [DRAMA]: valley grain gold or harvested, Gilboa's slopes dry and straw-coloured, dust on the roads, hot in the Harod valley.
-- **The En-dor night:** a moon phase isn't given [DOC: 28:8]. Choose one (show-look §3.4) and state it in the shot list. Philistine campfires on Moreh's slope as the only lights; Saul's party skirts them in the dark [DRAMA].
-- **The battle morning:** in early summer the sun rises in the northeast, so Gilboa's northeast-facing slopes get early sun where the horizon allows; calculate the local shadows for the chosen date in the terrain model [PLAUS: solar geometry]. The text gives Israel's flight, the deaths "in mount Gilboa" and the pursuit of Saul and his sons [DOC: 31:1–3]; staging it as Israel retreating up onto Gilboa under pursuit is our choice [PLAUS].
+- **The month of Gilboa is not given.** Dry-season campaigning was an advantage [PLAUS]. Our chosen season: **late summer** (decided 2026-12-18) [DRAMA]: valley grain harvested, fields in stubble, Gilboa's slopes dry and straw-coloured, dust on the roads, hot in the Harod valley.
+- **The En-dor night:** a moon phase isn't given [DOC: 28:8]. **Decided (Cody, 2026-12-18):** late summer, a thin waning moon, so the walk is nearly dark [DRAMA] (show-look §3.4). Philistine campfires on Moreh's slope as the only lights; Saul's party skirts them in the dark [DRAMA].
+- **The battle morning:** in late summer the sun rises east-northeast, so Gilboa's northeast-facing slopes get early sun where the horizon allows; calculate the local shadows for the chosen date in the terrain model [PLAUS: solar geometry]. The text gives Israel's flight, the deaths "in mount Gilboa" and the pursuit of Saul and his sons [DOC: 31:1–3]; staging it as Israel retreating up onto Gilboa under pursuit is our choice [PLAUS].
 - **Beth-shan:** low, hot, hazy; the wall in full sun.
 
 ## 10. Ground view vs aerial view
@@ -101,10 +101,10 @@ Cattle and sheep on the valley grazing; plough oxen; donkeys [PLAUS]. Philistine
 ## 12. AI prompt blocks
 
 **The two camps (wide, 24mm, from Gilboa)** [DOC: 1 Sam 28:4–5 the two camps and Saul seeing the host; PLAUS: the landscape; DRAMA: the vantage point, the time of day, the figures]
-> Wide shot from the top of a steep dry limestone ridge looking north across a broad flat valley of golden grain fields and grazing land c. 1010 BCE, a rounded hill of dark basalt and pale chalk on the far side with a huge army camp of tents, horses and chariots and many smoke columns at its foot about six kilometres away, a cone-shaped mountain further north in haze, soldiers in the foreground on the ridge looking out, late afternoon, long shadows across the valley. {GLOBAL SUFFIX}
+> Wide shot from the top of a steep dry limestone ridge looking north across a broad flat valley of harvested golden stubble fields and grazing land c. 1010 BCE, a rounded hill of dark basalt and pale chalk on the far side with a huge army camp of tents, horses and chariots and many smoke columns at its foot about six kilometres away, a cone-shaped mountain further north in haze, soldiers in the foreground on the ridge looking out, late afternoon, long shadows across the valley. {GLOBAL SUFFIX}
 
 **The road to En-dor (night, 35mm)** [DOC: 1 Sam 28:8 Saul and two men by night; DRAMA: cloaks, moonlight, fires, the jackal]
-> Wide night shot, three cloaked men walking quietly along a dark field edge at the foot of a rounded hill, the distant glow of hundreds of campfires on the slope above them, faint silver moonlight on the stubble, a jackal crossing, cold air. {GLOBAL SUFFIX}
+> Wide night shot, three cloaked men walking quietly along a dark field edge at the foot of a rounded hill, the distant glow of hundreds of campfires on the slope above them, almost no moonlight, only a thin waning crescent, the stubble barely visible, a jackal crossing, cold air. {GLOBAL SUFFIX}
 
 **The spring (wide, 28mm)** [DOC: 1 Sam 29:1 a spring in Jezreel; PLAUS: Ein Harod; DRAMA: the camp layout and light]
 > Wide shot of a spring flowing from a cave at the foot of a steep limestone mountainside into a reed-fringed brook with marshy margins, an army camp of tents and shelters spread along the water, men filling water skins, morning sun on the mountain face, the flat valley stretching away. {GLOBAL SUFFIX}
@@ -120,8 +120,8 @@ Cattle and sheep on the valley grazing; plough oxen; donkeys [PLAUS]. Philistine
 - **Viewshed:** check Gilboa → Shunem and Gilboa → Beth-shan sight lines with GLO-30 before locking cameras.
 
 ## 14. Open questions
-- Where was Saul's camp: at the spring below (29:1 says by the fountain) or on the ridge? (Suggested: the army camps by Ein Harod; Saul watches from the slope above; the last stand is on the mountain, 31:1.)
-- Ein Harod or Ein Yizre'el for "the fountain which is in Jezreel"? (Suggested: Ein Harod, labelled a reconstruction.)
-- Season and moon phase for the Gilboa episode (decision).
-- Where were the house of Ashtaroth and Dagon's temple, and can either be identified archaeologically? (For the Beth-shan place file.)
+- Decided (Cody, 2026-12-18): the army camps by Ein Harod (29:1, "the fountain"); Saul watches from the slope above; the last stand is on the ridge (31:1).
+- Decided (Cody, 2026-12-18): "the fountain which is in Jezreel" is Ein Harod, labelled a reconstruction.
+- Decided (Cody, 2026-12-18): Gilboa is late summer with a thin waning moon; Saul's night walk to En-dor is nearly dark (28:8) [DRAMA].
+- Decided (Cody, 2026-12-18): the house of Ashtaroth and Dagon's temple are placed when the Beth-shan place file is written.
 - Atlas: the "Mount Gilboa" point sits at the ridge's southeast end; add a camp point at Ein Harod (for the atlas session).

@@ -55,4 +55,4 @@ Where the dead go. The text cares where people are buried (with their fathers), 
 
 ## 7. Open questions
 
-- Samuel buried "in his house": in the courtyard, or on family land? Default: a grave on the family land beside the house.
+- Decided (Cody, 2026-12-18): Samuel's grave "in his house" is on the family land beside the house, not in the courtyard.

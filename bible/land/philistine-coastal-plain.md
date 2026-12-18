@@ -111,5 +111,5 @@ Large cattle herds, sheep, goats, donkeys [PLAUS]. **Horses** go with military f
 - **Atmosphere:** aerial perspective by day type: heavy on humid or dusty days, clearer after storms.
 
 ## 14. Open questions
-- Ziklag's site (for Season 2).
-- Gath's extent in Saul's day: Maeir's late Iron I lower city or a smaller town? (For the Gath place file; default to the excavator's view.)
+- Decided (Cody, 2026-12-18): Ziklag's site waits for Season 2.
+- Decided (Cody, 2026-12-18): Gath follows the excavator (Maeir): a large walled city with a lower town in Saul's day. Details in `peoples/philistines.md`.

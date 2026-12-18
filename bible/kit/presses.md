@@ -54,4 +54,4 @@ Rock-cut installations in the vineyards and olive groves around a village. Small
 
 ## 8. Open questions
 
-- Do we show olive pressing in the hills at all, or only at Gath where it's attested? (Suggested: keep it simple and rare.)
+- Decided (Cody, 2026-12-18): olive pressing in the hills is shown rarely and kept simple.

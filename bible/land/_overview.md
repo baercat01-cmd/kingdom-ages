@@ -18,7 +18,7 @@ Eight region files cover Seasons 0–1 (1 Samuel 1–15) and the end of Saul (1 
 
 | File | ID | Key places | Key scenes |
 |---|---|---|---|
-| `hill-country-of-ephraim.md` | `place/hill-country-of-ephraim` | Shiloh, Ramah (Ramathaim), Bethel | Hannah; Samuel's call; the runner from Ebenezer; Saul's search for the asses |
+| `hill-country-of-ephraim.md` | `place/hill-country-of-ephraim` | Shiloh, Ramathaim-zophim (flashback), Bethel | Hannah; Samuel's call; the runner from Ebenezer; Saul's search for the asses |
 | `benjamin-plateau-and-michmash.md` | `place/benjamin-plateau` | Gibeah, Geba, Michmash, Mizpah, Gibeon, Ramah (al-Ram), Nob | Mizpah; Saul chosen; Jonathan at the crags; the honey in the wood |
 | `judah-hill-country.md` | `place/judah-hill-country` | Bethlehem, Hebron; the wilderness edge (Ziph, Maon, Carmel, En-gedi) | David anointed; the shepherd and the lion; David on the run |
 | `shephelah-and-valleys.md` | `place/shephelah` | Beth-shemesh, Kiriath-jearim edge, Azekah, Socoh, Keilah, Adullam; the Elah, Sorek and Aijalon valleys | The Ark comes back; Goliath; Keilah |
@@ -237,6 +237,6 @@ Never write "desert" for the hill country, and never write "forest" for more tha
 - OpenBible.info geocoding (CC BY 4.0), as in `atlas/places.json`.
 
 ## 9. Open questions
-- Which Ramah is Samuel's (al-Ram in Benjamin vs Rentis/Beit Rima in Ephraim)? It moves a whole region's scenes. (See the Ephraim file.)
-- Gibeah at Tell el-Ful or at Jaba (= Geba)? (See the Benjamin file.)
+- Decided (Cody, 2026-12-18): Samuel's Ramah is al-Ram in Benjamin; Ramathaim-zophim stays in Ephraim, flashback only. (See the Ephraim file.)
+- Decided (Cody, 2026-12-18): Gibeah is Tell el-Ful, a modest village with one large pillared house for Saul's family, no fortress. (See the Benjamin file.)
 - Rainfall table: replace the rounded figures with official normals before any on-screen use.

@@ -105,5 +105,5 @@ Lions in the Jordan thicket near Jericho around 1050 BCE are a reconstruction [P
 - **Light:** a strong, hazy atmosphere; early loss of direct sun under the western wall in the afternoon (let the terrain cast it; time it per shot).
 
 ## 14. Open questions
-- Where is our Gilgal? (decision; suggested: Kh. el-Mafjir area, built as an open assembly ground with stones, labelled a reconstruction)
+- Decided (Cody, 2026-12-18): Gilgal is the Kh. el-Mafjir area near Jericho, built as an open assembly ground with set stones, labelled a reconstruction.
 - Resolved by Codex: Jericho had Iron I houses; we show a small village on the old mound, not a bare ruin.

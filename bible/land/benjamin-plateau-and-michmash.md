@@ -4,7 +4,7 @@ type: region
 names: [The land of Benjamin, the Benjamin plateau; the area between Jerusalem and Bethel/Ramallah]
 extent: "about 31.78–31.93 N, 35.09–35.32 E: from Jerusalem's northern hills to the Bethel ridge; west to the Gibeon basin and the top of the Beth-horon ascent; east to the edge of the desert slope beyond Geba and Michmash"
 elevation_m: "plateau ~650–850 m (Gibeah/Tell el-Ful ~820–840, Ramah/al-Ram ~770, Gibeon ~750, Mizpah/Tell en-Nasbeh ~845–850, Nabi Samwil ~885, Geba ~680, Michmash ~605 (modern village) or ~620 (Kh. el-Hara el-Fauqa)); Wadi Suweinit floor between Geba and Michmash ~500–520 m in coarse profiles, possibly lower in the channel (GLO-90 samples; site reports)"
-places: [place/gibeah, place/geba, place/michmash, place/mizpah, place/gibeon, place/ramah (al-Ram option), place/nob, place/bethel (northern edge)]
+places: [place/gibeah, place/geba, place/michmash, place/mizpah, place/gibeon, place/ramah (al-Ram), place/nob, place/bethel (northern edge)]
 eras: [season-0 (Mizpah, 1 Sam 7), season-1 (main: Saul's home, Michmash), season-2 (Saul's court; Nob), season-3 (the pool of Gibeon)]
 status: fact-checked (Codex, 2026-12-17)
 ---
@@ -79,7 +79,7 @@ Flocks on the plateau and down the desert slopes; ploughing oxen; donkeys [PLAUS
 - **The crossing at Michmash**: "the passage of Michmash" [DOC: 13:23]; a north–south path down one side of the gorge and up the other is the reconstruction the topography suggests [PLAUS].
 
 ## 8. Settlements
-- **Gibeah of Saul**: **site debated.** The usual identification is **Tell el-Ful** (Albright's excavations 1922–23 and 1933, Lapp's in 1964), where Albright reported a "fortress" he linked to Saul. Finkelstein's reassessment rejects the large Iron I fortress and suggests an early settlement smaller than about 0.4 ha [PLAUS: Finkelstein, "Tell el-Ful Revisited", *PEQ* 143 (2011), pp. 108–111]. A minority view puts Gibeah at or beside **Geba (Jaba)**, on the gorge rim opposite Michmash, which fits the Michmash narrative's sight lines [PLAUS: P. M. Arnold, *Gibeah: The Search for a Biblical City* (1990)]. **Decision for Cody** (kit index already flags the "fortress" question).
+- **Gibeah of Saul**: **site debated.** The usual identification is **Tell el-Ful** (Albright's excavations 1922–23 and 1933, Lapp's in 1964), where Albright reported a "fortress" he linked to Saul. Finkelstein's reassessment rejects the large Iron I fortress and suggests an early settlement smaller than about 0.4 ha [PLAUS: Finkelstein, "Tell el-Ful Revisited", *PEQ* 143 (2011), pp. 108–111]. A minority view puts Gibeah at or beside **Geba (Jaba)**, on the gorge rim opposite Michmash, which fits the Michmash narrative's sight lines [PLAUS: P. M. Arnold, *Gibeah: The Search for a Biblical City* (1990)]. **Decided (Cody, 2026-12-18):** Tell el-Ful, a modest hilltop village with one large pillared house for Saul's family; no fortress.
 - **Ramah (al-Ram)**, **Mizpah (Tell en-Nasbeh**, a walled town later; Iron I village), **Gibeon (el-Jib**; the Gibeonites, of non-Israelite origin under a treaty [DOC: Josh 9:7–27; 2 Sam 21:2]), **Geba**, **Michmash**, **Nob** (uncertain, on the hills just north or east of Jerusalem), **Kiriath-jearim** on the western edge [DOC: Josh 9; 1 Sam 7:1; PLAUS: sites].
 - **Jebus (Jerusalem)** is a non-Israelite town 5 km south of Tell el-Ful [DOC: Judg 19:10–12]; never on camera as an Israelite city in Season 1.
 
@@ -115,13 +115,13 @@ Flocks on the plateau and down the desert slopes; ploughing oxen; donkeys [PLAUS
 
 ## 13. Blender notes
 - **Terrain:** GLO-30 tile N31/E035, clipped 31.78–31.93 N, 35.09–35.32 E. Heavy masking: Jerusalem's northern neighbourhoods, Ramallah, the barrier, Route 443/60 cuts, quarries.
-- **Hand-sculpt:** the Michmash gorge at 1–2 m detail for the Jonathan sequence, from photographs and the GLO-30 base; model the two crags as tooth-like spurs, one on each wall, near a crossing path. Tell el-Ful's summit (or Jaba, by decision). Michmash in two versions: modern Mukhmas and Kh. el-Hara el-Fauqa.
+- **Hand-sculpt:** the Michmash gorge at 1–2 m detail for the Jonathan sequence, from photographs and the GLO-30 base; model the two crags as tooth-like spurs, one on each wall, near a crossing path. Tell el-Ful's summit (Gibeah). Michmash in two versions: modern Mukhmas and Kh. el-Hara el-Fauqa.
 - **Scatter:** cultivated set on the plateau; garrigue on rocky ground; thickets (shrub maquis) in the gorge and wadis; oak–terebinth woodland on the western and northwestern slopes for the honey scene.
 - **Rock:** cliff assets with caves and clefts; hyrax and vulture props for life.
 - **Viewshed:** run viewsheds from Tell el-Ful, Jaba and other candidate posts toward both Michmash candidates before locking camera positions for 14:16.
 
 ## 14. Open questions
-- Gibeah at Tell el-Ful or Geba/Jaba? (decision; changes the 14:16 sight line and Saul's home set)
-- Mizpah at Tell en-Nasbeh (atlas) or Nabi Samwil? (Suggested: Tell en-Nasbeh, with a note.)
-- Which pair of rocks do we model as Bozez and Seneh? (Suggested: a composite of real Wadi Suweinit cliffs, labelled "our reconstruction".)
-- Do we use the 1918 story as a bookend? (Needs a source check first.)
+- Decided (Cody, 2026-12-18): Gibeah = Tell el-Ful, built as a modest hilltop village with one large pillared house for Saul's family. No fortress (Finkelstein 2011).
+- Decided (Cody, 2026-12-18): Mizpah = Tell en-Nasbeh, with a note on Nabi Samwil.
+- Decided (Cody, 2026-12-18): Bozez and Seneh are a composite of real Wadi Suweinit cliffs, labelled "our reconstruction".
+- Decided (Cody, 2026-12-18): use the 1918 story as a bookend. Codex check (`research/reviews/2026-12-18-codex-1918-michmash.md`): the capture on 14 Feb 1918 (181st Brigade, 60th London Division) is VERIFIED; the Bible-reading tactic rests on Gilbert's memoir alone, and the reader was an unnamed brigade major, not Gilbert. Narrate it as "according to Major Vivian Gilbert's later memoir"; never as "the only time in history".

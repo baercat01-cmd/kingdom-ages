@@ -46,7 +46,7 @@ The men of Jabesh's night march [DOC: 31:12, "went all night"]: from Maqlub down
 - **The foothills around Jabesh:** cleared fields, olives, vines; oak park woodland on the slopes [PLAUS].
 - **Wadi Yabis:** oleander, willows, reeds and occasional oriental plane trees (*Platanus orientalis*, native in northern Jordan and recorded in Ajloun) along the water [PLAUS: modern regional flora; *Jordan Plant Red List*].
 - **"Balm" of Gilead:** balm carried from Gilead [DOC: Gen 37:25] and linked with healing there [DOC: Jer 8:22]; probably a medicinal plant resin, species uncertain (mastic/lentisk, terebinth resin, or the later Jericho balsam are all proposed) [PLAUS]. Don't show a named "balm" plantation.
-- **The burial tree:** 1 Samuel's *eshel* is a **tamarisk** [PLAUS: lexicons]; 1 Chronicles' *'elah* (KJV "oak") is normally a **terebinth** [PLAUS: lexicons]. A tamarisk fits the lower valley and riverbanks; a terebinth fits the hills. Decision for the episode.
+- **The burial tree:** 1 Samuel's *eshel* is a **tamarisk** [PLAUS: lexicons]; 1 Chronicles' *'elah* (KJV "oak") is normally a **terebinth** [PLAUS: lexicons]. A tamarisk fits the lower valley and riverbanks; a terebinth fits the hills. **Decided (Cody, 2026-12-18):** a tamarisk; the terebinth goes in What's Real.
 
 ## 5. Animals
 Sheep, goats and **cattle**: "the land of Gilead … the place was a place for cattle" [DOC: Num 32:1] ("cattle" can mean livestock in general), and "strong bulls of Bashan" just north [DOC: Ps 22:12]; donkeys. Nearby Tell Abu al-Kharaz's animal bones include **fallow deer, brown bear**, sheep, goats, cattle, pigs and equids across several periods [PLAUS: Swedish Jordan Expedition, animal remains]. Also plausible: wild boar, wolves, leopards [PLAUS: regional fauna (verify per species)]; roe deer [PLAUS (verify)]. Lions in the Jordan thicket are a reconstruction; Jeremiah's lion "from the swelling of Jordan" is a later prophetic image [DOC: Jer 49:19; PLAUS for Saul's time]. Eagles and vultures over the escarpment.
@@ -99,6 +99,6 @@ Sheep, goats and **cattle**: "the land of Gilead … the place was a place for c
 - **Lighting:** evening sun on the west-facing wall is this region's signature.
 
 ## 14. Open questions
-- Jabesh at Tell el-Maqlub (atlas) or Tell Abu al-Kharaz? (Suggested: Maqlub, with a note.)
-- Saul's burial tree: tamarisk (1 Sam, *eshel*) or terebinth (1 Chr, *'elah*, KJV "oak")? (decision)
-- Bezek: Khirbet Ibziq (atlas) is the usual site; confirm with the Bezek place file.
+- Decided (Cody, 2026-12-18): Jabesh = Tell el-Maqlub, with a note on Tell Abu al-Kharaz.
+- Decided (Cody, 2026-12-18): Saul's burial tree is a tamarisk (1 Sam 31:13, *eshel*); 1 Chr 10:12's terebinth (*'elah*, KJV "oak") goes in What's Real.
+- Decided (Cody, 2026-12-18): Bezek = Khirbet Ibziq.

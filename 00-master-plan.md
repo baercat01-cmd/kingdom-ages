@@ -153,8 +153,8 @@ Honest scale check: stage A is weeks of AI-assisted work. Stage C is a real 3D s
 
 ## 9. Open decisions for Cody
 
-1. Is the 12-season cut right, or should seasons follow the kings differently (for example, Elijah and Elisha as their own season)?
-2. Which season or story is the pilot?
-3. Do we cover Chronicles' extra material (David's temple preparations, Manasseh's repentance in 2 Chr 33) where Kings is silent? (Suggested: yes, tagged by book.)
-4. Do the prophets get screen time as characters (Nathan, Elijah, Isaiah, Jeremiah)? (Suggested: yes, since they're the narrators inside the story.)
-5. Hardware: is there a PC with a decent graphics card? That decides which free video tools are possible.
+1. ~~Is the 12-season cut right?~~ **Done:** settled, with no fixed counts.
+2. Which season or story is the pilot? **Still open.** Decide after the first test shots; the natural candidate is "Give us a king" (1 Sam 8).
+3. ~~Do we cover Chronicles' extra material where Kings is silent?~~ **Decided (Cody, 2026-12-18): yes,** tagged with the book it comes from.
+4. ~~Do the prophets get screen time as characters?~~ **Decided (Cody, 2026-12-18): yes.** Nathan, Elijah, Isaiah and the rest are the narrators inside the story.
+5. ~~Hardware?~~ **Done:** the laptop has an RTX 5060.

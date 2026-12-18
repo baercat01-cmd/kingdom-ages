@@ -62,4 +62,4 @@ Family meals round the hearth; pork and beer or wine from strainer jugs; looms; 
 
 ## 9. Open questions
 
-- Model the Gath set on Ashkelon or Ekron house plans? (Suggested: Ekron for Achish's hall, Ashkelon for ordinary houses.)
+- Decided (Cody, 2026-12-18): Achish's hall is modelled on Ekron; ordinary Gath houses on Ashkelon.

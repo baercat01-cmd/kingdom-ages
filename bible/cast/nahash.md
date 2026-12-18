@@ -91,4 +91,4 @@ Violence:
 
 ## 12. Open questions
 
-- **Nahash's fate.** Default: he escapes off screen [DRAMA]; the text is silent. If he is the Nahash of 2 Sam 10:1–2, he survived Jabesh and later showed David kindness before his death. Josephus has him killed.
+- Decided (Cody, 2026-12-18): Nahash escapes off screen [DRAMA]; the text is silent. If he is the Nahash of 2 Sam 10:1–2, he survived Jabesh and later showed David kindness before his death. Josephus has him killed.

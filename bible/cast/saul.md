@@ -205,10 +205,10 @@ Look rules: as `samuel.md` §11. No Roman or medieval armour, no chain mail, no 
 
 ## 12. Open questions
 
-- **Height on screen.** 190 cm against extras of varied height: the text says he was higher than any of the people "from his shoulders and upward". Rule of thumb: no extra in a Saul shot reaches his shoulder line? (decision)
-- **Armour fit on David.** Text says "not proved" only. Default: no size gag; David uneasy in armour he hasn't tested [DRAMA].
-- **Spear head bronze or iron?** Default bronze (iron is possible; Goliath's is iron).
+- Decided (Cody, 2026-12-18): Saul is 190 cm, and no extra's head goes above Saul's shoulder line in any shot with him ("from his shoulders and upward", 9:2). Enforce it in prompts and in Blender.
+- Decided (Cody, 2026-12-18): no size gag when David tries on the armour; the text says only "not proved", so David is uneasy in armour he hasn't tested [DRAMA].
+- Decided (Cody, 2026-12-18): Saul's spear head is bronze (iron is possible; Goliath's is iron).
 - **Who was Saul's armourbearer?** Unnamed. David was one once [DOC: 16:21]; don't imply it's him.
-- **Saul's mental state.** The text says "an evil spirit from the LORD". Present it in those words, with no modern diagnosis (default).
-- **Reign length.** Don't state one on screen; What's Real chip on 13:1 and Acts 13:21. Our stage ages imply about 25 years; era-context's c. 1050–1010 window implies forty and an older Saul. Which do we follow for ages? (decision)
-- **Saul's sons.** Ishui (14:49) may be Abinadab, or Ish-bosheth (Eshbaal, 1 Chr 8:33) [PLAUS]. Default: on screen, show only the sons who act: Jonathan, Abinadab, Melchishua, Ish-bosheth.
+- Decided (Cody, 2026-12-18): Saul's mental state is described in the text's words only ("an evil spirit from the LORD"), with no modern diagnosis.
+- Decided (Cody, 2026-12-18): keep the current stage ages (a reign of about 25 years). No number on screen; a What's Real chip covers 13:1 (damaged text) and Acts 13:21 (forty). Forty years would make Saul very old at Gilboa and strain David's timeline (2 Sam 5:4).
+- Decided (Cody, 2026-12-18): on screen, Saul's sons are the four who act: Jonathan, Abinadab, Melchishua, Ish-bosheth. Ishui (14:49) may be Abinadab or Ish-bosheth (Eshbaal, 1 Chr 8:33) [PLAUS].

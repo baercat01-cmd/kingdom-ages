@@ -73,4 +73,4 @@ Fortified-site gate (Qeiyafa-type; Philistine and Canaanite towns swap in their 
 
 ## 9. Open questions
 
-- Which towns get the casemate type vs the solid wall: decided per place file.
+- Decided (Cody, 2026-12-18): casemate or solid wall is decided per place file.

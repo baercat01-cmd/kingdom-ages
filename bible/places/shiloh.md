@@ -46,7 +46,7 @@ status: fact-checked (Codex, 2026-12-17)
 - Straight-line distances (from OpenBible coordinates):
   - Jerusalem about 31.5 km
   - Bethel (Beitin) about 15.5 km
-  - Ramah about 23 km, if it is al-Ram. Samuel's Ramah is **disputed**.
+  - Ramah (al-Ram, decided 2026-12-18) about 23 km.
   - Aphek about 34 km and proposed Ebenezer (Izbet Sartah) about 31 km, slightly north of west. The runner covered it the same day [DOC: 1 Sam 4:12]; the actual route is unknown.
 
 ## 4. Shiloh in each era
@@ -98,5 +98,5 @@ status: fact-checked (Codex, 2026-12-17)
 ## 10. Open questions
 
 - Resolved by Codex (2026-12-17): coordinates, elevation, excavation dates, the Mishnah wording, distances.
-- Which proposed sanctuary location to build on (summit vs Stripling's north-central building)? (decision)
-- Altar: the bronze altar after Exodus 27 (our current choice) or an earth/stone altar after Exodus 20? (decision)
+- Which proposed sanctuary location to build on (summit vs Stripling's north-central building)? Deferred (Cody, 2026-12-18): Shiloh is flashback only now; the summit stays the working default until we build it.
+- Altar: the bronze altar after Exodus 27 or an earth/stone altar after Exodus 20? Deferred (Cody, 2026-12-18): the bronze altar stays the working default until we build Shiloh.

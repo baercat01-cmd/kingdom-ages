@@ -34,7 +34,7 @@ Related landscape verses: `1-samuel-landscape-verses.md` §§3–4 and 9–10.
 - **Its shape:** an eastern section that comes down from the hills and curves northward, then a western section that runs **west** past Socoh toward Azekah, after which the stream continues through a narrower passage toward the plain and Gath [PLAUS: Gadot & Koch, "The Valley of Elah as Sacred Landscape" (2020), map]. Use this bend for the aerial map and the lighting.
 - **The south side:** **Socoh** is Tel Socoh (Khirbet 'Abbad, the Iron Age hilltop, beside Khirbet Shuweikeh, the later village that kept the name) [PLAUS: Hasel, Garfinkel & Weiss, *Socoh of the Judean Shephelah: The 2010 Survey* (2017)]. **Azekah** (Tel Azekah) stands about 4 km west-northwest. "Between Shochoh and Azekah" is the Philistine camp [DOC: 17:1].
 - **Azekah in Saul's day is a ruin.** Its excavators report that it was abandoned after a 12th-century destruction and resettled only in Iron IIA [PLAUS: Lautenschläger Azekah Expedition; *Tel Aviv* (2025)]. Show **an abandoned mound** with old walls and grass, not a living town.
-- **The north side:** a ridge facing them. **Khirbet Qeiyafa** sits on its western end: a fortified site its excavators date to the late 11th–early 10th century and identify as **Shaaraim** [DOC: 17:52 for the name; PLAUS: Garfinkel & Ganor excavations 2007–2013; the identification and the site's ethnic attribution are debated]. Their radiocarbon model puts its founding at about 1031–992 BCE (68% range) [PLAUS: Garfinkel et al. 2015], so in a 1020 BCE render the fortress is **optional**: it may not yet exist.
+- **The north side:** a ridge facing them. **Khirbet Qeiyafa** sits on its western end: a fortified site its excavators date to the late 11th–early 10th century and identify as **Shaaraim** [DOC: 17:52 for the name; PLAUS: Garfinkel & Ganor excavations 2007–2013; the identification and the site's ethnic attribution are debated]. Their radiocarbon model puts its founding at about 1031–992 BCE (68% range) [PLAUS: Garfinkel et al. 2015], so in a 1020 BCE render the fortress may not yet exist. **Decided (Cody, 2026-12-18):** leave it out; a What's Real chip mentions it.
 - **Which side is whose:** the text gives two opposing heights without compass directions [DOC: 17:3]. Israel on the north and the Philistines on the south is **one reconstruction**, the usual one [PLAUS]; label it so.
 - **The floor:** in the western section the valley is about **600 m wide** [PLAUS: Gadot & Koch 2020]; width varies, and the ridge-to-ridge distance is larger. Measure the chosen camera cross-section with a **transverse** GLO-30 profile (the Azekah→Socoh profile runs mostly along the valley and doesn't give the battlefield's width). Flat, cultivated alluvium at ~230–260 m, with the **stream bed** winding down the middle; the heights on each side rise ~100 m above it. That is "a mountain on the one side … and there was a valley between them" [DOC: 17:3]: **low hills, not mountains**.
 - **The channel:** our Blender channel is a provisional artistic estimate: 3–9 m wide and 1–3 m deep (one older description gives ~6–9 m wide and ~3 m deep at one point; channels change over time) [DRAMA/PLAUS].
@@ -67,7 +67,7 @@ Related landscape verses: `1-samuel-landscape-verses.md` §§3–4 and 9–10.
 The Ark is drawn by two Philistine milk cows whose calves are shut up at home [DOC: 6:7–12]. General farm animals: grazing flocks on the hills, plough oxen and cattle in the valleys [PLAUS]. Wild: gazelles, jackals; foxes [DOC: Judg 15:4 Samson's foxes in this country]. Goliath and David threaten each other with scavenging birds and beasts [DOC: 17:44, 46]; vultures overhead are our addition [PLAUS]. Migrating birds possibly overhead, depending on season and route [PLAUS: the Levant flyway].
 
 ## 6. Water
-- Stream beds that **run in winter after enough rain** and are otherwise dry, cobbled and pale [PLAUS: Gadot & Koch 2020]. In Goliath's scene the text doesn't say if water was running [DOC: 17:40]. **Decision for the episode month** (§9).
+- Stream beds that **run in winter after enough rain** and are otherwise dry, cobbled and pale [PLAUS: Gadot & Koch 2020]. In Goliath's scene the text doesn't say if water was running [DOC: 17:40]. **Decided (Cody, 2026-12-18):** late spring or early summer, so the brook is dry (§14).
 - Wells and cisterns in the towns; a few springs on the valley sides [PLAUS]. Adullam has caves [DOC: 22:1]; seepage in the chosen refuge cave is a staging possibility [DRAMA].
 
 ## 7. Roads
@@ -85,7 +85,7 @@ The Ark is drawn by two Philistine milk cows whose calves are shut up at home [D
 
 ## 9. By season and time of day
 - **The Ark's return:** wheat harvest [DOC: 6:13]. Approximate window: May–June, earlier at lower elevations; gold fields, reapers, the valley floor bright, the hills going straw-coloured [PLAUS].
-- **Goliath:** the text gives no month. Dry-season campaigning is a reasonable inference [PLAUS] (2 Sam 11:1's "time when kings go forth to battle" is a later war and gives no month for Goliath). Production default: **late spring or early summer** [DRAMA]: dry stream bed, cobbles bleached, valley crops cut or ripening, dust. If winter is chosen, the stream may run after rain and the valley is green.
+- **Goliath:** the text gives no month. Dry-season campaigning is a reasonable inference [PLAUS] (2 Sam 11:1's "time when kings go forth to battle" is a later war and gives no month for Goliath). Decided (Cody, 2026-12-18): **late spring or early summer** [DRAMA]: dry stream bed, cobbles bleached, valley crops cut or ripening, dust. If winter is chosen, the stream may run after rain and the valley is green.
 - **Daily cycle:** Goliath presents himself **morning and evening for forty days** [DOC: 17:16]. In June the sun rises in the **east-northeast** (azimuth ~62°) and sets in the west-northwest [PLAUS: solar geometry]. The Philistine (south) side, facing north, can catch early direct light, while the Israelite (north) side, facing south, may start in shade; shadows depend on terrain: compute them for the chosen date [PLAUS].
 - **The sea breeze:** in summer a westerly sea breeze often develops inland during the day, arriving at a variable time [PLAUS: Kunin et al. 2019].
 
@@ -117,6 +117,6 @@ The Ark is drawn by two Philistine milk cows whose calves are shut up at home [D
 
 ## 14. Open questions
 - **Atlas data:** `place/shaaraim` is plotted at Khirbet es-Sira (35.0276 E, 31.7355 N); Khirbet Qeiyafa, the excavators' Shaaraim, is about 8 km away at roughly 34.957 E, 31.696 N and is already listed as an alternative. Give Qeiyafa its own coordinates (for the atlas session; not changed here).
-- Goliath's month (decision; drives running or dry brook, green or gold valley).
-- Which side is Israel's? (Suggested: north side, labelled "one reconstruction".)
-- Qeiyafa in the Goliath render: built, under construction, or absent? (decision; depends on the date we give the battle)
+- Decided (Cody, 2026-12-18): Goliath is late spring or early summer: dry brook, gold valley.
+- Decided (Cody, 2026-12-18): Israel holds the north side, labelled "one reconstruction".
+- Decided (Cody, 2026-12-18): Qeiyafa is left out of the Goliath render; a What's Real chip mentions it (its dates, c. 1020–980, only might overlap the battle).

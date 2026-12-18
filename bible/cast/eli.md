@@ -80,4 +80,4 @@ Violence, if the death is shown in flashback [DOC: 4:18]: `[YT]` his face as the
 
 ## 12. Open questions
 
-- **Samuel's accent.** The Ephraimite group would also fit Samuel, who grew up at Shiloh, but `samuel.md` §7 says unaccented. Until Cody decides, Samuel keeps his approved unaccented voice. (decision for Cody)
+- Decided (Cody, 2026-12-18): Samuel keeps his unaccented voice (`samuel.md` §7), and his sons follow him. Eli stays Ephraimite.

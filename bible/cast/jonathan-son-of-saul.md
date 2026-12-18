@@ -169,6 +169,6 @@ Violence:
     - The text's own beats (the covenant, the robe and weapons, the arrows, the kiss and tears, the last meeting at Horesh, the lament) stay the peaks, and invented scenes build toward them.
     - The bond reads as covenant brotherhood ("love" as loyalty, Moran 1963), with nothing added in either direction.
     - Their covenant-love language goes in What's Real.
-- **Left-handed?** Benjamin's slingers are left-handed [DOC: Judg 20:16]; some Benjamite archers and slingers use either hand [DOC: 1 Chr 12:2]. Jonathan's handedness is unknown. Make him shoot left-handed as a tribal touch? Default no.
-- **Jonathan's mother.** Ahinoam is Saul's only named wife [DOC: 14:50]; default her as his mother, unstated on screen.
-- **Jonathan's wife.** Unnamed and absent from 2 Sam 4:4 (the nurse carries the boy). Default: not shown.
+- Decided (Cody, 2026-12-18): Jonathan is not left-handed. His handedness is unknown; Benjamin's left-handed slingers [DOC: Judg 20:16; 1 Chr 12:2] are not applied to him.
+- Decided (Cody, 2026-12-18): Ahinoam, Saul's only named wife [DOC: 14:50], is his mother; never stated on screen.
+- Decided (Cody, 2026-12-18): his wife is not shown (unnamed, and absent from 2 Sam 4:4, where the nurse carries the boy).

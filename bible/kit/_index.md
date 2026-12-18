@@ -75,5 +75,5 @@ Add to the global suffix (show-look §9.2) whenever a building is in frame:
 Never in a positive prompt: marble, columns as decoration, arches, domes, glass windows, tiled roofs, chimneys (show-look §9.1, §9.3). (Mudbrick arches did exist in Canaan centuries earlier, e.g. the Middle Bronze gate at Tel Dan [PLAUS], but none of our Iron I sets uses one; Roman, Gothic and monumental arches are always wrong.)
 
 ## 3. Open questions
-- Do we build Gibeah's "fortress" (Tell el-Ful) as Saul's house or a large pillared house? (Debated archaeology: place file.)
-- Do we need a potter's workshop and kiln piece for the Philistine cities? (Suggested: later, if a scene needs it.)
+- Decided (Cody, 2026-12-18): Gibeah (Tell el-Ful) is a modest hilltop village with one large pillared house for Saul's family. No fortress.
+- Decided (Cody, 2026-12-18): a potter's workshop and kiln piece for the Philistine cities is built later, only if a scene needs it.

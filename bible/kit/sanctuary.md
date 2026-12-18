@@ -70,4 +70,4 @@ The pieces of Israelite worship in the Samuel–Saul era. The **Shiloh sanctuary
 
 ## 8. Open questions
 
-- Shiloh's sanctuary form (tent, stone house, or tent within stone walls) and its altar: decide in `place/shiloh`.
+- Shiloh's sanctuary form (tent, stone house, or tent within stone walls) and its altar: decide in `place/shiloh`. Deferred (Cody, 2026-12-18): Shiloh is flashback only; summit and bronze altar stay the working defaults.

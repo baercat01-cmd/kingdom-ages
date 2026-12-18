@@ -112,6 +112,6 @@ GLO-90 samples are modern-surface point samples (Open-Meteo, Copernicus GLO-90, 
 - **Caves:** cave-mouth assets in limestone and dolomite cliffs and outcrops; rock shelters on chalk slopes; one hero cave interior for 1 Sam 24 (deep enough to hide men "in the sides").
 
 ## 14. Open questions
-- David's anointing season (decision; the text gives none).
-- The Ziph "wood" or Horesh (decision; see verse list).
+- Decided (Cody, 2026-12-18): David's anointing season waits for Season 2 (the text gives none).
+- Decided (Cody, 2026-12-18): the Ziph "wood" is Horesh, a named hill with scrub, not a forest (see verse list).
 - Adullam: built in the Shephelah file (it's in the lowland).

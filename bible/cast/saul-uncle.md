@@ -79,4 +79,4 @@ All `[DRAMA]`. **Family marker with Abner** (his son, on our casting): the **sma
 
 ## 12. Open questions
 
-- **Uncle = Ner?** Default yes on screen without naming him in narration; the What's Real comment says the text doesn't name him.
+- Decided (Cody, 2026-12-18): the uncle is Ner on screen, but narration doesn't name him; What's Real says the text doesn't name him.

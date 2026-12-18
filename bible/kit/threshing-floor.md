@@ -69,4 +69,4 @@ Whole families at work; children riding the sledge; oxen dung; chaff in hair and
 
 ## 9. Open questions
 
-- Sledge, treading or both in a given scene: decide per episode.
+- Decided (Cody, 2026-12-18): sledge, treading or both is decided per scene.

@@ -4,7 +4,7 @@ type: region
 names: [Hill country of Ephraim, "mount Ephraim" (KJV), Har Ephrayim; the hills north of Ramallah to Shechem]
 extent: "about 31.90–32.23 N, 34.90–35.40 E: from the Bethel ridge north to Lebonah and Shechem's valley; west down the long slopes to the coastal plain at Aphek; east to the desert slopes above the Jordan"
 elevation_m: "ridge ~700–1016 m (Shiloh summit ~714, Bethel/Beitin ~880 published (GLO-90 pixel ~830), Baal-hazor/Tell Asur ~1016); western foothills ~100–300 m; Izbet Sartah ~99 m, Tel Afek ~36 m (summits from site reports; see §3)"
-places: [place/shiloh, place/ramah (if Ramathaim is in Ephraim), place/bethel, place/ebenezer (western edge), place/zuph]
+places: [place/shiloh, Ramathaim-zophim (flashback only; place/ramah is al-Ram, in place/benjamin-plateau), place/bethel, place/ebenezer (western edge), place/zuph]
 eras: [season-0 (main), season-1 (Saul's search, 1 Sam 9), later (Jeroboam's Bethel, Absalom's Baal-hazor)]
 status: fact-checked (Codex, 2026-12-17)
 ---
@@ -76,7 +76,7 @@ Kish's lost asses [DOC: 1 Sam 9:3]; flocks and ploughing oxen elsewhere in the t
 
 - **Shiloh** (`place/shiloh`): sanctuary town on a tell, storehouses, vineyards [DOC/PLAUS].
 - **Bethel**: on the Benjamin–Ephraim boundary [DOC: Josh 16:1–2; 18:12–13, 22] and by the highway to Shechem [DOC: Judg 21:19]; in Samuel's circuit [DOC: 1 Sam 7:16]. Identified with Beitin [PLAUS].
-- **Ramathaim-zophim / Ramah**: **site disputed.** Candidates: Rentis (Rantis), about 35 km northwest of Jerusalem, often equated with Arimathea, and Beit Rima, both in western Ephraim; or **al-Ram** in Benjamin, 3.5 km from Tell el-Ful, if "mount Ephraim" (1:1) reaches that far south; Nabi Samwil is the traditional tomb site [PLAUS: Eusebius, *Onomasticon*, associates Ramathaim with Arimathea near Diospolis (Lod) but doesn't name Rantis; OpenBible lists al-Ram, Beit Rima, Ramallah, Nabi Samwil]. `atlas/places.json` currently plots **al-Ram**. This matters for distances: al-Ram is 23 km from Shiloh and next door to Gibeah; Rentis is ~25 km west of Shiloh, on the edge of the western foothills.
+- **Ramathaim-zophim / Ramah**: **site disputed.** Candidates: Rentis (Rantis), about 35 km northwest of Jerusalem, often equated with Arimathea, and Beit Rima, both in western Ephraim; or **al-Ram** in Benjamin, 3.5 km from Tell el-Ful, if "mount Ephraim" (1:1) reaches that far south; Nabi Samwil is the traditional tomb site [PLAUS: Eusebius, *Onomasticon*, associates Ramathaim with Arimathea near Diospolis (Lod) but doesn't name Rantis; OpenBible lists al-Ram, Beit Rima, Ramallah, Nabi Samwil]. `atlas/places.json` currently plots **al-Ram**. This matters for distances: al-Ram is 23 km from Shiloh and next door to Gibeah; Rentis is ~25 km west of Shiloh, on the edge of the western foothills. **Decided (Cody, 2026-12-18):** Samuel's Ramah is al-Ram; Ramathaim-zophim stays in Ephraim, flashback only.
 - **Iron I settlement** is uneven: Finkelstein's Ephraim survey found **115 Iron I sites**, on average one per ~9 km² overall and one per ~5 km² in the northern central range. Small villages are ~0.3–0.4 ha, large ones from ~0.5–0.6 ha; nearly half the sites are isolated houses or small remains [PLAUS: Finkelstein, Ephraim survey, Table 7, pp. 145–146; `kit/hill-village`]. Some ridges overlook several settlement clusters; others overlook largely empty slopes. Hearth smoke is a staging choice [DRAMA].
 - **Izbet Sartah**, proposed Ebenezer: a small village on the last hill above the coastal plain, facing Aphek [PLAUS: OpenBible; excavation by Kochavi and Finkelstein; the identification is a proposal].
 
@@ -128,6 +128,6 @@ Add to `_overview.md` §6:
 - **Sky and distance:** a strong aerial-perspective falloff to the west (coastal haze); the Transjordan plateau as a far blue silhouette east.
 
 ## 14. Open questions
-- Which Ramah? (decision; it changes Samuel's home set and every walking distance in Season 0)
-- Where is "the land of Zuph", "Shalisha" and "Shalim" for Saul's search route? (All unidentified; suggested: draw the search as a loop through Ephraim, labelled a reconstruction.)
+- Decided (Cody, 2026-12-18): Ramah = al-Ram in Benjamin. Ramathaim-zophim (1:1, Samuel's birthplace) stays in Ephraim and is used only in flashback. Saul's route past Rachel's tomb (10:2) and Samuel's circuit (7:16–17) fit Benjamin.
+- Decided (Cody, 2026-12-18): Saul's search for the asses (Zuph, Shalisha, Shalim; all unidentified) is drawn as a loop through Ephraim, labelled a reconstruction.
 - Resolved by Codex: Shiloh's spring ('Ein Seilun) is ~900 m northeast of the tell.

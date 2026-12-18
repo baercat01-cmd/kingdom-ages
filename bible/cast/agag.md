@@ -118,6 +118,6 @@ Violence: his death [DOC: 15:33]. Per `show-look.md` §7.3:
 
 ## 12. Open questions
 
-- **Face model or not?** He's in one episode. Default: build reference stills and skip the LoRA unless the shots drift.
+- Decided (Cody, 2026-12-18): no face model. Reference stills only, no LoRA unless the shots drift (he's in one episode).
 - **"Delicately" staging** decided (§1). "In chains" in the What's Real comment.
-- **Was there a "city"?** Default: a large fortified camp of tents and stone enclosures (`amalekites.md` §8).
+- Decided (Cody, 2026-12-18): his "city" is a large fortified camp of tents and stone enclosures (`amalekites.md` §8).

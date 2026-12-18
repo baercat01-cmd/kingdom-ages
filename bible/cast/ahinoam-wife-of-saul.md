@@ -82,4 +82,4 @@ All `[DRAMA]`. **Family marker** passed to Michal: **thick dark straight brows t
 
 ## 12. Open questions
 
-- **Mother of Jonathan, Merab, Michal?** Default yes (unstated on screen).
+- Decided (Cody, 2026-12-18): Ahinoam is the mother of Jonathan, Merab and Michal; this is never stated on screen.

@@ -92,6 +92,6 @@ Interior (night): add "lit only by one small open clay oil lamp, the back room i
 
 ## 9. Open questions
 
-- One storey or two? Our default is a light upper room over the back room only. Confirm.
-- Do animals live in the aisles in our houses (the stable reading)? Default: yes in winter.
-- Use ʿIzbet Sartah Building 109 (about 16 × 12 m) as the model for the "large house" variant (Kish, Nabal)?
+- Decided (Cody, 2026-12-18): a light upper room over the back room only.
+- Decided (Cody, 2026-12-18): animals live in the aisles in winter (the stable reading).
+- Decided (Cody, 2026-12-18): ʿIzbet Sartah Building 109 (about 16 × 12 m) is the model for the "large house" variant (Kish, Nabal).

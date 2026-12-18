@@ -61,4 +61,4 @@ The set for Dagon's temple at Ashdod (the Ark scenes), Dagon's house at Gaza (Sa
 
 ## 8. Open questions
 
-- Where is the "house of Ashtaroth" of 1 Sam 31:10: Beth-shan or a Philistine city? (place file)
+- Decided (Cody, 2026-12-18): the "house of Ashtaroth" (1 Sam 31:10) is placed when the Beth-shan place file is written.

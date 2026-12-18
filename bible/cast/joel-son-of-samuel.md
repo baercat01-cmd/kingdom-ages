@@ -14,7 +14,7 @@ family:
   children: [person/heman-the-singer]   # 1 Chr 6:33
 age_stages: [stage/joel-judge]
 costumes: [costume/joel-judge]
-voice: Smooth, plausible, a little too warm; Ephraimite group, provisional (see §7)
+voice: Smooth, plausible, a little too warm; unaccented, like Samuel (see §7)
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
 ---
 
@@ -72,7 +72,7 @@ All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose *
 
 ## 7. Voice
 
-Smooth, warm, plausible [DRAMA]. No recorded line. **Accent group (provisional):** Ephraimite, as Samuel's family is from "mount Ephraim" (`levant-culture.md` §21) [DRAMA]; this hangs on the open question of Samuel's own accent (see `eli.md` §12). Joel and Abiah should match whatever Samuel gets.
+Smooth, warm, plausible [DRAMA]. No recorded line. **Accent:** unaccented, like Samuel; Joel and Abiah follow their father (decided 2026-12-18) [DRAMA].
 
 ## 8. Connections
 
@@ -99,5 +99,5 @@ Smooth, warm, plausible [DRAMA]. No recorded line. **Accent group (provisional):
 
 ## 12. Open questions
 
-- **Accent** tied to Samuel's (see §7).
-- **"Vashni"** in 1 Chr 6:28: What's Real chip, or leave it?
+- Decided (Cody, 2026-12-18): accent follows Samuel's, so unaccented (§7).
+- Decided (Cody, 2026-12-18): "Vashni" (1 Chr 6:28) gets a What's Real chip.

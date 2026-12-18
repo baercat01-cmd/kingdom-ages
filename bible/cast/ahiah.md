@@ -85,5 +85,5 @@ All `[DRAMA]`. **Family marker** with Eli (great-grandfather): the **heavy-lidde
 
 ## 12. Open questions
 
-- **Ark or ephod in 14:18?** Default: follow the KJV word "ark" in narration, show Ahiah with the ephod, and put the Greek reading in What's Real. (decision)
-- **Ahiah = Ahimelech?** Default separate.
+- Decided (Cody, 2026-12-18): 14:18 says "ark" in narration (KJV); on screen Ahiah has the ephod; the Greek reading goes in What's Real.
+- Decided (Cody, 2026-12-18): Ahiah is not Ahimelech; they are separate characters.

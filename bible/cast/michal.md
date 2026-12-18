@@ -129,5 +129,5 @@ Per stage, add:
 
 ## 12. Open questions
 
-- **2 Sam 21:8.** Follow the Merab reading so Michal stays childless (default), and note the KJV in What's Real?
-- **Teraphim size and look.** A sizeable figure fits the trick; default a carved wooden torso and head, with the goat-hair pillow at its head (KJV) and no wig. (decision)
+- Decided (Cody, 2026-12-18): 2 Sam 21:8 follows the Merab reading, so Michal stays childless; the KJV goes in What's Real.
+- Decided (Cody, 2026-12-18): the teraphim is a sizeable carved wooden torso and head, with the goat-hair pillow at its head (KJV) and no wig.

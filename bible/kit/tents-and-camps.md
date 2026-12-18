@@ -62,4 +62,4 @@ Army camp at night: "an Iron Age army camp on a hilltop at night, men sleeping o
 
 ## 8. Open questions
 
-- The *ma'gal*: the text says only "encampment / circle". Default on screen: baggage and brush ring [DRAMA]. Keep?
+- Decided (Cody, 2026-12-18): the *ma'gal* (the text says only "encampment / circle") is a baggage-and-brush ring on screen [DRAMA].

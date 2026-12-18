@@ -4,7 +4,7 @@ type: person
 names: [Samuel, "Shemu'el"]
 role: Last judge, prophet ("seer"), kingmaker: anoints Saul, then David
 tribe_or_people: people/israelites
-home: place/ramah   # Ramathaim-zophim, hill country of Ephraim
+home: place/ramah   # al-Ram, Benjamin (decided 2026-12-18); birthplace Ramathaim-zophim, Ephraim, flashback only
 lifespan: "c. 1100s–1010s BCE [DRAMA estimate on the conventional chronology; the text gives no ages or dates]"
 first_text: 1 Sam 1:20
 last_text: 1 Sam 28:20 (in life, death 25:1)
@@ -32,7 +32,7 @@ status: fact-checked (Codex, 2026-12-17)
 - "The word of Samuel came to all Israel" opens the Ark story [DOC: 1 Sam 4:1], but he takes no active part in the capture and return [DOC: 1 Sam 4–6].
 - About twenty years later he gathers Israel at Mizpah. The Philistines attack, thunder routs them, and he sets up the stone "Ebenezer" ("hitherto hath the LORD helped us") [DOC: 1 Sam 7:2–12].
 - Judges Israel on a yearly circuit (Bethel, Gilgal, Mizpah) with his home and an altar at Ramah [DOC: 1 Sam 7:15–17].
-- Old. His sons Joel and Abijah (KJV "Abiah"), judges at Beersheba, take bribes and pervert justice: priestly corruption again in the next generation, though a different sin from Eli's sons' abuse of the sacrifices. The elders demand a king "like all the nations" [DOC: 1 Sam 8:1–5, 8:19–20].
+- Old. His sons Joel and Abiah, judges at Beersheba, take bribes and pervert justice: priestly corruption again in the next generation, though a different sin from Eli's sons' abuse of the sacrifices. The elders demand a king "like all the nations" [DOC: 1 Sam 8:1–5, 8:19–20].
 - Anoints Saul privately with a vial of oil [DOC: 1 Sam 9:27–10:1], then presents him publicly at Mizpeh through successive selections of tribe, family and man, usually understood as a lot [DOC: 1 Sam 10:17–24; PLAUS: "lot" is interpretive], and renews the kingdom at Gilgal [DOC: 1 Sam 11:14–15].
 - Farewell speech: "I am old and grayheaded." He calls down thunder and rain in wheat harvest [DOC: 1 Sam 12:2, 12:16–18].
 - Rebukes Saul at Gilgal: Saul waited the seven days but offered the sacrifice himself before Samuel arrived, against the command [DOC: 1 Sam 10:8, 13:8–14], and again over Amalek. Saul grabs his robe and it tears. Samuel: "The LORD hath rent the kingdom of Israel from thee this day" [DOC: 1 Sam 15:27–28].
@@ -122,7 +122,7 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 ## 9. Places
 
-`place/ramah` (home, birthplace, altar, Naioth, grave) · `place/shiloh` (childhood, the call) · `place/mizpah` (assembly, Ebenezer victory, Saul by lot) · `place/bethel`, `place/gilgal` (the circuit; Saul rebuked; Agag) · `place/zuph` (where Saul's donkey search ends, 1 Sam 9:5) · `place/bethlehem` (David) · `place/endor`.
+`place/ramah` (al-Ram: home, altar, Naioth, grave; birthplace Ramathaim-zophim in Ephraim, flashback only) · `place/shiloh` (childhood, the call) · `place/mizpah` (assembly, Ebenezer victory, Saul by lot) · `place/bethel`, `place/gilgal` (the circuit; Saul rebuked; Agag) · `place/zuph` (where Saul's donkey search ends, 1 Sam 9:5) · `place/bethlehem` (David) · `place/endor`.
 
 ## 10. Under-told details (episode hooks)
 
@@ -148,4 +148,6 @@ Look rules: natural light, Iron Age hill country, documentary realism; no halos,
 ## 12. Open questions
 
 - Resolved by Codex (2026-12-17): *me'il* in all three verses; 4QSam-a "Nazirite" at 1:22 (the LXX at 1:11 adds no wine *and strong drink*); Josephus gives age twelve.
-- Samuel's tribe: Ephraimite geography (1:1) versus the Kohathite genealogy (1 Chr 6:33–38). How do we present it? (decision)
+- Decided (Cody, 2026-12-18): Samuel's tribe. A Levite family living in Ephraim: 1:1 is where they lived, 1 Chr 6:33–38 is their descent (Levites lived among the tribes, Josh 21). One line in What's Real.
+- Decided (Cody, 2026-12-18): Samuel keeps his unaccented voice (§7); his sons follow him.
+- Decided (Cody, 2026-12-18): Samuel's home Ramah is al-Ram in Benjamin. Ramathaim-zophim (1:1, his birthplace) stays in Ephraim, flashback only.

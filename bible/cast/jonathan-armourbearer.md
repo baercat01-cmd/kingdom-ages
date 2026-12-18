@@ -81,4 +81,4 @@ Violence: as `jonathan-son-of-saul.md` §11 (Michmash). In `[YT]`, his face belo
 
 ## 12. Open questions
 
-- His weapon (default: club and sling; the shield is Jonathan's; no spear of his own, per 13:22).
+- Decided (Cody, 2026-12-18): his weapons are a club and sling; the shield is Jonathan's; no spear of his own, per 13:22.

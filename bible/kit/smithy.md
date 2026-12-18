@@ -57,4 +57,4 @@ Where Israel's farmers have to go "down to the Philistines" to sharpen their too
 
 ## 7. Open questions
 
-- Show any forging in Saul-era scenes, or only sharpening? (Suggested: mostly sharpening and repair; forging glimpsed.)
+- Decided (Cody, 2026-12-18): the smith mostly sharpens and repairs; forging is only glimpsed.

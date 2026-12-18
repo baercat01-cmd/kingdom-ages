@@ -20,7 +20,7 @@ Region files: `_overview.md` and the eight region files in this folder. Distance
 |---|---|---|
 | 1:1 | "a certain man of Ramathaim-zophim, of mount Ephraim" | "Mount Ephraim" is the hill country of Ephraim as a region, not one peak. Ramathaim's site is disputed (see the Ephraim file). |
 | 1:3 | "went up out of his city yearly to worship and to sacrifice unto the LORD of hosts in Shiloh" | "Went up": to a sanctuary, idiomatically; it says nothing about the slope of the road. |
-| 1:19 | "returned, and came to their house to Ramah" | Ramah here = Ramathaim of 1:1. |
+| 1:19 | "returned, and came to their house to Ramah" | The text treats Ramah as Ramathaim of 1:1. We show Samuel's adult home Ramah at al-Ram (Benjamin) and Ramathaim-zophim in Ephraim for flashback only (decided 2026-12-18). |
 | 4:1 | "pitched beside Eben-ezer: and the Philistines pitched in Aphek" | Aphek is on the coastal plain at the Yarkon springs. **If** Ebenezer was Izbet Sartah (a proposal), it sat in the western foothills opposite Aphek. The verse gives no terrain. |
 | 4:12 | "there ran a man of Benjamin out of the army, and came to Shiloh the same day with his clothes rent, and with earth upon his head" | About 31 km straight-line from Izbet Sartah, with roughly 600 m net climb over broken hill country. The route is unknown. |
 | 4:18 | "he fell from off the seat backward by the side of the gate" | A gate at Shiloh: a town gate or a sanctuary gate; not specified. |
@@ -44,7 +44,7 @@ Region files: `_overview.md` and the eight region files in this folder. Distance
 | 7:11 | "pursued the Philistines, and smote them, until they came under Beth-car" | "Under" Beth-car: below a height. Beth-car is unidentified. |
 | 7:12 | "Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Eben-ezer" | A set-up stone; size not given. Shen means "tooth" (a crag?) and is unidentified. |
 | 7:16 | "he went from year to year in circuit to Beth-el, and Gilgal, and Mizpeh" | Bethel and Mizpah are on the ridge. Which Gilgal is meant is debated; possibly the one near Jericho. |
-| 10:26 | "Saul also went home to Gibeah" | Gibeah's site is debated (Tell el-Ful vs Jaba). |
+| 10:26 | "Saul also went home to Gibeah" | Gibeah's site is debated (Tell el-Ful vs Jaba); we use Tell el-Ful (decided 2026-12-18). |
 | 11:5 | "Saul came after the herd out of the field" | Saul working the fields at Gibeah behind the cattle. |
 | 13:2 | "two thousand were with Saul in Michmash and in mount Beth-el, and a thousand were with Jonathan in Gibeah of Benjamin" | Michmash and "mount Bethel": the hill country north of the pass. |
 | 13:3 | "Jonathan smote the garrison of the Philistines that was in Geba" | |
@@ -228,5 +228,5 @@ Region files: `_overview.md` and the eight region files in this folder. Distance
 - Bees and honey together: Samson's lion [DOC: Judg 14:8].
 
 ## Open questions
-- 14:15: the text says the earth quaked. Do we show a physical tremor, or play the shaking through the panic (dust falling, men staggering)? (decision for the Michmash episode; either way don't add a cause the text doesn't give)
-- 23:15 "wood" or "Horesh": which reading do we show? (Suggested: Horesh as a place, with scrub on the hill, not a forest.)
+- Decided (Cody, 2026-12-18): 14:15 is a real tremor on screen (dust falling, stones sliding, men thrown off balance). No cause is given.
+- Decided (Cody, 2026-12-18): 23:15 is Horesh, a named hill with scrub, not a forest.

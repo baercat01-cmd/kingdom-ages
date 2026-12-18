@@ -51,7 +51,7 @@ How the pieces sit together. Ramah, Gibeah, Bethlehem, Michmash and the villages
 
 ## 4. Variants and ageing
 
-- **By size:** a hamlet (3–5 houses, one compound); the standard village; a larger town like Ramah or Gibeah with more houses, perhaps a larger central house for the leading family [DRAMA, bounded by PLAUS].
+- **By size:** a hamlet (3–5 houses, one compound); the standard village; a larger village like Ramah with more houses, perhaps a larger central house for the leading family [DRAMA, bounded by PLAUS]. Gibeah stays a modest hilltop village with one large pillared house for Saul's family, no fortress (decided 2026-12-18).
 - **By season:** winter mud and smoke; spring green; early-summer harvest bustle at the threshing floor; summer dust and roof-sleepers (show-look §3.3).
 - **Under threat:** people hiding in caves and pits [DOC: 1 Sam 13:6], the village emptied [DRAMA]; the village after a raid: burned roofs, scattered jars, dead animals (use `[YT]` distance rules).
 
@@ -77,4 +77,4 @@ Morning: smoke from the ovens, flocks going out, women to the spring with jars. 
 
 ## 9. Open questions
 
-- Which villages get the ring layout? (Suggested: none by default; only where a place's archaeology shows it.)
+- Decided (Cody, 2026-12-18): no ring layout by default; only where a place's archaeology shows it.

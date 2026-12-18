@@ -3,7 +3,7 @@ id: style/show-look
 type: style
 scope: whole series; tuned first for Seasons 0–2 (Samuel and Saul, c. 1100–1000 BCE)
 inherited_by: every image, video, restyle and upscale prompt; every map, title and lower-third
-status: draft (Codex fact-check applied; Cody's decisions of 2026-12-17 in section 10; God's voice still open)
+status: draft (Codex fact-check applied; Cody's decisions of 2026-12-17 and 2026-12-18 in section 10)
 ---
 
 # Show look: the director of photography's rulebook
@@ -399,7 +399,7 @@ Not a sand desert. Hill country of rocky ridges, scrub oak and terebinth woodlan
 - Night, toward dawn [PLAUS], the sanctuary dark, the "lamp of God" not yet gone out [DOC: 1 Sam 3:3]. The lamp is the key light.
 - When the voice comes: **the flame stops flickering** and stands still; ambient sound (crickets, a sheep, Eli's breathing) drops out [DRAMA]. Locked-off camera, slow push in on the boy's face as he listens.
 - The text says the LORD "came, and stood, and called" [DOC: 1 Sam 3:10]. Keep those words in the narration; show no figure; let the stillness and the boy's face carry it. The flame is our device, not the text's.
-- The voice itself: not a booming reverb and not an AI voice; how it's done is still open (10.2).
+- The voice itself: not a booming reverb and not an AI voice; Cody's narration voice, with the peak line on screen as scripture (decided, 10.2).
 
 **Judgment** (thunder at Mizpah [DOC: 1 Sam 7:10]; thunder and rain at wheat harvest [DOC: 1 Sam 12:17–18]; the earth trembling at Michmash [DOC: 1 Sam 14:15]; Dagon fallen [DOC: 1 Sam 5:3–4]; the tumours on Ashdod [DOC: 1 Sam 5:6]):
 - **Real weather at the wrong moment.** Wheat harvest is the start of the dry season; a storm then, called down by Samuel's prayer, is the sign. Shoot the clear sky first, then the storm building fast over the ridge, the harvesters looking up, the sheaves soaked.
@@ -668,9 +668,9 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 | 11 | Editing software | **Free DaVinci Resolve**, with the manual grain and halation builds (9.6); buy Studio only if those prove too slow |
 | 12 | Sweeping camera moves | **Yes to a handful of rented LTX-2.5 shots per episode**, once the test plan passes (2.7, 9.5) |
 
-### 10.2 Still open
+### 10.2 Decided by Cody (2026-12-18)
 
-1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), how do they reach the viewer? Options so far: Cody narrates them as quotation; the words appear on screen as scripture while the sound drops away; a treated voice; or a mix (on-screen text for the one peak line, Cody for the rest). Fixed so far: never an AI character voice, never a booming reverb, and never a face (charter). **Plan (Cody, 2026-12-17): try it out first.** When production starts, cut the Samuel call scene (1 Sam 3:1–14) once per option, with the same picture each time, then pick from what works on screen.
+1. **The voice of God.** Decided (Cody, 2026-12-18): a mix. Cody's narration voice carries God's words; the one peak line of a scene is shown on screen as scripture while the sound drops away. Still fixed: never an AI character voice, never a booming reverb, never a face (charter). **Test it on 1 Sam 8:7–9** ("they have not rejected thee, but they have rejected me"), the first line God speaks in our story, not on 1 Sam 3, which is now backstory.
 
 ---
 

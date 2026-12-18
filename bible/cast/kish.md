@@ -118,6 +118,6 @@ Per stage, add:
 
 ## 12. Open questions
 
-- **Genealogy.** Follow 1 Samuel (Ner = Kish's brother, Abner = Saul's cousin) on screen, with the Chronicles version in the What's Real comment? (default yes)
-- **Kish's town.** The text doesn't name it. Gibeah (Saul's house) or Zelah (the tomb)? Default Gibeah; the land layer may decide.
-- **Is Kish alive when Saul is king?** Unknown. Default: no on-screen appearance after 1 Sam 10.
+- Decided (Cody, 2026-12-18): genealogy follows 1 Samuel on screen (Ner = Kish's brother, Abner = Saul's cousin); the Chronicles version goes in What's Real.
+- Decided (Cody, 2026-12-18): Kish lives at Gibeah (Tell el-Ful), not Zelah (the tomb).
+- Decided (Cody, 2026-12-18): Kish is not seen on screen after 1 Sam 10.
