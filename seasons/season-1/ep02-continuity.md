@@ -2,6 +2,49 @@
 
 Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18; updated to script draft 2 after the Codex fact-check, research/reviews/2026-12-18-codex-ep02-script.md; and to script draft 3: four new scenes, long holds).
 
+## Draft 5 (2026-12-18): split, and the master calendar (supersedes the draft 4 table below)
+
+**Ep 2 now ends on the summons**; Mizpah (old Sc 29–41) moves to the proposed Ep 3 (`ep03-script.md`). Calendar and light as `ep01-continuity.md` "Draft 7". New or changed for the shot list:
+- **Cold open:** the servant waits far down the path (no look back). Saul bends his head "the way he bends to hear his father" (the motif from Ep 1).
+- **Day B, midday:** the road outside Ramah, **matching Ep 1's shot exactly** (same costume `costume/samuel-mantle` W1–W2, light, framing). Samuel isn't travelling (no `samuel-travel` here).
+- **Night B, Gibeah (new):** Ep 1's footsteps beat, then the **she-asses come home by themselves, the grey one first**. Kish comes out at night (`costume/kish-householder` W2, no mantle), counts them, a hand on the grey's neck; Ahinoam (pregnant); Jonathan in the doorway. Night, with the oven glow and moonlight.
+- **Day C, dawn:** Ep 1's gate scene from Samuel's side, wordless (the same set-ups, reversed).
+- **Day C, mid-morning (new):** a shepherd's fold below the town; Samuel (`costume/samuel-travel` W2, D2) lays a hand on a young animal; a **shepherd boy** drives it up. A townswoman: "He is here."
+- **Day C, the high place:** the preparations, the animal tethered; nothing offered yet.
+- **Day C, midday gate:** **an onlooker mending a wall** (`costume/crowd-villager` W2), who becomes the guest's neighbour at the feast; the servant's hand goes to his belt knot.
+- **The feast:** Samuel lifts his hands over the offering outside before anyone eats (no words).
+- **Night C:** the roof "of the house where Samuel lodges him"; Saul's feet off the end of the mat (rhymes with the hills).
+- **Day D:** Samuel's hands move from Saul's face to his shoulders; the servant waits at the fork below; at the oak, one man carries **three small kids (two in a sling, one under his arm)**; the loaf goes back into the bag, and **Saul carries the bag** (from Ep 1 Day 2); "the hill of God" is **Gibeah itself** (the Philistine post on the road below the town, the prophets in Gibeah's street, the high place above Gibeah); no gust.
+- **Home:** the grey she-ass at the front of the pen; Jonathan takes the bag off **Saul's** shoulder; the oil state is O2 (dull with dust, a dark edge), **not** "spreading".
+
+## Draft 4 (screenplay, 2026-12-18): what changed for continuity
+
+The script is now a drama (README Format row); the scene logs below hold for every surviving scene. New or changed:
+
+| Scene (script order) | Log | What's new |
+|---|---|---|
+| Cold open: the anointing | Sc 01 | Saul speaks one line after Samuel's: "I came looking for my father's donkeys." |
+| Day B: Samuel on a hill road | Sc 02 | Unchanged (`costume/samuel-travel` W2, D2) |
+| Day C morning: Samuel into town; the townswoman | Sc 05a | Unchanged |
+| Day C: the cook at the high place | Sc 03 | Now **Day C morning** with dialogue ("For whom?" "For a guest."); Samuel already washed, in `costume/samuel-mantle` W1 |
+| The gate meeting; the feast | Sc 04–07 | The servant pats the silver at his belt. A third guest line ("Benjamin. What is left of it.") |
+| Night C: the roof | Sc 08–10 | Samuel and Saul exchange two lines, then the talk goes out of earshot |
+| Day D dawn: the anointing and the signs speech | Sc 11–15 | Saul asks "Why me?" and gets no answer |
+| Rachel's tomb | Sc 17 | **Saul tells the servant the Ben-oni story**; the Gen 35 flash plays under his voice; the servant: "Benjamin. Us." |
+| The oak; bread on the road | Sc 18–19a | Saul asks the men where they're going |
+| The hill of God: the soldier; the prophets; the high place | Sc 19b, 20–23a | The servant: "In our own hills." |
+| The uncle; the homecoming | Sc 24–28 | Jonathan asks "From whom?" |
+| Night D: the roof with Ahinoam | Sc 28c | Unchanged |
+| **The summons** (restored, Cody 2026-12-18) | Sc 28a | **Restored.** Ahinoam (visibly pregnant) now looks at Saul at the end: the proposed split point |
+| Mizpah, Day M−1: the camp | Sc 29 | Late afternoon establishing |
+| **Night M−1: the Benjamin fire** (new) | Sc 28b (extended) | Kish, the uncle and Jonathan at a family fire (`costume/*` as Mizpah: W1 best mantles, hem dust), Saul apart; the uncle tells of Judg 20–21. Then the baggage lines, and Jonathan follows Saul |
+| Day M: the lot; the baggage; "God save the king"; the scroll | Sc 30–34 | Kish, the uncle and Jonathan speak during the search ("Where is he?" "Plainly, he is not here."); Jonathan finds his father under the packs |
+| The road home; the uncle; the sons of Belial | Sc 35–37a | Jonathan turns to the mockers; Saul's hand on his shoulder turns him back |
+| The morning after | Sc 38 | Unchanged |
+| End hook | Sc 39–41 | Unchanged |
+
+**Proposed split** (Notes for production in the script): if Cody splits, Ep 2 ends on Sc 28a and the Mizpah scenes open Ep 3; the continuity carries straight across (Saul in the washed farmer tunic with the O3 collar ghost; Ahinoam still pregnant).
+
 **Season and month:** late April into May [DRAMA; as Ep 1, `gibeah-kish-compound` §8]. Barley being cut on the warm slopes, wheat green to yellowing, grass drying, nights cool. Mizpah a week or two later [DRAMA]; Ep 3's Jabesh about a month after Mizpah (LXX/4QSam-a 11:1) and Gilgal at wheat harvest (12:17).
 
 **Story clock** [DRAMA unless tagged]:
@@ -163,7 +206,8 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 
 ## Act 3: Mizpah (Day M) and the road home
 
-### Sc 28a: The summons at Gibeah: CUT (2026-12-18, runtime trim; 10:17 stays in narration)
+### Sc 28a: The summons at Gibeah, Day M−1 morning (restored in draft 4, Cody 2026-12-18)
+- `gibeah-kish-compound`, morning light. A messenger (`costume/crowd-runner` W3, D3) at the lane gate. Saul in the yard with the oxen (farmer tunic W2 with the O3 ghost, D1–D2, H1); Kish at the pen; Ahinoam at the oven (**visibly pregnant**); Jonathan with the bow; the uncle at his own gate across the lane. Final hold on Ahinoam looking at Saul (8 s).
 
 ### Sc 28b: Night at Mizpah, Night M−1 (new, script draft 3) [DRAMA]
 - The camp edge at night: the **baggage lines** (`prop/mizpah-baggage`) and the tethered donkeys, exactly as they'll be next morning (Sc 31–32: **the same spot he hides in**). Fires dying; one fire up the hill where Samuel is. Moonlight or starlight only; firelight on Saul's face from the dying fires.
