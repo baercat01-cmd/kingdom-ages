@@ -160,3 +160,22 @@ Taken: Kingdom Age, Age of Kingdoms, Age of Iron, Iron Ages, Ancient Ages, Sword
 > **Kingdom Ages** · channel
 > **Kings of Israel** · show 1 (the kingdom age itself)
 > **Season 1: Give Us a King**
+
+**Cody, 2026-12-18: "I kind of like Kingdom Ages… maybe not that exact wording."**
+
+## Round 7: variants of Kingdom Ages
+
+All are free on YouTube and TikTok (bare handle), with the .com free. Checked 2026-12-18.
+
+| Name | Handle | Read |
+|---|---|---|
+| **The Kingdom Ages** | `@thekingdomages` · thekingdomages.com | The one he liked, with "The": it reads like the name of an era ("the Dark Ages") or a saga, and it **gets the .com**. |
+| Kingdoms & Ages | `@kingdomsandages` | The "X & Y" form Cody said could work: places and times |
+| Ages of Kingdoms | `@agesofkingdoms` | Flipped. More "history channel", and close to *Age of Empires* |
+| Thrones & Ages | `@thronesandages` | Rougher and more epic. Pulls fantasy and history fans ("Thrones"). A lighter biblical hint. |
+| Realms & Ages | `@realmsandages` | The most medieval and fantasy-leaning. Loses the biblical hint. |
+| Kingdom Annals | `@kingdomannals` | "The book of the chronicles of the kings of Israel" (1 Kgs 14:19): the record, signalling accuracy. Less epic. |
+
+Taken: Kingdom Era, Kingdoms of Old, Kingdoms Past, Ancient Kingdoms, Kingdom Chronicles, Kingdomtide.
+
+**Recommendation: The Kingdom Ages.** Same idea, a cleaner sound, and the matching .com.
