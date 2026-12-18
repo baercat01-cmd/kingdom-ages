@@ -1,7 +1,7 @@
 # S1 Ep 1: "Give Us a King": beat sheet
 
 Text: **1 Samuel 8:1–9:14**, with backstory from 1 Sam 3–7 in flashback.
-Target length: about 25 minutes (if we switch to 40-minute episodes, this becomes the first half of Ep 1; see the note at the end).
+Target length: about 25 minutes.
 Status: draft for Cody (2026-12-18).
 
 **Tags:** [DOC] = the text; [PLAUS] = research-based; [DRAMA] = our gap-fill.
@@ -217,14 +217,3 @@ That is roughly 15–20% of the runtime, on target.
 4. the servant had the money.
 
 **Two cuts:** nothing gory in this episode. The battle flashes are fast and at a distance in both cuts.
-
----
-
-## If we go to 40-minute episodes
-
-Ep 1 would run to the end of ch. 10 and add three things:
-- the feast and the anointing;
-- the three signs and "Is Saul also among the prophets?";
-- the lot at Mizpah, with Saul hiding among the baggage.
-
-It would end on "But he held his peace" (10:27). Everything above stays as the first half.

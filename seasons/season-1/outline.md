@@ -171,7 +171,7 @@ At one episode every 2–3 weeks (market research cadence, 30–60 min a day), S
 
 ## Open questions for Cody
 
-1. Seven episodes of about 25 minutes: right length and count?
+1. ~~Length and count~~ **Decided (Cody, 2026-12-18): 7 episodes × ~25 min.** Bingers get the season film; Season 2 may move to 40 min.
 2. **Launch order:**
    - The market research recommends Goliath as the first upload: a standalone, the strongest hook, with Gath and Qeiyafa as the archaeology. Then Season 1 runs in order.
    - Goliath is Season 2 material (1 Sam 17).
