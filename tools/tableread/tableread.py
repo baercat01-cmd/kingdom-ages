@@ -29,6 +29,7 @@ VOICES = {
     "MAN AT THE TOMB": [("am_eric", 1.0)], "MAN WITH THE BREAD": [("am_echo", 1.0)],
     "TOWNSMAN": [("am_eric", 1.02)], "TOWNSMAN 2": [("am_adam", 1.0)], "OLD MAN": [("bm_daniel", 0.95)],
     "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
+    "JOEL": [("am_echo", 0.98)], "RICH MAN": [("am_santa", 0.95)], "FARMER": [("am_eric", 0.93)], "HILL FARMER": [("am_adam", 1.05)],
     "EPHRAIM ELDER": [("bm_daniel", 0.95)], "SOUTHERN ELDER": [("am_eric", 0.93)], "BENJAMIN ELDER": [("am_adam", 0.97)],
     "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
     "CROWD": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)],
@@ -93,20 +94,56 @@ def speak(text, voices, cache):
     mix = sum(np.pad(t, (0, n - len(t))) for t in tracks) / (len(tracks) ** 0.5)
     return np.clip(mix, -1, 1)
 
+BEAT, BEAT_MORE = 3.5, 2.0   # screen time: first beat of an action paragraph, then each further detail in the same shot
+
+def beat_time(t):
+    """Screen time for an action/picture line: 3.5 s for its first sentence, 2 s per further sentence; an explicit
+    "Hold for N seconds" / "(N seconds)" adds N for that beat; "About N seconds" at the start is the total."""
+    m = re.match(r"\s*About (\d+) seconds", t)
+    if m:
+        return float(m.group(1))
+    if "(under the line)" in t:          # pictures that play under speech add no screen time
+        return 0.3
+    sentences = [x for x in re.split(r"(?<=[.!?])\s+", t) if re.search(r"[A-Za-z]", x)]
+    total = 0.0
+    for i, x in enumerate(sentences):
+        h = re.search(r"(\d+(?:\.\d+)?)\s*seconds", x)
+        total += min(float(h.group(1)), 20.0) if h else (BEAT if i == 0 else BEAT_MORE)
+    return max(total, 1.5)
+
 def seconds_in(t, default):
     m = re.search(r"(\d+(?:\.\d+)?)\s*(?:seconds|s\b)", t)
     return min(float(m.group(1)), 20.0) if m else default
 
 def parse(path):
-    """-> list of events: (kind, role, text, lineno, act)."""
-    ev, act, cont = [], "Start", None
-    for n, raw in enumerate(open(path, encoding="utf-8").read().splitlines(), 1):
+    """-> list of events: [kind, role, text, lineno, act].
+
+    Reads two formats: the narrated drafts (**NARR:** / **NAME (AI):** / **PICTURE:** lines) and the
+    screenplay drafts (### SLUGLINE, plain action paragraphs, a **NAME** cue line followed by dialogue).
+    """
+    ev, act, cont, speaker = [], "Start", None, None
+    lines = open(path, encoding="utf-8").read().splitlines()
+    for n, raw in enumerate(lines, 1):
         line = raw.strip()
         if line.startswith("## "):
             if "Notes for production" in line: break
-            act = line[3:].strip(); cont = None; continue
-        if not act or act == "Start" or line.startswith("#") or line == "---":
-            cont = None; continue
+            act = line[3:].strip(); cont = speaker = None; continue
+        if not act or act == "Start" or line == "---":
+            cont = speaker = None; continue
+        if line.startswith("### "):                       # screenplay slugline
+            ev.append(["scene", "SCENE", line[4:].strip(), n, act]); cont = speaker = None; continue
+        if line.startswith("#"):
+            cont = speaker = None; continue
+        if speaker is not None:                            # dialogue lines under a **NAME** cue
+            if line:
+                if speaker[2]: speaker[2] += " "
+                speaker[2] += clean(line); continue
+            ev.append(speaker[:]); speaker = None; continue
+        cue = re.match(r"^\*\*([A-Z][A-Z0-9 '\-]*?)(?:\s*\((?:V\.O\.|O\.S\.)\))?\*\*(?:\s*\*\([^)]*\)\*)?\s*$", line)
+        if cue:
+            name = cue.group(1).strip()
+            kind = "narr" if name in ("NARRATOR", "NARR") else "god" if name == "GOD" else "line"
+            speaker = [kind, "NARR" if kind == "narr" else name, "", n, act]; cont = None; continue
         m = re.match(r"\*\*([A-Z][A-Z0-9 '\-]*?)(?:\s*\(([^)]*)\))?(?:\s*`[^`]*`)?\s*:?\*\*:?\s*(.*)", line)
         if m:
             label, paren, body = m.group(1).strip(), m.group(2) or "", m.group(3)
@@ -132,8 +169,12 @@ def parse(path):
             cont[2] = (cont[2] + " // " + clean(line)).strip(" /")   # narration paragraph break
         elif not line:
             pass
+        elif not line.startswith(("-", "|", ">", "**")):   # screenplay action paragraph
+            ev.append(["action", "ACTION", clean(line), n, act]); cont = None
         else:
             cont = None
+    if speaker is not None:
+        ev.append(speaker)
     return ev
 
 def build(script, out_dir):
@@ -143,15 +184,20 @@ def build(script, out_dir):
     name = os.path.splitext(os.path.basename(script))[0]
     audio, cues, t = [], [], 0.0
     for kind, role, text, n, act in parse(script):
-        if kind == "picture": a = silence(seconds_in(text, PIC_DEFAULT))
+        if kind in ("picture", "action"): a = silence(beat_time(text))
+        elif kind == "scene": a = silence(0.6)
         elif kind == "sound": a = silence(seconds_in(text, SOUND_DEFAULT))
         elif kind == "screen": a = silence(SCREEN_DEFAULT if role.startswith("ON") else 1.5)
         elif kind == "narr": a = np.concatenate([speak(text, [NARRATOR], cache), silence(0.5)])
         elif kind == "god":
             a = np.concatenate([silence(GOD_GAP), speak(text, [(NARRATOR[0], GOD_SPEED)], cache), silence(GOD_GAP)])
         else:
-            key = role if role in VOICES else re.sub(r"\s*\d+$", "", role)
-            a = np.concatenate([speak(text, VOICES.get(key, [("am_echo", 1.0)]), cache), silence(0.5)])
+            if " AND " in role:   # e.g. SAUL AND SERVANT: both voices together
+                vs = [v for r_ in role.split(" AND ") for v in VOICES.get(r_.strip(), [])] or [("am_echo", 1.0)]
+            else:
+                key = role if role in VOICES else re.sub(r"\s*\d+$", "", role)
+                vs = VOICES.get(key, [("am_echo", 1.0)])
+            a = np.concatenate([speak(text, vs, cache), silence(0.5)])
         if not text and kind in ("narr", "god", "line"):
             continue
         cues.append({"t": round(t, 2), "dur": round(len(a) / SR, 2), "kind": kind, "who": role,
@@ -177,6 +223,13 @@ def build(script, out_dir):
         for c in cues:
             txt = c["text"] if c["kind"] in ("narr", "god", "line") else f"_{c['text'][:120]}_"
             f.write(f"| {mmss(c['t'])} | {c['who']} | {txt.replace('|', '/')} | {c['line']} |\n")
+    spoken = {k: sum(c["dur"] for c in cues if c["kind"] == k) for k in ("narr", "god", "line")}
+    tot = sum(spoken.values()) or 1
+    split = (f"spoken time {mmss(tot)} (narration {spoken['narr']/tot:.0%}, God {spoken['god']/tot:.0%}, "
+             f"characters {spoken['line']/tot:.0%}); estimated screen time {mmss(t)}")
+    with open(os.path.join(out_dir, "cues.md"), "a", encoding="utf-8") as f:
+        f.write(f"\nSpoken-time split: {split}.\n")
+    print("SPLIT", split)
     print("TOTAL", mmss(t), "| 10% faster:", mmss(sum(fast.values())))
     [print(f"  {a_}: {mmss(d)} | {mmss(fast[a_])}") for a_, d in acts.items()]
     player(out_dir)

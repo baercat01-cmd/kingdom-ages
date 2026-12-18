@@ -1,6 +1,25 @@
 # S1 Ep 1: "Give Us a King": continuity log
 
-Built from `ep01-script.md` (draft 2) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`. Status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md; updated for script draft 4).
+Built from `ep01-script.md` (draft 2) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`. Status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md; updated for script draft 4; draft 5 restructure mapped in the first section).
+
+## Draft 5 (screenplay, 2026-12-18): what changed for continuity
+
+The script is now a drama (README Format row). **The scene logs below still hold for every scene that survives; this section lists the new order and what's new.** Scene numbers below are the existing ones.
+
+| New order | Scene | Old log | What's new |
+|---|---|---|---|
+| Cold open 1 | Aerial map, context voice-over | Sc 03 (map) | Ends on Beersheba |
+| Cold open 2 | **Beersheba: the case of the well** | Sc 15 | Now a dialogue scene. **The farmer** (`costume/crowd-villager`, W3, D2, patched mantle, sunburnt) **is the same man as the southern elder** of Sc 17a and Sc 18: one actor, one face, his hem picking up red-brown hill dust over the pale buff loess as he travels north. The **rich man** (`costume/crowd-householder-rich` W1) and **his servant** (who passes `prop/joel-bribe-silver`). Witnesses in the crowd. A well-head visible at the edge of frame is optional [DRAMA] |
+| Act 1 | Ridge roads; the elders' camp at the spring | Sc 17, Sc 17a | The farmer walks alone among the elders on the road. At the fire the Benjamin elder listens and doesn't speak |
+| Act 1 inserts (flashbacks, V.O. by the elders) | Ebenezer and the Ark; Eli at Shiloh; Dagon; Mizpah and the stone | Sc 04–08, 10, 13 | Shiloh's smoke (Sc 09), the cart and cows (Sc 11), Beth-shemesh (Sc 12) and the circuit dissolves (Sc 14) are **cut**. At Mizpah, Samuel (judge stage) **speaks** 7:12 on camera with his hand on the new stone |
+| Act 2 | Day 1 demand | Sc 18 | Samuel speaks first ("What has happened?") and last ("Stay in Ramah tonight"); the southern elder pushes to the front |
+| Act 2 | Night 1: Samuel's prayer, God's words, the Shiloh flash | Sc 01, Sc 02, Sc 19 | **Sc 01 is no longer the cold open**: it plays here, once. Samuel prays aloud [DRAMA]; same state as Sc 01 |
+| Act 2 | Day 2 dawn: the Ebenezer stone | Sc 19a | Samuel says "Hitherto" |
+| Act 2 | Day 2: the warning; the montage; "Nay" | Sc 20–28 | Two crowd beats: a young man grins at "chariots" and his father cuffs him; the Judah elder mutters about the Philistines |
+| Act 2 | Night 2 roof; Day 3 gate; empty courtyard | Sc 29–31 | Samuel speaks the elders' words back on the roof; the Ephraim elder asks "And the king?" |
+| Act 3 | Day 0: the pen, Kish calls "Saul!", the doorway | Sc 32 | Saul and Kish speak |
+| Act 3 | Night 0; Day A farewell; montage 1 with the hill farmer; Night A; montage 2; Zuph rock; the girls; the climb | Sc 32a, 32b, 33–36 | A farmer at a terrace wall (`costume/crowd-villager` W2) shakes his head and points north (no line); the girls' question is asked by **both** men together. At midday on Day A they share the first of the three loaves (on screen) |
+| End hook | The street | Sc 37–38 | Unchanged |
 
 **Season and month:** late April [DRAMA; reasoning in `gibeah-kish-compound` §8]. Barley ripening and the first of it being cut on the warmer slopes, wheat still green, grass drying, nights cool.
 

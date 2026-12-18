@@ -171,7 +171,7 @@ Every detail planted in a story episode gets a payoff, either inside the story (
 
 | Plant (where) | Payoff (where) |
 |---|---|
-| Jonathan, about 18, stringing a bow; "one day all Israel would know that boy's name" (Ep 1) | Geba and Michmash (Ep 4–5); the bow given to David (18:4); "the bow of Jonathan turned not back" (2 Sam 1:22) |
+| Jonathan, about 18, with his bow at the farewell (Ep 1; draft 5 drops the narrated "one day all Israel would know that boy's name") | Geba and Michmash (Ep 4–5); the bow given to David (18:4); "the bow of Jonathan turned not back" (2 Sam 1:22) |
 | Ahinoam's three loaves; "two days" (Ep 1) | The bread runs out (9:7, Ep 1); Saul comes home with bread from the men going up to Bethel (10:4): "This is not mine." "No. A gift." (Ep 2) |
 | "We'll be back by tomorrow night" (Ep 1) | Ahinoam: "Tomorrow night, you said." He comes home a different man, with oil in his hair she sees and doesn't ask about (Ep 2, 10:9–16) |
 | Samuel's list: "he'll take your donkeys" (Ep 1) | Saul sent to find donkeys (Ep 1); later kings take it all (Solomon's forced labour, 1 Kgs 5:13; 12:4): Threads |
