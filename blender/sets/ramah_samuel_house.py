@@ -21,6 +21,8 @@ night1 = collection("EP01_night1", hide=True)   # cold open: Samuel on his mat
 night2 = collection("EP01_night2_roof", hide=True)
 day3 = collection("EP01_day3_gate", hide=True)    # Samuel on the mounting stone, the crowd in the street
 endhook = collection("EP01_endhook_street", hide=True)
+gate_meet = collection("EP01_d7_gate_meeting", hide=True)  # Ep 1 draft 7 end / Ep 2 Day C: Saul just inside the town gate
+roof_two = collection("EP02_roof_two_shot", hide=True)     # Ep 2 Night C: Samuel and Saul at the parapet
 for n in ("EP01_day2_packed", "EP01_day3_empty", "EP02_roof_bed"):
     collection(n, hide=True)  # empty: dress later; toggle, don't rebuild
 cams = collection("CAMERAS")
@@ -197,6 +199,13 @@ use(endhook)
 mannequin("Saul_endhook", H["saul"], 46.0, 7.3, 180, "saul", z=street_z(46.0))
 mannequin("Servant_endhook", H["servant"], 46.6, 8.4, 180, "servant", z=street_z(46.6))
 mannequin("Samuel_endhook_gate", H["samuel"], 19.6, 7.8, 0, "samuel", z=street_z(19.6))
+use(gate_meet)  # draft 7: Saul has just stepped into the gate; Samuel stops in front of him instead of passing
+mannequin("Saul_in_gate", H["saul"], 57.4, 7.3, 180, "saul", z=street_z(57.4))
+mannequin("Servant_in_gate", H["servant"], 57.9, 8.5, 180, "servant", z=street_z(57.9))
+mannequin("Samuel_stops", H["samuel"], 56.4, 7.6, 0, "samuel", z=street_z(56.4))
+use(roof_two)
+mannequin("Samuel_roof_two", H["samuel"], 8.25, 3.9, 0, "samuel", z=ROOF)
+mannequin("Saul_roof_two", H["saul"], 8.25, 5.0, 0, "saul", z=ROOF)
 
 # ================================================================ CAMERAS (set sheet §8)
 use(cams)
@@ -212,6 +221,14 @@ camera("R8_mounting_stone", (26.0, 7.6, zs + 1.6), (18.45, 9.0, 1.7), 50)
 camera("R9_empty_courtyard", (10.2, 12.0, 1.5), (15.8, 6.2, 1.4), 35)
 zs = street_z(50.0)
 camera("R10_endhook_street", (50.0, 7.8, zs + 1.6), (19.0, 7.8, 0.6), 70)
+# added 2026-12-18 for the Ep 1 draft 7 and Ep 2 shot lists
+camera("R7b_roof_two_shot", (5.0, 4.5, ROOF + 1.7), (12.0, 4.4, ROOF + 1.2), 35)
+camera("R8b_reverse_over_crowd", (17.9, 9.5, MOUNT_H + 1.75), (30.0, 7.8, street_z(30.0) + 1.2), 50)
+camera("R8c_behind_ephraim_elder", (21.2, 8.2, street_z(21.2) + 1.6), (18.45, 9.05, MOUNT_H + 1.45), 50)
+camera("R13_gate_up_street", (59.4, 8.7, street_z(58.0) + 1.6), (20.0, 7.8, street_z(20.0) + 1.4), 50)
+camera("R13b_gate_side_on", (54.2, 6.8, street_z(54.2) + 1.6), (57.2, 7.9, street_z(57.2) + 1.5), 35)  # from the street, Samuel's left
+zs = street_z(51.0)
+camera("R13c_samuel_pov_gate", (51.0, 7.7, zs + eye(H["samuel"])), (57.5, 7.6, street_z(57.5) + 1.6), 50)
 camera("TOP_plan", (20, 7, 60), (20, 7, 0), 50, ortho_scale=46)
 door_sec = camera("CHECK_door_section", (9.0, DOOR_Y - 0.4, 1.0), (9.0, DOOR_Y + 5, 1.0), 50, ortho_scale=3.2)
 door_sec.data.clip_start = 0.01
@@ -233,9 +250,14 @@ check("40 elders fit the courtyard", N_ELDERS == 40, f"placed {N_ELDERS} at ~0.7
 check("Street drop", True, f"{-street_z(58):.1f} m from Samuel's gate to the town gate over 40 m")
 
 finish(sc, __file__, ["TOP_plan", "R4_back_of_crowd", "R6_from_kin_roof", "R1_coldopen_lamp", "R7_roof_parapet",
-                      "R8_mounting_stone", "R10_endhook_street", "CHECK_door_section"], "ramah",
+                      "R8_mounting_stone", "R10_endhook_street", "CHECK_door_section",
+                      "R7b_roof_two_shot", "R8b_reverse_over_crowd", "R8c_behind_ephraim_elder", "R13_gate_up_street",
+                      "R13b_gate_side_on", "R13c_samuel_pov_gate"], "ramah",
        views={"R1_coldopen_lamp": ["EP01_night1"], "R4_back_of_crowd": ["EP01_day1_elders"],
               "R6_from_kin_roof": ["EP01_day1_elders"], "R7_roof_parapet": ["EP01_night2_roof"],
               "R8_mounting_stone": ["EP01_day3_gate"], "R10_endhook_street": ["EP01_endhook_street"],
               "CHECK_door_section": ["EP01_day1_elders"],
+              "R7b_roof_two_shot": ["EP02_roof_two_shot"], "R8b_reverse_over_crowd": ["EP01_day3_gate"],
+              "R8c_behind_ephraim_elder": ["EP01_day3_gate"], "R13_gate_up_street": ["EP01_d7_gate_meeting"],
+              "R13b_gate_side_on": ["EP01_d7_gate_meeting"], "R13c_samuel_pov_gate": ["EP01_d7_gate_meeting"],
               "TOP_plan": ["EP01_day1_elders", "EP01_day3_gate", "EP01_endhook_street"]})

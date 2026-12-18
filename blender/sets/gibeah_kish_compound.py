@@ -22,6 +22,7 @@ figs = collection("SCALE_figures")
 blk_door = collection("BLOCK_G4_saul_doorway", parent=figs)
 blk_pen = collection("BLOCK_pen_scene", parent=figs)
 blk_line = collection("SCALE_lineup", parent=figs)
+blk_gate = collection("BLOCK_gate_pair_night", parent=figs)  # Night 0: Saul beside Kish at the pen gate
 cams = collection("CAMERAS")
 
 # ---------------------------------------------------------------- numbers from the sheet
@@ -219,6 +220,9 @@ mannequin("Kish_at_pen", H["kish"], 6.2, 18.0, 0, "kish")
 mannequin("Saul_at_pen", H["saul"], 7.2, 18.0, 180, "saul")
 mannequin("Servant_arriving", H["servant"], 10.5, 19.5, 180, "servant")
 mannequin("Average_man_bench", H["avg"], 18.6, 17.4, 200, "avg")
+use(blk_gate)
+mannequin("Kish_at_gate_night", H["kish"], 6.6, 16.6, 0, "kish")
+mannequin("Saul_at_gate_night", H["saul"], 7.4, 16.6, 0, "saul")
 use(blk_line)
 # line-up outside the compound for the height check (Kish's head vs Saul's shoulder)
 for i, k in enumerate(["saul", "kish", "avg", "servant"]):
@@ -243,6 +247,10 @@ camera("G5_over_saul", (7.55, 18.3, eye(H["saul"])), (6.2, 18.0, 1.5), 50)
 camera("G6_wide_two_shot", (4.0, 31.0, 1.6), (9.0, 16.0, 2.2), 35)
 camera("G7_servant_insert", (8.8, 19.9, 1.35), (10.5, 19.5, 1.15), 85)
 camera("G8_leaving_gate", (11.4, 17.0, 1.2), (18.75, 26.0, 1.0), 50)
+# added 2026-12-18 for the Ep 1 draft 7 and Ep 2 shot lists
+camera("G2r_pen_gate_from_inside", (6.8, 12.5, 1.2), (7.0, 18.5, 1.1), 35)   # Ep 2 Night B: the donkeys come in
+camera("G3n_gate_pair_from_yard", (8.6, 21.5, 1.55), (7.0, 14.0, 1.75), 50)  # Night 0: the height pair against the hills
+camera("G5r_over_kish", (4.9, 18.55, eye(H["kish"])), (7.2, 18.0, 1.85), 50)  # reverse of G5: Saul's first line
 camera("TOP_plan", (16, 13.5, 60), (16, 13.5, 0), 50, ortho_scale=56)
 door_sec = camera("CHECK_door_section", (14.45, 15.6, 1.2), (10.0, 15.6, 1.2), 50, ortho_scale=3.6)
 door_sec.data.clip_start = 0.01
@@ -270,8 +278,10 @@ for d in (8, 10, 14):  # upper-room sight line from a 1.6 m eye straight out fro
     check(f"Upper room visible from {d} m", seen > 0 if d > 8 else True, f"{max(seen,0):.2f} m of it shows above the facade parapet")
 
 finish(sc, __file__, ["TOP_plan", "G4_doorway", "G6_wide_two_shot", "G3_kish_at_pen", "G2_empty_pen",
-                      "CHECK_door_section", "CHECK_heights"], "gibeah",
+                      "CHECK_door_section", "CHECK_heights", "G2r_pen_gate_from_inside", "G3n_gate_pair_from_yard",
+                      "G5r_over_kish"], "gibeah",
        views={"G4_doorway": ["BLOCK_G4_saul_doorway"], "CHECK_door_section": ["BLOCK_G4_saul_doorway"],
               "G2_empty_pen": [], "G3_kish_at_pen": ["BLOCK_pen_scene"], "G6_wide_two_shot": ["BLOCK_pen_scene"],
-              "CHECK_heights": ["SCALE_lineup"],
+              "CHECK_heights": ["SCALE_lineup"], "G2r_pen_gate_from_inside": [],
+              "G3n_gate_pair_from_yard": ["BLOCK_gate_pair_night"], "G5r_over_kish": ["BLOCK_pen_scene"],
               "TOP_plan": ["BLOCK_G4_saul_doorway", "BLOCK_pen_scene", "SCALE_lineup"]})

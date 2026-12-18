@@ -87,11 +87,13 @@ Shot list: `ep01-shots.csv` (UTF-8, one row per shot). **Rebuilt 2026-12-18 for 
 | Palace kitchen | 1 | |
 | Roads and hills (terrain/benjamin) | | The two-track fork, the Day 2 road outside Ramah (**save its full recipe: Ep 2 resumes this exact shot**), the fork below Ramah on Day 3, the Zuph rise |
 
-### Blender cameras to add
-- **R8b:** reverse of the mounting stone.
-- **R13:** inside the town gate, looking up the street.
-- **R13b:** in the gate, side-on, for Saul stepping aside.
-- G3 relit for night (the gate with the height pair).
+### Blender cameras (added 2026-12-18; Workbench previews in `blender/previews/`)
+- `R8b_reverse_over_crowd`, `R13_gate_up_street`, `R13b_gate_side_on` (Ramah); `G3n_gate_pair_from_yard` (Gibeah).
+- The Ramah set has a new staging collection, `EP01_d7_gate_meeting`: Saul just inside the town gate, and Samuel stopped in front of him.
+
+**Costumes and props:**
+- The crowd costume IDs are now written up in `bible/costumes/crowd.md`.
+- The servant's bag is now `prop/ahinoam-travelling-bag` (`bible/props/`), with its repair in every bag prompt.
 
 ## Rules applied in the prompts
 - **Trigger words** for the five face models only, and no scars, buckles, trousers or tiled roofs (both checked by script).

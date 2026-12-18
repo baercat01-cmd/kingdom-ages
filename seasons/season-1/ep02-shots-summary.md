@@ -25,7 +25,10 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 | **Total** | **289** | **22:28** |
 
 ## The bag (`prop/ahinoam-travelling-bag`)
-- **What it looks like:** the Ep 1 bread bag, with one repair. The prop spec doesn't describe the repair yet; **the prompts propose a patch of darker brown wool stitched on with red thread at one corner.** Cody or the props file can change this, but every bag prompt must then change with it.
+- **What it looks like:** decided from research in `bible/props/ahinoam-travelling-bag.md`:
+  - **an undyed cream wool bag, with a dark brown-black goat-hair patch whip-stitched in undyed wool thread on the lower front corner;**
+  - no dyed thread, which would be a status accent and an unnecessary dye claim;
+  - the same bag in every Ep 1 and Ep 2 shot.
 - **Seen clearly:** when Jonathan opens it at home (02-177).
 - **Match cut:** from Ahinoam lifting it off its peg (02-198) to Saul setting it down among hundreds at Mizpah (02-199).
 - **Not singled out** on the night at the baggage lines (02-216–221), so the morning's discovery stays a surprise.
@@ -104,11 +107,13 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 | The roof of Saul's house at Gibeah | 10 | The Gibeah set has the house but no roof dressing |
 | The fold below Ramah, the fork, the terrace wall | | Terrain |
 
-### Blender cameras to add
-- **R13c:** Samuel's view into the town gate. This is the reverse of Ep 1's R13 and R13b.
-- **R8 reversed:** from behind the Ephraim elder.
-- **G2 reversed at night:** the gate as the donkeys come in.
-- **A roof two-shot** on the R7 roof, matched on the Gibeah roof.
+### Blender cameras (added 2026-12-18; Workbench previews in `blender/previews/`)
+- **Ramah:** `R13c_samuel_pov_gate`, `R8c_behind_ephraim_elder`, `R7b_roof_two_shot`.
+- **Gibeah:** `G2r_pen_gate_from_inside`.
+- **Staging collection** `EP02_roof_two_shot` (Ramah).
+- **Still to build:** the Gibeah roof that matches R7b. Saul's roof isn't dressed yet.
+
+**Crowd costume IDs:** now written up in `bible/costumes/crowd.md`.
 
 ## Rules applied
 - **Trigger words** go only on the five face models. No scars, buckles, trousers or tiled roofs in any prompt (checked by script).
