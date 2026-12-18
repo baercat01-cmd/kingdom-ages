@@ -1,0 +1,5 @@
+Two reference images are attached.
+Image 1 (samuel-combined-v3.png): use THIS MAN'S FACE exactly: an old, deeply lined, weathered face; worried open eyes; the small pale scar notch through his LEFT eyebrow; his full untrimmed grey beard; his age (about seventy-five).
+Image 2 (samuel-ref-v6-hair-combed.png): use THIS HAIR exactly: long grey hair neatly combed straight back from the forehead and temples, matte and dry (not shiny), tied at the nape with a cord, with long uncut ends that taper unevenly down his back. No braids, no dreadlocks, no wild flyaways.
+Keep image 2's pose, clasped hands, cream wool mantle with the dark-red hem band, stone pillar, oil lamp, darkness and lighting.
+Generate one photorealistic cinematic film still, 16:9 or the closest landscape size, with natural grain, soft rather than over-sharp, and no text. Save it in the current directory as samuel-ref-v7.png.
