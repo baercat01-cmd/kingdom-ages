@@ -50,7 +50,7 @@ Our standard set, to be varied per place. All numbers in this table are producti
 | Windows | Two or three small openings high in the walls, about 0.3–0.5 m, with wooden shutters; and, separately, one upper-storey window at least 0.6 × 0.8 m, big enough for a man to climb through (Michal's window) [DRAMA, bounded by DOC: 1 Sam 19:12] |
 | Fittings | A *tannur* oven in the courtyard (about 0.6–0.8 m across, clay, open-topped); a hearth; two saddle querns; a warp-weighted loom against a wall with a row of clay loom weights; storage jars in the broad room; sleeping mats, rolled by day |
 
-**The oven (*tannur*):** a clay cylinder narrowing to the top, fire in the bottom, flat loaves slapped onto the inside wall [PLAUS: Gur-Arieh et al.; `people/israelites-iron-i` §4]. Not a domed bread oven with a door.
+**The oven (*tannur*):** a clay cylinder narrowing to the top, fire in the bottom, flat loaves slapped onto the inside wall [PLAUS: Gur-Arieh et al.; `people/israelites-iron-i` §4]. Not a domed bread oven with a door. On screen: the outside is charred black, cracked and re-plastered in patches (Cody liked Gemini's oven texture, 2026-12-18). The loaves come out thin and **curved to the oven wall**, blistered and browned on one side [PLAUS: the living tannur/tandoor method; Cody has eaten bread from such an oven in the Atlas Mountains].
 
 **The saddle quern:** a long flat lower stone (about 40–60 cm) on the ground and a hand stone rubbed back and forth by a kneeling woman [PLAUS: form; DRAMA: size]. Not a rotary hand mill (much later).
 
