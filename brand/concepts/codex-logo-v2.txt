@@ -1,0 +1,19 @@
+Round 2 of the logo for THE KINGDOM AGES (a cinematic, archaeology-grounded history-drama channel; first show "Kings of Israel"). Look at logo-A-seal.png and logo-C-gate.png in this directory: those are your round-1 concepts. The creator picked A (royal seal) and C (city gate) to develop. Make five new square 1024 x 1024 images, saved in this directory.
+
+Keep everything that worked: the near-black #1C1A17 background; bone white #EDE6D8; earthen red #8E2F22 as the single accent; and the wordmark exactly as in round 1: small "THE" above "KINGDOM AGES" in an old-style serif (Cormorant Garamond SemiBold spirit, all caps, wide spacing), with a small "KINGS OF ISRAEL" subline in a clean sans below. Keep the small avatar preview circle in the bottom right corner. Spell every word exactly.
+
+Same hard rules as before: no crosses, halos, doves, faces, light rays, gold bevel, chrome, parchment, or Trajan or Cinzel capitals. The icon must read at 98 px and at 24 px.
+
+The five images:
+
+1. logo-A2-crown-seal.png: A, refined. The crown should feel less like a generic "premium brand" crown: a simpler, older, hand-made diadem or band crown pressed into the clay. The seal should look like a real clay impression, with a slightly irregular edge, a raised rim and a subtle pressed texture, while staying a flat, clean logo shape.
+
+2. logo-A3-lion-seal.png: A, alternative emblem. A striding, roaring lion pressed into the clay seal, inspired by the real Iron Age seal "of Shema, servant of Jeroboam" found at Megiddo (a roaring lion in profile). Bold and simple, not a detailed illustration, with no lettering inside the seal.
+
+3. logo-C2-gate.png: C, refined to feel ancient Near Eastern rather than a medieval castle or chess rook. Two massive towers with a slight taper and stepped crenellations, as in the Assyrian Lachish reliefs, flanking a gate passage. The red element sits as the lintel or the shadow of the gate opening. The silhouette must not read as the letter H.
+
+4. logo-C3-gate-on-ground.png: C, alternative. A wide, low, frontal city gate and wall standing on a ground line or a low mound (a tell), with the dark gate opening in the centre and a thin red line for the horizon or the sun low behind it. Calm, monumental, simple.
+
+5. logo-AC-gate-seal.png: A and C combined. The round clay seal from A, with the simplified gate from C pressed into it as the emblem.
+
+When done, list the five filenames with one sentence each, then say which one you think is strongest and why.

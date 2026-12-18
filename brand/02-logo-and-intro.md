@@ -58,3 +58,17 @@ The name is locked as **The Kingdom Ages**, so the Iron & Clay concepts above ar
 | D | The lamp | An oil lamp with a red flame | Codex's own idea, but it reads as a genie lamp or gravy boat. Weak. |
 
 **Claude's recommendation:** combine A and C. **The gate inside the round seal**: the seal gives the avatar shape and the "ancient record" feel, and the gate makes it ours instead of another crown. Codex's wordmark (old-style serif caps, Inter subline) is good as it stands; the final version gets rebuilt as vector with the real Cormorant Garamond and Inter fonts.
+
+## Round 3 · A and C developed by Codex (2026-12-18)
+
+Cody asked to see A (seal) and C (gate) developed. Brief: `concepts/codex-logo-v2.txt`. Sheet: `concepts/logo-codex-v2-sheet.jpg` (top: A2, A3, AC; bottom: C2, C3).
+
+| | Concept | Claude's read |
+|---|---|---|
+| A2 | Crown seal, refined | The crown now reads as a toy or a loaf of bread. Weakest. |
+| **A3** | **Lion seal** (after the Megiddo seal "of Shema, servant of Jeroboam") | **Strongest.** Distinctive, reads at 24 px, and grounded in a real Israelite royal artifact. It carries the "Lion of Judah" (Gen 49:9; Rev 5:5) for believers without saying it, and a lion also works for every later kingdom, medieval heraldry included. Codex's pick too. **Watch:** lions are common in church logos, so the archaeological Megiddo look is what keeps it ours. |
+| AC | Gate in the seal | Clean, but at small size it reads as a castle tower or rook. Codex's runner-up. |
+| C2 | Gate, refined | A strong, ancient-looking silhouette (more Egyptian pylon than castle). A good secondary mark, for example on the end screen. |
+| C3 | Gate on a tell | The best scene, but too small and busy as an avatar. |
+
+**Recommendation: A3, the lion seal.** Next step once Cody picks: rebuild it as clean vector SVG with the real Cormorant Garamond and Inter fonts, then make the avatar, banner and thumbnail system from it.
