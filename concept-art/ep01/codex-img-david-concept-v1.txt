@@ -1,0 +1,13 @@
+Two images are attached ONLY as guides to the photographic style, colour, light and world of the series: saul-ref-v1.png (Saul) and jonathan-ref-v6.png (Jonathan, son of Saul). Do not copy either face. Make a SOLO concept portrait of a NEW character: David, the shepherd of Bethlehem, about nineteen, in the year he comes to Saul's court.
+The text describes him as "ruddy, and withal of a beautiful countenance, and goodly to look to" (1 Samuel 16:12; the Hebrew says literally "fair of eyes") and "ruddy, and of a fair countenance" (17:42). Make him genuinely handsome in a natural, real-person way (not a glossy model):
+- A ruddy, warm, sun-flushed complexion with light freckles across the nose and cheeks, olive-fair skin.
+- Thick, wavy DARK AUBURN hair (a deep red-brown, not bright ginger), shoulder length, worn loose, slightly windblown.
+- Strikingly beautiful eyes: large, bright, warm hazel-brown with long dark lashes, lively and intelligent.
+- A heart-shaped face: broad clean cheekbones narrowing to a neat pointed chin; straight, fine, slightly short nose; full, well-shaped lips; a short soft young auburn beard just along the jaw.
+- Medium height (about 172 cm), compact, wiry and quick: a shepherd's strong forearms and shoulders, lighter-built than a soldier.
+- Natural off-white, slightly uneven teeth; a confident, warm half-smile.
+He must look nothing like Jonathan (who has a long narrow face, dark brown curls tied in a knot, amber eyes) and nothing like Saul.
+Clothes: a plain undyed cream wool knee-length tunic, a rough brown wool shepherd's mantle, a wrapped and knotted cord belt (no buckle, no metal), a leather sling hanging from the belt, a small leather shepherd's bag (scrip) on a strap, a wooden staff, bare lower legs, worn leather sandals.
+Framing: portrait 2:3, from the knees up, standing, face toward the camera in a gentle three-quarter view, face large, sharp and evenly lit, nothing covering it. Alone.
+Background: dry hill-country pasture near Bethlehem with limestone outcrops and a few sheep far off, softly out of focus. Bright late-afternoon daylight in open shade.
+No scars, no jewellery, no harp, no crown, no buckles or metal fittings, no trousers, no tiled roofs or arches. Photorealistic documentary film still, natural film grain, real skin texture, no text. Save it in the current directory as david-concept-v1.png.
