@@ -125,3 +125,5 @@ None of round 3 landed. Cody's answers: **says what it is, a rough sound, a bibl
 > **Kings of Dust** · channel
 > **Kings of Israel** · first show
 > **Season 1: Give Us a King**
+
+**Cody, 2026-12-18: Kings of Dust rejected.** Read plainly, it means "kings of nothing": it belittles the kings the show takes seriously, David above all. Lesson for any future option: **the name must honour its subjects, never sneer at them.** That also rules out How the Mighty Fell and Empires of Dust, which read the same way.
