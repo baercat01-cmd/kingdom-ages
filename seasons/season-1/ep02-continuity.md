@@ -163,10 +163,7 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 
 ## Act 3: Mizpah (Day M) and the road home
 
-### Sc 28a: The summons at Gibeah, Day M−1 morning (new, script draft 3) [DRAMA; DOC: 10:17]
-- `gibeah-kish-compound`, morning light (§8). A messenger (`costume/crowd-runner` W3, D3: he's been running from village to village) at the lane gate.
-- Saul in the yard with the oxen: **farmer tunic washed (W1→W2 after a morning's work) with the O3 collar ghost**, D1–D2, H1. Kish at the pen; Ahinoam at the oven (**visibly pregnant**); Jonathan with the bow; the uncle at his own gate across the lane [DRAMA: he lives next door].
-- The she-asses in the pen. A yoke of oxen by the lean-to (`gibeah-kish-compound` §7, still there until Ep 3).
+### Sc 28a: The summons at Gibeah: CUT (2026-12-18, runtime trim; 10:17 stays in narration)
 
 ### Sc 28b: Night at Mizpah, Night M−1 (new, script draft 3) [DRAMA]
 - The camp edge at night: the **baggage lines** (`prop/mizpah-baggage`) and the tethered donkeys, exactly as they'll be next morning (Sc 31–32: **the same spot he hides in**). Fires dying; one fire up the hill where Samuel is. Moonlight or starlight only; firelight on Saul's face from the dying fires.
@@ -297,6 +294,6 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 3. **Two kinds of bread** (Sc 19, 28): Ahinoam's curved tannur loaves (Ep 1) vs the Bethel men's round loaves. The joke depends on telling them apart.
 4. **Golden hour** is the cold open (dawn anointing) only. Sc 11–14 before sunrise are blue-grey; the homecoming and the road home are warm but not golden.
 5. **Mizpah gap:** decide the number of days (it sets whether Saul's forearm scratch still shows). Suggest 7 days [DRAMA]: scratch a pink line, no scab.
-6. **Jonathan** has one line in Ep 2 (Sc 28b, "Father? You cannot sleep?") [DRAMA]. He's in five scenes: home, the summons, the night at Mizpah, the lot, the road.
+6. **Jonathan** has one line in Ep 2 (Sc 28b, "Father? You cannot sleep?") [DRAMA]. He's in four scenes: home, the night at Mizpah, the lot, the road.
 7. **The Bethel loaves** (Sc 19a, 28): two given at the oak; they share one on the road (Sc 19a); Ahinoam finds one round loaf, unlike her curved tannur loaves: "This is not mine." [DRAMA]
 8. **Long holds (script draft 3):** 8–10 s on the kiss (Sc 01), Rachel's pillar (Sc 17), the Spirit (Sc 22), Ahinoam seeing the oil (Sc 27), Saul standing at Mizpah (Sc 32) and "he held his peace" (Sc 37).

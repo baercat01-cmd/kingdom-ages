@@ -1,7 +1,7 @@
 # S1 Ep 2: "The Lost Donkeys": script
 
 Text: 1 Samuel 9:15–10:27 (threads: Gen 35:16–20; Judg 20–21; the 4QSam-a prologue to 1 Sam 11). Built from `ep02-beats.md`.
-Draft 3, 2026-12-18: four new gap-filled scenes, all [DRAMA] (the road after the oak; the summons at Gibeah; the night at Mizpah; the uncle on the road home), long holds on the big moments, and What's Real cut to about 2:30, after the AI table read came in short (Cody). Draft 2: Codex fact-check applied (research/reviews/2026-12-18-codex-ep02-script.md). Target 23–25 minutes at Cody's pace; runtime is measured by the table read (`tools/tableread/`).
+Draft 3, 2026-12-18: new gap-filled scenes, all [DRAMA] (the road after the oak; the night at Mizpah; the uncle on the road home; and others; the summons at Gibeah was cut to bring the runtime to about 23:30 at the AI pace, Cody's measured pace being about the same), long holds on the big moments, and What's Real cut to about 2:30, after the AI table read came in short (Cody). Draft 2: Codex fact-check applied (research/reviews/2026-12-18-codex-ep02-script.md). Target 23–25 minutes at Cody's pace; runtime is measured by the table read (`tools/tableread/`).
 
 **How to read this script:** as Ep 1.
 - **PICTURE:** what's on screen; set and cast IDs refer to the bible files.
@@ -76,7 +76,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **SOUND:** Footsteps on stone. The music drops out.
 
-**PICTURE:** Samuel stops. Close on his eyes as they find the tall man. Hold for 6 seconds.
+**PICTURE:** Samuel stops. Close on his eyes as they find the tall man. Hold for 3 seconds.
 
 **SOUND:** Silence again.
 
@@ -120,7 +120,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **SAMUEL (AI):** Look. / This was kept back for you. / Set it before you, and eat. / It has been kept for you for this very moment, / ever since I said I had invited the people. [9:24]
 
-**PICTURE:** Saul looks at the meat, at the room, at Samuel. Hold for 5 seconds. He eats. [DOC: 9:24 "So Saul did eat with Samuel that day"]
+**PICTURE:** Saul looks at the meat, at the room, at Samuel. Hold for 2 seconds. He eats. [DOC: 9:24 "So Saul did eat with Samuel that day"]
 
 **NARR:** The King James says / "…the shoulder, and that which was upon it, …" / The Hebrew word is usually translated thigh, / or leg. // In the law of Moses, / the right thigh of a peace offering / went to the priest who offered it. // We don't know if this was that portion. / We do know it was saved for Saul, / in front of all those guests.
 
@@ -232,7 +232,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **PICTURE:** The servant stares at him. Saul keeps walking.
 
-**PICTURE:** Late morning. A great oak alone on a ridge road (`land/hill-country-of-ephraim`, landmark trees), its shade a dark pool in the bright ground. Saul walks into the shade and stops. He sits on a root. Hold for 6 seconds. [DRAMA]
+**PICTURE:** Late morning. A great oak alone on a ridge road (`land/hill-country-of-ephraim`, landmark trees), its shade a dark pool in the bright ground. Saul walks into the shade and stops. He sits on a root. Hold for 3 seconds. [DRAMA]
 
 **NARR:** The second sign comes at a tree. // The King James calls the place "the plain of Tabor". / The Hebrew word means a big tree, / an oak or a terebinth. / A landmark, / the kind of place where people met.
 
@@ -272,7 +272,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **SAUL (AI):** *(a long beat)* Eat your bread. [DRAMA]
 
-**PICTURE:** The servant eats his bread. Saul looks north, the way they came. Hold for 6 seconds.
+**PICTURE:** The servant eats his bread. Saul looks north, the way they came. Hold for 3 seconds.
 
 **PICTURE:** Afternoon. The atlas map: the line reaches a hill above the road. Live: a hilltop town above terraces. Near the top, a few men in Philistine kit lounge at a stone outpost, watching the road: a short stretch of rough wall, a lookout, spears leaning against it (`peoples/philistines`). [DOC: 10:5 "the garrison of the Philistines"; DRAMA: its look]
 
@@ -392,23 +392,9 @@ Either way, / it stuck. / It became a saying in Israel: / "Is Saul also among th
 
 ## ACT 3: THE LOT (17:00–23:00)
 
-### The summons (about 45 s) [DRAMA: the messenger and every line; DOC: 10:17 Samuel called the people together]
+**PICTURE:** Some days later [DRAMA: the gap is unstated]. Mizpah, late afternoon (`place/mizpah`, Tell en-Nasbeh), a broad hilltop on the ridge road a few kilometres north of Gibeah. The tribes have come: a camp spread round the hill, tents and shelters, cooking smoke, donkeys tethered in lines, piles of packs and saddle-bags and sacks at the edge of the camp. Thousands of people. [DOC: 10:17 "Samuel called the people together unto the LORD to Mizpeh"; PLAUS: Tell en-Nasbeh as Mizpeh; DRAMA: the camp, its scale, `kit/tents-and-camps`]
 
-**PICTURE:** Some days later [DRAMA: the gap is unstated]. Gibeah, morning. Saul in the yard with the oxen. Kish at the pen. A runner comes up the lane, dusty, out of breath, and stops at the gate. (5 seconds)
-
-**MESSENGER (AI):** *(calling out, the words worn smooth from repeating them at every village)* Samuel calls all Israel to Mizpah, / to stand before the LORD. / Let every tribe come. [DRAMA: messenger and wording; DOC: 10:17–19, the summons]
-
-**PICTURE:** The messenger is already turning for the next village. In the yard, everyone looks at each other. Ahinoam at the oven. Jonathan with the bow. The uncle at his own gate across the lane. (4 seconds)
-
-**KISH (AI):** Then we go. / All of us. [DRAMA]
-
-**PICTURE:** The uncle looks across the lane at Saul. Saul looks at the ground. Hold for 6 seconds.
-
-**NARR:** Then word came / from Samuel.
-
-**PICTURE:** Mizpah, late afternoon (`place/mizpah`, Tell en-Nasbeh), a broad hilltop on the ridge road a few kilometres north of Gibeah. The tribes have come: a camp spread round the hill, tents and shelters, cooking smoke, donkeys tethered in lines, piles of packs and saddle-bags and sacks at the edge of the camp. Thousands of people. [DOC: 10:17 "Samuel called the people together unto the LORD to Mizpeh"; PLAUS: Tell en-Nasbeh as Mizpeh; DRAMA: the camp, its scale, `kit/tents-and-camps`]
-
-**NARR:** Samuel had called all Israel together, / to Mizpah.
+**NARR:** Then Samuel called all Israel together, / to Mizpah.
 
 ### The night before the lot (about 40 s) [DRAMA throughout]
 
@@ -511,13 +497,13 @@ And he was nowhere to be found.
 
 **PICTURE:** In the noise: Kish's face. Jonathan's face. The uncle's face. And Saul's: no smile. [DRAMA]
 
-**PICTURE:** Later (6 seconds). Samuel sitting with a scroll across his knees, writing with a reed pen; then rolling it, tying it, and carrying it to a place before the altar where it's laid up. [DOC: 10:25 "wrote it in a book, and laid it up before the LORD"; DRAMA: the scroll's look, the place]
+**PICTURE:** Later (3 seconds). Samuel sitting with a scroll across his knees, writing with a reed pen; then rolling it, tying it, and carrying it to a place before the altar where it's laid up. [DOC: 10:25 "wrote it in a book, and laid it up before the LORD"; DRAMA: the scroll's look, the place]
 
 **NARR:** Then Samuel told the people / "the manner of the kingdom", / wrote it in a book, / and laid it up before the LORD. // We don't have that book. // In the last episode, / Samuel told them what a king would take. / Now he wrote down / what kingship would mean. // We aren't told what he wrote.
 
 **PICTURE:** The camp breaking up; families loading donkeys, streams of people heading off down every road. [DOC: 10:25 "Samuel sent all the people away, every man to his house"]
 
-**PICTURE:** The road south to Gibeah, evening (8 seconds). Saul walking home. Behind him a group of men, armed with what farmers have, walking with him. [DOC: 10:26 "there went with him a band of men, whose hearts God had touched"; DRAMA: time, clothing, equipment]
+**PICTURE:** The road south to Gibeah, evening (4 seconds). Saul walking home. Behind him a group of men, armed with what farmers have, walking with him. [DOC: 10:26 "there went with him a band of men, whose hearts God had touched"; DRAMA: time, clothing, equipment]
 
 **NARR:** And Saul went home to Gibeah. // With him went / a band of men / "whose hearts God had touched."
 
@@ -583,7 +569,7 @@ And he was nowhere to be found.
 
 **NARR:** Then the scroll speaks / of about a month passing. // And Nahash came up / against Jabesh.
 
-**PICTURE:** Dawn. From Jabesh's wall: a dust cloud on the road, then an army spreading out round the hill. Nahash on his stool outside a tent, looking up at the town. The slow smile. Hold for 6 seconds. [DOC: 11:1, the encampment; DRAMA: dawn, dust, stool, smile]
+**PICTURE:** Dawn. From Jabesh's wall: a dust cloud on the road, then an army spreading out round the hill. Nahash on his stool outside a tent, looking up at the town. The slow smile. Hold for 4 seconds. [DOC: 11:1, the encampment; DRAMA: dawn, dust, stool, smile]
 
 **ON SCREEN:** "Then Nahash the Ammonite came up, and encamped against Jabeshgilead: …" 1 SAMUEL 11:1
 
@@ -603,23 +589,23 @@ And he was nowhere to be found.
 
 **1. How did they choose?**
 **PICTURE:** A diagram: Joshua 7: tribe → clan → household → man. 1 Samuel 10: Tribe of Benjamin → Family of Matri → Saul son of Kish.
-**NARR:** First the tribe of Benjamin was "taken". Then the family of Matri. Then Saul. It doesn't say how. It may have been by lot: Joshua uses the same Hebrew verb when Achan is singled out. The priests' Urim and Thummim may have been a kind of lot too. We don't know what Samuel used.
+**NARR:** First the tribe of Benjamin was "taken". Then the family of Matri. Then Saul. The account doesn't say how: perhaps by lot, the verb Joshua uses when Achan is singled out, or by the priests' Urim and Thummim. We don't know.
 
 **2. Where is Rachel's tomb?**
 **PICTURE:** The map: the traditional site on the Bethlehem road; the Benjamin border north of Jerusalem.
-**NARR:** Genesis says Rachel was buried "in the way to Ephrath, which is Bethlehem." First Samuel puts her tomb "in the border of Benjamin at Zelzah". The building on the Bethlehem road today is much later, and Zelzah's location remains uncertain. Scholars place the grave north of Jerusalem or near Bethlehem. We drew it north, on Saul's road. That's our choice.
+**NARR:** Genesis says Rachel was buried "in the way to Ephrath, which is Bethlehem." First Samuel puts her tomb "in the border of Benjamin at Zelzah". The building on the Bethlehem road today is much later, and Zelzah's location remains uncertain. We drew the grave north of Jerusalem, on Saul's road; others place it near Bethlehem. That's our choice.
 
 **3. The hill of God.**
 **PICTURE:** The map: Gibeah (Tell el-Ful), Geba (Jaba).
-**NARR:** The place Samuel calls "the hill of God" may be Saul's own Gibeah, or Geba nearby. The King James says "garrison". The Hebrew could mean officials, or even marker pillars. We pictured a Philistine lookout.
+**NARR:** The place Samuel calls "the hill of God" may be Saul's own Gibeah, or Geba nearby. For "garrison", the Hebrew could also mean officials, or marker pillars.
 
 **4. Prophets.**
 **PICTURE:** An ancient lyre; the Wenamun papyrus (open access).
-**NARR:** Here the prophets come down together with music. Later Samuel presides over a company of prophets, and elsewhere Elisha calls for a musician. An Egyptian story called the Report of Wenamun, set in the early eleventh century BC, tells of a god seizing a young nobleman during a sacrifice at Byblos. In Saul's story, the narrator names the Spirit of God.
+**NARR:** Later Samuel presides over a company of prophets, and Elisha calls for a musician. An Egyptian story, the Report of Wenamun, set in the early eleventh century BC, tells of a god seizing a young nobleman during a sacrifice at Byblos.
 
 **5. Small print, and what we filled in.**
 **ON SCREEN:** A list.
-**NARR:** "God save the king." The Hebrew literally means, "May the king live." The King James has Samuel talking with Saul on the roof; the Greek has a bed spread for him there. We showed both. Where the King James ends the chapter with Saul's silence, the Greek moves to a month passing, and a Hebrew scroll from Qumran, 4QSam-a, first tells of Nahash's earlier attacks. We drew on all three. // Our inventions: Samuel's welcome, the whispers at the feast, the Philistine soldier, Saul at the high place, the family scenes, the messenger, the night among the baggage and the morning after. We imagined what the servant noticed and asked, and the shared loaf. The account doesn't say which uncle spoke to Saul, or where; their second talk was ours. And the Bible says Saul hid among the baggage. We put donkeys there with him.
+**NARR:** "God save the king." In Hebrew, "May the king live." The talk on the roof is the Hebrew text; the bed there is the Greek. We showed both. Where the King James ends the chapter with Saul's silence, the Greek moves to a month passing, and a Hebrew scroll from Qumran, 4QSam-a, first tells of Nahash's earlier attacks. We drew on all three. // Our inventions: Samuel\'s welcome, the feast whispers, the Philistine soldier, Saul at the high place, the family scenes, the night among the baggage, the morning after, the servant\'s questions and the shared loaf. The account doesn\'t say which uncle spoke to Saul, or where. And the Bible says Saul hid among the baggage. We put donkeys there with him.
 
 **NARR:** Every verse is in the pinned comment, / with the map. // See you next time.
 
@@ -635,7 +621,7 @@ And he was nowhere to be found.
   - "Now all Israel / was looking for him." Dry. Don't wink.
   - "He'd gone home to Gibeah." Quiet, over black. (Ep 3 picks it up: "Saul came after the herd out of the field", 11:5.)
 - **GOD lines:** 9:16, 9:17, 10:18, 10:22: all verbatim KJV, Cody's voice, sound out. Only 9:16 and 10:22 get the on-screen scripture card (one peak per scene).
-- **AI voices needed:** Samuel; Saul; the servant; the man at the tomb; the man with the bread; two townsmen and an old man; the uncle; Kish; Ahinoam; Jonathan (eighteen, drowsy, one line at Mizpah); the messenger (a travelling runner, projecting a formal summons); the townswoman; the Philistine soldier (a foreign accent); two feast guests; the crowd (layered); the man at the wall. Voice design per `bible/cast/*` §7; extras plain Southern group.
+- **AI voices needed:** Samuel; Saul; the servant; the man at the tomb; the man with the bread; two townsmen and an old man; the uncle; Kish; Ahinoam; Jonathan (eighteen, drowsy, one line at Mizpah); the townswoman; the Philistine soldier (a foreign accent); two feast guests; the crowd (layered); the man at the wall. Voice design per `bible/cast/*` §7; extras plain Southern group.
 - **Shorts cut from this episode:**
   1. the anointing at dawn;
   2. Samuel answers before he's asked;
