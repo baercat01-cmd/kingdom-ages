@@ -161,7 +161,14 @@ Violence:
 
 ## 12. Open questions
 
-- **David and Jonathan.** The text uses covenant language ("loved him as his own soul", 18:1–3), a kiss and tears at parting (20:41) and "passing the love of women" (2 Sam 1:26). Readers argue over what it means; "love" is also standard treaty-loyalty language [PLAUS: Moran 1963 on covenant love]. Default: **show exactly what the text shows and add nothing in either direction** [DRAMA]. (decision for Cody)
+- **David and Jonathan: decided (Cody, 2026-12-18).** Their bond is a major thread of the series: play up the drama, the action and the friendship.
+  - Every scene the text gives is played as written [DOC: 18:1–4; 19:1–7; 20; 23:16–18; 2 Sam 1:17–27].
+  - **Gap-filling is allowed**, tagged [DRAMA]. Examples: training and sparring together, campaigns side by side while David leads Saul's men [PLAUS: 18:5, 13, 30], and Jonathan quietly working at court to keep his father from turning on David.
+  - **Rules:**
+    - Nothing may contradict the text.
+    - The text's own beats (the covenant, the robe and weapons, the arrows, the kiss and tears, the last meeting at Horesh, the lament) stay the peaks, and invented scenes build toward them.
+    - The bond reads as covenant brotherhood ("love" as loyalty, Moran 1963), with nothing added in either direction.
+    - Their covenant-love language goes in What's Real.
 - **Left-handed?** Benjamin's slingers are left-handed [DOC: Judg 20:16]; some Benjamite archers and slingers use either hand [DOC: 1 Chr 12:2]. Jonathan's handedness is unknown. Make him shoot left-handed as a tribal touch? Default no.
 - **Jonathan's mother.** Ahinoam is Saul's only named wife [DOC: 14:50]; default her as his mother, unstated on screen.
 - **Jonathan's wife.** Unnamed and absent from 2 Sam 4:4 (the nurse carries the boy). Default: not shown.
