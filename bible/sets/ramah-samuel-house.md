@@ -173,7 +173,7 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 
 - Terrain: al-Ram's hill from GLO-30; the compound near the top of the town, the street running down east to the town gate, and the high place on a low hill just outside the gate [DRAMA].
 - Modules: `kit/pillared-house` three-room variant at the dimensions in §3; kin house = kit poor variant (6 × 5 m); the street as a spline of compound-wall modules.
-- Scale figures: Samuel 1.65 m, Saul 1.90 m, the servant 1.58 m, a donkey. Check the mounting stone sightline: Samuel on it should clear the heads of 1.65 m men in the street.
+- Scale figures: Samuel 1.65 m, Saul 1.98 m, the servant 1.58 m, a donkey. Check the mounting stone sightline: Samuel on it should clear the heads of 1.65 m men in the street.
 - Dressing collections: `EP01_day1`, `EP01_night1`, `EP01_day2_packed`, `EP01_day3_empty`, `EP02_roof_bed`.
 - Crowds: 40 elders in the yard and about 40–60 more in the street on Day 2, as instanced figures for the depth pass; faces come from the stills.
 

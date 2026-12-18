@@ -74,7 +74,7 @@ status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex
 
 - "A choice young man, and a goodly" [DOC: 9:2]. *Tov*, "goodly", is also how the text describes David's looks (16:12) and is usually read as handsome [PLAUS: Hebrew *tov*].
 - "There was not among the children of Israel a goodlier person than he" [DOC: 9:2].
-- "From his shoulders and upward he was higher than any of the people" [DOC: 9:2, 10:23]: a head taller than everyone. He tops the *tallest* man present by that margin, so no arithmetic fixes his height; we cast him at about 190 cm against a rough 165 cm reference (`israelites-iron-i.md` §2) [DRAMA]. Test the look against Kish (180 cm) in the frame.
+- "From his shoulders and upward he was higher than any of the people" [DOC: 9:2, 10:23]: a head taller than everyone. He tops the *tallest* man present by that margin, so no arithmetic fixes his height; we cast him at about **198 cm** against a rough 163–168 cm reference (`israelites-iron-i.md` §2), so an average man's head comes to about his shoulder (about 162 cm) [DRAMA]. Kish is 168 cm. (Recast from 190 cm, Cody 2026-12-18.)
 - Strong enough to cut up a yoke of oxen [DOC: 11:7]; a fighter who keeps "any strong man" near him [DOC: 14:52].
 - His armour is big enough to put on David [DOC: 17:38]. That it didn't fit is often assumed; David's stated reason is only "I have not proved them" [DOC: 17:39]. Don't play a size joke as fact.
 - Lies "all along on the earth" at Endor [DOC: 28:20]: the tall body full length on the floor.
@@ -97,7 +97,7 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 | Hair | Black-brown, **thick and wavy, shoulder length**, worn loose or tied with a leather thong; grey comes in from stage 3 |
 | Beard | Full, thick, squared at the bottom; grey from the chin outward from stage 3 |
 | Build | **A head taller than everyone**; broad-shouldered, long-limbed, powerful; never fat; gaunt in stage 5 |
-| Height | **About 190 cm** [DRAMA] (see §2) |
+| Height | **About 198 cm** [DRAMA] (see §2) |
 | Hands | Very large, long-fingered, scarred knuckles; the right hand calloused from the spear shaft |
 | Marks | **A faint, thin, long-healed crescent scar on the right cheekbone**, barely visible, noticed only in close-up (continuity anchor; Cody 2026-12-18: subtle, never dramatic), from a farm accident in youth (never explained on screen) [DRAMA] |
 | Bearing | Stage 1: stoops a little to talk to people, shy of his height. Stage 2: stands to his full height. From stage 3: restless, never still, hand always on the spear |
@@ -207,7 +207,7 @@ Look rules: as `samuel.md` §11. No Roman or medieval armour, no chain mail, no 
 
 ## 12. Open questions
 
-- Decided (Cody, 2026-12-18): Saul is 190 cm, and no extra's head goes above Saul's shoulder line in any shot with him ("from his shoulders and upward", 9:2). Enforce it in prompts and in Blender.
+- Decided (Cody, 2026-12-18): Saul is 198 cm (recast from 190), and no extra's head goes above Saul's shoulder line in any shot with him ("from his shoulders and upward", 9:2). Enforce it in prompts and in Blender.
 - Decided (Cody, 2026-12-18): no size gag when David tries on the armour; the text says only "not proved", so David is uneasy in armour he hasn't tested [DRAMA].
 - Decided (Cody, 2026-12-18): Saul's spear head is bronze (iron is possible; Goliath's is iron).
 - **Who was Saul's armourbearer?** Unnamed. David was one once [DOC: 16:21]; don't imply it's him.

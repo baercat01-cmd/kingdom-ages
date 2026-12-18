@@ -238,7 +238,7 @@ Saul and servant W3, D3, sweat fresh over old dust; the town's walls above.
 
 ## Flags for the script and concept art
 
-1. **"His father comes up to his shoulder"** (Act 3) doesn't fit Kish at 180 cm and Saul at 190 cm: see `gibeah-kish-compound` §12, question 1.
+1. ~~"His father comes up to his shoulder"~~ Resolved: Decided (Cody, 2026-12-18): Saul recast at **198 cm** and Kish at **168 cm**.
 2. **Saul barefoot** in the v4 doorway prompt: he's setting out on a three-day hill search; put him in sandals.
 3. **"Ducks under the lintel"** (Act 3): play it as Cody decided: he **bows his head** under a 1.75 m door; he doesn't crouch.
 4. **Golden hour:** the script gives "harvest light" to the cart (Sc 11) and morning dust to the dismissal (Sc 30). Only one golden-hour sequence per episode (`show-look` §3.2): recommend the dismissal (Sc 30) gets it, the cart gets hard mid-morning harvest light.

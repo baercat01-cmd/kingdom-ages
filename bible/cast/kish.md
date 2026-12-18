@@ -56,7 +56,7 @@ All `[DRAMA]`. **Family marker** with Saul: the **deep cleft chin**, the broad s
 | Hair | Thinning white hair, cut short; a receding hairline (an elderly exception to the shoulder-length default) [DRAMA] |
 | Beard | White, full, square-cut like Saul's |
 | Build | Big-framed, broad-shouldered, still strong; a little stooped |
-| Height | About 180 cm: tall for his day, shorter than Saul [DRAMA] |
+| Height | **About 168 cm**, an ordinary man's height, with an old man's slight stoop; his head comes to about Saul's shoulder [DRAMA; recast from 180 cm, Cody 2026-12-18] |
 | Hands | Big, arthritic knuckles, a herdsman's staff always in one |
 | Bearing | Planted feet, arms folded or both hands on the staff |
 

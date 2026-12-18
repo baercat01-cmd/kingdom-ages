@@ -19,7 +19,7 @@ Cody approved every recommendation in this list on 2026-12-18. Each decision is 
 | 9 | Gilboa: late summer, thin waning moon; camp by Ein Harod, last stand on the ridge | `land/jezreel-valley-and-gilboa.md` |
 | 10 | Saul's bones lie under a tamarisk; 1 Chr's "oak" in What's Real | `land/gilead-and-jabesh.md` |
 | 11 | Gath follows the excavator (Maeir): a large walled city with a lower town | `peoples/philistines.md`, `land/philistine-coastal-plain.md` |
-| 12 | Saul is 190 cm; no extra's head above his shoulder line | `cast/saul.md` |
+| 12 | Saul is 198 cm (recast 2026-12-18; Kish 168 cm); no extra's head above his shoulder line | `cast/saul.md` |
 | 13 | Gilgal: Kh. el-Mafjir area, an open assembly ground with set stones | `land/jordan-valley-gilgal-jericho.md` |
 | 14 | Mizpah: Tell en-Nasbeh, with a note on Nabi Samwil | `land/benjamin-plateau-and-michmash.md` |
 | 15 | Jabesh-gilead: Tell el-Maqlub, with a note on Tell Abu al-Kharaz | `land/gilead-and-jabesh.md` |
