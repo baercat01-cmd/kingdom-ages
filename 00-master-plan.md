@@ -102,7 +102,8 @@ Plan the whole era thin first, then go deep where production starts.
 | Claude (Claude Code) | Showrunner and bible keeper: structure, writing, scripts, keeping the repo the single source of truth |
 | Codex (gpt-6.3-astra) | Independent research passes and the **fact-check reviewer**: every citation is checked by a model that didn't write it |
 | ChatGPT | Character sheets and reference images (strong at holding a face from a reference image) |
-| Free / open-source tools | Video, character voices, editing. Chosen in step 7, not before. |
+| Free / open-source tools | Recommended stack, all commercial-safe licenses (full detail in `reports/Open source film pipeline tools.md`): **ComfyUI** as the hub · **Z-Image Turbo** + **FLUX.2 klein 4B** for images · one **character LoRA** per person per age stage · **Wan 2.2** image-to-video with a speed LoRA · **Wan VACE** to turn Blender renders photoreal · **Blender + Copernicus terrain** for sets · **MapLibre** for the atlas · **Chatterbox / Qwen3-TTS** for character voices · **DaVinci Resolve** (free) for editing · **SeedVR2** for upscaling. Not adopted until the first test plan passes. |
+| Laptop vs rented | Drafts, stills, LoRA training, voices, upscaling and **all 18+ uncut passes run on the laptop overnight**. Final 720p shots run on rented GPUs (RunPod pay-as-you-go, est. ~$70–310/month at 1.5–2 episodes). Rented-GPU terms forbid violent content, which is why the uncut passes stay local. |
 
 Fact-check loop for every episode: one model writes, the other model checks each citation, and Cody spot-checks the verses on biblegateway.com. Only then does the "What's Real" comment get written.
 
