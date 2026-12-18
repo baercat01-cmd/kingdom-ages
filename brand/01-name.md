@@ -92,3 +92,17 @@ How it looks together:
 ## After Cody picks
 
 Reserve the handle on all four platforms the same day, even before launch (see `03-accounts.md`, to come). The `.com` for options 1–5 was unregistered on 2026-12-18 (RDAP check): ironagebible.com, kingdomandprophet.com, bedrockbible.com, beforetheexile.com, tellandtext.com. About $10–12 a year; buy it only on Cody's go-ahead.
+
+## Round 3 (Cody, 2026-12-18): no metal pairs, no ampersand logo
+
+Cody liked the grit of Iron & Clay but not two metals, and doesn't want a bare "&" as the logo. Every bare handle below is taken. All are free with `…history` on YouTube and TikTok, and the .com is free too. Preview: `concepts/logo-round2.png`.
+
+| Name | Handle | Root | Icon |
+|---|---|---|---|
+| **Feet of Clay** | `@feetofclayhistory` | Dan 2:33, and the English idiom for a great man's hidden flaw: Saul exactly, and any era's rulers | A bare footprint pressed into clay, with a crack: a human trace, like archaeology |
+| Witness Stone | `@witnessstonehistory` | Josh 24:27 "this stone shall be a witness unto us" | One upright stone (a *massebah*) against a low red sun. The most reverent option. |
+| Standing Stones | `@standingstoneshistory` | Josh 4:6 "What mean ye by these stones?": telling history to the next generation | Three upright stones. Also fits medieval history (megaliths). |
+| The Old Paths | `@theoldpathshistory` | Jer 6:16 | A road winding through hills to a red dot: map-like. Many churches already use the name. |
+| Threshing Floor | `@threshingfloorhistory` | Sorting grain from chaff (fact from legend); David buys Araunah's floor (2 Sam 24) | A ring of stones around grain. A round shape suits the round avatar. |
+
+**Recommendation: Feet of Clay.** It's a phrase people already know, which helps it stick. It's the show's thesis: great kings with a fatal flaw. It works for any era, and the footprint icon is simple, human and readable at 24 px. The reverent alternative is **Witness Stone**.
