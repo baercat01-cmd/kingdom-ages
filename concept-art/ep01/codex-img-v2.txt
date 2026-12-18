@@ -1,0 +1,1 @@
+Generate one image from the prompt in prompt-samuel-lamp-v2.txt (current directory) with your image generation tool, landscape 16:9 or closest, and save it here as codex-samuel-lamp-v2.png. Follow the lighting instructions strictly: lamp is the only light.

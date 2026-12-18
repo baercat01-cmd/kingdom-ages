@@ -1,0 +1,1 @@
+Generate one image from the prompt in prompt-samuel-lamp.txt (in the current directory) using your image generation tool, and save it in this directory as codex-samuel-lamp.png. Use landscape 16:9 (or the closest available, e.g. 1536x1024). If you have no image generation capability, write a file NO_IMAGE_TOOL.txt explaining what you lack, and stop.

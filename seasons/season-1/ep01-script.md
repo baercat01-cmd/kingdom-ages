@@ -1,0 +1,424 @@
+# S1 Ep 1: "Give Us a King": script
+
+Text: 1 Samuel 8:1–9:14 (backstory: 1 Sam 3–7). Built from `ep01-beats.md`.
+Draft 2, 2026-12-18 (Codex fact-check applied: research/reviews/2026-12-18-codex-ep01-script.md). Target about 25:00. Narration is about 2,500 words at roughly 140 words a minute; the rest is held picture, character lines and sound.
+
+**How to read this script:**
+- **PICTURE:** what's on screen; set and cast IDs refer to the bible files.
+- **NARR:** Cody's narration, recorded as written. *Italics* mark the word to lean on. "/" marks a short breath pause, "//" a long one.
+- **NAME (AI):** a character line, voiced by AI, using the text's own words only (KJV).
+- **GOD:** God's words, read by Cody in the same voice, slower, with no effects. On-screen text where marked.
+- **SOUND:** sound effects and music.
+- **Tags:** [DOC], [PLAUS] and [DRAMA] are for our files only; they are never spoken. Every line of dialogue is KJV.
+
+---
+
+## COLD OPEN (0:00–1:30)
+
+**PICTURE:** Black. Then a single oil lamp, close. Pull back slowly: a room in a stone house at night. An old man sits on a mat by the lamp, his back against a pillar. Samuel, late stage (`person/samuel`), in his robe (me'il). Outside the doorway, the empty courtyard: sandal prints in the dust, a lot of them. Ramah, night (`kit/pillared-house`).
+
+**SOUND:** Night insects. A dog far off. Lamp flame.
+
+**PICTURE:** Samuel's lips move. We don't hear the words. [DOC: 8:6 "Samuel prayed unto the LORD"]
+
+**SOUND:** Everything drops out: insects, dog, flame. Silence for 2 seconds.
+
+**GOD:** Hearken unto the voice of the people / in all that they say unto thee: // for they have not rejected thee, / but *they have rejected me*, / that I should not reign over them.
+
+**ON SCREEN** (centered, scripture style, while the sound stays out): **they have rejected me.** 1 SAMUEL 8:7
+
+**PICTURE:** Samuel's eyes, very close. Hard cut, 2 seconds: a boy's eyes opening in the dark. A different lamp, low and flickering. Shiloh. (`person/samuel`, child stage) [DOC: 3:3–4]
+
+**SOUND:** One whisper, barely there: "Samuel." [DRAMA: delivery; DOC: 3:4 the LORD called Samuel; 3:10 "Samuel, Samuel"] (The God's-voice rule applies here too: Cody's voice, a whisper, no effects.)
+
+**PICTURE:** Back to the old man. He reaches for the lamp and pinches it out [DRAMA]. Black.
+
+**SOUND:** Sound comes back: insects, wind. A low single note.
+
+**TITLE:** KINGS OF ISRAEL
+**SUBTITLE:** Season 1 · Give Us a King
+
+---
+
+## ACT 1: HOW WE GOT HERE (1:30–7:00)
+
+**PICTURE:** The atlas map at dawn light, real terrain, slow drift east over the coastal plain and up into the hill country. Scattered dots of villages on the ridges. Five cities on the coastal plain and in the foothills glow faintly: Gaza, Ashkelon, Ashdod, Ekron, Gath.
+
+**NARR:** About three thousand years ago, in the hills of what is now Israel and the West Bank, there was a people with no king. //
+
+For generations, they'd lived without one. When an enemy came, God would raise up a leader: a judge, they called them. Sometimes a fighter. Sometimes a prophet. Once, a woman under a palm tree. The judge would save them. / Then the judge would die, and the people would drift, and the enemy would come back.
+
+**ON SCREEN:** "In those days there was no king in Israel: every man did that which was right in his own eyes." JUDGES 21:25
+
+**NARR:** And down on the coastal plain, in five cities, lived a people Israel had fought before. / The Philistines. They had chariots. They had armies that marched together. And when Israel met them head-on, in an open field near a place called Ebenezer, / it went the way you'd expect.
+
+**PICTURE:** Live action, fast and fragmentary. A battle line on a slope breaks; men running; dust. Long lens. [YT cut: no wounds on screen.]
+
+**NARR:** About four thousand dead. / So the elders made a decision. They'd bring the Ark of the Covenant, the gold-covered chest from the time of Moses, out of the sanctuary at Shiloh, and carry it into battle. They said, / "when it cometh among us, / it may save us."
+
+**PICTURE:** The Ark (show-look §6: never glowing), carried on poles by priests through a cheering camp. Two priests walk with it: Hophni and Phinehas, seen from behind. [DRAMA: staging; DOC: 4:4 they were "there with the ark"]
+
+**SOUND:** The camp roars. [DOC: 4:5 "all Israel shouted with a great shout, so that the earth rang again"]
+
+**NARR:** It didn't work. /// Thirty thousand men fell. The two priests who came with the Ark, Hophni and Phinehas, were killed. / And the Ark of God, / was taken.
+
+**PICTURE:** The Ark tipping as its bearers fall; Philistine hands on the poles. Cut away before anything worse. [DRAMA: choreography]
+
+**PICTURE:** Shiloh, the gate, day. An old, heavy man on a seat by the road, his eyes clouded. Eli (`person/eli`), seen from behind and the side.
+
+**NARR:** Back at Shiloh, the high priest was waiting by the gate. His name was Eli. He was ninety-eight years old, / and blind. So when the cry went up from the town, / he heard it before anyone told him what it meant.
+
+**SOUND:** Footsteps running. Then a city wailing, growing.
+
+**PICTURE:** A runner, his clothes torn, earth on his head, passing the gate. [DOC: 4:12] We stay on Eli's face as he listens.
+
+**NARR:** When the runner told him the Ark was taken, Eli fell backward off his seat / and broke his neck. // He'd led Israel for forty years.
+
+**PICTURE:** The empty seat. Dust settling. Hold.
+
+**PICTURE:** Aerial map, Shiloh's ridge. A thin line of smoke.
+
+**NARR:** First Samuel never tells us what happened to Shiloh after that. But centuries later, the prophet Jeremiah pointed to it as a warning: "go ye now unto my place which was in Shiloh… and see what I did to it." / When archaeologists dug there, they found a layer of burned destruction from about this time. / Whether it's this same disaster, / nobody can prove.
+
+**PICTURE:** Ashdod. A Philistine temple interior, early morning (`kit/philistine-temple`). Temple servants push open the doors and stop.
+
+**NARR:** As for the Ark, the Philistines put it in the temple of their god, Dagon, as a trophy. // The next morning, / Dagon was lying on his face in front of it.
+
+**PICTURE:** The statue face-down on the floor before the Ark. Servants staring.
+
+**NARR:** So they stood him back up. //
+
+**PICTURE:** Next morning. The doors open again. The statue down again, its head and hands broken off and lying on the threshold. Only the trunk is left.
+
+**NARR:** The next morning, he was on his face again, / and his head and his hands were lying on the doorstep.
+
+**SOUND:** One beat of silence. A temple servant swallows.
+
+**NARR:** Then the plague started. City after city passed the Ark along like something on fire. / After seven months, / they sent it back.
+
+**PICTURE:** A new cart on a country road in harvest light. Two milk cows that have never been yoked, lowing, their calves left behind. They pull straight up the road without turning. Behind, at a distance, the Philistine lords follow. [DOC: 6:7–12]
+
+**NARR:** They put it on a new cart, hitched to two milk cows that had never worn a yoke, / shut their calves up at home, / and let the cows decide. If they took the road to Israel, / it was God. / The cows walked straight to Israel, lowing all the way.
+
+**PICTURE:** Beth-shemesh, wheat harvest. Reapers straighten and see the Ark coming over the field. [DOC: 6:13]
+
+**NARR:** The Ark came home. / But even there, it was dangerous: men who looked into it died. / So it didn't go back to Shiloh. It sat in a house in a small hill town called Kirjath-jearim, / for twenty years. // And all Israel lamented after the LORD.
+
+**PICTURE:** Mizpah, a hilltop crowd, grey sky. A man in his prime in a robe, praying beside a burnt offering: Samuel, middle stage. On the plain below, a Philistine line advancing.
+
+**NARR:** Through all of it, one man held Israel together. / The boy from Shiloh. / Samuel. A prophet all Israel knew, / and their judge. // He told the people to put away their foreign gods, / and they did. He gathered them at Mizpah. / The Philistine lords heard about the gathering, / and came up to attack. Samuel prayed, / and the sky answered.
+
+**SOUND:** Thunder, huge, rolling across the hills. [DOC: 7:10]
+
+**PICTURE:** The Philistine line breaking in confusion under the storm. Israel running down the slope after them. Later: Samuel setting up a single standing stone on a ridge. [DOC: 7:12]
+
+**NARR:** He set up a stone between Mizpeh and Shen, and named it *Ebenezer*: / "Hitherto hath the LORD helped us." // For a while, / the Philistines stayed away.
+
+**PICTURE:** The map. A line traces Samuel's circuit: Bethel, Gilgal, Mizpah, home to Ramah. Then live action: the same road, the same man walking it. Dissolve; the same road, the man a little older. Dissolve; older again. Grey in his beard. Slower steps. [DRAMA: the walking and the route]
+
+**NARR:** Every year, Samuel walked a circuit: Bethel, Gilgal, Mizpah, and home to Ramah, judging Israel. / Year after year. // And Samuel got old.
+
+**PICTURE:** Beersheba, the far south edge of the land on the map. A town gate, the gate court in hard sun (`kit/walls-and-gates`). Two men in their thirties sit as judges: Joel and Abiah (`person/joel-son-of-samuel`, `person/abiah-son-of-samuel`).
+
+**NARR:** So he made his sons judges, / down in Beersheba, at the far south end of the land. // The first was Joel. That means "the LORD is God." The second was Abiah: "the LORD is my father." //
+
+They had good names.
+
+**PICTURE:** A farmer pleads his case before them. Behind him, a better-dressed man waits. As the farmer talks, the man's servant passes something small and heavy into Joel's sleeve. Joel doesn't look at it. Verdict: Abiah shakes his head at the farmer. [DRAMA staging; DOC: 8:3]
+
+**NARR:** But the Bible says Samuel's sons "turned aside after lucre, / and took bribes, / and perverted judgment."
+
+**PICTURE:** The farmer standing alone in the gate court as the crowd moves on.
+
+**NARR:** The judges of Israel / were for sale.
+
+**PICTURE:** Dust on a ridge road at morning. Groups of old men, some on donkeys, converging from different directions. Different tribal dress: Ephraim, Judah, Benjamin, Manasseh (`peoples/tribes-of-israel.md`). They're all walking toward one hilltop town.
+
+**NARR:** And the elders of Israel had noticed.
+
+---
+
+## ACT 2: THE DEMAND (7:00–15:00)
+
+**PICTURE:** Ramah, morning (`kit/hill-village`). Samuel's courtyard: a pillared house, the oven, a fig tree. The elders fill it, standing; more crowd the doorway. Samuel stands in front of them.
+
+**SOUND:** The courtyard: shifting feet, a goat, murmuring that stops when Samuel comes out.
+
+**NARR:** They came to Samuel at his home in Ramah. All of them. // And they knew exactly what they were going to say. [DRAMA]
+
+**ELDER (AI):** *(old, formal, respectful, and not backing down)* Behold, thou art old, / and thy sons walk not in thy ways: // now make us a king to judge us / like all the nations.
+
+**PICTURE:** Samuel's face. Hold for 4 seconds. No narration.
+
+**NARR:** Notice what they said. / *Thou art old.* / *Thy sons.* / It was all true. // But Samuel heard the rest of it. / *Like all the nations.* //
+
+Israel already had a king. / The Bible says it again and again: / the LORD was their king. // And to the man standing in front of them, the man who'd heard God's voice in the dark when he was a boy, / it must have sounded like he was being replaced.
+
+**ON SCREEN** (small, bottom): "But the thing displeased Samuel." 1 SAM 8:6
+
+**PICTURE:** Night. The cold-open room again: the lamp, the old man, the pillar. [DRAMA: night setting]
+
+**NARR:** So Samuel did what he'd always done. / He prayed. //
+
+And God answered him.
+
+**SOUND:** The sound drops out, as in the cold open.
+
+**GOD:** Hearken unto the voice of the people in all that they say unto thee: for they have not rejected thee, but they have rejected me, that I should not reign over them. // According to all the works which they have done since the day that I brought them up out of Egypt even unto this day, wherewith they have forsaken me, and served other gods, / so do they also unto thee.
+
+**PICTURE:** Samuel lowers his head. Something like relief, and something like grief.
+
+**NARR:** It's one of the most surprising moments in the Bible. / God says yes. // In other words: / it isn't you they've turned away from, Samuel. / It's me. / And they've been doing it since Egypt.
+
+**GOD:** Now therefore hearken unto their voice: / howbeit yet protest solemnly unto them, / and shew them the manner of the king / that shall reign over them.
+
+**SOUND:** Sound returns: birds at dawn. No rooster (shiloh.md).
+
+**PICTURE:** Day. The elders again, more of them now; the courtyard and the lane beyond are packed. Samuel on the step.
+
+**NARR:** So Samuel came back out, / and he told them exactly what a king would cost them.
+
+**SAMUEL (AI):** *(light Ephraimite accent; old, steady, not shouting; each line lands like a bill coming due)* This will be the manner of the king that shall reign over you:
+
+**MONTAGE BEGINS.** The music starts low. Each line of Samuel's gets one shot. The look shifts slightly richer and colder: cleaner cloth, more metal, the same faces' sons and daughters. A future we haven't reached yet. [DRAMA staging of DOC: 8:11–17]
+
+**SAMUEL (AI):** He will take your sons, / and appoint them for himself, for his chariots, and to be his horsemen; / and some shall run before his chariots.
+
+**PICTURE:** A young man in a farmer's tunic, now running beside a chariot wheel in dust, out of breath, while someone else rides.
+
+**SAMUEL (AI):** And he will appoint him captains over thousands, and captains over fifties; / and will set them to ear his ground, and to reap his harvest, / and to make his instruments of war, / and instruments of his chariots.
+
+**PICTURE:** Rows of men ploughing a field that isn't theirs, with a man with a staff watching. Then sparks: young men at a forge, hammering spearheads.
+
+**SAMUEL (AI):** And he will take your daughters / to be confectionaries, / and to be cooks, / and to be bakers.
+
+**PICTURE:** A palace kitchen, hot, crowded: girls grinding, kneading, mixing perfume in small jars. One girl looks up at the camera, then back down.
+
+**SAMUEL (AI):** And he will take your fields, and your vineyards, and your oliveyards, / even the best of them, / and give them to his servants.
+
+**PICTURE:** A family's vineyard. A man in fine clothes walks the rows with a scribe. The scribe marks a tablet. The family watches from the wall.
+
+**SAMUEL (AI):** And he will take the tenth of your seed, and of your vineyards, / and give to his officers, and to his servants.
+
+**PICTURE:** Grain poured out on a threshing floor and measured: one basket in ten goes onto an official's cart.
+
+**SAMUEL (AI):** And he will take your menservants, and your maidservants, and your goodliest young men, / and your asses, / and put them to his work.
+
+**PICTURE:** A string of donkeys led away down a road. (Keep this shot. It sets up the cut in Act 3.)
+
+**SAMUEL (AI):** He will take the tenth of your sheep: //
+
+**PICTURE:** Sheep driven out through a village gate. **The music cuts out on the last word.**
+
+**SAMUEL (AI):** and ye shall be his servants.
+
+**PICTURE:** Back to the courtyard. Silence. Samuel's face.
+
+**SAMUEL (AI):** And ye shall cry out in that day because of your king which ye shall have chosen you; / and the LORD will not hear you in that day.
+
+**PICTURE:** Hold on the crowd. A few elders look at the ground. Most don't.
+
+**NARR:** Remember that list. // Later in this story, / you're going to watch kings take it, / piece by piece.
+
+**PICTURE:** A beat. Then one elder in front lifts his chin. Another. The murmur rises into a roar.
+
+**SOUND:** The crowd.
+
+**CROWD (AI, many voices, building):** Nay; / but we will have a king over us; // that we also may be like all the nations; // and that our king may judge us, / and go out before us, / and fight our battles.
+
+**PICTURE:** Samuel alone in the noise.
+
+**NARR:** Listen to what they actually asked for. // A king to judge them. / A king like the nations. / And a king to *go out before us, and fight our battles.* //
+
+Samuel's sons were the reason they gave. / But they had enemies on every side, / and they wanted someone to fight them. // God had already told Samuel / what that request really meant.
+
+**PICTURE:** Night. Samuel on the roof of his house under the stars, alone. [DRAMA: setting. DOC: 8:21 "he rehearsed them in the ears of the LORD"]
+
+**NARR:** Samuel took every word they'd said / and repeated it to God.
+
+**SOUND:** The sound drops out.
+
+**GOD:** Hearken unto their voice, / and make them a king.
+
+**ON SCREEN:** "Hearken unto their voice, and make them a king." 1 SAMUEL 8:22
+
+**PICTURE:** Morning [DRAMA: timing]. Samuel at his gate, facing the crowd.
+
+**SAMUEL (AI):** Go ye every man unto his city.
+
+**PICTURE:** The elders hesitate, then turn and go. The courtyard empties. Dust hangs in the light.
+
+**NARR:** And that was it. // No king. / No name. / No date. // Samuel sent them home. // He'd been told to make them a king. / He just didn't know who.
+
+**PICTURE:** The empty courtyard. The fig tree. A long hold.
+
+---
+
+## ACT 3: THE DONKEYS (15:00–22:30)
+
+**PICTURE:** HARD CUT to bright day. Rough hill pasture in Benjamin. An empty animal pen, the gate swinging open. Hoofprints in the mud lead away.
+
+**SOUND:** A gate creaking on its rope hinge. Wind. Total change of mood. Light music.
+
+**NARR:** Meanwhile, / a few miles away, / some donkeys / had wandered off.
+
+**PICTURE:** Gibeah of Benjamin, a modest hilltop village. The largest house there: Kish's [PLAUS: his standing, 9:1; the house is our reconstruction] (`kit/pillared-house`, large-house variant). Kish (`person/kish`), weathered, prosperous, standing at the empty pen, hands on his hips.
+
+**NARR:** They belonged to a man named Kish, from the tribe of Benjamin. The Bible calls him "a mighty man of power": / a man of standing, / with donkeys, / and servants. //
+
+And a son.
+
+**PICTURE:** The house's doorway. Someone inside comes toward the light: we see a hand on the doorframe, then the top of the doorway is too low and the man ducks under the lintel, straightening up outside. He keeps straightening. We see him from Kish's eye level: Saul (`person/saul`, first stage). The framing does the work: his father comes up to his shoulder.
+
+**NARR:** His name was Saul. // "A choice young man, and a goodly: / and there was not among the children of Israel a goodlier person than he: / from his shoulders and upward / he was higher than any of the people."
+
+**PICTURE:** Saul looks at the empty pen. Kish turns to him.
+
+**KISH (AI):** *(Benjamin accent; gruff, fond)* Take now one of the servants with thee, / and arise, / go seek the asses.
+
+**PICTURE:** A servant (`person/saul-servant`), younger, wiry and quick-eyed, already shouldering a bag. He grins at Saul.
+
+**NARR:** Remember that list Samuel gave? / The king will take your sons, your fields, your sheep, / your *asses*. //
+
+The first king of all Israel / is about to go looking / for some.
+
+**PICTURE:** WALKING MONTAGE. [DOC: 9:4; DRAMA: details]
+- A map line leaves Gibeah and wanders north into the hills of Ephraim.
+- Live: the two men on a ridge path, the servant talking with his hands, Saul quiet.
+- A farmer by a terrace wall shakes his head, pointing back the way they came.
+- Map: Shalisha. Nothing.
+- Live: a dry stream bed; the servant crouching over prints, then shrugging. They're from goats.
+- Map: Shalim. Nothing.
+- Live: evening, a small fire in the rocks; the servant tips the bread bag upside down. Crumbs.
+- Map: the land of Benjamin. Nothing. The line has gone in a loop.
+- Live: day three. The two men stopped on a rise above a hill town, dusty and sunburnt.
+
+**NARR:** They searched the hills of Ephraim. / Nothing. // The land of Shalisha. / Nothing. // Shalim. / Nothing. // The donkeys had been gone three days. // By the time they got to a place called the land of Zuph, / the bread was gone, / and so were the donkeys.
+
+**PICTURE:** Saul sits on a rock. He looks back the way they came, toward home.
+
+**SAUL (AI):** *(Benjamin accent; tired, not complaining; a good son)* Come, / and let us return; / lest my father leave caring for the asses, / and take thought for us.
+
+**NARR:** Those are the first words Saul ever says in the Bible. // He's thinking about his father. / That his father will stop worrying about the donkeys, / and start worrying about *them*. //
+
+I like him already. // Keep that in mind, / later.
+
+**PICTURE:** The servant isn't sitting. He's looking at the town on the hill above them.
+
+**SERVANT (AI):** *(eager; full of it)* Behold now, / there is in this city a man of God, / and he is an honourable man; / all that he saith cometh surely to pass: // now let us go thither; / peradventure he can shew us our way that we should go.
+
+**PICTURE:** Saul looks up at the town. Then down at himself: dust, an empty bag.
+
+**SAUL (AI):** But, behold, if we go, / what shall we bring the man? / for the bread is spent in our vessels, / and there is not a present to bring to the man of God: / what have we?
+
+**PICTURE:** The servant smiles, reaches into his belt, and holds up a small scrap of hacked silver between two fingers. It glints.
+
+**SERVANT (AI):** Behold, / I have here at hand / the fourth part of a shekel of silver: / that will I give to the man of God, / to tell us our way.
+
+**PICTURE:** Saul looks at the silver. Then at the servant. A long beat.
+
+**NARR:** So, / to recap. // The servant knows where the prophet is. / The servant has the plan. / The servant / has the money.
+
+**SAUL (AI):** Well said; / come, let us go.
+
+**PICTURE:** The two men start up the hill path.
+
+**ON SCREEN** (small, a style aside): "…for he that is now called a Prophet was beforetime called a Seer." 1 SAM 9:9
+
+**NARR:** Back then, a prophet was called a *seer*. // Someone who sees / what other people can't.
+
+**PICTURE:** The path below the town. A spring or well below the walls (`kit/water-and-storage`). Three young women coming down with water jars on their shoulders. They see the two strangers. The tall one first.
+
+**SAUL (AI):** Is the seer here?
+
+**PICTURE:** The women stop. A glance among them. Then they all answer at once, tumbling over each other, pointing up the hill.
+
+**GIRLS (AI, overlapping, quick):** He is; / behold, he is before you: / make haste now, for he came to day to the city; / for there is a sacrifice of the people to day in the high place: // as soon as ye be come into the city, / ye shall straightway find him, / before he go up to the high place to eat: / for the people will not eat until he come, / because he doth bless the sacrifice; / and afterwards they eat that be bidden. // Now therefore get you up; / for about this time ye shall find him.
+
+**PICTURE:** During this: one girl keeps looking at Saul; another elbows her. The third rolls her eyes and keeps pointing. [DRAMA, light]
+
+**NARR:** That's a *long* answer / for "yes." // There's an old rabbinic tradition that says the girls kept talking / because they wanted to keep looking at him. //
+
+The Bible doesn't say. // But it doesn't *not* say.
+
+**PICTURE:** Saul and the servant climbing the last stretch of path to the gate. Midday heat. The town's walls of houses above them.
+
+**NARR:** So up they went: / a farmer's son and his servant, / days of dust on them, / a quarter-shekel between them, / looking for some donkeys. // They had no idea / that the day before, / an old man in that town / had been told / they were coming.
+
+---
+
+## END HOOK (22:30–23:00)
+
+**PICTURE:** Inside the gate. A narrow street, sun and shadow. Saul and the servant come through. At the far end of the street a door opens and an old man in a robe steps out, on his way up to the high place. Samuel.
+
+**SOUND:** The music drops out. Footsteps on stone.
+
+**PICTURE:** Samuel stops. Saul stops. Eye level, the camera of a person in the street. Samuel looks up, a long way up, into Saul's face. Hold for 3 seconds.
+
+**ON SCREEN:** "…and when they were come into the city, / behold, Samuel came out against them, / for to go up to the high place." 1 SAMUEL 9:14
+
+**PICTURE:** Cut to black.
+
+**SOUND:** One low note.
+
+**NARR** (over black): Next time.
+
+**NARR** (over black, quiet): Now the LORD had told Samuel in his ear / a day before Saul came… [DOC: 9:15, the narrator's words; God's speech begins at 9:16]
+
+**PICTURE:** A small clay flask of oil, in a hand, in the dark.
+
+---
+
+## WHAT'S REAL (23:00–25:30)
+
+**PICTURE:** Cody's style for this segment (show-look §8): maps, artifact photos, site photos, simple on-screen text. Calm music.
+
+**NARR:** Here's what's real in this episode, / and what we filled in.
+
+**1. "Like all the nations."**
+**PICTURE:** A map of the region around 1050 BC, labelling the Philistine city-states with their "lords", Ammon and Moab as rough regions (no hard borders), Egypt and the Canaanite towns.
+**NARR:** Around 1050 BC, as historians usually date it, Israel was surrounded by rulers. The five Philistine cities each had one the Bible calls a "lord." Ammon and Moab were becoming kingdoms. Egypt was split between a pharaoh in the north and the priests of Amun in the south. And Israel, as most historians reconstruct it, was a loose collection of tribes in hill villages, with no capital, no palace and no standing army. // That's what the elders were asking to change.
+
+**2. Shiloh.**
+**PICTURE:** Photos of Tel Shiloh today; the excavated burn layer.
+**NARR:** First Samuel never describes Shiloh being destroyed. The Bible's later writers, Jeremiah and the Psalms, remember it as a place God abandoned. Excavations at Shiloh found a destruction layer from roughly this period. When exactly, and who did it, is still debated, so we showed smoke, not soldiers.
+
+**3. Where is Ramah, and which city did Saul walk into?**
+**PICTURE:** The atlas: Ramah (al-Ram), Gibeah (Tell el-Ful), the search loop.
+**NARR:** We put Samuel's home at Ramah, most likely today's al-Ram, though even that's debated. It's just a few kilometres from Saul's town of Gibeah. Here's the puzzle: if Samuel lived that close, why did Saul need directions to him, and not know him when he saw him? And the girls at the well say the seer "came to day to the city," as if he were visiting. / The Bible never names the town where they met, and some scholars think it wasn't Ramah. We've shown it as Ramah, and we're telling you that's our choice.
+
+**4. A quarter-shekel.**
+**PICTURE:** A photo of hacksilber (cut silver pieces) from a hoard, with a scale and stone weights.
+**NARR:** There were no coins yet. Silver was cut into pieces and weighed, and the weights varied. A quarter-shekel is roughly three grams: a small gift for a man of God.
+
+**5. What we filled in.**
+**ON SCREEN:** A list.
+**NARR:** The Bible says Samuel's sons took bribes. The scene of a bribe was ours. / The places on the search, the empty bread bags and the three days come from the text. The farmer, the tracks and the campfire were ours. / The girls' glances come from an old rabbinic reading. The Bible just gives their very long answer. / And the Bible doesn't say what Samuel was thinking when he sent everyone home. We showed it as a man who knew the answer was yes, / and didn't yet know the name.
+
+**NARR:** Every verse we used is in the pinned comment, / with a map of every place in this episode. // See you next time.
+
+**END CARD:** Ep 2 *The Lost Donkeys* / Season playlist.
+
+---
+
+## Notes for production
+
+- **Runtime check:** narration is about 2,450 words, which is about 17.5 minutes at 140 wpm. The rest is character lines (about 3 min), held silences and music. Time it on the first recording and trim from Act 1 if over.
+- **Lines that need the most care in recording:**
+  - "I like him already. Keep that in mind, later."
+  - "The judges of Israel were for sale."
+  - Don't play them as punchlines. Say them plainly.
+- **AI voices needed:**
+  - Elder;
+  - Crowd (layered);
+  - Samuel (late stage, light Ephraimite accent);
+  - Kish;
+  - Saul (first stage);
+  - Servant;
+  - Girls (3).
+  - Voice design per `bible/cast/*` §7.
+- **Shorts cut from this episode:**
+  1. the cold open ("they have rejected me");
+  2. the manner of the king montage;
+  3. the donkeys and the servant's silver ("the servant has the money");
+  4. Dagon on his face, twice.
