@@ -141,3 +141,22 @@ The pairs are built on the show's own structure (master plan §3): the **throne 
 | Throne & Field | `@throneandfield` · .com free | The same idea as Crown & Plow | A plainer, softer version |
 
 **Recommendation: Crown & Plow.** It says what the show is (kings and the people under them), honours both, carries a biblical hint without saying "Bible", sounds rough, and works for any era. The icon practically draws itself (a crown and a plough blade crossed or stacked), with no ampersand-only mark.
+
+**Crown & Plow rejected (Cody, 2026-12-18): the wrong direction.** What he wants: the **ages** themselves, Bronze Age, Iron Age, medieval, as the frame. One brand for biblical and medieval history.
+
+## Round 6: the ages
+
+Checked 2026-12-18.
+
+| Name | YouTube | TikTok | .com | Read |
+|---|---|---|---|---|
+| **Kingdom Ages** | `@kingdomages` free | free | kingdomages.com taken (registered Jan 2026, a squatter or new site); **kingdomageshistory.com free** | Bible teachers call the era of Israel's kings "the kingdom age". Plural, it covers every age of kingdoms: Bronze, Iron, medieval. A biblical hint without "Bible", it honours its subjects, sounds epic, and says what it is. |
+| Ages of Kings | `@agesofkings` free | free | free | Says it plainly, any era. Close to *Age of Empires II: The Age of Kings* (Microsoft's game): familiar to history fans, but derivative. |
+| Sword Ages | `@swordages` free | free | free | The sword runs from the Bronze Age to the end of the medieval era, exactly the range. Rough and epic. A weak faith hint; it might read as a weapons channel. |
+
+Taken: Kingdom Age, Age of Kingdoms, Age of Iron, Iron Ages, Ancient Ages, Sword & Scripture.
+
+**Recommendation: Kingdom Ages.** It's Cody's "ages" frame plus a quiet biblical anchor, and it stays honourable.
+> **Kingdom Ages** · channel
+> **Kings of Israel** · show 1 (the kingdom age itself)
+> **Season 1: Give Us a King**
