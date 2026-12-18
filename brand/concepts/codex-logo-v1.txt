@@ -1,0 +1,28 @@
+You are the logo designer for a new YouTube channel and studio brand called THE KINGDOM AGES. Design four different logo concepts and save each as its own square PNG image in the current directory.
+
+WHAT THE BRAND IS
+- A faceless, cinematic history-drama channel. Its first show, "Kings of Israel", dramatizes 1 Samuel to 2 Kings (about 1050-586 BC) faithfully to the biblical text and grounded in archaeology. Later shows may cover other ages of kingdoms: Bronze Age Egypt, Assyria, Babylon, Rome, the medieval kingdoms.
+- The audience is Christians and history fans. The brand must feel reverent and trustworthy, epic and cinematic, rough and grounded, like documentary realism. It must not look glossy, fantasy-game or "AI Bible slop".
+- "Kingdom" is a quiet biblical hint; the name never says "Bible".
+
+HARD RULES
+- No crosses, no halos, no doves, no glowing light rays, no human faces at all (and God is never shown).
+- No gold bevel or 3D chrome text, no lens flares, no parchment or scroll textures.
+- Avoid Trajan, Cinzel or any Roman inscriptional capitals, Papyrus, and fake-Hebrew-shaped Latin letters. Use a refined old-style serif in the spirit of Cormorant Garamond SemiBold: all caps, wide letter-spacing. A clean sans in the spirit of Inter may be used for a small subline.
+- Palette: warm bone white #EDE6D8, near-black #1C1A17, one accent of earthen red #8E2F22. Iron grey and terracotta-clay tones may be used sparingly. Flat colour, or at most a subtle stone or clay texture.
+- The ICON must also work on its own inside a circle at 98 x 98 pixels (the YouTube avatar) and still read at 24 pixels. Keep it to one bold, simple shape with very little fine detail.
+- The logo must not be just an ampersand or just letters with no image.
+
+THE FOUR CONCEPTS (one image each)
+1. logo-A-seal.png: THE ROYAL SEAL. A round clay bulla or seal impression, like the ancient seal of a king's servant, or a medieval wax seal, which spans every age. Inside it, one simple royal emblem (for example a striding lion, or a simple crown). Wordmark below.
+2. logo-B-tell.png: THE TELL. The cross-section of an archaeological mound (a tell): horizontal layers or strata, one age built on the ruins of the last, with a small walled city or gate silhouette standing on top. Wordmark below.
+3. logo-C-gate.png: THE CITY GATE. A strong, simple silhouette of an ancient city gate with towers, where kings sat in judgment. The shape should feel ancient Near Eastern rather than a Disney castle, and still read across eras. Wordmark below.
+4. logo-D-yours.png: YOUR OWN BEST IDEA. Design the concept you think is strongest for this brand, different from 1-3.
+
+LAYOUT FOR EACH IMAGE
+- Square, 1024 x 1024, on a flat near-black #1C1A17 background.
+- The icon at the top centre, large. Below it, the wordmark THE KINGDOM AGES, with "THE" smaller above or before "KINGDOM AGES". Spell it exactly. Below that, a small subline: KINGS OF ISRAEL.
+- In the bottom right corner, the same icon inside a small circle (about 120 px), to preview the avatar.
+- Make sure all text is spelled correctly. No other text.
+
+When done, list the four filenames and give one sentence on the idea behind each.

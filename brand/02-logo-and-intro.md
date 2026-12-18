@@ -43,3 +43,18 @@ The short version for Shorts is the icon only, 1 s, in the corner at the end of 
 Other directions would animate this way:
 - **A:** the two halves of the "&" slide together and the seam stays visible.
 - **C:** sherds fall into place and the iron cramps snap on.
+
+---
+
+## Round 2 · The Kingdom Ages, designed by Codex (2026-12-18)
+
+The name is locked as **The Kingdom Ages**, so the Iron & Clay concepts above are superseded. Cody asked for Codex to design the logo. Brief: `concepts/codex-logo-v1.txt`. Run log: `concepts/codex-logo-v1.log`. Sheet: `concepts/logo-codex-v1-sheet.jpg`.
+
+| | Concept | Codex's idea | Claude's read |
+|---|---|---|---|
+| A | Royal seal | A crown pressed into earthen-red clay | Reads best at avatar size, and the round shape fits YouTube's circle. **But a crown logo is everywhere** (Crown Royal, a hundred churches). It's safe but generic. |
+| B | The tell | A city standing on the strata of the kingdoms below it | Codex's pick. The best idea on paper, but the silhouette is hard to read: at 98 px it looks like lips or a floating island. Needs a redraw. |
+| C | City gate | Two tapered towers with a red lintel, where kings sat in judgment | Strong and ownable, and a gate spans every age. It risks reading as a chess rook or an "H". |
+| D | The lamp | An oil lamp with a red flame | Codex's own idea, but it reads as a genie lamp or gravy boat. Weak. |
+
+**Claude's recommendation:** combine A and C. **The gate inside the round seal**: the seal gives the avatar shape and the "ancient record" feel, and the gate makes it ours instead of another crown. Codex's wordmark (old-style serif caps, Inter subline) is good as it stands; the final version gets rebuilt as vector with the real Cormorant Garamond and Inter fonts.
