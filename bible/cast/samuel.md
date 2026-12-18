@@ -135,6 +135,8 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 ## 11. AI prompt blocks
 
+**Approved reference (old stage), Cody 2026-12-18: `concept-art/ep01/samuel-ref-v8.png`.** It supersedes `samuel-combined-v3.png`. Long grey hair combed back and tied at the nape; the old cut through the left eyebrow. This is the image the face model (LoRA) training set is built from.
+
 **Reference image (old stage), chosen by Cody 2026-12-18:** `concept-art/ep01/samuel-combined-v3.png`. Gemini's face and expression in Codex's lighting and wardrobe, with the left-eyebrow scar visible. Use it as a reference for the old-stage face model (LoRA) set.
 
 Shared identity core (paste into every Samuel prompt):
@@ -143,7 +145,7 @@ Shared identity core (paste into every Samuel prompt):
 Per stage, add:
 - **child:** "boy of about seven, thin, hair loose to shoulders, simple undyed linen ephod girded at the waist, small woollen robe, barefoot, no eyebrow scar"
 - **judge:** "man about fifty, long combed hair to mid-back tied at the nape, first grey at the chin, cream undyed wool mantle with a narrow dark-red woven hem band, leather belt, sandals, walking staff"
-- **old:** "man about seventy-five, long combed grey-white hair tied at the nape, full grey-white beard, deep lines, slight stoop but head held up, sharp eyes, same cream wool mantle with the hem torn on one side"
+- **old:** "man about seventy-five, long combed grey-white hair tied at the nape, full grey-white beard, deep lines, slight stoop but head held up, sharp eyes, same cream wool mantle" (hem torn on one side only from 1 Sam 15:27 on, Ep 7)
 
 Look rules: natural light, Iron Age hill country, documentary realism; no halos, no glowing, no Renaissance-painting costume, no turban, no modern prayer shawl.
 
