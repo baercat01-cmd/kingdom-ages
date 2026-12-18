@@ -153,6 +153,18 @@ David never appears. The last frame of the season is the setup for him (16:1).
 - "The honey that almost got Jonathan killed"
 - "'Surely the bitterness of death is past'"
 
+## Launch: a season trailer first (Cody, 2026-12-18; proposal)
+
+- **The trailer:**
+  - 90–120 s, 16:9, with a 9:16 cut for Shorts, TikTok and Reels;
+  - glimpses of the season's high and low points;
+  - it ends on the black frame and "fill thine horn with oil" as a tease for Season 2.
+- **Release order:**
+  - the trailer;
+  - Ep 1 about a week later;
+  - then the regular cadence.
+- **Build order:** the seven cold opens are made first. Together they are the trailer's footage, the first seven Shorts, and a test of every major set and character before any full episode exists.
+
 ## Production reality
 
 At one episode every 2–3 weeks (market research cadence, 30–60 min a day), Season 1 is about **4–5 months** of production, and the plan is to bank 2 episodes before launch. Ep 1 will be the slowest, because it builds the pipeline.
