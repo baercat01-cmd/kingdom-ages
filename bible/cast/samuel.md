@@ -135,6 +135,8 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 ## 11. AI prompt blocks
 
+**Reference image (old stage), chosen by Cody 2026-12-18:** `concept-art/ep01/samuel-combined-v3.png`. Gemini's face and expression in Codex's lighting and wardrobe, with the left-eyebrow scar visible. Use it as a reference for the old-stage face model (LoRA) set.
+
 Shared identity core (paste into every Samuel prompt):
 > Samuel, Iron Age Israelite man, long lean narrow face, high prominent cheekbones, deep-set very dark brown eyes with heavy lids, thick straight dark brows with a small scar notch through the outer left eyebrow, long slightly aquiline nose with a small bump, thin firm closed lips, weathered olive-brown skin, slight wiry build, very still posture, never-cut hair worn in long rope-like locks tied back with a cord, full untrimmed beard
 

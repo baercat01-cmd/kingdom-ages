@@ -1,0 +1,5 @@
+Two reference images are attached.
+Image 1 (gemini-samuel-lamp-v2.png): use THIS MAN'S FACE AND EXPRESSION exactly: his face shape, features, eyes open and worried, the hair locks, the beard, and his hands clasped.
+Image 2 (codex-samuel-lamp-v2.png): use THIS LIGHTING, WARDROBE AND SET exactly: the oil lamp as the only light, falling off to near-black; the soft cream wool mantle with the dark-red band at the bottom hem; the stacked-stone pillar; the woven mat; the dark doorway with a few stars.
+Also give him a small pale scar notch through the outer end of his LEFT eyebrow, visible.
+Generate one new photorealistic cinematic film still (16:9 or closest landscape) that combines the two, with natural grain, soft rather than over-sharp, and no text. Save it in the current directory as samuel-combined-v3.png.
