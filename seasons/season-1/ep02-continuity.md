@@ -1,11 +1,12 @@
 # S1 Ep 2: "The Lost Donkeys": continuity log
 
-Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18).
+Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18; updated to script draft 2 after the Codex fact-check, research/reviews/2026-12-18-codex-ep02-script.md).
 
 **Season and month:** late April into May [DRAMA; as Ep 1, `gibeah-kish-compound` §8]. Barley being cut on the warm slopes, wheat green to yellowing, grass drying, nights cool. Mizpah a week or two later [DRAMA]; Ep 3's Jabesh about a month after Mizpah (LXX/4QSam-a 11:1) and Gilgal at wheat harvest (12:17).
 
 **Story clock** [DRAMA unless tagged]:
-- **Day B** (Ep 1's second day out), early afternoon: God speaks to Samuel at the high place "a day before" (9:15–16) [DOC: the day before; the place and hour are ours, set by "to morrow about this time"]. Late that day the cook is told to set the portion aside.
+- **Day B** (Ep 1's second day out), early afternoon: God speaks to Samuel "a day before" (9:15–16), while Samuel is on a road, not yet in the town (the girls say he "came to day to the city", 9:12) [DOC: the day before; DRAMA: the place and hour, set by "to morrow about this time"].
+- **Day C**, morning: Samuel tells the cook to set the portion aside [DRAMA: timing].
 - **Day C**, midday: the street meeting (9:14–21), Ep 1's end hook from the reverse side. Afternoon: the feast at the high place (9:22–24). Dusk: down into the town (9:25). **Night C:** the roof (9:25–26).
 - **Day D**, dawn ("about the spring of the day", 9:26): down to the edge of the town, the anointing (9:27–10:8). Then all three signs "that day" [DOC: 10:9]: Rachel's tomb mid-morning, the oak late morning, the hill of God afternoon, the uncle and home late afternoon.
 - **A gap** of unknown length [DOC: not stated]. Kish's household washes and dresses Saul off screen.
@@ -34,14 +35,14 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 
 ## Act 1: The day before (Ramah, Days B–D)
 
-### Sc 02: The high place, Day B, early afternoon (9:15–16)
-- Set: `kit/sanctuary` §3 high place outside Ramah: the altar (blackened, used), the standing stone, the hall, an old terebinth. Hard early-afternoon light, a hot empty place.
+### Sc 02: A hill road, Day B, early afternoon (9:15–16)
+- Set: an empty hill road (land layer) [DRAMA]. Hard early-afternoon light. Samuel walking alone: the season's walking motif.
 
 | Character | Stage | Costume | Wear | Body | Props | Notes |
 |---|---|---|---|---|---|---|
-| person/samuel | stage/samuel-old | costume/samuel-mantle | W1 | D1 H1 | `prop/samuel-staff` | Alone. Sound out for GOD |
+| person/samuel | stage/samuel-old | **costume/samuel-travel** | W2 (on the road) | D2 H1 | `prop/samuel-staff` | Alone; stops walking at the GOD line. Sound out for GOD. (He washes for the sacrifice before Day C midday: Sc 04 D0 +oil) |
 
-### Sc 03: The hall door, Day B, late: the cook
+### Sc 03: The hall door, Day C, morning: the cook
 | Character | Costume | Wear | Body | Props | Notes |
 |---|---|---|---|---|---|
 | person/samuel | costume/samuel-mantle | W1 | D1 H1 | — | |
@@ -194,14 +195,14 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 |---|---|---|---|---|---|---|
 | person/nahash | stage/nahash-king | costume/nahash-war-king | W2 (campaign) | D2 | stool by a fire | Bronze scale corselet (small overlapping scales on leather), gold band, armlets; the diagonal scar (`cast/nahash.md` §3, §11) |
 | Ammonite soldiers | per `peoples/ammonites` | W3 | D3 | spears | |
-| Village men of Gad | `costume/crowd-villager` (Gilead variant, heavier goat-hair cloaks) | W2 | D2 | — | Pushed to their knees in a line |
+| Village men of Gad | `costume/crowd-villager` (Gilead variant, heavier goat-hair cloaks) | W2 | D2 | — | Standing in a line at the edge of the firelight, soldiers round them, in silhouette |
 
-- **`[YT]`:** a soldier's hand pressing a head down; the other hand rising; **cut on the blade** to the fire. No wound on screen, no blood.
+- **`[YT]`:** soldiers in silhouette moving toward the line; **cut to the fire before any contact**; witnesses at a distance. No wound on screen, no blood.
 - **`[UNCUT]`:** the act itself is **still not shown** (`cast/nahash.md` §11). After: men of Gad against a wall at human distance, **right eyes** bound with cloth gone dark with blood.
 
 ### Sc 40: Jabesh's gate at night: the 7,000 arrive
 - Set: `land/gilead-and-jabesh`, Jabesh (Tell el-Maqlub on our map), a small walled hilltop town; torches.
-- Refugees: W4 (days of flight), D3–D4, carrying children. **Every face has both eyes intact** (`cast/nahash.md`: the scroll separates the 7,000 from the mutilated).
+- Refugees (men; the scroll counts men): W4 (days of flight), D3–D4. **Every face has both eyes intact** (`cast/nahash.md`: the scroll separates the 7,000 from the mutilated).
 
 ### Sc 41: Dawn from Jabesh's wall: Nahash's army; his stool outside a tent
 - About a month after Mizpah [PLAUS]. Nahash as Sc 39. Ep 3 picks up here.
