@@ -1,0 +1,6 @@
+Two images are attached. Image 1 (saul-aging-v5.png): the director LIKES this realistic, candid documentary style (asymmetric weathered skin, flat daylight, film grain, muted colour, mud-plaster background). Image 2 (saul-ref-v6.png): Saul's approved face and jaw.
+Remake the same five-panel lineup (about 37, 45, 52, 58, 63; same clothes and colours) in the style of image 1, with three fixes:
+1. NO motion blur and no out-of-focus faces: every face in focus, with only gentle natural film softness and grain.
+2. The SAME JAW in every panel, matching image 2: a strong, square-ish jaw, slightly lean, with a deep CLEFT CHIN that shows through the beard. Same bone structure, same face width, same nose and brow in all five; only age, weight, grey and wear change. Similar head angle (gentle three-quarter) in all five so the jaw can be compared.
+3. Beard: at 37 and 45 a full black-brown beard, groomed enough to be SQUARED at the bottom so the jaw line reads; at 52 and 58 greying, a little rougher; at 63 grey-black, unkempt.
+Keep the imperfections: slight asymmetry, sun damage, uneven skin, unkempt hair, natural off-white teeth. Avoid glossy, plastic skin, airbrushed, symmetrical model face, HDR, oversharpened, CGI, studio portrait. No scars, no jewellery, no crowns, no labels or text. Wide landscape image. Save it in the current directory as saul-aging-v6.png.
