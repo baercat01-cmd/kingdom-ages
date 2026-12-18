@@ -98,4 +98,4 @@ Per type, add:
 All production choices [DRAMA] unless tagged.
 
 - **Voice:** the plateau accent group (`levant-culture.md` §21).
-- **Decided (by the evidence):** Ruth flashbacks use this Moab look. In Saul's day Moab is **an enemy of Saul's kingdom** [DOC: 1 Sam 14:47], and that is why its king will take in the family of Saul's fugitive [DOC: 1 Sam 22:3–4]: shelter for David is politics, helped by kinship through Ruth [DOC: Ruth 4:17; the kinship motive is PLAUS]. Tone: hostile to Saul, guardedly friendly to David.
+- **Decided (by the evidence):** Ruth flashbacks use this Moab look. In Saul's day Moab is **an enemy of Saul's kingdom** [DOC: 1 Sam 14:47], and its king takes in the family of Saul's fugitive [DOC: 1 Sam 22:3–4]. Why isn't stated: we play it as politics, helped by kinship through Ruth [PLAUS; Ruth 4:13–17 for the kinship]. Tone: hostile to Saul, guardedly friendly to David.

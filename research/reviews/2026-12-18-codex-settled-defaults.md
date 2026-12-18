@@ -1,0 +1,10 @@
+# Codex review — six settled defaults (commit 679efed)
+
+Model: gpt-6.3-astra. All findings applied.
+
+- Zobah/Geshur — **CORRECT** — “One half-verse; Maacah first appears as David’s wife.” More precisely, she is introduced as Absalom’s mother and Talmai’s daughter. [1 Sam 14:47](https://classic.net.bible.org/verse.php?book=1sa&chapter=14&verse=47); [2 Sam 3:3](https://classic.net.bible.org/verse.php?book=2Sa&chapter=3&verse=3). **High**.
+- Jebusites — **PARTLY** — “‘O king’ is the best reading.” Widely accepted but disputed. Araunah’s age and social standing are inferred. [2 Sam 24:23, NET textual note](https://classic.net.bible.org/verse.php?book=2Sa&chapter=24&verse=23). **High**.
+- Edom — **CORRECT** — “Faynan copper industry was real and growing.” Supported across the broader period. No documented connection to Saul’s campaign. [Archaeological study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260518); [1 Sam 14:47](https://classic.net.bible.org/verse.php?book=1sa&chapter=14&verse=47). **High**.
+- Moab — **PARTLY** — “That is why its king will take in the family.” Hostility and refuge for David’s parents are documented. Both political and kinship motives require PLAUS. [1 Sam 22:3–4 commentary](https://biblehub.com/commentaries/cambridge/1_samuel/22.htm); [Ruth 4:13–17](https://www.esv.org/Rt4.22/). **High**.
+- Philistines — **UNVERIFIABLE** — “Women’s hair is uncovered … nothing Philistine shows a veil.” Delete the categorical negative. Hairstyle and urban–rural distinctions belong under DRAMA. Admixture is supported. [Sweeney & Yasur-Landau](https://www.academia.edu/8131783/); [Max Planck ancient DNA study](https://www.mpg.de/13670046/origins-of-biblical-philistines). **High**.
+- Phoenicians — **PARTLY** — “Sidon appears earlier only as a distant power.” Judges 10:12 explicitly names Sidonian oppression. See also Judges 1:31 and 3:3. Hiram citation correct. [Judg 10:12](https://tips.translation.bible/story/translation-commentary-on-judges-1012/); [2 Sam 5:11](https://www.esv.org/verses/2%2BSamuel%2B5%3A11/). **High**.

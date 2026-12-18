@@ -104,4 +104,4 @@ Per type, add:
 All production choices [DRAMA] unless tagged.
 
 - **Voice:** the northern accent group (`levant-culture.md` §21).
-- **Decided (by the evidence):** Saul's war with "the kings of Zobah" is one half-verse with no details [DOC: 1 Sam 14:47], so it stays one line of narration over a map. Maacah of Geshur first appears as David's wife [DOC: 2 Sam 3:3], so her look is set in Season 3.
+- **Decided (by the evidence):** Saul's war with "the kings of Zobah" is one half-verse with no details [DOC: 1 Sam 14:47], so it stays one line of narration over a map. Maacah of Geshur first appears as David's wife, Talmai's daughter and Absalom's mother [DOC: 2 Sam 3:3], so her look is set in Season 3.

@@ -96,5 +96,5 @@ Per type, add:
 
 All production choices [DRAMA] unless tagged.
 
-- **Decided (by the evidence):** the text names no dealings with Tyre until Hiram and David [DOC: 2 Sam 5:11]; Sidon appears earlier only as a distant power [DOC: Judg 10:12; 18:7]. So before David, Phoenicians appear only as traders and goods (purple cloth, cedar, fine wares) in markets.
+- **Decided (by the evidence):** the text names no dealings with Tyre until Hiram and David [DOC: 2 Sam 5:11]; Sidon appears earlier as an unconquered neighbour and once as an oppressor [DOC: Judg 1:31; 3:3; 10:12], not as a trading partner. So before David, Phoenicians appear only as traders and goods (purple cloth, cedar, fine wares) in markets.
 - **Voice:** if heard, the northern accent group (`levant-culture.md` §21).

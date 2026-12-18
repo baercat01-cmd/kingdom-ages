@@ -112,4 +112,4 @@ Per type, add:
 All production choices [DRAMA] unless tagged.
 
 - **Saul's Gibeonite massacre:** reported in David's time as the text does (2 Sam 21), with one short tagged flashback there. No invented Season 1 scene.
-- **Decided (by the evidence):** Araunah is a Jebusite landowner of standing, shown as a dignified elder. The words read as "as a king" are best taken as "O king", spoken to David [DOC: 2 Sam 24:23, a textual crux], and nothing else in the text makes him a ruler. The narration may note the alternative reading in one line; we never show him as king.
+- **Decided (by the evidence):** Araunah is a Jebusite landowner of standing, shown as a dignified elder. The words read as "as a king" are usually read as "O king", spoken to David, though this is disputed [DOC: 2 Sam 24:23, a textual crux]. His age and standing are our inference [DRAMA], and nothing else in the text makes him a ruler. The narration may note the alternative reading in one line; we never show him as king.
