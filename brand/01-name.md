@@ -2,6 +2,36 @@
 
 Status: **options for Cody** (2026-12-18). Nothing locked.
 
+## Update (Cody, 2026-12-18): a studio brand, not a show name
+
+Cody wants room for other shows later, covering other Bible periods or other eras such as medieval history. That changes the question from "what's the show called" to "what's the studio called".
+
+**How brands like this are built:**
+
+| Layer | What it is | Example |
+|---|---|---|
+| **Studio brand** | Owns the website, the email list, the Patreon or app, the logo | *Clay Lamp* |
+| **Channel(s)** | Start with one, named after the studio. A second channel is added under the same Google Brand Account only if a future show's audience is different (YouTube grows channels whose viewers want the same thing) | *Clay Lamp* on YouTube |
+| **Shows** | Each has its own title card and playlist | *Kings of Israel* |
+| **Seasons** | | *S1: Give Us a King* |
+
+So no: a new era doesn't require starting over. The brand, site, email list and subscribers carry over. At most you'd add a sister channel under the same brand, if medieval viewers turn out not to be Bible-drama viewers. That's decided later, from data.
+
+This makes "Iron Age Bible" (below) the wrong layer: it's a show-sized name. Era-proof studio names, each checked 2026-12-18 (free on YouTube and TikTok, .com unregistered):
+
+| # | Studio name | Handle | Tagline | Why |
+|---|---|---|---|---|
+| **A** | **Clay Lamp** | `@claylampstudios` (or `@claylampfilms`) · claylampstudios.com | *History, by the light it had.* | The show's signature light (show-look §1: "the sun, the moon, fire and small clay lamps"). A quiet faith nod that never preaches: "the lamp of God" at Shiloh (1 Sam 3:3), "thy word is a lamp" (Ps 119:105). Oil lamps run from the Bronze Age through the medieval era, so it fits any period. The icon draws itself (a lamp and flame) and reads at 98 px. |
+| B | **Hard Light** | `@hardlighthistory` · hardlighthistory.com | *History without the gloss.* | The anti-slop promise as a name. Sharper and more secular: great for history fans, cooler for believers. |
+| C | **Tell & Text** | `@tellandtext` · tellandtext.com | *The ground and the Book.* | Archaeology plus scripture. Leans Bible and archaeology, so it suits medieval less well. "Tell" is jargon. |
+| D | **Dust & Lamp** | `@dustandlampfilms` · dustandlampfilms.com | *Real people. Real dust. Real light.* | "The dust, the smell, the fear" (charter) plus the lamp. Longer, less clean as a mark. |
+
+Taken, so not offered: Firelight History, Lamp & Stone, Strata, Lived History, Ember History, Ash & Iron, Iron & Ink.
+
+**Recommendation: Clay Lamp** (channel "Clay Lamp", show "Kings of Israel", Season 1 "Give Us a King"). Its one weak spot is search, and that doesn't matter: people find a channel through its video titles, and the titles lead with "Saul", "David" and "Goliath" anyway.
+
+The original single-show options follow for the record.
+
 ## The problem with "Kings of Israel" as the channel name
 
 Checked 2026-12-18:
