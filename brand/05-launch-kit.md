@@ -1,6 +1,6 @@
 # 05 · Launch kit
 
-Status: **draft for Cody** (2026-12-18). It follows the market research (packaging, What's Real, cadence) and the Season 1 outline (trailer first, Ep 1 about a week later, 2 episodes banked first). `[SITE]` is the companion page and `[DAY]` the release day; both are still open (see `03-accounts.md` and `04-site.md`).
+Status: **approved by Cody** (2026-12-18). **Titles locked:** trailer *They Asked for a King. God Gave Them Saul. | Kings of Israel, Season 1 Trailer*; Ep 1 *Give Us a King: Why Israel Rejected God (1 Samuel 8) | Kings of Israel Ep 1*. It follows the market research (packaging, What's Real, cadence) and the Season 1 outline (trailer first, Ep 1 about a week later, 2 episodes banked first). `[SITE]` is the companion page and `[DAY]` the release day; both are still open (see `03-accounts.md` and `04-site.md`).
 
 Packaging rules (from the research):
 - **Titles:** lead with a name or a hook, then signal faithfulness or accuracy. Keep the punch in the first 60 characters, because the rest gets cut off on phones.
