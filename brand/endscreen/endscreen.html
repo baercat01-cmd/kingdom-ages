@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- End-screen background, 1920x1080, the last 20 s of every long episode.
+     YouTube's own end-screen elements (2 videos + subscribe) are placed in Studio over the dashed boxes.
+     ?img= optional last frame of the episode (blurred and darkened behind). Add #guide to show the element boxes. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@600&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1920px;height:1080px;overflow:hidden;position:relative;background:#1C1A17;color:#EDE6D8;font-family:Inter,sans-serif}
+.bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.32) saturate(.8)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}
+.top{position:absolute;top:70px;left:0;right:0;display:flex;flex-direction:column;align-items:center}
+.top img{width:120px;height:120px}
+.wm{font:600 44px 'Cormorant Garamond';letter-spacing:.2em;margin-top:14px}
+.lab{position:absolute;top:318px;font:600 24px Inter;letter-spacing:.3em;color:#D9C7B0}
+.lab::before{content:"";display:inline-block;width:30px;height:5px;background:#6A1B16;margin-right:12px;vertical-align:middle}
+.box{position:absolute;top:362px;width:760px;height:428px;border:3px dashed #3fa9f5;display:none}
+.sub{position:absolute;top:818px;left:850px;width:220px;height:220px;border-radius:50%;border:3px dashed #3fa9f5;display:none}
+.guide .box,.guide .sub{display:block}
+.foot{position:absolute;bottom:40px;right:90px;font:600 22px Inter;letter-spacing:.14em;color:#BDB3A4;text-align:right}
+.foot b{color:#EDE6D8}
+</style></head><body>
+<div class="bg" id="bg"></div><div class="vig"></div>
+<div class="top"><img src="../logo/seal-textured-transparent.png" alt=""><div class="wm">THE KINGDOM AGES</div></div>
+<div class="lab" style="left:160px">NEXT EPISODE</div>
+<div class="lab" style="left:1000px">THE WHOLE SEASON</div>
+<div class="box" style="left:160px"></div>
+<div class="box" style="left:1000px"></div>
+<div class="sub"></div>
+<div class="foot">WHAT'S REAL: <b>SOURCES IN THE PINNED COMMENT</b></div>
+<script>
+const p=new URLSearchParams(location.search);if(p.get('img'))document.getElementById('bg').style.backgroundImage=`url("${p.get('img')}")`;
+if(location.hash==='#guide')document.body.classList.add('guide');
+</script>
+</body></html>

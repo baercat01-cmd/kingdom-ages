@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Thumbnail template, 1280x720. Fill it with query params, e.g.
+     thumb.html?img=../../concept-art/ep01/codex-samuel-lamp-v2.png&side=right&kicker=1%20SAMUEL%208&title=THEY%20WANTED|A%20KING&ep=EP%201
+     "|" in title = line break. side=left|right puts the text on that side. Render with headless Edge at --window-size=1280,720. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:wght@600;700&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;position:relative;background:#1C1A17;color:#EDE6D8;font-family:Inter,sans-serif}
+.img{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.right .shade{background:linear-gradient(90deg,rgba(20,18,16,0) 35%,rgba(20,18,16,.78) 62%,rgba(20,18,16,.92))}
+.left .shade{background:linear-gradient(270deg,rgba(20,18,16,0) 35%,rgba(20,18,16,.78) 62%,rgba(20,18,16,.92))}
+.txt{position:absolute;top:0;bottom:0;width:46%;display:flex;flex-direction:column;justify-content:center;padding:0 56px}
+.right .txt{right:0;align-items:flex-start}
+.left .txt{left:0;align-items:flex-start}
+.kicker{font:700 30px Inter;letter-spacing:.22em;color:#D9C7B0;margin-bottom:14px}
+.kicker::before{content:"";display:inline-block;width:38px;height:6px;background:#6A1B16;margin-right:14px;vertical-align:middle;box-shadow:0 0 0 1px rgba(237,230,216,.25)}
+.title{font:700 112px/0.98 'Cormorant Garamond';letter-spacing:.02em;text-transform:uppercase;text-shadow:0 4px 18px rgba(0,0,0,.65)}
+.brand{position:absolute;top:26px;display:flex;align-items:center;gap:12px;font:700 19px Inter;letter-spacing:.2em;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.right .brand{left:28px}.left .brand{right:28px}
+.brand img{width:70px;height:70px;filter:drop-shadow(0 3px 8px rgba(0,0,0,.6))}
+.bar{position:absolute;left:0;right:0;bottom:0;height:10px;background:#6A1B16}
+</style></head><body>
+<div class="img" id="img"></div><div class="shade"></div>
+<div class="brand"><img src="../logo/seal-flat-transparent.png" alt=""><span id="ep"></span></div>
+<div class="txt"><div class="kicker" id="kicker"></div><div class="title" id="title"></div></div>
+<div class="bar"></div>
+<script>
+const p=new URLSearchParams(location.search);
+document.body.classList.add(p.get('side')||'right');
+document.getElementById('img').style.backgroundImage=`url("${p.get('img')}")`;
+if(p.get('pos'))document.getElementById('img').style.backgroundPosition=p.get('pos');
+document.getElementById('kicker').textContent=p.get('kicker')||'';
+document.getElementById('title').innerHTML=(p.get('title')||'').split('|').join('<br>');
+document.getElementById('ep').textContent=p.get('ep')||'KINGS OF ISRAEL';
+</script>
+</body></html>

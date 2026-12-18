@@ -108,3 +108,24 @@ The recolour, keying and texture are done in Python/PIL from `seal-1024.png`. Th
 - Subline for now: "KINGS OF ISRAEL · SEASON ONE: GIVE US A KING". Add a release day once the cadence is set.
 
 **LOCKED (Cody, 2026-12-18): Banner 1, plain.** He judged the city outline messy and less clear, so it's off the banner. The city idea is kept for the intro and the end screens, where it can be drawn properly. Upload `brand/banner/banner-1.jpg`.
+
+## Thumbnail system (`brand/thumbnails/`), draft for Cody
+
+`thumb.html` is a 1280 × 720 template filled from the URL (`img`, `side`, `kicker`, `title`, `ep`); its header shows a full example. Examples: `ex-ep01.jpg` (Samuel at the lamp, "THEY WANTED A KING") and `ex-saul.jpg`. Preview at real feed sizes: `concepts/thumb-preview.jpg`.
+
+**The rules:**
+1. **One figure, one moment.** A face or a single figure carries it (market research). No gore, ever.
+2. **Pick frames with empty space on one side.** The text goes there over a dark fade. `ex-saul.jpg` shows what happens otherwise: the text lands on Samuel. Generate thumbnail stills *for* the thumbnail, with the negative space planned.
+3. **Title: 2–4 words**, Cormorant Garamond Bold caps, bone white. It's the hook, not the video title (title: "Give Us a King: why Israel rejected God", thumbnail: "THEY WANTED A KING").
+4. **Kicker: the scripture reference** ("1 SAMUEL 8") in Inter after a short red bar. It's the accuracy signal, on every thumbnail.
+5. **The seal and "KINGS OF ISRAEL · EP N"** top-left (top-right if the text is on the left). Never bottom-right, where YouTube puts the duration.
+6. **A deep-red bar along the bottom edge**, so the channel reads as one series in a grid.
+7. Check every thumbnail at 168 × 94 (the sidebar size) before upload.
+
+## End screen (`brand/endscreen/`), draft for Cody
+
+`endscreen.html` is a 1920 × 1080 background for the last 20 s, with the episode's last frame blurred and darkened behind it (`?img=`). Example: `endscreen-ep01.jpg`. Add `#guide` to see where to place YouTube's elements in Studio (`concepts/endscreen-guide.jpg`):
+- **Left box, "NEXT EPISODE":** a video element set to the next episode (before it exists: "Best for viewer").
+- **Right box, "THE WHOLE SEASON":** a playlist element set to the Season 1 playlist.
+- **Circle:** the subscribe element.
+- Footer: "WHAT'S REAL: SOURCES IN THE PINNED COMMENT".
