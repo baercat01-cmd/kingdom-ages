@@ -177,6 +177,14 @@ Status: draft for Cody (2026-12-18; Codex fact-check of the script applied: rese
 
 ---
 
+## Draft 3 additions (2026-12-18, after the AI table read came in short; all [DRAMA])
+
+Target 23–25 minutes at Cody's pace. Added where the text leaves room, never contradicting it:
+- **Act 1:** Samuel arriving in town that morning (9:12, "he came to day to the city"); two feast guests: "Who is he?" "A Benjamite. Looking for donkeys, they say."
+- **Act 2:** bread on the road: the servant asks what the seer said, and about the oil ("Eat your bread"); a Philistine soldier at the hill of God ("Where are you going, Hebrew?"); Saul alone at the high place after prophesying (10:13); the roof that night: Ahinoam touches the oil in his hair, "Will you tell me?" "Not yet."
+- **Act 3:** the summons at Gibeah (10:17); the night at Mizpah, Saul awake among the baggage lines (the spot he hides in next morning); the tribes coming near one by one; the uncle on the road home ("He told us plainly that the donkeys had been found." "They were found." "God save the king."); the morning after: the band of men at the gate, Saul going out with the oxen ("There is bread inside"), setting up 11:5.
+- **Holds** of 6–10 s on the big moments; **What's Real** cut to about 2:30.
+
 ## Production list
 
 **Cast:**

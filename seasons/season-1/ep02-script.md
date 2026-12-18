@@ -64,7 +64,7 @@ Draft 3, 2026-12-18: four new gap-filled scenes, all [DRAMA] (the road after the
 
 In the last episode, the people rejected him. / And he still calls them / *my people*.
 
-**PICTURE:** Day C, morning. Samuel coming up the hill road into the town, dusty from the road, staff in hand. People at their gates stop what they're doing. A man straightens from his work and bows his head; children run ahead up the street to tell someone. (8 seconds) [DOC: 9:12 "he came to day to the city"; DRAMA: the welcome]
+**PICTURE:** Day C, morning. Samuel coming up the hill road into the town, dusty from the road, staff in hand. People at their gates stop what they're doing. A man straightens from his work and bows his head; children run ahead up the street to tell someone. (8 seconds) [DOC: 9:12 "he came to day to the city"; DRAMA: the hour, the approach and the welcome]
 
 **TOWNSWOMAN (AI):** *(calling up the street)* The seer has come! / There will be a sacrifice today! [DRAMA; DOC: 9:12]
 
@@ -288,7 +288,7 @@ In the last episode, the people rejected him. / And he still calls them / *my pe
 
 **PICTURE:** The soldier takes in the size of him, the oil in his hair. A long beat. He steps aside with a mock bow. The servant breathes out. (5 seconds)
 
-**NARR:** It's a small thing. // But this is the people God named / the day before: / "that he may save my people / out of the hand of the Philistines." // And here they were, / standing in his road.
+**NARR:** It's a small thing. // But two days earlier, / God had told Samuel / what this man was to do: / "…that he may save my people / out of the hand of the Philistines: …"
 
 **SOUND:** Far off, music: a drum, a pipe, strings. Getting closer.
 
@@ -326,9 +326,9 @@ Either way, / it stuck. / It became a saying in Israel: / "Is Saul also among th
 
 **PICTURE:** The band moves on. The music fades up the road. Saul stands alone in the street, breathing hard, then turns and walks up toward the town's high place. [DOC: 10:13]
 
-**PICTURE:** The high place above the town, empty now, late afternoon. A cold altar, a standing stone, the town below. Saul sits on the ground with his back against the stone, sweat drying on him, his hands open on his knees. The servant stands a little way off and doesn't come closer. Hold for 10 seconds. [DOC: 10:13 "he came to the high place"; DRAMA: what he does there]
+**PICTURE:** The high place above the town, empty now, late afternoon. A cold altar, a standing stone, the town below. Saul sits on the ground with his back against the stone, sweat drying on him, his hands open on his knees. The servant stands a little way off and doesn't come closer. Hold for 10 seconds. [DOC: 10:13 "he came to the high place"; DRAMA: the hour, the sanctuary furnishings, Saul's actions and the servant's presence]
 
-**NARR:** When it was over, / the Bible says, / he went up to the high place. // It doesn't say why. / It doesn't say what he did there. // It just gives him / a moment / before he goes home.
+**NARR:** When Saul had finished prophesying, / he came to the high place. // The Bible doesn't say why. / Or what he did there.
 
 **PICTURE:** Late afternoon. Gibeah (`set/gibeah-kish-compound`, Ep 2 row of §7). The lane up to Kish's compound in long warm light (not golden hour). An old man, bald and sun-spotted, a long grey beard, stands in the lane with his hands on his hips: Saul's uncle (`person/saul-uncle`). He squints up at his nephew as Saul and the servant come toward him. [DOC: 10:14; DRAMA: the place]
 
@@ -386,7 +386,7 @@ Either way, / it stuck. / It became a saying in Israel: / "Is Saul also among th
 
 **SAUL (AI):** Not yet. [DRAMA]
 
-**PICTURE:** She nods, as if that's an answer. She doesn't take her hand away from his. The lamp between them. Hold for 10 seconds.
+**PICTURE:** She nods, as if that's an answer. She puts her hand over his and leaves it there. The lamp between them. Hold for 10 seconds.
 
 ---
 
@@ -443,9 +443,9 @@ Either way, / it stuck. / It became a saying in Israel: / "Is Saul also among th
 **PICTURE:** The tribes come near, one by one: each block of people pressing forward to the front of the hill, then standing back. [DOC: 10:20 "Samuel had caused all the tribes of Israel to come near"] We never see how the choice is made: we stay on faces. [DOC: the method isn't stated; What's Real]
 
 **PICTURE:** One after another, tribe by tribe, a few seconds each, a slow drumbeat under it: [DRAMA: the order, the faces, the dress]
-- Judah: herders in goat-hair cloaks step forward, and stand back.
-- Ephraim: a few dyed bands on the better mantles; forward, and back. [DRAMA: no uniform tribal costume, `peoples/tribes-of-israel.md` §11]
-- Manasseh, Issachar, Zebulun, the tribes from the north; forward, and back. Faces we half-remember from the elders' camp in the last episode. (about 15 seconds)
+- Judah: a herder in a coarse cloak beside a man in a finer mantle; forward, and back.
+- Ephraim: a man with dyed bands on his mantle among others in plain wool; forward, and back.
+- Manasseh. Issachar. Zebulun. Asher. Naphtali. Dan. Simeon. Reuben. Gad. Each comes forward in turn. Faces we half-remember from the elders' camp in the last episode. (about 15 seconds) [DRAMA: the twelve territorial tribes, the order and the representatives; individual dress reflects wealth and work, no uniform tribal costume, `peoples/tribes-of-israel.md` §11]
 
 **SOUND:** The drum. Feet on stony ground. No voices.
 
@@ -602,24 +602,24 @@ And he was nowhere to be found.
 **NARR:** Here's what's real in this episode, / and what we filled in.
 
 **1. How did they choose?**
-**PICTURE:** A diagram: Joshua 7: tribe → clan → household → man. 1 Samuel 10: Benjamin → Matri → Saul. (5 seconds)
+**PICTURE:** A diagram: Joshua 7: tribe → clan → household → man. 1 Samuel 10: Tribe of Benjamin → Family of Matri → Saul son of Kish.
 **NARR:** First the tribe of Benjamin was "taken". Then the family of Matri. Then Saul. It doesn't say how. It may have been by lot: Joshua uses the same Hebrew verb when Achan is singled out. The priests' Urim and Thummim may have been a kind of lot too. We don't know what Samuel used.
 
 **2. Where is Rachel's tomb?**
-**PICTURE:** The map: the traditional site on the Bethlehem road; the Benjamin border north of Jerusalem. (5 seconds)
+**PICTURE:** The map: the traditional site on the Bethlehem road; the Benjamin border north of Jerusalem.
 **NARR:** Genesis says Rachel was buried "in the way to Ephrath, which is Bethlehem." First Samuel puts her tomb "in the border of Benjamin at Zelzah". The building on the Bethlehem road today is much later, and Zelzah's location remains uncertain. Scholars place the grave north of Jerusalem or near Bethlehem. We drew it north, on Saul's road. That's our choice.
 
 **3. The hill of God.**
-**PICTURE:** The map: Gibeah (Tell el-Ful), Geba (Jaba). (5 seconds)
+**PICTURE:** The map: Gibeah (Tell el-Ful), Geba (Jaba).
 **NARR:** The place Samuel calls "the hill of God" may be Saul's own Gibeah, or Geba nearby. The King James says "garrison". The Hebrew could mean officials, or even marker pillars. We pictured a Philistine lookout.
 
 **4. Prophets.**
-**PICTURE:** An ancient lyre; the Wenamun papyrus (open access). (5 seconds)
+**PICTURE:** An ancient lyre; the Wenamun papyrus (open access).
 **NARR:** Here the prophets come down together with music. Later Samuel presides over a company of prophets, and elsewhere Elisha calls for a musician. An Egyptian story called the Report of Wenamun, set in the early eleventh century BC, tells of a god seizing a young nobleman during a sacrifice at Byblos. In Saul's story, the narrator names the Spirit of God.
 
 **5. Small print, and what we filled in.**
 **ON SCREEN:** A list.
-**NARR:** "God save the king." The Hebrew literally means, "May the king live." The King James has Samuel talking with Saul on the roof; the Greek has a bed spread for him there. We showed both. At the end of the chapter, the King James says Saul kept silent. The Greek moves to a month passing and the siege. A Hebrew scroll from Qumran, called 4QSam-a, tells of Nahash's earlier attacks before that month. We drew on all three. // The family scenes were ours, the night on the roof among them, and so were the messenger, the Philistine soldier, the night among the baggage and the morning after. Samuel sent the servant ahead; we imagined what he noticed afterward, what he asked Saul, and how they shared one of the two loaves. The account doesn't say which uncle spoke to Saul, or where they met; we imagined their second conversation on the road. The Bible says Saul hid among the baggage. We added the donkeys.
+**NARR:** "God save the king." The Hebrew literally means, "May the king live." The King James has Samuel talking with Saul on the roof; the Greek has a bed spread for him there. We showed both. Where the King James ends the chapter with Saul's silence, the Greek moves to a month passing, and a Hebrew scroll from Qumran, 4QSam-a, first tells of Nahash's earlier attacks. We drew on all three. // Our inventions: Samuel's welcome, the whispers at the feast, the Philistine soldier, Saul at the high place, the family scenes, the messenger, the night among the baggage and the morning after. We imagined what the servant noticed and asked, and the shared loaf. The account doesn't say which uncle spoke to Saul, or where; their second talk was ours. And the Bible says Saul hid among the baggage. We put donkeys there with him.
 
 **NARR:** Every verse is in the pinned comment, / with the map. // See you next time.
 
