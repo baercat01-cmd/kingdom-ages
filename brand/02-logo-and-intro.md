@@ -72,3 +72,15 @@ Cody asked to see A (seal) and C (gate) developed. Brief: `concepts/codex-logo-v
 | C3 | Gate on a tell | The best scene, but too small and busy as an avatar. |
 
 **Recommendation: A3, the lion seal.** Next step once Cody picks: rebuild it as clean vector SVG with the real Cormorant Garamond and Inter fonts, then make the avatar, banner and thumbnail system from it.
+
+## Round 4 · Lion seal chosen; wax versions (Cody, 2026-12-18)
+
+**Cody chose the lion seal (A3).** Reason: the red makes it distinctive, so it pops when people scroll looking for his channel. He asked for a deeper red and a seal that looks like stamped wax: a blob, not a perfect circle. Brief: `concepts/codex-logo-v3.txt`. Sheet: `concepts/logo-codex-v3-sheet.jpg`.
+
+| | Red | Shape | Read |
+|---|---|---|---|
+| **wax-1** | `#74201A` | Balanced wax lobes all round | **Recommended** (Codex agrees). It reads as real wax and is still the boldest at 24 px. |
+| wax-2 | `#6A1B16` | Wax squeezed out on two sides | The darkest. It starts to go brown on a dark feed, so it pops less. |
+| wax-3 | `#7E2219` | Nearly round, faint rim | The brightest, but it loses the stamped-wax look Cody asked for. |
+
+If wax-1 is approved, **brand red becomes `#74201A`** for the seal. Show-look §8.2's `#8E2F22` stays for on-screen map highlights unless Cody wants them unified.

@@ -1,0 +1,13 @@
+Round 3 of the logo for THE KINGDOM AGES. The creator chose logo-A3-lion-seal.png (in this directory). Keep the lion exactly as it is: same pose, same silhouette, same bone-white colour, same size inside the seal. Keep the wordmark, layout, near-black background and avatar preview circle exactly as in A3.
+
+Change only the red seal behind the lion:
+- DEEPER RED: a deep, rich sealing-wax red, darker than A3's #8E2F22, but still clearly red (not brown, not maroon-purple), so the avatar pops when people scroll.
+- STAMPED WAX SHAPE: it should look like real wax pressed with a seal. The outer edge is not a circle: an irregular, organic blob where the wax has spread and squeezed out unevenly, with a few soft lobes and bulges. Inside it, a slightly recessed round impression where the seal pressed (the thin bone-white ring from A3 can become the edge of that impression, or a subtle raised rim). Keep it a flat, clean logo shape: at most a very subtle highlight or shadow to suggest wax thickness. No glossy 3D, no drips running down, no ribbon.
+- It must still read clearly at 98 px and at 24 px.
+
+Make three versions so the creator can compare, each 1024 x 1024:
+1. logo-A4-wax-1.png: red about #74201A. Moderately irregular blob.
+2. logo-A4-wax-2.png: red about #6A1B16. More irregular blob, with wax visibly squeezed out on one or two sides.
+3. logo-A4-wax-3.png: red about #7E2219. Subtle irregularity, closest to round, plus a faint raised rim.
+
+Spell every word exactly: THE / KINGDOM AGES / KINGS OF ISRAEL. When done, list the files with one sentence each and say which you think is strongest.
