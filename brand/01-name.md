@@ -127,3 +127,17 @@ None of round 3 landed. Cody's answers: **says what it is, a rough sound, a bibl
 > **Season 1: Give Us a King**
 
 **Cody, 2026-12-18: Kings of Dust rejected.** Read plainly, it means "kings of nothing": it belittles the kings the show takes seriously, David above all. Lesson for any future option: **the name must honour its subjects, never sneer at them.** That also rules out How the Mighty Fell and Empires of Dust, which read the same way.
+
+## Round 5 (Cody, 2026-12-18): an "X & Y" comparison, but not two metals
+
+The pairs are built on the show's own structure (master plan §3): the **throne line** against the **ground line**, kings against ordinary people. All handles are **free on YouTube and TikTok (bare), and the .com is free.** Checked 2026-12-18.
+
+| Name | Handle | Scripture under it | Read |
+|---|---|---|---|
+| **Crown & Plow** | `@crownandplow` · crownandplow.com | Saul is called as king while "coming after the herd out of the field" (1 Sam 11:5–7). Samuel warns that the king will take your sons "to ear [plough] his ground" (8:12). Elisha is ploughing when Elijah calls him (1 Kgs 19:19). "Swords into plowshares" (Isa 2:4). | The king and the farmer, the two lines of the show. It honours both. It fits medieval history perfectly (crown and peasant). Rough sound. Note: the US spelling; `crownandplough` (UK) is taken. No brand by this name found. |
+| Spear & Scroll | `@spearandscroll` · .com free | Saul's spear (1 Sam 18:11; 26:7–12) and the written text | War and the record: history plus scripture. Rough and epic. |
+| Kings & Shepherds | `@kingsandshepherds` · .com free | David the shepherd king (1 Sam 16:11; 2 Sam 7:8). Amos the herdsman. Later the shepherds of Luke 2 | The most reverent. Softer sound. |
+| Sword & Altar | `@swordandaltar` · .com free | Saul offers the sacrifice himself at Gilgal before battle (1 Sam 13:8–14): the sword grabbing the altar | Very epic and on-theme. **Risk:** with medieval shows later it can read as crusader or militant. |
+| Throne & Field | `@throneandfield` · .com free | The same idea as Crown & Plow | A plainer, softer version |
+
+**Recommendation: Crown & Plow.** It says what the show is (kings and the people under them), honours both, carries a biblical hint without saying "Bible", sounds rough, and works for any era. The icon practically draws itself (a crown and a plough blade crossed or stacked), with no ampersand-only mark.
