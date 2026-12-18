@@ -16,7 +16,7 @@ Full context (every neighbouring kingdom, the king list, the chronology anchors,
 
 ## 2. Seasons, arcs and episodes
 
-Decided 2026-12-17: go deep. The series covers the text nearly scene by scene, so it runs to **hundreds of shorts**, not dozens.
+Decided 2026-12-17: go deep, nearly scene by scene through the text. **But nothing here is a commitment.** The seasons and counts below are a rough map of the whole story, so we know how big it is and where things sit. We don't build to them. We build the world where production starts, make episodes, and reshape the map as we learn.
 
 Three levels:
 - **Season** = an era (12 of them). Think of each as a book in the saga.
