@@ -60,7 +60,7 @@ Every feature below is a `[DRAMA]` casting choice. The text describes none of th
 |---|---|
 | Face shape | Long, lean, narrow face; high, prominent cheekbones; strong straight jaw under the beard |
 | Eyes | Deep-set, dark brown, almost black; heavy upper lids; a steady, unblinking gaze |
-| Brows | Thick, straight, dark; a **small gap in the outer third of the left eyebrow**, where the hair never grew back over an old healed cut: the skin there is barely paler and smooth. No visible line or stripe; it reads only in close-up (continuity anchor; made subtler, Cody 2026-12-18) |
+| Brows | Thick, straight, dark; a **very old healed cut through the outer end of the left eyebrow**: a thin, slightly puckered line the same colour as his skin, breaking the brow hairs and running a little way up into the forehead creases, so it blends with his wrinkles. Never white, pink or a stripe; it reads as texture, mainly in close-up. Look reference: `concept-art/ep01/samuel-scar-reference.png` (chosen by Cody, 2026-12-18) |
 | Nose | Long, strong, slightly aquiline, with a small bump on the bridge |
 | Mouth | Thin, firm lips, usually closed; deep lines at the corners from middle age |
 | Skin | Olive-brown, weathered by sun and wind |
@@ -138,7 +138,7 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 **Reference image (old stage), chosen by Cody 2026-12-18:** `concept-art/ep01/samuel-combined-v3.png`. Gemini's face and expression in Codex's lighting and wardrobe, with the left-eyebrow scar visible. Use it as a reference for the old-stage face model (LoRA) set.
 
 Shared identity core (paste into every Samuel prompt):
-> Samuel, Iron Age Israelite man, long lean narrow face, high prominent cheekbones, deep-set very dark brown eyes with heavy lids, thick straight dark brows with a small hairless gap in the outer left eyebrow (an old healed scar, barely visible, no line), long slightly aquiline nose with a small bump, thin firm closed lips, weathered olive-brown skin, slight wiry build, very still posture, never-cut hair, long, clean and combed, gathered at the nape with a cord (no dreadlocks, no braids), full untrimmed beard
+> Samuel, Iron Age Israelite man, long lean narrow face, high prominent cheekbones, deep-set very dark brown eyes with heavy lids, thick straight dark brows with a very old healed cut through the outer end of the left eyebrow (a thin skin-coloured puckered line blending into his forehead wrinkles; never white or pink), long slightly aquiline nose with a small bump, thin firm closed lips, weathered olive-brown skin, slight wiry build, very still posture, never-cut hair, long, clean and combed, gathered at the nape with a cord (no dreadlocks, no braids), full untrimmed beard
 
 Per stage, add:
 - **child:** "boy of about seven, thin, hair loose to shoulders, simple undyed linen ephod girded at the waist, small woollen robe, barefoot, no eyebrow scar"

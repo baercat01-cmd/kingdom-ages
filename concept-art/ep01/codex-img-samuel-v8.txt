@@ -1,0 +1,5 @@
+Two reference images are attached.
+Image 1 (samuel-ref-v7.png): keep THIS IMAGE exactly: his face, age, expression, eyes, combed grey hair tied back, full grey beard, clasped hands, cream wool mantle with the dark-red band, the stone pillar, the oil lamp, the darkness and the lighting.
+Image 2 (samuel-scar-reference.png): a close-up showing the look of the scar we want.
+Change only one thing: replace the white mark on his LEFT eyebrow (the eyebrow on the right side of the picture) with a scar like image 2: a very old healed cut, a thin, slightly puckered line the same colour as his skin, breaking the outer end of the eyebrow and running a little way up into his forehead creases so it blends with his wrinkles. No white, no pink, no stripe. Subtle and realistic.
+Generate one photorealistic image the same size as image 1 and save it in the current directory as samuel-ref-v8.png.
