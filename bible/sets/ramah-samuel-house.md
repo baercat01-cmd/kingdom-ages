@@ -182,7 +182,7 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 > The modest family compound of an old prophet in an Iron Age I hill town at Ramah, c. 1050 BCE. A small flat-roofed house with rough irregular fieldstone lower walls and mudbrick above, coated in old, cracked, patched brown mud plaster, one low dark doorway with a worn stone threshold, an outside stone stair climbing to a flat roof with a low mud parapet; no upper storey. A small beaten-earth courtyard littered with sherds and ash, a charred and cracked open-topped clay tannur oven by the door, one saddle quern, a big fig tree in new leaf, a clay water jar, a few goats and a donkey in a small stone pen, a low fieldstone wall with a simple pole gate opening onto a narrow earthen street between other compound walls.
 
 - **Crowded variant:** add "packed with dozens of bearded elders in dusty undyed wool tunics and mantles, standing shoulder to shoulder, more crowding the street outside the gate, staffs, donkeys tethered along the street".
-- **Night room:** "inside the dark house, an old man with long grey-white rope-like locks sits on a mat against a rough stone pillar beside one small open clay oil lamp; through the doorway, the courtyard faint in moonlight, covered in sandal prints".
+- **Night room:** "inside the dark house, an old man with long combed grey-white hair tied at the nape (no dreadlocks) sits on a mat against a rough stone pillar beside one small open clay oil lamp; through the doorway, the courtyard faint in moonlight, covered in sandal prints".
 - **Avoid:** upper storey, rich furnishings, dyed cloth, chickens, whitewash, paved street, stone archway gate.
 
 ## 11. Open questions for Cody

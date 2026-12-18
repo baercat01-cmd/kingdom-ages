@@ -64,7 +64,7 @@ Every feature below is a `[DRAMA]` casting choice. The text describes none of th
 | Nose | Long, strong, slightly aquiline, with a small bump on the bridge |
 | Mouth | Thin, firm lips, usually closed; deep lines at the corners from middle age |
 | Skin | Olive-brown, weathered by sun and wind |
-| Hair | Never cut. Dark brown-black, thick and wavy, worn in **long rope-like locks** bound back with a cord [PLAUS: Nazirite locks, Judg 16:13, 16:19] |
+| Hair | Never cut [DOC: 1:11]. Dark brown-black, thick and wavy; **long, clean and combed, gathered at the nape with a cord** [DRAMA]. **No dreadlocks, no matted locks; braids not used** (Samson's "locks", Judg 16:13, 19, are likely braids, but nothing says Samuel wore them). Outdoors, sometimes a plain cloth band at the brow [PLAUS: Levantine men on Assyrian reliefs, later period]. (Cody, 2026-12-18) |
 | Beard | Full, never trimmed short (not covered by the vow, a casting choice) |
 | Build | Slight and wiry, a walker's body; never heavy |
 | Height | About 165 cm (5'5"), average for his time [PLAUS: one Israeli Iron Age sample (n=20) averages 164.7 cm; casting choice otherwise] |
@@ -78,9 +78,9 @@ All ages are `[DRAMA]` estimates; the text gives none. Josephus puts the call at
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
 | `stage/samuel-child` | 3–12 | 1 Sam 1–3 | Small, thin; hair loose to the shoulders, uncut; big eyes in a narrow face | Eye shape, brows (no scar yet), nose line |
-| `stage/samuel-young-prophet` | 13–30 | 1 Sam 3:19–4:1 | Hair grows into long locks; first beard; lean | All of §3 except grey. **The eyebrow scar appears here** (`[DRAMA]` origin: never explained on screen) |
-| `stage/samuel-judge` | 40–55 | 1 Sam 7 | Locks to the waist, bound; full beard with the first grey at the chin; weathered skin | §3 |
-| `stage/samuel-old` | 60–80+ | 1 Sam 8–28 | **Grey-white** locks and beard [DOC: 1 Sam 12:2]; deep lines; slight stoop; thinner | §3; the eyes stay sharp |
+| `stage/samuel-young-prophet` | 13–30 | 1 Sam 3:19–4:1 | Hair grows long, tied back; first beard; lean | All of §3 except grey. **The eyebrow scar appears here** (`[DRAMA]` origin: never explained on screen) |
+| `stage/samuel-judge` | 40–55 | 1 Sam 7 | Hair to mid-back, combed and tied at the nape; full beard with the first grey at the chin; weathered skin | §3 |
+| `stage/samuel-old` | 60–80+ | 1 Sam 8–28 | **Grey-white** long hair (tied at the nape) and beard [DOC: 1 Sam 12:2]; deep lines; slight stoop; thinner | §3; the eyes stay sharp |
 
 En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a ghost cliché: no glow and no transparency. He looks solid, but **not like an ordinary living man**: he is seen first through the medium's eyes and her terror, "coming up". Saul knows him from her description. Don't stage it as Saul simply looking at him [DRAMA, bound by DOC: 1 Sam 28:12–15].
 
@@ -138,12 +138,12 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 **Reference image (old stage), chosen by Cody 2026-12-18:** `concept-art/ep01/samuel-combined-v3.png`. Gemini's face and expression in Codex's lighting and wardrobe, with the left-eyebrow scar visible. Use it as a reference for the old-stage face model (LoRA) set.
 
 Shared identity core (paste into every Samuel prompt):
-> Samuel, Iron Age Israelite man, long lean narrow face, high prominent cheekbones, deep-set very dark brown eyes with heavy lids, thick straight dark brows with a small scar notch through the outer left eyebrow, long slightly aquiline nose with a small bump, thin firm closed lips, weathered olive-brown skin, slight wiry build, very still posture, never-cut hair worn in long rope-like locks tied back with a cord, full untrimmed beard
+> Samuel, Iron Age Israelite man, long lean narrow face, high prominent cheekbones, deep-set very dark brown eyes with heavy lids, thick straight dark brows with a small scar notch through the outer left eyebrow, long slightly aquiline nose with a small bump, thin firm closed lips, weathered olive-brown skin, slight wiry build, very still posture, never-cut hair, long, clean and combed, gathered at the nape with a cord (no dreadlocks, no braids), full untrimmed beard
 
 Per stage, add:
 - **child:** "boy of about seven, thin, hair loose to shoulders, simple undyed linen ephod girded at the waist, small woollen robe, barefoot, no eyebrow scar"
-- **judge:** "man about fifty, locks to the waist, first grey at the chin, cream undyed wool mantle with a narrow dark-red woven hem band, leather belt, sandals, walking staff"
-- **old:** "man about seventy-five, grey-white locks and beard, deep lines, slight stoop but head held up, sharp eyes, same cream wool mantle with the hem torn on one side"
+- **judge:** "man about fifty, long combed hair to mid-back tied at the nape, first grey at the chin, cream undyed wool mantle with a narrow dark-red woven hem band, leather belt, sandals, walking staff"
+- **old:** "man about seventy-five, long combed grey-white hair tied at the nape, full grey-white beard, deep lines, slight stoop but head held up, sharp eyes, same cream wool mantle with the hem torn on one side"
 
 Look rules: natural light, Iron Age hill country, documentary realism; no halos, no glowing, no Renaissance-painting costume, no turban, no modern prayer shawl.
 
