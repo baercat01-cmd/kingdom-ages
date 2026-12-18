@@ -670,7 +670,7 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 
 ### 10.2 Still open
 
-1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), how do they reach the viewer? Options so far: Cody narrates them as quotation; the words appear on screen as scripture while the sound drops away; a treated voice; or a mix (on-screen text for the one peak line, Cody for the rest). Fixed so far: never an AI character voice, never a booming reverb, and never a face (charter). **Cody wants to work this out later**, ideally by testing the options on the Samuel call scene (1 Sam 3).
+1. **The voice of God.** When the text gives God's words (1 Sam 3:11–14; 15:10–11; 16:7), how do they reach the viewer? Options so far: Cody narrates them as quotation; the words appear on screen as scripture while the sound drops away; a treated voice; or a mix (on-screen text for the one peak line, Cody for the rest). Fixed so far: never an AI character voice, never a booming reverb, and never a face (charter). **Plan (Cody, 2026-12-17): try it out first.** When production starts, cut the Samuel call scene (1 Sam 3:1–14) once per option, with the same picture each time, then pick from what works on screen.
 
 ---
 
