@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Table read: __TITLE__</title>
+<style>
+  body { margin: 0; font: 16px/1.45 Georgia, serif; background: #15130f; color: #e9e2d3; }
+  header { position: sticky; top: 0; background: #15130f; padding: 12px 20px; border-bottom: 1px solid #3a342a; z-index: 2; }
+  h1 { font-size: 18px; margin: 0 0 8px; font-weight: normal; }
+  audio { width: 100%; }
+  #now { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 20px; }
+  .card { background: #211d17; border-radius: 6px; padding: 14px 16px; min-height: 110px; }
+  .card h2 { font: 12px/1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #a8987a; margin: 0 0 8px; }
+  #pic { color: #c9bfae; font-style: italic; }
+  #line .who { font: 13px system-ui, sans-serif; color: #d9a85b; }
+  #line .txt { font-size: 20px; }
+  #act { font: 13px system-ui, sans-serif; color: #a8987a; }
+  ol { list-style: none; margin: 0; padding: 0 20px 40px; }
+  li { padding: 4px 8px; border-radius: 4px; cursor: pointer; display: grid; grid-template-columns: 52px 150px 1fr 48px; gap: 8px; }
+  li:hover { background: #2a251d; }
+  li.on { background: #3b3122; }
+  li .t, li .n { font: 12px system-ui, sans-serif; color: #a8987a; padding-top: 3px; }
+  li .w { font: 12px system-ui, sans-serif; color: #d9a85b; padding-top: 3px; }
+  li.picture .x, li.sound .x, li.screen .x { color: #8e8574; font-style: italic; font-size: 14px; }
+  li.act { font: 13px system-ui, sans-serif; color: #e9e2d3; margin-top: 14px; cursor: default; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Table read (AI guide track): __TITLE__</h1>
+  <audio id="a" controls preload="auto" src="__MP3__"></audio>
+  <div id="act"></div>
+</header>
+<div id="now">
+  <div class="card"><h2>Picture</h2><div id="pic"></div></div>
+  <div class="card" id="line"><h2>Spoken</h2><div class="who"></div><div class="txt"></div></div>
+</div>
+<ol id="list"></ol>
+<script>
+const CUES = __CUES__;
+const a = document.getElementById('a'), list = document.getElementById('list');
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+let lastAct = null;
+CUES.forEach((c, i) => {
+  if (c.act !== lastAct) { const h = document.createElement('li'); h.className = 'act'; h.textContent = c.act; list.append(h); lastAct = c.act; }
+  const li = document.createElement('li'); li.className = c.kind; li.id = 'c' + i;
+  li.innerHTML = `<span class="t">${fmt(c.t)}</span><span class="w">${c.who}</span><span class="x"></span><span class="n">L${c.line}</span>`;
+  li.querySelector('.x').textContent = c.text;
+  li.onclick = () => { a.currentTime = c.t + 0.01; a.play(); };
+  list.append(li);
+});
+let cur = -1;
+a.ontimeupdate = () => {
+  const t = a.currentTime; let i = CUES.findIndex(c => c.t > t) - 1; if (i < -1) i = CUES.length - 1;
+  if (i === cur || i < 0) return;
+  if (cur >= 0) document.getElementById('c' + cur).classList.remove('on');
+  cur = i; const el = document.getElementById('c' + i); el.classList.add('on'); el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  document.getElementById('act').textContent = CUES[i].act;
+  const pic = [...CUES.slice(0, i + 1)].reverse().find(c => c.kind === 'picture');
+  document.getElementById('pic').textContent = pic ? pic.text : '';
+  const sp = [...CUES.slice(0, i + 1)].reverse().find(c => ['narr', 'god', 'line'].includes(c.kind));
+  document.querySelector('#line .who').textContent = sp ? sp.who + '  ·  ' + fmt(sp.t) + '  ·  script line ' + sp.line : '';
+  document.querySelector('#line .txt').textContent = sp ? sp.text : '';
+};
+</script>
+</body>
+</html>
