@@ -42,7 +42,7 @@ status: draft | fact-checked | locked
 Sections:
 1. **Who they are**: a short story summary with tags.
 2. **What the text says about their body and appearance**: every physical detail in the text, quoted.
-3. **Identity lock (the face that never changes)**: skull/face shape, eyes, nose, brows, mouth, ears, skin, hair colour and texture, build, height, hands, distinguishing marks. Mostly `[DRAMA]` (casting), bounded by `[DOC]` and `[PLAUS]`.
+3. **Identity lock (the face that never changes)**: skull/face shape, eyes, nose, brows, mouth, ears, skin, hair colour and texture, build, height, hands, distinguishing marks (subtle and long-healed: noticed in close-up, never dramatic; Cody 2026-12-18). Mostly `[DRAMA]` (casting), bounded by `[DOC]` and `[PLAUS]`.
 4. **Age stages**: one block per stage: age range, story span, what changes (hair, grey, weight, posture, wear), what never changes.
 5. **Costumes**: costume IDs used in each stage.
 6. **Wants / fears / wound**: grounded in the text where possible.

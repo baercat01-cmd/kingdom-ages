@@ -99,7 +99,7 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 | Build | **A head taller than everyone**; broad-shouldered, long-limbed, powerful; never fat; gaunt in stage 5 |
 | Height | **About 190 cm** [DRAMA] (see §2) |
 | Hands | Very large, long-fingered, scarred knuckles; the right hand calloused from the spear shaft |
-| Marks | **A pale crescent scar on the right cheekbone** (continuity anchor), from a farm accident in youth (never explained on screen) [DRAMA] |
+| Marks | **A faint, thin, long-healed crescent scar on the right cheekbone**, barely visible, noticed only in close-up (continuity anchor; Cody 2026-12-18: subtle, never dramatic), from a farm accident in youth (never explained on screen) [DRAMA] |
 | Bearing | Stage 1: stoops a little to talk to people, shy of his height. Stage 2: stands to his full height. From stage 3: restless, never still, hand always on the spear |
 
 ## 4. Age stages
@@ -184,7 +184,7 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 ## 11. AI prompt blocks
 
 Shared identity core (paste into every Saul prompt):
-> Saul, Iron Age Israelite king of Benjamin, a head taller than every man around him, broad square big-boned face with a heavy brow ridge, strong square jaw with a deep cleft chin, large wide-set warm amber-brown eyes, thick straight dark brows set low, straight broad-bridged strong nose, wide full-lipped mouth, a pale crescent scar on the right cheekbone, deeply sun-darkened olive-brown skin, thick wavy black-brown shoulder-length hair, full thick beard squared at the bottom, broad-shouldered long-limbed powerful body, very large scarred hands
+> Saul, Iron Age Israelite king of Benjamin, a head taller than every man around him, broad square big-boned face with a heavy brow ridge, strong square jaw with a deep cleft chin, large wide-set warm amber-brown eyes, thick straight dark brows set low, straight broad-bridged strong nose, wide full-lipped mouth, a faint thin long-healed crescent scar on the right cheekbone, barely visible, deeply sun-darkened olive-brown skin, thick wavy black-brown shoulder-length hair, full thick beard squared at the bottom, broad-shouldered long-limbed powerful body, very large scarred hands
 
 Per stage, add:
 - **chosen:** "man about thirty-seven, no grey, open eager face, shy slight stoop, undyed brown wool tunic hitched into a leather belt, grey-brown mantle, herdsman's goad, walking behind oxen out of a field"
