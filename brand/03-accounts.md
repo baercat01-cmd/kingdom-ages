@@ -12,7 +12,7 @@ Status: **ready for Cody** (2026-12-18). Cody does every sign-up himself. Claude
 
 - [ ] **Pick the account email.** Recommended: a new Gmail just for the brand (for example a `thekingdomages…@gmail.com` address you choose), so the channel can be handed to a manager or sold later without your personal inbox attached. The same email works for TikTok and Instagram.
 - [ ] **Turn on two-step verification on every account the day you create it.** Use an authenticator app, not SMS, where offered. Store the passwords in your password manager.
-- [ ] **Decision needed: the narrator credit.** The market research says human authorship should be obvious on every upload, so the copy below says "Written and narrated by **[NARRATOR]**". Options: your full name, "Cody" alone, or no name ("Written and narrated by the creator"). Recommendation: **first name only, "Cody"**. It's human and real without putting your full name on a public channel. Replace `[NARRATOR]` wherever it appears.
+- [x] **Narrator credit (Cody, 2026-12-18): "Written and narrated by Cody"**, first name only.
 - [ ] **Decision later: the release day.** `[DAY]` in the copy, for example "every other Saturday". Leave the line out until it's set.
 - [ ] **Links:** `[SITE]` is the companion page (deliverable 4, not live yet). Leave link fields empty until it is.
 
@@ -58,7 +58,7 @@ What makes it different:
 • The text comes first. Scripture is quoted from the King James Version and never changed. Where we fill a gap, we say so.
 • Every episode has a pinned "What's Real" comment: what the Bible says, what archaeology shows, and what we reconstructed.
 • Maps are built on real terrain. Places are shown where they really are, with how sure scholars are.
-• Written and narrated by [NARRATOR]. Visuals are made with AI tools and edited by hand.
+• Written and narrated by Cody. Visuals are made with AI tools and edited by hand.
 
 New episodes [DAY].
 Sources, maps and discussion guides: [SITE]
@@ -72,14 +72,14 @@ These were real people in a real time: hill farmers, prophets, soldiers and king
 
 Season 1, "Give Us a King", tells 1 Samuel 8–15: how Israel demanded a king, got Saul, and watched him fall.
 
-Written and narrated by [NARRATOR]. Visuals are made with AI tools and edited by hand. Scripture is from the King James Version.
+Written and narrated by Cody. Visuals are made with AI tools and edited by hand. Scripture is from the King James Version.
 ```
 
 **Standard block for every video description** (YouTube upload default, and the end of the Facebook post text):
 ```
 What's Real: scripture references, archaeology sources and what we reconstructed are in the pinned comment.
 
-Written and narrated by [NARRATOR]. Visuals made with AI tools and edited by hand. Scripture quotations from the King James Version (public domain).
+Written and narrated by Cody. Visuals made with AI tools and edited by hand. Scripture quotations from the King James Version (public domain).
 
 Kings of Israel is a series from The Kingdom Ages.
 [SITE]
