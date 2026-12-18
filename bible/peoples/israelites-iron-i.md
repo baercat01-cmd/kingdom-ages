@@ -139,7 +139,7 @@ Global people suffix:
 Per type, add:
 - **Farmer:** "lean bearded man about 35, calloused hands, tunic hitched into a cloth sash, carrying a wooden-handled mattock"
 - **Woman at the quern:** "woman about 25 kneeling at a saddle quern grinding grain, hair bound under a plain cloth, strong forearms, bronze earrings, flour dust on her tunic"
-- **Woman at the oven:** "woman slapping a flat round of dough onto the inside wall of a domed clay tannur oven, smoke, embers"
+- **Woman at the oven:** "woman slapping a flat round of dough onto the inside wall of a open-topped clay tannur oven (a cylinder narrowing to the top, charred and patched), smoke, embers"
 - **Shepherd boy:** "barefoot boy about 12, short wool tunic, sling of braided cord at his belt, wooden staff, goats around him"
 - **Elder:** "white-bearded man about 65, faded mantle over the shoulders, worn teeth, sitting at the village gate"
 - **Militia:** "farmers armed with mattocks, axes, ox-goads and slings, one bow, no armour, no uniforms"
