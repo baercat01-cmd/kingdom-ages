@@ -84,7 +84,7 @@ The enemy of the first seasons, and visually the **opposite of the Israelites**:
 | City | Season 0–2 role | Look |
 |---|---|---|
 | `place/ashdod` | Dagon's temple, the Ark | Coastal plain city, temple precinct |
-| `place/gath` | Goliath; Achish; David's refuge | Inland; Tell es-Safi on a hill over the Elah approaches. Its great size belongs mainly to Iron IIA, so in Saul's day show it as a substantial town, not the giant of the region [PLAUS: Finkelstein & Römer 2020] |
+| `place/gath` | Goliath; Achish; David's refuge | Inland; Tell es-Safi on a hill over the Elah approaches. Size in Saul's day is debated: the excavators argue for a fortified lower city of perhaps 20–30 ha already in the 11th century [PLAUS: Maeir 2020], while others put its great growth in Iron IIA [PLAUS: Finkelstein & Römer 2020]. Show it as a large walled city with a lower town, one of the biggest in the region but short of its later peak; the siege trench (linked to Hazael, 9th c.) is later. See `kit/walls-and-gates` |
 | `place/ekron` | The Ark passes through | Tel Miqne, near the border with Judah; the larger northern centre in Iron I [PLAUS] |
 | `place/gaza` | Samson (prelude) | South, desert edge |
 | `place/ashkelon` | (in passing) | Seaport, harbour |
