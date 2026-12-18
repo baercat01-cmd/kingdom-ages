@@ -65,7 +65,7 @@ West to east at the latitude of Jerusalem and Bethlehem (about 31.7–31.8° N):
 
 **Across the grain.** Two great breaks cut across the strips: the **Kishon–Jezreel–Harod corridor**, which links the Mediterranean plain (north of the Carmel ridge) with the Beth-shan basin and the Jordan over a low drainage divide, and, much further south, the **Beersheba basin** [PLAUS: Aharoni 1979]. Jezreel is where the hill country of Ephraim and Manasseh ends; it is where Saul dies.
 
-**The width of the stage.** At Jerusalem's latitude it is about 85 km from the sea to the Jordan, and about 55–60 km from the sea to Jerusalem [PLAUS: modern geography]. From Shiloh in the north to Hebron in the south is about 60 km [PLAUS: OpenBible coordinates]. Gibeah to Mount Gilboa is about 70 km; Gibeah to Jabesh-gilead about 77 km. The central theatre of Saul's reign runs about 100 km north–south; his campaigns and the text's horizon ("from Dan even to Beer-sheba", 1 Sam 3:20; Amalek "from Havilah until thou comest to Shur", 15:7) reach beyond it [DOC; PLAUS for the 100 km figure].
+**The width of the stage.** At Jerusalem's latitude it is about 85 km from the sea to the Jordan, and about 55–60 km from the sea to Jerusalem [PLAUS: modern geography]. From Shiloh in the north to Hebron in the south is about 60 km [PLAUS: OpenBible coordinates]. Gibeah to Mount Gilboa is about 79 km; Gibeah to Jabesh-gilead about 77 km. The central theatre of Saul's reign runs about 100 km north–south; his campaigns and the text's horizon ("from Dan even to Beer-sheba", 1 Sam 3:20; Amalek "from Havilah until thou comest to Shur", 15:7) reach beyond it [DOC; PLAUS for the 100 km figure].
 
 ## 2. Distances in days of walking
 
@@ -91,9 +91,9 @@ How far people went in a day is never given in miles; the text gives elapsed tim
 | Gibeah → Kiriath-jearim | 12 km | half a day |
 | Gibeah → Gath | 39 km | two days |
 | Bezek → Jabesh-gilead | 27 km | muster at Bezek and a dawn attack the next morning [DOC: 1 Sam 11:8–11]; the overnight march and the Jordan crossing are reconstructed [PLAUS] |
-| Gibeah → Mount Gilboa | 70 km | 3 days |
+| Gibeah → Mount Gilboa | 79 km | 3 days |
 | Aphek → Shunem | 67 km | about 3 days for an army (the Philistine march north) [PLAUS: production estimate] |
-| Shunem → En-dor | 6.7 km | 2 hours. Saul's night route: from a camp at Gilboa's north foot (the spring of Harod) to En-dor is ~11 km straight-line, more around the Philistine camp; the atlas "Mount Gilboa" point is at the ridge's southeast end, 23 km from En-dor, so the camp's position decides the distance [PLAUS] |
+| Shunem → En-dor | 6.7 km | 2 hours. Saul's night route: from a camp at Gilboa's north foot (the spring of Harod) to En-dor is ~11 km straight-line, more around the Philistine camp; the atlas "Mount Gilboa" point, on the ridge above Ein Harod, is 13.9 km from En-dor; the camp's position decides the distance [PLAUS] |
 
 Straight-line figures are from `atlas/places.json` (OpenBible.info coordinates). Where a site is debated (Ramah, Gibeah, Gilgal, Ziklag, Jabesh, Ebenezer), the figure moves with it.
 

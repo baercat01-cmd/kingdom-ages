@@ -295,11 +295,26 @@ window.PLACES = [
   "name": "Mount Gilboa",
   "kind": "battle",
   "ob": "Mount Gilboa",
-  "lon": 35.414444,
-  "lat": 32.433889,
-  "site": "Mount Gilboa",
-  "score": 1000,
-  "alternatives": []
+  "lon": 35.37,
+  "lat": 32.52,
+  "site": "Gilboa ridge above Ein Harod (working placement)",
+  "score": 500,
+  "alternatives": [
+   "Ridge near its SE end (OpenBible point, 35.4144 E, 32.4339 N)"
+  ]
+ },
+ {
+  "id": "place/fountain-in-jezreel",
+  "name": "Saul's camp: the fountain in Jezreel",
+  "kind": "camp",
+  "ob": "Well of Harod",
+  "lon": 35.3558,
+  "lat": 32.5486,
+  "site": "Ein Harod (Ma'ayan Harod)",
+  "score": 500,
+  "alternatives": [
+   "Ein Yizre'el (spring below Tel Jezreel)"
+  ]
  },
  {
   "id": "place/nob",
@@ -466,12 +481,12 @@ window.PLACES = [
   "name": "Shaaraim (Khirbet Qeiyafa?)",
   "kind": "battle",
   "ob": "Shaaraim 1",
-  "lon": 35.02757,
-  "lat": 31.7355,
-  "site": "Khirbet es Sira",
-  "score": 407,
+  "lon": 34.9575,
+  "lat": 31.6963,
+  "site": "Khirbet Qeiyafa",
+  "score": 500,
   "alternatives": [
-   "Khirbet Qeiyafa",
+   "Khirbet es Sira",
    "Tall al Ajjul",
    "Tel Sharuhen"
   ]

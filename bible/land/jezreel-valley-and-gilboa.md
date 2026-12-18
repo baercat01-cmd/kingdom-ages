@@ -38,7 +38,7 @@ Selected 1 Samuel landscape verses: `1-samuel-landscape-verses.md` §8.
 | En-dor (Kh. es-Safsafa, our working identification) | ~120 |
 | Hill of Moreh summit | 517 (KKL-JNF) |
 | Spring of Harod ('Ein Jalud) | near sea level; published figures disagree (−37 vs +33); check the outlet on the ground |
-| Gilboa ridge (atlas point, near its SE end) | ~460 |
+| Gilboa ridge (atlas point, above Ein Harod) | ~350 |
 | Gilboa's highest summit, Mount Malkishua | 538 (KKL-JNF) |
 | Jezreel town (Tel Jezreel), on a spur at Gilboa's NW end | ~100 (verify) |
 | Tel Beth Shean | summit −113; the natural hill under it ~−125; the ravines around it lower [PLAUS: Beth-Shean Valley Archaeological Project] |
@@ -49,9 +49,9 @@ Selected 1 Samuel landscape verses: `1-samuel-landscape-verses.md` §8.
 | Spring of Harod ↔ Shunem (across the Harod valley) | 6.6 km |
 | Shunem → En-dor | 6.7 km |
 | Spring of Harod → En-dor | 11.0 km (walked: longer, around the east of Moreh and the Philistine camp; route unknown) [PLAUS] |
-| Atlas Gilboa point → En-dor | 23.4 km (the atlas point is at the ridge's SE end: **don't put Saul's camp there**) |
+| Atlas Gilboa point → En-dor | 13.9 km (the point is on the ridge above Ein Harod, a working placement; the battlefield's exact spot is unknown) |
 | Spring of Harod → Beth-shan | 14.7 km |
-| Atlas Gilboa point → Beth-shan | 11.4 km |
+| Atlas Gilboa point → Beth-shan | 12.6 km |
 | Beth-shan → Jabesh (Tell el-Maqlub, our working identification) | 20.2 km |
 
 **Saul sees the host [DOC: 28:5].** Where he stood isn't given. A view of the Philistine camp, and at night its fires, from a lookout on Gilboa's northern edge 5–7 km across the valley is a proposed reconstruction [PLAUS/DRAMA]; run the viewshed before locking it.
@@ -124,4 +124,4 @@ Cattle and sheep on the valley grazing; plough oxen; donkeys [PLAUS]. Philistine
 - Decided (Cody, 2026-12-18): "the fountain which is in Jezreel" is Ein Harod, labelled a reconstruction.
 - Decided (Cody, 2026-12-18): Gilboa is late summer with a thin waning moon; Saul's night walk to En-dor is nearly dark (28:8) [DRAMA].
 - Decided (Cody, 2026-12-18): the house of Ashtaroth and Dagon's temple are placed when the Beth-shan place file is written.
-- Atlas: the "Mount Gilboa" point sits at the ridge's southeast end; add a camp point at Ein Harod (for the atlas session).
+- Atlas: the "Mount Gilboa" point is on the ridge above Ein Harod (35.37 E, 32.52 N; OpenBible's SE-end point kept as an alternative), and Saul's camp `place/fountain-in-jezreel` is at Ein Harod (2026-12-18).

@@ -116,7 +116,7 @@ The Ark is drawn by two Philistine milk cows whose calves are shut up at home [D
 - **Scale check:** camp spacing is provisional; a man at 1.65 m is a dot from a kilometre. Goliath vs David approach shots need the camera *in* the valley, not on the ridges.
 
 ## 14. Open questions
-- **Atlas data:** `place/shaaraim` is plotted at Khirbet es-Sira (35.0276 E, 31.7355 N); Khirbet Qeiyafa, the excavators' Shaaraim, is about 8 km away at roughly 34.957 E, 31.696 N and is already listed as an alternative. Give Qeiyafa its own coordinates (for the atlas session; not changed here).
+- **Atlas data:** `place/shaaraim` is plotted at Khirbet Qeiyafa (34.9575 E, 31.6963 N), the excavators' Shaaraim; Khirbet es-Sira, OpenBible's earlier point, stays listed as an alternative (2026-12-18). Qeiyafa is 2.1 km from Azekah.
 - Decided (Cody, 2026-12-18): Goliath is late spring or early summer: dry brook, gold valley.
 - Decided (Cody, 2026-12-18): Israel holds the north side, labelled "one reconstruction".
 - Decided (Cody, 2026-12-18): Qeiyafa is left out of the Goliath render; a What's Real chip mentions it (its dates, c. 1020–980, only might overlap the battle).
