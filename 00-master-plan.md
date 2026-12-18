@@ -87,8 +87,8 @@ Plan the whole era thin first, then go deep where production starts.
 2. **Data model**: the ID and header format for people, places, peoples, costumes, age stages and events. It comes first because everything after it uses it, and so will the atlas.
 3. **Arc map**: all 12 seasons broken into ~55 arcs and ~355 one-line episodes. This is what produces the real cast list and place list.
 4. **Whole-era timeline**: every event from the arc map, dated and tagged.
-5. **Cast**: every named person listed. Main characters get deep sheets: identity lock, age stages, costumes, wants, fears, connections, voice.
-6. **Peoples**: costume and props for all ~10 cultures.
+5. **Top-down world layers (decided 2026-12-17), built for the Samuel–Saul era first:** the **show look** (camera, light, colour; how God is shown), then the **peoples** (how Israelites, Philistines and others looked, dressed, armed themselves and lived), then the **building kit** (four-room house, sanctuary, gate, walls, threshing floor, tent), then the **land** (regions, terrain, vegetation, roads). Only then do individual characters and places sit on top of these layers.
+6. **Cast**: every named person listed. Main characters get deep sheets: identity lock, age stages, costumes, wants, fears, connections, voice. (Samuel was drafted early as the test subject for the face-lock tests.)
 7. **Places + atlas stage A**: every location plotted on real terrain with an identification-confidence level; full sensory write-ups, starting with Seasons 0–2.
 8. **Tool research and tests**: which tools hold a face and costume steady across 20+ shots, and the atlas and 3D stack. Done with fresh research, because these tools change monthly.
 9. **Daily life** and **Style**, then the visual guide gets locked.
