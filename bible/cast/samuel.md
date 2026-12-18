@@ -5,7 +5,7 @@ names: [Samuel, "Shemu'el"]
 role: Last judge, prophet ("seer"), kingmaker: anoints Saul, then David
 tribe_or_people: people/israelites
 home: place/ramah   # Ramathaim-zophim, hill country of Ephraim
-lifespan: "c. 1100s–1010s BCE [PLAUS: conventional chronology; the text gives no ages]"
+lifespan: "c. 1100s–1010s BCE [DRAMA estimate on the conventional chronology; the text gives no ages or dates]"
 first_text: 1 Sam 1:20
 last_text: 1 Sam 28:20 (in life, death 25:1)
 family:
@@ -16,45 +16,45 @@ family:
 age_stages: [stage/samuel-child, stage/samuel-young-prophet, stage/samuel-judge, stage/samuel-old]
 costumes: [costume/samuel-linen-ephod, costume/samuel-little-robe, costume/samuel-mantle, costume/samuel-travel]
 voice: Measured, few words, long pauses before a verdict; old age = dry, quiet, carries
-status: draft (awaiting Codex fact-check)
+status: fact-checked (Codex, 2026-12-17)
 ---
 
 # Samuel
 
 ## 1. Who he is
 
-- Born to Hannah after years of barrenness and taunting from Elkanah's other wife, Peninnah [DOC: 1 Sam 1:2–20]. The name is explained by Hannah: "because I asked him of the LORD" [DOC: 1 Sam 1:20].
-- Hannah vows that no razor will touch his head [DOC: 1 Sam 1:11]. The Dead Sea Scroll 4QSam-a adds that he will be a Nazirite for ever [PLAUS: 4QSam-a at 1 Sam 1:22 (verify)]. The Greek text adds "he shall drink no wine" (verify).
-- Brought as a small child to Shiloh after weaning and left in Eli's care [DOC: 1 Sam 1:24–28].
+- Born to Hannah after years of barrenness and taunting from Elkanah's other wife, Peninnah [DOC: 1 Sam 1:2–20]. The name is explained by Hannah: "Because I have asked him of the LORD" [DOC: 1 Sam 1:20].
+- Hannah vows that no razor will touch his head [DOC: 1 Sam 1:11]. The Dead Sea Scroll 4QSam-a calls him a Nazirite for ever [DOC as a manuscript reading: 4QSam-a at 1 Sam 1:22]. The Greek adds at 1:11 that he will drink no wine or strong drink [DOC as a manuscript reading: LXX].
+- Brought as a small child to Shiloh after weaning, and ministers to the LORD under Eli [DOC: 1 Sam 1:24–28, 2:11, 3:1].
 - Serves "before the LORD" as a boy in a linen ephod, while Eli's sons Hophni and Phinehas abuse the sacrifices and the women at the door [DOC: 1 Sam 2:12–25].
-- Called by God at night, lying in the sanctuary where the Ark was, "ere the lamp of God went out" [DOC: 1 Sam 3:3–10]. His first message is Eli's doom [DOC: 1 Sam 3:11–18]. Josephus says he was twelve [PLAUS: Josephus, Ant. 5.10.4 (verify)].
+- Called by God at night, lying in the sanctuary where the Ark was, "ere the lamp of God went out" [DOC: 1 Sam 3:3–10]. His first message is Eli's doom [DOC: 1 Sam 3:11–18]. Josephus says he was twelve [PLAUS: Josephus, Ant. 5.10.4, later tradition].
 - Becomes known from Dan to Beersheba as a prophet [DOC: 1 Sam 3:19–21].
-- He is absent from the story of the Ark's capture and return [DOC: 1 Sam 4–6].
+- "The word of Samuel came to all Israel" opens the Ark story [DOC: 1 Sam 4:1], but he takes no active part in the capture and return [DOC: 1 Sam 4–6].
 - About twenty years later he gathers Israel at Mizpah. The Philistines attack, thunder routs them, and he sets up the stone "Ebenezer" ("hitherto hath the LORD helped us") [DOC: 1 Sam 7:2–12].
 - Judges Israel on a yearly circuit (Bethel, Gilgal, Mizpah) with his home and an altar at Ramah [DOC: 1 Sam 7:15–17].
-- Old. His sons Joel and Abijah, judges at Beersheba, take bribes, which is the same failure as Eli's sons. The elders demand a king [DOC: 1 Sam 8:1–5].
-- Anoints Saul privately with a flask of oil [DOC: 1 Sam 10:1], presents him publicly by lot at Mizpah [DOC: 1 Sam 10:17–24], and renews the kingdom at Gilgal [DOC: 1 Sam 11:14–15].
+- Old. His sons Joel and Abijah (KJV "Abiah"), judges at Beersheba, take bribes and pervert justice: priestly corruption again in the next generation, though a different sin from Eli's sons' abuse of the sacrifices. The elders demand a king "like all the nations" [DOC: 1 Sam 8:1–5, 8:19–20].
+- Anoints Saul privately with a vial of oil [DOC: 1 Sam 9:27–10:1], then presents him publicly at Mizpeh through successive selections of tribe, family and man, usually understood as a lot [DOC: 1 Sam 10:17–24; PLAUS: "lot" is interpretive], and renews the kingdom at Gilgal [DOC: 1 Sam 11:14–15].
 - Farewell speech: "I am old and grayheaded." He calls down thunder and rain in wheat harvest [DOC: 1 Sam 12:2, 12:16–18].
-- Rebukes Saul at Gilgal for not waiting [DOC: 1 Sam 13:8–14], and again over Amalek. Saul grabs his robe and it tears. Samuel: "The LORD hath rent the kingdom of Israel from thee this day" [DOC: 1 Sam 15:27–28].
+- Rebukes Saul at Gilgal: Saul waited the seven days but offered the sacrifice himself before Samuel arrived, against the command [DOC: 1 Sam 10:8, 13:8–14], and again over Amalek. Saul grabs his robe and it tears. Samuel: "The LORD hath rent the kingdom of Israel from thee this day" [DOC: 1 Sam 15:27–28].
 - Kills Agag himself at Gilgal [DOC: 1 Sam 15:32–33]. Referenced, never shown, in the YouTube cut.
-- Never sees Saul again before his death, and mourns him [DOC: 1 Sam 15:35].
+- Never again *goes to see* Saul, and mourns him [DOC: 1 Sam 15:35]. (They are face to face once more, at Naioth, when Saul prophesies before him [DOC: 1 Sam 19:24].)
 - Afraid Saul will kill him, he goes to Bethlehem and anoints David [DOC: 1 Sam 16:1–13].
 - Shelters the fugitive David at Naioth in Ramah. Saul's messengers, then Saul himself, are overcome and prophesy [DOC: 1 Sam 19:18–24].
 - Dies. All Israel mourns and buries him at his house in Ramah [DOC: 1 Sam 25:1, 28:3].
-- At En-dor, the medium sees "an old man… covered with a mantle", and Saul knows it is Samuel [DOC: 1 Sam 28:13–14].
+- At En-dor, the medium sees him coming up. Saul asks what he looks like, she answers "An old man cometh up; and he is covered with a mantle", and Saul perceives that it is Samuel [DOC: 1 Sam 28:13–14].
 
 ## 2. What the text says about his body and appearance
 
-- No razor on his head, so **his hair is never cut** [DOC: 1 Sam 1:11].
+- "There shall no razor come upon his head" [DOC: 1 Sam 1:11]. That he kept it his whole life is our inference [PLAUS: Samson analogy, Judg 16:17].
 - "I am old and grayheaded" [DOC: 1 Sam 12:2].
-- "An old man… covered with a mantle (robe)" [DOC: 1 Sam 28:14].
+- "An old man cometh up; and he is covered with a mantle" [DOC: 1 Sam 28:14] (the mantle is the *me'il*, a robe).
 - Nothing else: no height, face or colouring. Everything below in §3 is casting.
 
-**The robe thread** (a signature visual): the same Hebrew word, *me'il* (robe or mantle), is used for the little robe his mother made him every year [DOC: 1 Sam 2:19], for the robe Saul tore [DOC: 1 Sam 15:27], and for the mantle he wears at En-dor [DOC: 1 Sam 28:14] (verify the Hebrew in all three). We make the robe his visual signature across his whole life.
+**The robe thread** (a signature visual): the same Hebrew word, *me'il* (robe or mantle), is used for the little robe his mother made him every year [DOC: 1 Sam 2:19], for the robe Saul tore [DOC: 1 Sam 15:27], and for the mantle he wears at En-dor [DOC: 1 Sam 28:14]. All three are מְעִיל (*me'il*); the KJV renders it "little coat" in 2:19 and "mantle" in 15:27 and 28:14 [checked by Codex, BDB H4598]. We make the robe his visual signature across his whole life. Each adult robe is a new garment; the childhood coat doesn't survive [DRAMA].
 
 ## 3. Identity lock (the face that never changes)
 
-Casting choices are `[DRAMA]`, bounded by the text and by what Iron Age Levantine men looked like [PLAUS: regional bioarchaeology; see `research/era-context.md` §6.6].
+Every feature below is a `[DRAMA]` casting choice. The text describes none of them. They are kept within the general range of southern Levantine populations [PLAUS: see `bible/peoples/israelites-iron-i.md`]. Lock texture, cord, beard and colour are also `[DRAMA]`.
 
 | Feature | Locked description |
 |---|---|
@@ -67,11 +67,13 @@ Casting choices are `[DRAMA]`, bounded by the text and by what Iron Age Levantin
 | Hair | Never cut. Dark brown-black, thick and wavy, worn in **long rope-like locks** bound back with a cord [PLAUS: Nazirite locks, Judg 16:13, 16:19] |
 | Beard | Full, never trimmed short (not covered by the vow, a casting choice) |
 | Build | Slight and wiry, a walker's body; never heavy |
-| Height | Average for his time, about 165–168 cm (5'5"–5'6") [PLAUS: Iron Age skeletal averages (verify)] |
+| Height | About 165 cm (5'5"), average for his time [PLAUS: one Israeli Iron Age sample (n=20) averages 164.7 cm; casting choice otherwise] |
 | Hands | Long fingers, knuckles prominent with age |
 | Bearing | Very still. Stands straight until old age, then a slight forward stoop, but the head stays up |
 
 ## 4. Age stages
+
+All ages are `[DRAMA]` estimates; the text gives none. Josephus puts the call at about 12 [PLAUS: Ant. 5.10.4]. The "twenty years" of 1 Sam 7:2 measure the Ark's stay at Kiriath-jearim, not Samuel's age.
 
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
@@ -80,7 +82,7 @@ Casting choices are `[DRAMA]`, bounded by the text and by what Iron Age Levantin
 | `stage/samuel-judge` | 40–55 | 1 Sam 7 | Locks to the waist, bound; full beard with the first grey at the chin; weathered skin | §3 |
 | `stage/samuel-old` | 60–80+ | 1 Sam 8–28 | **Grey-white** locks and beard [DOC: 1 Sam 12:2]; deep lines; slight stoop; thinner | §3; the eyes stay sharp |
 
-En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a ghost cliché: no glow and no transparency. He is a real old man standing in lamplight, and the uncanniness is in the light and in the medium's terror [DRAMA, bound by DOC: 1 Sam 28:12–14].
+En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a ghost cliché: no glow and no transparency. He looks solid, but **not like an ordinary living man**: he is seen first through the medium's eyes and her terror, "coming up". Saul knows him from her description. Don't stage it as Saul simply looking at him [DRAMA, bound by DOC: 1 Sam 28:12–15].
 
 ## 5. Costumes
 
@@ -91,10 +93,10 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 ## 6. Wants, fears, wound
 
-- **Wants:** Israel to keep faith with God, not to be ruled like the nations [DOC: 1 Sam 8:6–7, 12:20–25].
+- **Wants:** Israel to keep faith with God rather than have a king "like all the nations". His displeasure and warnings are documented [DOC: 1 Sam 8:5–7, 8:19–20, 12:20–25]; his inner motive is interpretive.
 - **Fears:** Saul. "How can I go? if Saul hear it, he will kill me" [DOC: 1 Sam 16:2].
-- **Wound:** the people rejected him, and God tells him they really rejected God [DOC: 1 Sam 8:7]. He grieved for Saul so long that God had to tell him to stop [DOC: 1 Sam 15:35, 16:1]. And his own sons repeated Eli's sons' sins [DOC: 1 Sam 8:3].
-- **Arc:** the boy who heard God when nobody did becomes the old man who has to anoint the king who replaces the king he loved.
+- **Wound:** God tells him plainly, "they have not rejected thee, but they have rejected me" [DOC: 1 Sam 8:7]. That Samuel *felt* rejected anyway is `[DRAMA]`. He mourned Saul until God asked "How long wilt thou mourn for Saul?" [DOC: 1 Sam 15:35, 16:1]. And corruption returned through his own sons [DOC: 1 Sam 8:3].
+- **Arc:** the boy who heard God when "the word of the LORD was precious" (rare) [DOC: 1 Sam 3:1] becomes the old man who must anoint the king who replaces the king he mourned. That he *loved* Saul is inferred from the mourning [DRAMA].
 
 ## 7. Voice
 
@@ -108,8 +110,8 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 | ID | Link | Cite |
 |---|---|---|
 | person/hannah | Mother; the vow; the yearly robe | 1 Sam 1–2 |
-| person/elkanah | Father, of Ramathaim-zophim in Ephraim. Chronicles lists the family among the Levites (tension worth a "What's Real" note) | 1 Sam 1:1; 1 Chr 6:27–28, 33–34 (verify) |
-| person/eli | Foster-father and master at Shiloh; Samuel delivers his doom | 1 Sam 1–3 |
+| person/elkanah | Father, of Ramathaim-zophim in Ephraim (geography). Chronicles traces the family to Kohath son of Levi (genealogy). Present both; worth a "What's Real" note | 1 Sam 1:1; 1 Chr 6:27–28, 6:33–38 (KJV: "Shemuel" v.33, "Vashni" v.28) |
+| person/eli | Master at Shiloh; "foster-father" is our reading [DRAMA]. Samuel delivers his doom | 1 Sam 2:11, 3:1–18 |
 | person/hophni, person/phinehas | Eli's corrupt sons; the boy grows up watching them | 1 Sam 2:12–25 |
 | person/joel-son-of-samuel, person/abijah-son-of-samuel | His sons, corrupt judges at Beersheba | 1 Sam 8:1–3 |
 | person/saul | Anoints, presents, rebukes and rejects him; mourns him | 1 Sam 9–15 |
@@ -124,12 +126,12 @@ En-dor (1 Sam 28) uses `stage/samuel-old` exactly, in his mantle. He is not a gh
 
 ## 10. Under-told details (episode hooks)
 
-- **His sons became Eli's sons.** He watched corrupt priests' sons as a boy, then raised corrupt sons himself [DOC: 1 Sam 2:12; 8:3].
-- **He saved the best cut of meat for a stranger** he had never met, before Saul knew why [DOC: 1 Sam 9:23–24].
+- **Corruption came back through his own sons.** He watched corrupt priests' sons as a boy; his own sons later took bribes [DOC: 1 Sam 2:12; 8:3].
+- **He had the shoulder set aside for a man he'd been told was coming** before Saul knew why [DOC: 1 Sam 9:15–24]; God revealed Saul to him the day before.
 - **Thunder in the dry season.** Wheat harvest falls in roughly May–June, when rain almost never falls. He calls down a storm to prove a point [DOC: 1 Sam 12:17–18; PLAUS: Levant rainfall season].
 - **The torn robe:** a king grabs a prophet's hem and the kingdom tears [DOC: 1 Sam 15:27–28]. It is echoed later when Ahijah tears a new garment into twelve pieces [DOC: 1 Kgs 11:29–31].
-- **The robe his mother made** follows him to the grave and beyond (the robe thread above).
-- **A king stripped naked by the Spirit** in Samuel's own house [DOC: 1 Sam 19:23–24].
+- **The robe thread:** the same word for his mother's little coat, the robe Saul tore, and the mantle at En-dor (§2).
+- **A king strips himself** and lies down prophesying before Samuel all day and night at Naioth in Ramah [DOC: 1 Sam 19:18–24].
 
 ## 11. AI prompt blocks
 
@@ -145,7 +147,5 @@ Look rules: natural light, Iron Age hill country, documentary realism; no halos,
 
 ## 12. Open questions
 
-- Hebrew *me'il* in 2:19, 15:27 and 28:14 (verify).
-- 4QSam-a Nazirite reading and Josephus' "twelve years old" (verify).
-- His ages per stage are rough. The gap of "twenty years" in 1 Sam 7:2 sets the judge stage.
-- Samuel's tribe: Ephraimite location (1:1) versus the Levite genealogy (1 Chr 6). How do we present it?
+- Resolved by Codex (2026-12-17): *me'il* in all three verses; 4QSam-a "Nazirite" at 1:22 (the LXX at 1:11 adds no wine *and strong drink*); Josephus gives age twelve.
+- Samuel's tribe: Ephraimite geography (1:1) versus the Kohathite genealogy (1 Chr 6:33–38). How do we present it? (decision)
