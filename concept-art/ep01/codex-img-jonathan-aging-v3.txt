@@ -1,0 +1,7 @@
+The attached image (jonathan-ref-v6.png) is the director's approved image of Jonathan, son of Saul, at about eighteen. Make ONE image: an aging lineup of THIS SAME PERSON, five head-and-shoulders portraits side by side in a single row, left to right, each on the same plain dark-grey studio background, same soft even light, same three-quarter angle, face large and clear. Unmistakably the same person in all five: the same long face, smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth with a relaxed amused smile, natural off-white slightly uneven teeth, curly dark brown hair sun-lightened at the ends tied in a knot at the back, ears that stick out only slightly at every age. Lean and naturally strong at every age, a normal healthy neck. Only age, beard and wear change.
+1. About 18: exactly as in the image, sparse first down on the jaw.
+2. About 22: a little more filled out, a light short beard.
+3. About 30: a fuller short close-trimmed beard, first sun lines at the eyes, a warm steady look; indigo-blue wool robe.
+4. About 37: weathered, first grey hairs at the temples, serious; plain dusty wool tunic and mantle.
+5. About 45: grey at the temples and in the short beard, tired eyes, still lean; patched tunic and plain leather corselet.
+No scars or marks, no jewellery, no helmets, no buckles, no labels or text. Photorealistic, documentary realism, natural film grain, real skin texture. Wide landscape image. Save it in the current directory as jonathan-aging-v3.png.

@@ -146,7 +146,7 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 
 ## 11. AI prompt blocks
 
-**Reference candidate (youth stage, about 18), 2026-12-18: `concept-art/ep01/jonathan-ref-v2.png`** (lanky and scrawny, tooth nick and ears subtle per Cody), made from Saul's approved face. Aging check: `jonathan-aging-v2.png` (18, 22, 30, 37, 45); father-and-son check: `saul-jonathan-v2.png`.
+**Approved reference (youth stage, about 18), Cody 2026-12-18: `concept-art/ep01/jonathan-ref-v6.png`.** Lean and naturally strong from field work (not scrawny), relaxed amused smile, natural slightly uneven teeth with the tiny nick, ears only slightly out; made fresh from the father-and-son check, with Saul's approved face as the family source. Face model set: `training/jonathan-youth/`. Aging lineup: `jonathan-aging-v3.png`; father-and-son: `saul-jonathan-v3.png`.
 
 Shared identity core:
 > Jonathan son of Saul, Iron Age Israelite prince and archer of Benjamin, long rectangular face with high flat cheekbones and a smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth, natural off-white slightly uneven teeth with a tiny nick off the corner of the upper-left front tooth, ears that stand out slightly, sun-darkened olive-brown skin, long dark brown hair sun-lightened at the ends tied up in a knot at the back of the head, short close-trimmed dark brown beard, tall lean archer's body with broad back and long arms, bowstring calluses on the right fingers
