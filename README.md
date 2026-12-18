@@ -65,3 +65,9 @@ We track the show like a produced series. Each department has a home in the repo
 | `bible/visual-voice-guide.md` | Step 2: not started |
 | `pilot-plan.md` | Step 3: not started |
 | `atlas/` | Interactive 3D atlas on real terrain (run the `atlas` preview, or `python -m http.server 8765 --directory atlas`); places from OpenBible.info, CC BY 4.0 |
+
+## Working rules for every session (Cody, 2026-12-18)
+
+- **Nothing that deletes, terminates, overwrites or spends money happens without Cody's explicit go in that moment.** That covers rented GPUs and their storage, files, accounts and purchases.
+- **Show the result first.** Cody reviews what was made, then decides what's kept, iterated on or cleaned up.
+- A question you ask Cody is never answered by yourself.
