@@ -172,7 +172,7 @@ The goal is to give a cold viewer the last 20+ years in about 3 minutes, without
 
 **Cast (all have sheets):**
 - Samuel (late age stage);
-- Saul (first stage, about 30);
+- Saul (chosen stage, about 37);
 - Saul's servant;
 - Kish;
 - Joel and Abiah;
