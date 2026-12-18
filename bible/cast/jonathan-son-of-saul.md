@@ -5,7 +5,7 @@ names: [Jonathan, "Yehonatan", "Yonatan"]
 role: Saul's presumed eldest son and expected successor [PLAUS]; archer and commander; David's covenant friend; dies with his father on Gilboa
 tribe_or_people: people/israelites-iron-i   # tribe of Benjamin
 home: place/gibeah
-lifespan: "c. 1055–1010 BCE [DRAMA: born when Saul is about 20, dies at about 45; see saul.md §4]"
+lifespan: "c. 1056–1010 BCE [DRAMA: born when Saul is about 19, 18 in Ep 1, dies at about 46; see saul.md §4 and timeline/master-timeline.md]"
 first_text: 1 Sam 13:2
 last_text: 1 Sam 31:2 (death); 2 Sam 1:17–27 (lament); 2 Sam 21:12–14 (bones)
 family:
@@ -91,9 +91,9 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 |---|---|---|---|---|
 | `stage/jonathan-youth` | ~18 | 1 Sam 9 (Ep 1, the farewell at Gibeah) [DRAMA: 18 so he's of fighting age, 20+ (Num 1:3), by Geba in 13:2–3, about two years in] | Beardless or first down; lanky, not yet filled out; same eyes and jaw | §3 |
 | `stage/jonathan-michmash` | 20–24 | 1 Sam 13–14 | Light beard; very lean; hair knot; scraped hands and knees after the climb | §3 |
-| `stage/jonathan-covenant` | 28–34 | 1 Sam 18–20 | Fuller beard, still short; first sun lines | §3 |
+| `stage/jonathan-covenant` | 28–36 | 1 Sam 18–20 | Fuller beard, still short; first sun lines | §3 |
 | `stage/jonathan-ziph` | 35–40 | 1 Sam 23 | Weathered; first grey hairs at the temples | §3 |
-| `stage/jonathan-gilboa` | 43–45 | 1 Sam 31 | Grey at the temples and in the beard; tired eyes; still lean | §3 |
+| `stage/jonathan-gilboa` | 43–46 | 1 Sam 31 | Grey at the temples and in the beard; tired eyes; still lean | §3 |
 
 ## 5. Costumes and props
 

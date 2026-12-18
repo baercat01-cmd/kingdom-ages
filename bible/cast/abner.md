@@ -75,7 +75,7 @@ All `[DRAMA]`. Cast a few years younger than Saul.
 
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
-| `stage/abner-captain` | 36–45 | 1 Sam 14–17 | Black hair and beard | §3 |
+| `stage/abner-captain` | 35–49 | 1 Sam 14–17 | Black hair and beard | §3 |
 | `stage/abner-court` | 46–58 | 1 Sam 20–26 | Iron-grey creeping into the beard | §3 |
 | `stage/abner-kingmaker` | 61–63 | 2 Sam 2–3 | Iron-grey beard, grey stubble on the head; heavier; slower to rise, still fast with a spear | §3 |
 

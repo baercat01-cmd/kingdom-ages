@@ -5,7 +5,7 @@ names: [Ahinoam, "Achino'am"]
 role: Saul's wife, daughter of Ahimaaz
 tribe_or_people: people/israelites-iron-i
 home: place/gibeah   # [PLAUS: Saul's house, 1 Sam 10:26]
-lifespan: "c. 1080s–? BCE [DRAMA estimate]"
+lifespan: "Born c. 1074 BCE [DRAMA: 36 in Ep 1, c. 1038; see timeline/master-timeline.md]"
 first_text: 1 Sam 14:50
 last_text: 1 Sam 14:50
 family:
@@ -54,7 +54,7 @@ All `[DRAMA]`. **Family marker** passed to Michal: **thick dark straight brows t
 
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
-| `stage/ahinoam-wife` | 35–38 | 1 Sam 9 (Ep 1 background, at Kish's compound) [DRAMA] |
+| `stage/ahinoam-wife` | 35–38 | 1 Sam 9 (Ep 1 background, at Kish's compound) [DRAMA]. **Visibly pregnant with Michal in Ep 1–2** [DRAMA] (timeline fix #10, Cody 2026-12-18) |
 | `stage/ahinoam-queen` | 38–45 | 1 Sam 14 (and background in Saul's house) |
 
 ## 5. Costume

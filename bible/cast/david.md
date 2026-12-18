@@ -76,9 +76,9 @@ All ages `[DRAMA]` except thirty at accession [DOC: 2 Sam 5:4] and about seventy
 |---|---|---|---|---|
 | `stage/david-shepherd` | ~16 | 1 Sam 16 | A youth: lean, beardless or first down, same hair and eyes | §3 |
 | `stage/david-court` | 18–22 | 1 Sam 17–20 | Light short auburn beard; the big grin. **Face model stage** | §3 |
-| `stage/david-outlaw` | 23–30 | 1 Sam 21–2 Sam 1 | Weathered, sun-burnt, harder eyes, fuller beard, hair wilder | §3 |
+| `stage/david-outlaw` | 21–30 | 1 Sam 21–2 Sam 1 | Weathered, sun-burnt, harder eyes, fuller beard, hair wilder | §3 |
 | `stage/david-king` | 30–45 | 2 Sam 2–10 | Full, well-kept auburn beard; confident; hair still worn the same | §3 |
-| `stage/david-troubled` | 50–60 | 2 Sam 11–20 | Grey threading hair and beard; lines; a burdened look | §3 |
+| `stage/david-troubled` | 45–65 | 2 Sam 11–24 | Grey threading hair and beard; lines; a burdened look | §3 |
 | `stage/david-old` | ~70 | 1 Kgs 1–2 | Thin grey-white hair in the same wavy style; white beard; same eyes | §3 |
 
 ## 5. Costumes and props

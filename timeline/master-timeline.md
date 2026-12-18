@@ -1,6 +1,6 @@
 # Master series timeline
 
-Status: **draft for Cody's review** (2026-12-18). The data is in `timeline/master-timeline.csv` (one row per event). The contradictions with the cast files, and the fixes we propose, are in §2; none has been applied to the cast files yet.
+Status: **draft for Cody's review** (2026-12-18). The data is in `timeline/master-timeline.csv` (one row per event). The contradictions with the cast files are in §2. Cody approved all fifteen fixes on 2026-12-18, and they are now in the cast files.
 
 **Every year is `[DRAMA]`.** The text gives almost no dates, and 1 Sam 13:1 is damaged. We keep the conventional end points (`research/era-context.md`: Saul's death c. 1010, David c. 1010–970) and the stage ages already in `bible/cast/`. **Two departures, on purpose:** Saul's choosing falls in 1038, not the conventional c. 1050, because his stage ages put him at 37 then; that gives a reign of about 28 years, against Acts 13:21's forty and the "about 25" in `saul.md` (see §2 #4). Where a year comes from a verse (a stated age, "twenty years", "a year and four months"), the verse is cited. Everything else is our estimate.
 
@@ -95,7 +95,7 @@ Status: **draft for Cody's review** (2026-12-18). The data is in `timeline/maste
 
 ## 2. Contradictions with the cast files, and proposed fixes
 
-**Cody to decide.** Each fix is the smallest change that makes the timeline hold.
+**Decided (Cody, 2026-12-18): all fifteen applied.** Each is the smallest change that makes the timeline hold. #12 and #13 live only here (no cast file yet).
 
 | # | Contradiction | Proposed fix |
 |---|---|---|
@@ -224,6 +224,4 @@ Extends the table in `seasons/season-1/outline.md`. Season 1 rows already there 
 
 ## Open questions for Cody
 
-1. The 15 fixes in §2. Approve them all, or pick.
-2. Ep 7's year (1033) and the nine-year jump into Season 2 (§2 #13).
-3. Michal: unborn in Ep 1 (Ahinoam pregnant) or a baby in arms?
+None: the §2 fixes, Ep 7 in 1033 with the nine-year jump, and Ahinoam pregnant in Ep 1 were all approved with the fixes (Cody, 2026-12-18).

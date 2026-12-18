@@ -5,7 +5,7 @@ names: [Nahash, "Nachash", "Nahash the Ammonite"]
 role: King of the Ammonites; besieges Jabesh-gilead and demands every right eye; Saul's first enemy
 tribe_or_people: people/ammonites
 home: place/rabbah   # [PLAUS] royal city of Ammon; not stated for this Nahash
-lifespan: "c. 1100s–1000s BCE [DRAMA estimate]; a Nahash is still remembered in David's day (2 Sam 10:2)"
+lifespan: "c. 1080–997 BCE [DRAMA: about 42 at Jabesh, c. 1038; dies about 83, 2 Sam 10:1. The text never says the two Nahashes are the same man]"
 first_text: 1 Sam 11:1
 last_text: 1 Sam 12:12 (recalled); possibly 2 Sam 10:2, 17:27 (see §1)
 family:
@@ -56,7 +56,7 @@ All `[DRAMA]` within the Ammonite range (`ammonites.md` §2: Gileadite-like, bea
 
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
-| `stage/nahash-king` | 48–55 | 1 Sam 11 |
+| `stage/nahash-king` | 40–45 | 1 Sam 11 (timeline fix #8, Cody 2026-12-18) |
 
 ## 5. Costume
 
@@ -83,7 +83,7 @@ All `[DRAMA]` within the Ammonite range (`ammonites.md` §2: Gileadite-like, bea
 
 ## 11. AI prompt block
 
-> Nahash king of Ammon, Iron Age Transjordan war-king about fifty, wide heavy square face with a jutting brow and thick neck, small unblinking pale-brown eyes, heavy grizzled brows, broad flattened nose crossed by a deep old scar running from the left brow over the bridge to the right cheek, wide thick lips in a slow cold smile, weathered wind-reddened olive-brown skin, long thick black-and-grey hair tied in one heavy tail, full square-cut black-and-grey beard, huge-shouldered heavy body, leather corselet covered in small overlapping bronze scales, short dark-red fringed mantle, plain gold headband, heavy bronze armlets, seated wide-kneed on a stool outside a siege tent before a small walled hilltop town
+> Nahash king of Ammon, Iron Age Transjordan war-king about forty-two, wide heavy square face with a jutting brow and thick neck, small unblinking pale-brown eyes, heavy grizzled brows, broad flattened nose crossed by a deep old scar running from the left brow over the bridge to the right cheek, wide thick lips in a slow cold smile, weathered wind-reddened olive-brown skin, long thick black hair with a few grey strands tied in one heavy tail, full square-cut black beard, first grey at the chin, huge-shouldered heavy body, leather corselet covered in small overlapping bronze scales, short dark-red fringed mantle, plain gold headband, heavy bronze armlets, seated wide-kneed on a stool outside a siege tent before a small walled hilltop town
 
 Violence:
 - **The right-eye threat** [DOC: 11:2]: spoken, never carried out in the KJV story. In both cuts it stays a threat. For the scroll prologue, the 7,000 who reached Jabesh are shown exhausted with both eyes intact (the scroll separates them from the mutilated); any earlier victims shown are a separate reconstruction, the act never shown [DRAMA].

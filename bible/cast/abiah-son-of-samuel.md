@@ -6,7 +6,7 @@ names: [Abiah (KJV 1 Sam 8:2), Abijah, "Aviyah"]
 role: Samuel's second son; co-judge with Joel at Beer-sheba; takes bribes
 tribe_or_people: people/israelites-iron-i
 home: place/beersheba (as judge); family home place/ramah
-lifespan: "Born c. 1077 BCE [DRAMA: about 37 c. 1040, on the working chronology in saul.md §4]"
+lifespan: "Born c. 1077 BCE [DRAMA: about 39 when the elders come, c. 1038, on the working chronology in saul.md §4]"
 first_text: 1 Sam 8:2
 last_text: 1 Sam 12:2 ("my sons are with you"); 1 Chr 6:28
 family:

@@ -5,7 +5,7 @@ names: [Samuel, "Shemu'el"]
 role: Last judge, prophet ("seer"), kingmaker: anoints Saul, then David
 tribe_or_people: people/israelites
 home: place/ramah   # al-Ram, Benjamin (decided 2026-12-18); birthplace Ramathaim-zophim, Ephraim, flashback only
-lifespan: "c. 1100s–1010s BCE [DRAMA estimate on the conventional chronology; the text gives no ages or dates]"
+lifespan: "c. 1099–1014 BCE [DRAMA: 12 at the call, 22 at Aphek, 43 at Mizpah, 61 in Ep 1, about 85 at death; the text gives no ages or dates; see timeline/master-timeline.md]"
 first_text: 1 Sam 1:20
 last_text: 1 Sam 28:20 (in life, death 25:1)
 family:

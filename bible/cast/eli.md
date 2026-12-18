@@ -5,7 +5,7 @@ names: [Eli, "'Eli"]
 role: Priest at Shiloh, judge of Israel; Samuel's master. Flashback only (Season 1 opens at 1 Sam 8)
 tribe_or_people: people/israelites-iron-i   # Levite priestly house; Ithamar line per Josephus (see §1)
 home: place/shiloh
-lifespan: "Dies at 98 [DOC: 1 Sam 4:15]; dates c. 1150s–1050s BCE are a [DRAMA] estimate on the conventional chronology"
+lifespan: "Dies at 98 [DOC: 1 Sam 4:15]; c. 1175–1077 BCE [DRAMA: 88 at Samuel's call c. 1087; see timeline/master-timeline.md]"
 first_text: 1 Sam 1:3 (named); in person 1:9
 last_text: 1 Sam 4:18 (death); his house remembered at 1 Kgs 2:27
 family:

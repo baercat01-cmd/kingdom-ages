@@ -5,7 +5,7 @@ names: [Saul, "Sha'ul", "Shaul son of Kish"]
 role: First king of Israel; son of a Benjamite landowner [DRAMA: occupation], anointed by Samuel, rejected, dies on Gilboa
 tribe_or_people: people/israelites-iron-i   # tribe of Benjamin (people/tribes-of-israel §1)
 home: place/gibeah   # "Gibeah of Saul" (1 Sam 11:4, 15:34)
-lifespan: "Born c. 1075, dies c. 1010 BCE [DRAMA: from our stage ages; this gives a reign of about 25 years, shorter than Acts 13:21's forty; see §4 and §12]"
+lifespan: "Born c. 1075, dies c. 1010 BCE [DRAMA: from our stage ages; this gives a reign of about 28 years (chosen c. 1038), shorter than Acts 13:21's forty; see §4 and §12]"
 first_text: 1 Sam 9:2
 last_text: 1 Sam 31:6 (death); bones reburied 2 Sam 21:12–14
 family:
@@ -109,9 +109,9 @@ All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), exce
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
 | `stage/saul-chosen` | 35–40 | 1 Sam 9–12 | Black-brown hair, no grey; open face; easy smile; slight shy stoop | §3 |
-| `stage/saul-war-king` | 40–48 | 1 Sam 13–15 | Harder face; a soldier's leanness; first lines; stands tall | §3 |
+| `stage/saul-war-king` | 39–48 | 1 Sam 13–15 | Harder face; a soldier's leanness; first lines; stands tall | §3 |
 | `stage/saul-troubled` | 48–55 | 1 Sam 16–20 | **First grey** at the temples and in the beard; red-rimmed eyes; sleepless shadows; restless hands; the spear always near | §3 |
-| `stage/saul-hunter` | 55–60 | 1 Sam 21–26 | Grey streaking the hair; weathered from the field; hollow cheeks; the mantle's missing corner after 24:4 | §3 |
+| `stage/saul-hunter` | 55–62 | 1 Sam 21–26 | Grey streaking the hair; weathered from the field; hollow cheeks; the mantle's missing corner after 24:4 | §3 |
 | `stage/saul-last-night` | 60–65 | 1 Sam 28–31 | Grey-black hair and beard; gaunt and hollow-eyed [DRAMA], with fear, collapse and a day and night without food behind it [DOC: 28:20]; still the tallest man there | §3 |
 
 ## 5. Costumes and props
@@ -216,5 +216,5 @@ Look rules: as `samuel.md` §11. No Roman or medieval armour, no chain mail, no 
 - Decided (Cody, 2026-12-18): Saul's spear head is bronze (iron is possible; Goliath's is iron).
 - **Who was Saul's armourbearer?** Unnamed. David was one once [DOC: 16:21]; don't imply it's him.
 - Decided (Cody, 2026-12-18): Saul's mental state is described in the text's words only ("an evil spirit from the LORD"), with no modern diagnosis.
-- Decided (Cody, 2026-12-18): keep the current stage ages (a reign of about 25 years). No number on screen; a What's Real chip covers 13:1 (damaged text) and Acts 13:21 (forty). Forty years would make Saul very old at Gilboa and strain David's timeline (2 Sam 5:4).
+- Decided (Cody, 2026-12-18): keep the current stage ages (a reign of about 28 years, c. 1038–1010; corrected from "about 25" by timeline fix #4, Cody 2026-12-18). No number on screen; a What's Real chip covers 13:1 (damaged text) and Acts 13:21 (forty). Forty years would make Saul very old at Gilboa and strain David's timeline (2 Sam 5:4).
 - Decided (Cody, 2026-12-18): on screen, Saul's sons are the four who act: Jonathan, Abinadab, Melchishua, Ish-bosheth. Ishui (14:49) may be Abinadab or Ish-bosheth (Eshbaal, 1 Chr 8:33) [PLAUS].

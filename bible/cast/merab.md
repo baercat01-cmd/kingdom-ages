@@ -57,7 +57,7 @@ All `[DRAMA]`. **Family markers:** Saul's **amber-brown eyes** and a **faint dim
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
 | `stage/merab-child` | ~2 | 1 Sam 9 (Ep 1, at Ahinoam's skirt; a small undyed shift = `costume/merab-child`) [DRAMA] |
-| `stage/merab-girl` | 13–15 | 1 Sam 14:49 (Season 1 background) |
+| `stage/merab-girl` | 13–15 | c. 1027–1025, the gap between seasons; in the Ep 6 montage (14:49) she is about 4, still `stage/merab-child` styling [DRAMA] (timeline fix #1, Cody 2026-12-18) |
 | `stage/merab-bride` | 19–21 | 1 Sam 18:17–19 |
 
 ## 5. Costume

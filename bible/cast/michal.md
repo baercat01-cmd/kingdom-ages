@@ -5,7 +5,7 @@ names: [Michal, "Mikhal"]
 role: Saul's younger daughter; David's first wife; saves him through a window, is given to Phaltiel, is taken back, and despises David from a window
 tribe_or_people: people/israelites-iron-i   # tribe of Benjamin
 home: place/gibeah [PLAUS: David's house in 19:11 is unplaced]; later place/gallim (Phaltiel is "of Gallim"; living there is PLAUS), place/jerusalem
-lifespan: "Born c. 1038 BCE [DRAMA: about 18 at her marriage, c. 1020]"
+lifespan: "Born c. 1038 BCE [DRAMA: unborn in Ep 1 (Ahinoam pregnant), a toddler of 2 in Ep 4–6, about 18 at her marriage c. 1020]"
 first_text: 1 Sam 14:49
 last_text: 2 Sam 6:23 (2 Sam 21:8 KJV names her; many modern translations adopt the variant Merab, see §1)
 family:

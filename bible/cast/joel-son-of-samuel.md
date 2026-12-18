@@ -5,7 +5,7 @@ names: [Joel, "Yo'el", "Vashni" (1 Chr 6:28 KJV, see §1)]
 role: Samuel's firstborn; a corrupt judge at Beer-sheba whose bribe-taking triggers the demand for a king
 tribe_or_people: people/israelites-iron-i
 home: place/beersheba (as judge); family home place/ramah
-lifespan: "Born c. 1080 BCE [DRAMA: about 40 when the elders come, c. 1040, on the working chronology in saul.md §4]"
+lifespan: "Born c. 1080 BCE [DRAMA: about 42 when the elders come, c. 1038, on the working chronology in saul.md §4]"
 first_text: 1 Sam 8:2
 last_text: 1 Sam 8:5 (implied in "thy sons"); 1 Sam 12:2 ("my sons are with you")
 family:
