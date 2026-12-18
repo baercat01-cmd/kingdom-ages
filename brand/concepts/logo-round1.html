@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@500;600&display=block" rel="stylesheet">
+<style>
+:root{--ink:#1C1A17;--bone:#EDE6D8;--red:#8E2F22;--iron:#4A4844;--clay:#9C5A3C;--sand:#D9CDB6}
+*{margin:0;box-sizing:border-box}
+body{width:1600px;height:640px;background:#E7DFD0;font-family:Inter,sans-serif;color:var(--ink);padding:40px 56px}
+h1{font:600 15px Inter;letter-spacing:.2em;text-transform:uppercase;color:#6b6258;margin-bottom:22px}
+.row{display:flex;gap:28px;margin-bottom:28px}
+.card{flex:1;min-width:0;background:var(--ink);border-radius:6px;padding:30px 28px 22px;color:var(--bone);position:relative}
+.card.light{background:var(--bone);color:var(--ink)}
+.tag{font:600 12px Inter;letter-spacing:.18em;text-transform:uppercase;color:#a89f92;margin-bottom:18px}
+.wm{font-family:'Cormorant Garamond';font-weight:600;letter-spacing:.16em;font-size:38px;line-height:1;white-space:nowrap}
+.wm .amp{color:#B4472F;font-weight:500}
+.sub{font:600 12px Inter;letter-spacing:.32em;margin-top:12px;opacity:.75}
+.lock{display:flex;align-items:center;gap:22px;margin:6px 0 22px}
+.avs{display:flex;align-items:end;gap:18px;border-top:1px solid #3a3631;padding-top:16px}
+.card.light .avs{border-color:#cfc5b3}
+.av{clip-path:circle(50%);flex:none}
+.note{font:500 13px/1.45 Inter;opacity:.8;margin-left:auto;max-width:250px}
+.names{display:flex;gap:20px}
+.n{flex:1;background:var(--ink);color:var(--bone);border-radius:6px;padding:26px 18px;text-align:center}
+.n .wm{font-size:30px;letter-spacing:.14em}
+.n .h{font:500 12px Inter;opacity:.6;margin-top:10px;letter-spacing:.04em}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+  <!-- A: split ampersand -->
+  <clipPath id="top"><rect x="0" y="0" width="100" height="52"/></clipPath>
+  <clipPath id="bot"><polygon points="0,52 30,50 46,55 62,49 100,53 100,100 0,100"/></clipPath>
+  <symbol id="iconA" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#1C1A17"/>
+    <text x="50" y="79" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="86" fill="#B9B4AA" clip-path="url(#top)">&amp;</text>
+    <text x="50" y="79" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="86" fill="#A65D3D" clip-path="url(#bot)">&amp;</text>
+  </symbol>
+  <!-- B: two blocks that do not cleave (Dan 2:43) -->
+  <symbol id="iconB" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#1C1A17"/>
+    <path d="M28 22 H50 L47 36 L53 47 L46 60 L52 72 L49 80 H28 Z" fill="#5A5752"/>
+    <path d="M52 22 H72 V80 H51 L54 72 L48 60 L55 47 L49 36 Z" fill="#A65D3D"/>
+    <path d="M28 22 H50" stroke="#8a8680" stroke-width="1.5"/>
+  </symbol>
+  <!-- C: potsherd with an iron rivet mend -->
+  <symbol id="iconC" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#EDE6D8"/>
+    <path d="M24 34 L44 20 L72 26 L80 50 L70 76 L40 82 L22 62 Z" fill="#A65D3D"/>
+    <path d="M47 21 L52 40 L46 55 L54 81" stroke="#EDE6D8" stroke-width="2.4" fill="none"/>
+    <rect x="40" y="34" width="20" height="5" rx="1.5" fill="#2E2C29"/>
+    <rect x="38" y="58" width="22" height="5" rx="1.5" fill="#2E2C29"/>
+  </symbol>
+</defs></svg>
+
+<h1>Iron &amp; Clay · logo directions, round 1 (concept, not final)</h1>
+
+<div class="row">
+  <div class="card">
+    <div class="tag">A · The split ampersand</div>
+    <div class="lock"><svg width="92" height="92" class="av"><use href="#iconA"/></svg>
+      <div><div class="wm">IRON <span class="amp">&amp;</span> CLAY</div><div class="sub">KINGS OF ISRAEL · SEASON ONE</div></div></div>
+    <div class="avs">
+      <svg width="98" height="98" class="av"><use href="#iconA"/></svg>
+      <svg width="48" height="48" class="av"><use href="#iconA"/></svg>
+      <svg width="24" height="24" class="av"><use href="#iconA"/></svg>
+      <div class="note">The "&amp;" is the mark: iron above, clay below, a rough seam where they meet.</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="tag">B · Iron and clay that do not cleave</div>
+    <div class="lock"><svg width="92" height="92" class="av"><use href="#iconB"/></svg>
+      <div><div class="wm">IRON <span class="amp">&amp;</span> CLAY</div><div class="sub">KINGS OF ISRAEL · SEASON ONE</div></div></div>
+    <div class="avs">
+      <svg width="98" height="98" class="av"><use href="#iconB"/></svg>
+      <svg width="48" height="48" class="av"><use href="#iconB"/></svg>
+      <svg width="24" height="24" class="av"><use href="#iconB"/></svg>
+      <div class="note">Two blocks pressed together with a jagged join. Daniel 2:43: "they shall not cleave one to another."</div>
+    </div>
+  </div>
+  <div class="card light">
+    <div class="tag">C · The mended sherd</div>
+    <div class="lock"><svg width="92" height="92" class="av"><use href="#iconC"/></svg>
+      <div><div class="wm" style="color:#1C1A17">IRON <span class="amp" style="color:#8E2F22">&amp;</span> CLAY</div><div class="sub">KINGS OF ISRAEL · SEASON ONE</div></div></div>
+    <div class="avs">
+      <svg width="98" height="98" class="av"><use href="#iconC"/></svg>
+      <svg width="48" height="48" class="av"><use href="#iconC"/></svg>
+      <svg width="24" height="24" class="av"><use href="#iconC"/></svg>
+      <div class="note">A broken clay sherd held by iron cramps: archaeology plus the theme of broken kingdoms.</div>
+    </div>
+  </div>
+</div>
+
+<h1>Same type, other names in the family (all handles free on YouTube + TikTok, .com free)</h1>
+<div class="names">
+  <div class="n"><div class="wm">IRON <span class="amp">&amp;</span> CLAY</div><div class="h">@ironandclayhistory</div></div>
+  <div class="n"><div class="wm">GOLD TO CLAY</div><div class="h">@goldtoclay</div></div>
+  <div class="n"><div class="wm">IRON <span class="amp">&amp;</span> FLINT</div><div class="h">@ironandflint</div></div>
+  <div class="n"><div class="wm">STONE <span class="amp">&amp;</span> CLAY</div><div class="h">@stoneandclayhistory</div></div>
+  <div class="n"><div class="wm">IRON <span class="amp">&amp;</span> BRONZE</div><div class="h">@ironandbronzehistory</div></div>
+</div>
+</body></html>

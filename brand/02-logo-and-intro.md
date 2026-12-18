@@ -1,0 +1,45 @@
+# 02 · Logo and intro (round 1, concepts)
+
+Status: **concepts for Cody** (2026-12-18). The name isn't locked yet; Iron & Clay is the working name. Preview: `concepts/logo-round1.png` (built from `concepts/logo-round1.html`, re-render with headless Edge).
+
+## Close name variants (Iron & Clay family)
+
+All checked 2026-12-18: free on YouTube and TikTok, with the .com unregistered.
+
+| Name | Handle | Source / meaning | Feel |
+|---|---|---|---|
+| **Iron & Clay** | `@ironandclayhistory` | Dan 2:33–43: the kingdoms of the world, down to iron mixed with clay | Grounded, a little mysterious. Recommended. |
+| Gold to Clay | `@goldtoclay` (bare) | The same statue read top to bottom: every kingdom's arc | Story-like and melancholic. The best bare handle. |
+| Iron & Flint | `@ironandflint` (bare) | "As an adamant harder than flint" (Ezek 3:9); "I set my face like a flint" (Isa 50:7) | The toughest-sounding. Could pass for an outdoors brand. |
+| Stone & Clay | `@stoneandclayhistory` | The stone "cut out without hands" (Dan 2:34) plus pottery: the strongest faith reading | Softer. "Stone" hints at God's kingdom ending the human ones. |
+| Iron & Bronze | `@ironandbronzehistory` | The Bronze and Iron Ages, which together cover Abraham to the exile | The most "history-channel" option, and it covers the whole Old Testament |
+
+## Logo directions
+
+Type follows show-look §8.1: Cormorant Garamond SemiBold, wide-tracked caps. The subline is Inter. Colours follow §8.2: bone `#EDE6D8`, ink `#1C1A17`, bichrome red `#8E2F22`, plus two brand additions, iron grey `#5A5752` and clay `#A65D3D`. No crosses, no gold bevel, no Trajan.
+
+| | Icon | Strength | Weakness |
+|---|---|---|---|
+| **A · Split ampersand** | The "&", iron grey above and clay below, with a rough seam | The simplest mark, and it reads at 24 px. Works for any "X & Y" name | Ampersand logos are common, so it isn't distinctive yet |
+| **B · Blocks that don't cleave** | Two blocks, iron and clay, pressed together along a jagged join (Dan 2:43) | The most ownable, and it tells the story. It animates well (the intro below) | Abstract until someone hears the verse |
+| **C · Mended sherd** | A broken clay potsherd held by two iron cramps | Archaeology and broken kingdoms in one object. It's warm and handmade | The most detail, so it gets muddy at 24 px |
+
+**Recommendation: B.** It's ours, it carries the meaning, and it animates. The wordmark is shared by all three.
+
+## Intro (the ident)
+
+Rule: the cold open comes first. The ident runs **after** the hook (show-look §2.12), and it's **4–5 seconds** because long intros cost retention.
+
+**B · "Do not cleave" ident, 4.5 s:**
+1. **0.0–1.2 s:** black. Firelight flickers on a rough clay surface: wet terra rossa, finger marks. Low sound of a kiln or a hearth.
+2. **1.2–2.4 s:** a dark iron bar slides in from the left and presses against the clay with a dull *clunk*. Ash and dust lift. The two never fuse: a jagged seam of light stays between them.
+3. **2.4–3.6 s:** pull back. It's the icon. **IRON & CLAY** fades up in bone white, with the "&" in bichrome red.
+4. **3.6–4.5 s:** the subline **KINGS OF ISRAEL** fades in under it, then the cut to the episode title card.
+
+Sound: one low drum hit on the clunk, no choir. (The music rule is library music plus custom cues, no AI music.) It's built as a HyperFrames/HTML animation over one or two real or AI texture plates, so it needs no GPU work.
+
+The short version for Shorts is the icon only, 1 s, in the corner at the end of the clip.
+
+Other directions would animate this way:
+- **A:** the two halves of the "&" slide together and the seam stays visible.
+- **C:** sherds fall into place and the iron cramps snap on.
