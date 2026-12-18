@@ -112,7 +112,7 @@ Status: draft for Cody (2026-12-18; Codex fact-check of the script applied: rese
   - Kish: they've been back two days; "it was you we were looking for" [DRAMA; built on 10:2].
   - Merab runs to him. Jonathan (about 18) takes the bag.
   - Ahinoam, dry: "Tomorrow night, you said." [DRAMA; payoff of "We will be home by tomorrow night", Ep 1]
-  - The servant empties the bag: two loaves. Ahinoam: "These are not mine." Saul: "No. A gift." [DRAMA]
+  - Jonathan empties the bag: one round loaf (they ate the other on the road, script draft 3). Ahinoam: "This is not mine." Saul: "No. A gift." [DRAMA]
   - Ahinoam notices the oil dark in his hair and on his collar. She looks at it, and at him. She says nothing [DRAMA]. Hold.
 
 **Short #3:** "Is Saul also among the prophets?"

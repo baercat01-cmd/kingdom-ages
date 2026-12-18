@@ -1,6 +1,6 @@
 # S1 Ep 2: "The Lost Donkeys": continuity log
 
-Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18; updated to script draft 2 after the Codex fact-check, research/reviews/2026-12-18-codex-ep02-script.md).
+Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Picks up from `ep01-continuity.md` "Carry-over to Ep 2". Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`, `bible/kit/sanctuary.md`. Status: draft (2026-12-18; updated to script draft 2 after the Codex fact-check, research/reviews/2026-12-18-codex-ep02-script.md; and to script draft 3: four new scenes, long holds).
 
 **Season and month:** late April into May [DRAMA; as Ep 1, `gibeah-kish-compound` §8]. Barley being cut on the warm slopes, wheat green to yellowing, grass drying, nights cool. Mizpah a week or two later [DRAMA]; Ep 3's Jabesh about a month after Mizpah (LXX/4QSam-a 11:1) and Gilgal at wheat harvest (12:17).
 
@@ -70,6 +70,8 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | Guests (about 30) | **costume/crowd-guest** (new: `costume/crowd-elder` and `crowd-villager` in their best mantles) | **W1** (they washed for the sacrifice: `continuity-wear` §4 "Sanctifying") | D0–D1, H0–H1 | cups, bread | **The contrast is the shot:** the town's men clean and oiled; the two filthy strangers at the head |
 | Household boy | `costume/crowd-villager` | W2 | D1 | water jar, basin | Sc 05 only |
 
+- **Feast guests' exchange (script draft 3):** two guests speak ("Who is he?" "A Benjamite. Looking for donkeys, they say.") [DRAMA]; both `costume/crowd-guest` W1.
+
 ### Sc 08–10: Down to the town (dusk); the roof (Night C); the dawn call (9:25–26)
 - Set: `ramah-samuel-house` §6.4 roof, dressing `EP02_roof_bed` (a sleeping mat spread for Saul after the Greek text [PLAUS], a jar, the stone roller, flax bundles). Moon: choose one phase in Blender and hold it for every roof shot [DRAMA]; moonlight as key, no lamp (as Ep 1 Night 2).
 - Saul on the mat: **198 cm on a mat of about 1.8 m: his feet hang off the end** [DRAMA].
@@ -106,7 +108,11 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 |---|---|---|---|---|---|
 | Three men going up to Bethel (new extras) | **costume/crowd-worshipper** (new): `costume/crowd-villager` in a clean mantle | **W1** (washed to go up to God: `continuity-wear` §4 "Sanctifying" [PLAUS]), hems dusty from the road | D1, H1 | `prop/bethel-kids` (three young goats on a cord), `prop/bethel-loaves` (three round loaves in a cloth: **two go to Saul**), `prop/bethel-wineskin` (a full goatskin of wine across one man's back) [DOC: 10:3–4] | They come from the south, walking north to Bethel |
 | Saul | costume/saul-farmer | W3 | D3 (back to the full road state by now) H2 +oil O2 | — | Sits on a root and waits |
-| Servant | costume/saul-servant-travel | W3 | D3 H2 S3 | **From here, `prop/saul-bread-bag` holds Ahinoam's replacement: two Bethel loaves** | Counts the goats on his fingers |
+| Servant | costume/saul-servant-travel | W3 | D3 H2 S3 | **From here, `prop/saul-bread-bag` holds the two Bethel loaves; one is eaten in Sc 19a** | Counts the goats on his fingers |
+
+### Sc 19a: Bread on the road, midday (new, script draft 3) [DRAMA]
+- A terrace wall by the road between the oak and the hill of God; hard midday light, short shadows.
+- Saul: W3, D3, **H2 +oil O1→O2** (the servant's eyeline goes to the oil drying in his hair). Servant: W3 D3 H2 S3, blister d2. **They share one Bethel loaf here; one is left in the bag** (flag 7).
 
 ### Sc 20–23: The hill of God, afternoon (10:5–6, 10–13)
 - Set: **`place/gibeath-elohim`** (new): a hilltop town above terraces (`kit/hill-village`), a high place above it (`kit/sanctuary`), and near the top a Philistine outpost: a short stretch of rough wall, a lookout, spears leaning [DOC: "the garrison of the Philistines"; DRAMA: the look; `peoples/philistines` for kit]. Location debated [What's Real]; build it so it can read as the top of Gibeah's own hill or as Geba.
@@ -118,9 +124,12 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | Prophet band (8–10, new) | **costume/crowd-prophet** (new): plain undyed or brown wool mantles, belted tunics, bare feet or sandals, hair loose (no head cloths) [DRAMA; no distinctive prophet's dress is described for this band] | W2–W3 (they live on the move [DRAMA]) | D2, H2, sweat | **`prop/nebel`** (a large standing harp carried on a strap), **`prop/hand-drum`** (a round frame drum), **`prop/double-pipe`**, **`prop/kinnor`** (a small wooden lyre: never a triangular harp, `show-look` §6.2) [DOC: 10:5; PLAUS: forms, `israelites-iron-i` §music] | Coming down from the high place |
 | Townspeople who know Saul (8–12) | `costume/crowd-villager` | W2 | D1–D2 | baskets | Two townsmen and an old man speak (10:11–12) |
 | Saul | costume/saul-farmer | W3 | D3, sweat fresh; **H2 +oil O2** | staff dropped in the road [DRAMA] | **The Spirit (Sc 22):** locked-off camera; breath and stance change; a gust lifts mantles and runs dust along the ground [DRAMA, `show-look` §6.2]. No light effects. After: breathing hard, sweat-soaked collar (the oil patch spreads further with the sweat) |
-| Servant | costume/saul-servant-travel | W3 | D3 | the two loaves in his hands | Mouth open |
+| Servant | costume/saul-servant-travel | W3 | D3 | the last Bethel loaf in his hands | Mouth open |
 
 - **Continuity:** pick up the staff after the band passes (Sc 23), or the shot at the uncle's lane is missing it.
+
+### Sc 23a: Saul alone at the high place, late afternoon (new, script draft 3) [DOC: 10:13; DRAMA: what he does there]
+- The hill of God's high place (`kit/sanctuary`): cold altar, standing stone, empty. Saul sitting against the stone: W3, D3, sweat drying (collar oil patch spread: O2), H2 +oil O2; hands open on his knees. The servant a little way off (W3 D3). Hold 10 s.
 
 ### Sc 24: The lane at Gibeah: the uncle, late afternoon (10:14–16)
 - Set: `gibeah-kish-compound`, the lane outside the compound gate [DRAMA: the place]. Light per `gibeah-kish-compound` §8, Ep 2 row: **late afternoon, sun west about 25–30°, warm long shadows; not golden hour**.
@@ -129,7 +138,7 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 |---|---|---|---|---|---|---|---|
 | person/saul-uncle | stage/saul-uncle-elder | costume/saul-uncle-elder | W2 | D1 H— (bald), S0 | staff | missing upper-left canine (shows when he talks) | Hands on hips, squinting up |
 | Saul | stage/saul-chosen | costume/saul-farmer | W3 | D3 **H2 +oil O2** S1 | staff | scratch d2 | The oil is on screen during "He told us plainly…" |
-| Servant | | costume/saul-servant-travel | W3 | D3 H2 S3 | bag with two loaves | blister d2 | Looks at the ground |
+| Servant | | costume/saul-servant-travel | W3 | D3 H2 S3 | bag with one Bethel loaf | blister d2 | Looks at the ground |
 
 ### Sc 25–28: Home: Kish's compound (Day D, late afternoon) [DRAMA throughout]
 - Set: `gibeah-kish-compound` §7, Ep 2 row: **the she-asses back in the pen**, eating [DOC: found, 10:2]. Strangers at the gate come later (Sc 38). Oven smoke (evening bake).
@@ -138,11 +147,15 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 |---|---|---|---|---|---|---|---|
 | person/kish | stage/kish-elder | costume/kish-householder | W2 | D1 H1 S0 | `prop/kish-staff` | drooping left eyelid | Grips Saul's arm |
 | person/ahinoam-wife-of-saul | stage/ahinoam-wife | costume/ahinoam-household | W2 (flour, ash) | D2 (forearms sooty from the evening bake) | a loaf in her hand | white streak, left temple (under the head cloth edge) | **Visibly pregnant (Michal), as Ep 1** (`ahinoam-wife-of-saul` §4, timeline fix #10); prompt and negative notes as the Ep 1 shot list. Head cloth on. **Her eyeline in Sc 27 is to the crown of his head and the collar** as he bends to set Merab down: the oil at O2 must read in her POV |
-| person/jonathan-son-of-saul | stage/jonathan-youth | costume/jonathan-youth | W2 | D1 H1 S1 | takes `prop/saul-bread-bag`; takes out the two loaves | — | Barefoot (`costume/jonathan-youth`). No line |
+| person/jonathan-son-of-saul | stage/jonathan-youth | costume/jonathan-youth | W2 | D1 H1 S1 | takes `prop/saul-bread-bag`; takes out the one Bethel loaf | — | Barefoot (`costume/jonathan-youth`). No line |
 | person/merab | stage/merab-child | costume/merab-child | W2 | D2 | — | — | Runs into his legs; picked up |
 | Saul | stage/saul-chosen | costume/saul-farmer | W3 | D3 **H2 +oil O2** S1 | staff | | First smile of the day at "I know" |
 | Servant | | costume/saul-servant-travel | W3 | D3 | — | | Hands the bag to Jonathan |
 | The she-asses (3–4) | — | — | — | — | — | | Same animals as Ep 1's lost ones: **match coat colours** to whatever Ep 1's pen-shot hoofprints and any donkeys seen imply; establish them here as grey-brown with dark shoulder crosses [DRAMA] |
+
+### Sc 28c: Night D: the roof of Saul's house (new, script draft 3) [DRAMA]
+- `gibeah-kish-compound`, the roof of Saul's (smaller) house: parapet, flax or straw bundles, the village dark below, a few lamps; starlight and one lamp as key.
+- Saul **after the off-screen wash** (below): clean tunic (a second tunic, W1: the farmer tunic is soaking [DRAMA]), D0, **H1 but the crown still darker where the oil soaked in**. Ahinoam (`costume/ahinoam-household` W2, **visibly pregnant**, climbs the stair slowly, one hand under her belly; carries `prop/gibeah-lamp`). She touches his crown and smells her fingers.
 
 **After Sc 28 (off screen):** Saul gets the full reset (`continuity-wear` §4 "Wash, anoint, change"): bathed, hair washed, the farmer tunic washed (Ahinoam or the household) [DRAMA]. The servant: washed, his own tunic washed; blister heals on the usual timetable.
 
@@ -150,7 +163,17 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 
 ## Act 3: Mizpah (Day M) and the road home
 
-### Sc 29–30: The assembly camp at Mizpah, morning
+### Sc 28a: The summons at Gibeah, Day M−1 morning (new, script draft 3) [DRAMA; DOC: 10:17]
+- `gibeah-kish-compound`, morning light (§8). A messenger (`costume/crowd-runner` W3, D3: he's been running from village to village) at the lane gate.
+- Saul in the yard with the oxen: **farmer tunic washed (W1→W2 after a morning's work) with the O3 collar ghost**, D1–D2, H1. Kish at the pen; Ahinoam at the oven (**visibly pregnant**); Jonathan with the bow; the uncle at his own gate across the lane [DRAMA: he lives next door].
+- The she-asses in the pen. A yoke of oxen by the lean-to (`gibeah-kish-compound` §7, still there until Ep 3).
+
+### Sc 28b: Night at Mizpah, Night M−1 (new, script draft 3) [DRAMA]
+- The camp edge at night: the **baggage lines** (`prop/mizpah-baggage`) and the tethered donkeys, exactly as they'll be next morning (Sc 31–32: **the same spot he hides in**). Fires dying; one fire up the hill where Samuel is. Moonlight or starlight only; firelight on Saul's face from the dying fires.
+- Saul: farmer tunic W1 (washed for the assembly, O3 ghost), mantle round him, D1 H1. Jonathan asleep under his mantle nearby, then lifting his head (W1, D1).
+- **This moves the camp's arrival to the evening before** (Day M−1), so the Mizpah establishing shot (Sc 29) is late afternoon, not morning.
+
+### Sc 29–30: The assembly camp at Mizpah (establishing: Day M−1 late afternoon; the assembly: Day M morning)
 - Set: `place/mizpah` (Tell en-Nasbeh; `land/benjamin-plateau-and-michmash`), a broad hilltop: the camp round its slopes (`kit/tents-and-camps`): tents and goat-hair shelters, cooking smoke, **donkeys tethered in lines**, and at the camp's edge **the baggage lines** (`prop/mizpah-baggage`: saddle-bags, sacks, rolled tents, packs, panniers, water jars) [DOC: "the stuff", Hebrew *kelim*, 10:22; DRAMA: the layout]. Late morning to midday light; hard and clear.
 - Crowds by tribe, with tribal dress differences (`peoples/tribes-of-israel` §11; as Ep 1 elders). Everyone came for an occasion: **W1 best mantles, dusty from the walk (hems W2)**, D1.
 
@@ -169,6 +192,8 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | person/saul | stage/saul-chosen | costume/saul-farmer (washed, **with the O3 collar ghost**) | **W1 → W1 + chaff/dust** after the packs come off him: straw and dust on the shoulders and back, a smear of donkey dirt on one sleeve [DRAMA] | D1 H1 S1 (sunburn fading) | none (no staff: it's with the family's packs) | scratch **gone** to a faint line if Mizpah is 10+ days after Day B (`continuity-wear` §2.4); keep it if shooting it as under 10 days. **Decide the gap and log it.** Sitting knees-up among packs beside the tethered donkeys; **when he stands, eye-level camera at 1.6 m: chest, shoulders, then tilt** (the height rule). Heads of the crowd come to his shoulders (198 cm against about 163–168 cm men) |
 | Crowd | | | | | | Laughing → silent → shouting |
 
+- **The tribes come near (Sc 30a, script draft 3):** a 15-second run of tribal blocks stepping forward and back to a drum: Judah (goat-hair cloaks), Ephraim (dyed bands), Manasseh and the northern tribes; reuse the Ep 1 elders' faces and tribal dress (`ep01-continuity` Sc 17a) where possible [DRAMA].
+
 ### Sc 34: Samuel writes the manner of the kingdom (10:25)
 - **`prop/samuel-scroll`** (new): a scroll of leather or papyrus, written with a reed pen and ink, rolled and tied [DOC: "wrote it in a book" (*sefer*); PLAUS: material]; laid up "before the LORD": we show it set by the altar at Mizpah [DRAMA: the place].
 
@@ -181,7 +206,15 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | The band of men (10–15) | `costume/crowd-villager` | W2 | D2 | what farmers carry: staffs, slings, a few spears and axes [DRAMA; cf. no swords, 13:22] | Behind him, not his family |
 | The sons of Belial (3) | `costume/crowd-villager` (one in a better mantle, `crowd-householder-rich`) | W1–W2 | D1 | — | Leaning on a terrace wall. One laughs; one speaks |
 
-### Sc 38 (optional, Ep 2 → Ep 3 bridge): the Gibeah gate with strangers hanging about
+### Sc 37a: The uncle on the road home (new, script draft 3) [DRAMA]
+- Same road and light as Sc 35–37, just before the sons of Belial. The uncle (`costume/saul-uncle-elder` W1 from Mizpah, hem dusty; staff) drops back to walk beside Saul: **two steps to Saul's one** (168 vs 198 cm). He never looks up at him.
+
+### Sc 38: The morning after: the Gibeah gate with the band of men (script draft 3; no longer optional)
+- `gibeah-kish-compound` §7 Ep 2 row ("strangers hanging around the gate"); morning light (§8). The band of men (10–15, `costume/crowd-villager` W2→W3 after a night against the wall, D2). Saul in **`costume/saul-farmer` W2 with the O3 collar ghost**, D1, H1, a goad (`prop/saul-goad`, new: a long wooden stick with a small iron or bronze point [PLAUS: 13:21 "goads"]), leading the yoke of oxen out. Ahinoam in the gateway (**visibly pregnant**) with a basket of bread (`prop/gibeah-bread-basket`).
+
+### Sc 05a and Sc 19b (script draft 3)
+- **Sc 05a, Day C morning: Samuel arrives in town** [DOC: 9:12; DRAMA: the welcome]: Samuel `costume/samuel-travel` **W2, D2** (on the road since Day B) → he washes and changes into the mantle before midday (Sc 04: W1, D0 +oil). A townswoman (`costume/crowd-villager` W2) calls up the street; children running.
+- **Sc 19b, the hill of God: the Philistine soldier** [DRAMA]: one soldier steps into the road under the outpost (`peoples/philistines` soldier kit, W2 D2, spear). Saul W3 D3 H2 +oil O2; servant W3 D3.
 - `gibeah-kish-compound` §7 Ep 2 row. If cut, move to Ep 3's opening.
 
 ---
@@ -248,12 +281,12 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 | `prop/roof-sleeping-mat` | The bed on the roof [PLAUS: LXX] | Reed or rush mat about 1.8 m, a folded blanket | 09–10 |
 | `prop/rachel-pillar` | Rachel's pillar [DOC: Gen 35:20] | See Sc 17 | 15a, 17 |
 | `prop/bethel-kids` | Three young goats [DOC: 10:3] | On a cord, bleating | 18–19 |
-| `prop/bethel-loaves` | Three loaves; two given to Saul [DOC: 10:3–4] | Round flat loaves, *not* Ahinoam's curved tannur loaves: **they must look different** for "These are not mine" (Sc 28) [DRAMA] | 19, 20–28 |
+| `prop/bethel-loaves` | Three loaves; two given to Saul [DOC: 10:3–4] | Round flat loaves, *not* Ahinoam's curved tannur loaves: **they must look different** for "This is not mine" (Sc 28) [DRAMA] | 19, 20–28 |
 | `prop/bethel-wineskin` | "A bottle of wine" [DOC: 10:3] | A full goatskin, legs tied | 18–19 |
 | `prop/nebel`, `prop/hand-drum`, `prop/double-pipe`, `prop/kinnor` | The band's instruments [DOC: 10:5] | Per `israelites-iron-i` §music and `show-look` §6.2; no triangular harps, no metal cymbals [DRAMA] | 21–22 |
 | `prop/mizpah-baggage` | "The stuff" [DOC: 10:22] | Saddle-bags, sacks, rolled tents, packs, panniers; enough to hide a 198 cm man sitting | 31–32 |
 | `prop/samuel-scroll` | The book of the manner of the kingdom [DOC: 10:25] | See Sc 34 | 34 |
-| `prop/saul-bread-bag` | Exists (Ep 1) | Empty Days C–D morning; two Bethel loaves from Sc 19 | 01–28 |
+| `prop/saul-bread-bag` | Exists (Ep 1) | Empty Days C–D morning; two Bethel loaves from Sc 19, one after Sc 19a | 01–28 |
 | `prop/servant-quarter-shekel` | Exists (Ep 1) | Still in the knotted cloth (never shown paid) | at the belt |
 | `prop/saul-staff`, `prop/servant-staff`, `prop/samuel-staff`, `prop/kish-staff` | Exist | | |
 
@@ -264,4 +297,6 @@ Built from `ep02-script.md` (draft 1) using the system in `bible/style/continuit
 3. **Two kinds of bread** (Sc 19, 28): Ahinoam's curved tannur loaves (Ep 1) vs the Bethel men's round loaves. The joke depends on telling them apart.
 4. **Golden hour** is the cold open (dawn anointing) only. Sc 11–14 before sunrise are blue-grey; the homecoming and the road home are warm but not golden.
 5. **Mizpah gap:** decide the number of days (it sets whether Saul's forearm scratch still shows). Suggest 7 days [DRAMA]: scratch a pink line, no scab.
-6. **Jonathan has no line in Ep 2.** He's in three scenes (home, Mizpah twice); keep his eyes doing the work.
+6. **Jonathan** has one line in Ep 2 (Sc 28b, "Father? You cannot sleep?") [DRAMA]. He's in five scenes: home, the summons, the night at Mizpah, the lot, the road.
+7. **The Bethel loaves** (Sc 19a, 28): two given at the oak; they share one on the road (Sc 19a); Ahinoam finds one round loaf, unlike her curved tannur loaves: "This is not mine." [DRAMA]
+8. **Long holds (script draft 3):** 8–10 s on the kiss (Sc 01), Rachel's pillar (Sc 17), the Spirit (Sc 22), Ahinoam seeing the oil (Sc 27), Saul standing at Mizpah (Sc 32) and "he held his peace" (Sc 37).

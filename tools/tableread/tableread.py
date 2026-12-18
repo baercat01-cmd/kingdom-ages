@@ -28,7 +28,9 @@ VOICES = {
     "JONATHAN": [("am_liam", 1.05)], "UNCLE": [("bm_fable", 1.05)],
     "MAN AT THE TOMB": [("am_eric", 1.0)], "MAN WITH THE BREAD": [("am_echo", 1.0)],
     "TOWNSMAN": [("am_eric", 1.02)], "TOWNSMAN 2": [("am_adam", 1.0)], "OLD MAN": [("bm_daniel", 0.95)],
-    "MAN": [("am_fenrir", 1.0)],
+    "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
+    "EPHRAIM ELDER": [("bm_daniel", 0.95)], "SOUTHERN ELDER": [("am_eric", 0.93)], "BENJAMIN ELDER": [("am_adam", 0.97)],
+    "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
     "CROWD": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)],
     "GIRLS": [("af_bella", 1.08), ("af_sky", 1.05)],
 }
@@ -93,7 +95,7 @@ def speak(text, voices, cache):
 
 def seconds_in(t, default):
     m = re.search(r"(\d+(?:\.\d+)?)\s*(?:seconds|s\b)", t)
-    return min(float(m.group(1)), 8.0) if m else default
+    return min(float(m.group(1)), 20.0) if m else default
 
 def parse(path):
     """-> list of events: (kind, role, text, lineno, act)."""
@@ -164,16 +166,19 @@ def build(script, out_dir):
     with open(os.path.join(out_dir, "cues.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["time", "who", "text", "script_line", "act"])
         for c in cues: w.writerow([mmss(c["t"]), c["who"], c["text"], c["line"], c["act"]])
-    acts = {}
-    for c in cues: acts[c["act"]] = acts.get(c["act"], 0) + c["dur"]
+    acts, fast = {}, {}   # fast: spoken cues 10% quicker (Cody's estimated pace), holds unchanged
+    for c in cues:
+        acts[c["act"]] = acts.get(c["act"], 0) + c["dur"]
+        fast[c["act"]] = fast.get(c["act"], 0) + c["dur"] / (1.1 if c["kind"] in ("narr", "god", "line") else 1)
     with open(os.path.join(out_dir, "cues.md"), "w", encoding="utf-8") as f:
-        f.write(f"# Table read cue sheet: {name}\n\nAI guide track (Kokoro, CPU). Total **{mmss(t)}**.\n\n## Runtime by act\n\n| Act | Runtime |\n|---|---|\n")
-        for a_, d in acts.items(): f.write(f"| {a_} | {mmss(d)} |\n")
+        f.write(f"# Table read cue sheet: {name}\n\nAI guide track (Kokoro, CPU). Total **{mmss(t)}**; at a pace 10% faster on the spoken lines, about **{mmss(sum(fast.values()))}**.\n\n## Runtime by act\n\n| Act | AI read | 10% faster |\n|---|---|---|\n")
+        for a_, d in acts.items(): f.write(f"| {a_} | {mmss(d)} | {mmss(fast[a_])} |\n")
         f.write("\n## Cues\n\n| Time | Who | Text | Script line |\n|---|---|---|---|\n")
         for c in cues:
             txt = c["text"] if c["kind"] in ("narr", "god", "line") else f"_{c['text'][:120]}_"
             f.write(f"| {mmss(c['t'])} | {c['who']} | {txt.replace('|', '/')} | {c['line']} |\n")
-    print("TOTAL", mmss(t)); [print(f"  {a_}: {mmss(d)}") for a_, d in acts.items()]
+    print("TOTAL", mmss(t), "| 10% faster:", mmss(sum(fast.values())))
+    [print(f"  {a_}: {mmss(d)} | {mmss(fast[a_])}") for a_, d in acts.items()]
     player(out_dir)
 
 def player(out_dir):
