@@ -1,0 +1,10 @@
+Look at ../concepts/logo-A4-wax-1.png: the approved logo for THE KINGDOM AGES, a bone-white striding lion pressed into a deep red (#74201A) stamped-wax seal with an irregular blob edge and a thin bone-white impression ring.
+
+Make a clean production export of ONLY the seal (the wax blob, the ring and the lion), with no wordmark, no avatar-preview circle and no other text.
+
+- Exactly the same design: same lion silhouette and pose, same wax shape character, same colours (wax #74201A, lion and ring bone white #EDE6D8). Do not redesign anything.
+- Square, 1024 x 1024. The seal centred and large: its widest point about 92% of the canvas width.
+- Background: flat near-black #1C1A17, perfectly uniform, so it can be keyed out.
+- Crisp, clean edges.
+
+Save it in the current directory as seal-1024.png.

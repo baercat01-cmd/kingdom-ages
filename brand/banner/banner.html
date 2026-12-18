@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- YouTube banner 2560x1440. Render: msedge --headless --window-size=2560,1440 --screenshot ... banner.html#1 (or #2, #2safe). -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@500;600&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:2560px;height:1440px;background:#1C1A17;overflow:hidden;position:relative;font-family:Inter,sans-serif;color:#EDE6D8}
+/* faint stone grain over everything */
+.grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay}
+/* soft warm light behind the lockup */
+.glow{position:absolute;left:50%;top:50%;width:1800px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(120,70,40,.22),rgba(0,0,0,0))}
+.safe{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;justify-content:center;gap:56px;padding-bottom:70px}
+.seal{width:330px;height:330px;flex:none}
+.words{display:flex;flex-direction:column;align-items:flex-start}
+.the{font:600 34px 'Cormorant Garamond';letter-spacing:.34em;margin-left:6px;opacity:.9}
+.wm{font:600 118px/1 'Cormorant Garamond';letter-spacing:.14em;white-space:nowrap;margin:6px 0 22px}
+.sub{font:600 26px Inter;letter-spacing:.32em;opacity:.8}
+.sub b{color:#B0473A;font-weight:600}
+.city{position:absolute;left:0;width:2560px;bottom:509px;height:150px;opacity:.13}
+.horizon{position:absolute;left:0;right:0;bottom:509px;height:3px;background:#6A1B16;opacity:.9}
+.guide{position:absolute;left:507px;top:508px;width:1546px;height:423px;outline:3px dashed #3fa9f5;display:none}
+.v1 .city,.v1 .horizon{display:none}
+.showsafe .guide{display:block}
+</style></head><body>
+<svg class="grain" width="2560" height="1440"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div class="glow"></div>
+
+<!-- city outline: walls, towers and a gate on a low tell, repeated across the width -->
+<svg class="city" viewBox="0 0 2560 220" preserveAspectRatio="none" fill="#EDE6D8">
+ <path d="M0 220 V178 C300 170 520 150 700 140 H760 V112 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 V140 H900 V120 h12 v-8 h12 v8 h12 v-8 h12 v8 h12 V140 H1080
+  V70 h16 v-12 h16 v12 h16 v-12 h16 v12 h16 V140 H1180 V96 h70 V140 H1250 V70 h16 v-12 h16 v12 h16 v-12 h16 v12 h16 V140
+  H1420 V118 h12 v-8 h12 v8 h12 v-8 h12 v8 h12 V140 H1620 V108 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 V140 H1860 C2040 150 2260 170 2560 178 V220Z"/>
+ <path d="M1201 140 V116 a14 14 0 0 1 28 0 V140Z" fill="#1C1A17"/>
+</svg>
+<div class="horizon"></div>
+
+<div class="safe">
+ <img class="seal" src="../logo/seal-textured-transparent.png" alt="">
+ <div class="words">
+  <div class="the">THE</div>
+  <div class="wm">KINGDOM AGES</div>
+  <div class="sub">KINGS OF ISRAEL <b>·</b> SEASON ONE: GIVE US A KING</div>
+ </div>
+</div>
+<div class="guide"></div>
+<script>
+const h=location.hash.slice(1);document.body.classList.add(h.startsWith('1')?'v1':'v2');if(h.endsWith('safe'))document.body.classList.add('showsafe');
+</script>
+</body></html>

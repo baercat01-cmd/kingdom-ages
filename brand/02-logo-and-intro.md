@@ -83,4 +83,26 @@ Cody asked to see A (seal) and C (gate) developed. Brief: `concepts/codex-logo-v
 | wax-2 | `#6A1B16` | Wax squeezed out on two sides | The darkest. It starts to go brown on a dark feed, so it pops less. |
 | wax-3 | `#7E2219` | Nearly round, faint rim | The brightest, but it loses the stamped-wax look Cody asked for. |
 
-If wax-1 is approved, **brand red becomes `#74201A`** for the seal. Show-look §8.2's `#8E2F22` stays for on-screen map highlights unless Cody wants them unified.
+**Brand red is `#6A1B16`** for the seal. Show-look §8.2's `#8E2F22` stays for on-screen map highlights unless Cody wants them unified.
+
+**LOCKED (Cody, 2026-12-18): wax-1 shape in wax-2 red.** The logo is the lion seal in stamped wax: wax-1's shape (`concepts/logo-A4-wax-1.png`) in the deeper red **`#6A1B16`**. Texture: flat on the avatar and watermark (texture turns to mud at 98 px); a faint wax sheen and pressed grain on large uses (banner, intro, site). Final files are in `brand/logo/`.
+
+## Final logo files (`brand/logo/`)
+
+| File | Use |
+|---|---|
+| `avatar-800.png` | YouTube, TikTok, Instagram and Facebook profile picture (flat, on near-black; YouTube crops it to a circle) |
+| `watermark-150.png` | YouTube video watermark (transparent, flat) |
+| `seal-flat-transparent.png` | Any small use: end screens, lower corners, Shorts tag (1000 px, transparent) |
+| `seal-textured-transparent.png` | Large uses: banner, intro, website (faint wax grain and sheen) |
+| `seal-1024.png` | Codex's master export, in the old red, kept as the source |
+
+The recolour, keying and texture are done in Python/PIL from `seal-1024.png`. The wordmark is always set live in Cormorant Garamond SemiBold (wide caps) over Inter, never as a picture.
+
+## Banner (`brand/banner/`)
+
+`banner.html` renders at 2560 × 1440 (`#1` plain, `#2` with the city outline; add `safe` to see YouTube's 1546 × 423 safe area). Exports: `banner-1.jpg` and `banner-2.jpg`. Preview with the desktop crops: `concepts/banner-preview.jpg`.
+
+- **Banner 1 · plain:** seal and wordmark on dark stone grain with a warm glow.
+- **Banner 2 · city outline:** the same, plus a faint walled city with a gate on a low tell along a deep-red horizon, inside the strip desktop users actually see.
+- Subline for now: "KINGS OF ISRAEL · SEASON ONE: GIVE US A KING". Add a release day once the cadence is set.
