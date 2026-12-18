@@ -1,7 +1,7 @@
 # S1 Ep 1: "Give Us a King": script
 
 Text: 1 Samuel 8:1–9:14 (backstory: 1 Sam 3–7). Built from `ep01-beats.md`.
-Draft 2, 2026-12-18 (Codex fact-check applied: research/reviews/2026-12-18-codex-ep01-script.md). Target about 25:00. Narration is about 2,500 words at roughly 140 words a minute; the rest is held picture, character lines and sound.
+Draft 2, 2026-12-18; Act 3 adds Saul's family as silent background (Cody, 2026-12-18) (Codex fact-check applied: research/reviews/2026-12-18-codex-ep01-script.md). Target about 25:00. Narration is about 2,500 words at roughly 140 words a minute; the rest is held picture, character lines and sound.
 
 **How to read this script:**
 - **PICTURE:** what's on screen; set and cast IDs refer to the bible files.
@@ -277,6 +277,12 @@ And a son.
 **KISH (AI):** *(Benjamin accent; gruff, fond)* Take now one of the servants with thee, / and arise, / go seek the asses.
 
 **PICTURE:** A servant (`person/saul-servant`), younger, wiry and quick-eyed, already shouldering a bag. He grins at Saul.
+
+**PICTURE:** The shared courtyard, 3–4 seconds, no narration [DRAMA: the family is not in 9:1–3; Ahinoam is named at 14:50]. At the charred clay oven, a woman in her late thirties in a plain head cloth peels a curved, blistered loaf off the inner wall: Ahinoam, Saul's wife (`person/ahinoam-wife-of-saul`). She folds three loaves into a cloth and presses the bundle into the servant's bag. That's the bread that runs out on Day B. Behind her a small girl clings to her skirt: Merab (`person/merab`), about two.
+
+**PICTURE:** Across the yard, a lean teenage boy, about seventeen, is stringing a bow against his knee. He looks up as his father passes and lifts his chin: Jonathan (`person/jonathan-son-of-saul`). Saul puts a big hand on the boy's head in passing without breaking stride [DRAMA]. One shot, never named. His proper introduction is at Geba in Ep 4.
+
+**SOUND:** The oven crackling; the girl babbling; the bowstring creaking.
 
 **NARR:** Remember that list Samuel gave? / The king will take your sons, your fields, your sheep, / your *asses*. //
 

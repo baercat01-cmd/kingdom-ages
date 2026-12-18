@@ -135,7 +135,10 @@ Prints, dung, scattered straw, a forgotten staff, dust settling, the fig tree. N
 |---|---|---|---|---|---|---|---|
 | person/kish | stage/kish-elder | costume/kish-householder | W2 | D1 H1 S0 | `prop/kish-staff` | drooping left eyelid (identity) | One hand on his staff, the other on his hip, at the pen (the staff is always in one hand, `cast/kish.md` §3) |
 | person/saul | stage/saul-chosen | costume/saul-farmer | **W1** (clean tunic for a journey) | D1 H1 S0 | `prop/saul-staff` | crescent scar R cheekbone (permanent, faint) | **Sandals on** (he's leaving on a hill search), not barefoot as in concept v4. Bows his head under the 1.75 m lintel; doesn't crouch |
-| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W1 | D1 H1 S2 (his baseline sunburn across the nose) | `prop/saul-bread-bag` (full), `prop/servant-water-skin` (full), `prop/servant-staff`, `prop/servant-quarter-shekel` (in a knotted cloth at the belt, unseen) | — | Worn sandals |
+| person/ahinoam-wife-of-saul | **stage/ahinoam-wife** (about 37, new) | **costume/ahinoam-household** (new) | W2 (ash on the apron edge, flour on the forearms) | D1 H1 S0 | `prop/bread-cloth` with 3 curved tannur loaves | — | At the oven; presses the bread bundle into the servant's bag. Silent. Head cloth on (married woman, outdoors) |
+| person/jonathan-son-of-saul | **stage/jonathan-youth** (about 17, new) | **costume/jonathan-youth** (new) | W2 | D1 H1 S1 | `prop/jonathan-youth-bow` (a plain self bow, unstrung, then strung) | — | Stringing the bow against his knee; Saul's hand on his head in passing. Silent, never named |
+| person/merab | **stage/merab-child** (about 2, new) | **costume/merab-child** (new): a small undyed shift | W2 | D2 (a toddler: dusty knees) | — | — | Clinging to Ahinoam's skirt |
+| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W1 | D1 H1 S2 (his baseline sunburn across the nose) | `prop/saul-bread-bag` (full: **the bread is Ahinoam's three loaves**), `prop/servant-water-skin` (full), `prop/servant-staff`, `prop/servant-quarter-shekel` (in a knotted cloth at the belt, unseen) | — | Worn sandals |
 
 ### Sc 33: The walking montage (Days A–C)
 

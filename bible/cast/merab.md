@@ -14,8 +14,8 @@ family:
   sister: person/michal
   spouse: person/adriel
   children: five sons (2 Sam 21:8, reading Merab)
-age_stages: [stage/merab-girl, stage/merab-bride]
-costumes: [costume/merab-kings-daughter]
+age_stages: [stage/merab-child, stage/merab-girl, stage/merab-bride]
+costumes: [costume/merab-child, costume/merab-kings-daughter]
 voice: Soft, polite, guarded; Southern group
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
 ---
@@ -56,6 +56,7 @@ All `[DRAMA]`. **Family markers:** Saul's **amber-brown eyes** and a **faint dim
 
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
+| `stage/merab-child` | ~2 | 1 Sam 9 (Ep 1, at Ahinoam's skirt; a small undyed shift = `costume/merab-child`) [DRAMA] |
 | `stage/merab-girl` | 13–15 | 1 Sam 14:49 (Season 1 background) |
 | `stage/merab-bride` | 19–21 | 1 Sam 18:17–19 |
 

@@ -12,8 +12,8 @@ family:
   father: person/ahimaaz-father-of-ahinoam
   spouse: person/saul
   children: unstated; we cast her as mother of Jonathan, Michal and Merab [DRAMA]
-age_stages: [stage/ahinoam-queen]
-costumes: [costume/ahinoam-queen]
+age_stages: [stage/ahinoam-wife, stage/ahinoam-queen]
+costumes: [costume/ahinoam-household, costume/ahinoam-queen]
 voice: Low, quiet, measured; Southern group
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
 ---
@@ -54,10 +54,12 @@ All `[DRAMA]`. **Family marker** passed to Michal: **thick dark straight brows t
 
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
+| `stage/ahinoam-wife` | 35–38 | 1 Sam 9 (Ep 1 background, at Kish's compound) [DRAMA] |
 | `stage/ahinoam-queen` | 38–45 | 1 Sam 14 (and background in Saul's house) |
 
 ## 5. Costume
 
+- `costume/ahinoam-household` (Ep 1, before the kingship): a plain undyed or brown wool tunic with a narrow coloured band, a cream wool head cloth, sleeves pushed up, flour and ash on the forearms [DRAMA; `israelites-iron-i.md` §3]. A farmer's wife of a well-off house: good cloth, no gold.
 - `costume/ahinoam-queen`: an ankle-length wool tunic dyed **scarlet** with gold ornaments sewn on [DRAMA ensemble; DOC basis: Saul "clothed you in scarlet... put on ornaments of gold upon your apparel", said of the daughters of Israel, 2 Sam 1:24; dyed elite textile PLAUS], a fine cream linen head cloth (married woman outdoors, `israelites-iron-i.md` §10), gold earrings and bracelets [PLAUS].
 
 ## 6–7. Wants, voice

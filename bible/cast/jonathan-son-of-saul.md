@@ -16,8 +16,8 @@ family:
   sisters: [person/merab, person/michal]
   spouse: unknown
   children: [person/mephibosheth]   # Merib-baal in 1 Chr 8:34
-age_stages: [stage/jonathan-michmash, stage/jonathan-covenant, stage/jonathan-ziph, stage/jonathan-gilboa]
-costumes: [costume/jonathan-field, costume/jonathan-robe, costume/jonathan-court, costume/jonathan-battle]
+age_stages: [stage/jonathan-youth, stage/jonathan-michmash, stage/jonathan-covenant, stage/jonathan-ziph, stage/jonathan-gilboa]
+costumes: [costume/jonathan-youth, costume/jonathan-field, costume/jonathan-robe, costume/jonathan-court, costume/jonathan-battle]
 props: [prop/jonathan-bow, prop/jonathan-sword]
 voice: Light, quick, amused; serious without getting louder; Southern group
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-jonathan-michal.md)
@@ -89,6 +89,7 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 
 | Stage ID | Age (est.) | Story span | Changes | Never changes |
 |---|---|---|---|---|
+| `stage/jonathan-youth` | ~17 | 1 Sam 9 (Ep 1, one silent shot at Gibeah) [DRAMA] | Beardless or first down; lanky, not yet filled out; same eyes and jaw | §3 |
 | `stage/jonathan-michmash` | 20–24 | 1 Sam 13–14 | Light beard; very lean; hair knot; scraped hands and knees after the climb | §3 |
 | `stage/jonathan-covenant` | 28–34 | 1 Sam 18–20 | Fuller beard, still short; first sun lines | §3 |
 | `stage/jonathan-ziph` | 35–40 | 1 Sam 23 | Weathered; first grey hairs at the temples | §3 |
@@ -97,6 +98,7 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 ## 5. Costumes and props
 
 - `costume/jonathan-field`: short knee-length undyed wool tunic girded high, leather belt, sword in a leather scabbard, quiver on the back, bow in hand, sandals with ankle thongs for climbing [DOC: sword 13:22, bow 18:4; PLAUS dress]. A simple leather corselet, no metal body armour [DRAMA]: he has an armour-bearer [DOC: 14:1], but the Hebrew *keli* can mean gear or weapons, and Jonathan's own protection is never described. Keep it plain: no fitted cuirass, no medieval gambeson. Carries a rod or staff [DOC: "the rod that was in his hand", 14:27].
+- `costume/jonathan-youth` (Ep 1): an undyed short wool tunic, a cord belt, barefoot; a plain self bow [DRAMA]. He is already an archer (2 Sam 1:22) [DOC for the later skill].
 - `costume/jonathan-robe`: the *me'il*, the robe he gives David [DOC: 18:4; Hebrew *me'il*]. **Indigo blue** wool with a red woven band and blue corner tassels [DRAMA]: the prince's robe. After 18:4 it is David's; Jonathan wears a plainer robe thereafter [DRAMA].
 - `costume/jonathan-court`: a cream wool tunic with a red border and a plainer blue mantle, for the new-moon feast [DRAMA; DOC: the feast, 20:24–34].
 - `costume/jonathan-battle`: as field, older and patched, a bronze helmet like his father's but plainer [DRAMA].
