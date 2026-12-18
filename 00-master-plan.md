@@ -45,7 +45,7 @@ Pace check: at 3 shorts a week that's a little over 2 years of releases; at 5 a 
 
 **Story order is not release order.** The bible and the arc map follow the text, start to finish, because the world has to be consistent. What gets posted, in what order, how it's packaged (standalone vs numbered parts) and how Shorts feed long-form is a **separate release strategy**. That strategy is driven by what the market shows and by our own pilot numbers. It's still open.
 
-**Market research recommendation (2026-12-17, pending Cody's decision; full report in `reports/Kings of Israel market research.md`):**
+**Release strategy: long-form spine adopted by Cody 2026-12-17.** Also decided: two cuts of every episode, an ad-safe YouTube cut and an 18+ uncut version for Patreon, a membership or our own app (see the README charter). Market research recommendation, from the full report in `reports/Kings of Israel market research.md`:
 - **Long-form is the spine.** Each arc becomes one 20–30 minute episode, scripted and narrated first. From 1 Feb 2027, YouTube Shorts pay nothing until a channel reaches 10M Shorts views per 90 days, and long-form earns roughly 10–30× more per view.
 - **Shorts are cut from the episode:** 3–4 per arc on YouTube (~165–220 total), and more 61–90 second versions posted natively to TikTok, Reels and Facebook. The ~355 figure becomes a ceiling for clips across all platforms, not a production quota.
 - **Every Short stands alone.** It names the moment, never "Part 3", carries a small series tag, links to its full episode, and gets grouped with YouTube's Shorts series feature.

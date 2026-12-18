@@ -1,6 +1,6 @@
 # Kings of Israel: series bible
 
-Faceless, serialized short-form history series: 60–90 second vertical episodes for YouTube Shorts, Reels, TikTok and Facebook, over AI-generated cinematic visuals. Finished arcs are stitched into 20–40 minute long-form YouTube episodes.
+Faceless, serialized Bible and history series over AI-generated cinematic visuals. Each arc is one 20–30 minute long-form YouTube episode. Standalone 60–90 second vertical clips are cut from it for YouTube Shorts, TikTok, Reels and Facebook. Every episode has an ad-safe YouTube cut and an 18+ uncut version.
 
 This repo is the single source of truth. When an episode and the bible disagree, the bible wins. Fix the bible first, then the episode.
 
@@ -16,7 +16,8 @@ This repo is the single source of truth. When an episode and the bible disagree,
 | Translation | KJV for the iconic lines people know. WEB where the KJV wording would lose a modern viewer. Both are public domain. Note: the WEB writes the divine name as "Yahweh"; the KJV writes "the LORD". Pick one per episode and don't mix them. |
 | The core idea | These were real people living in a real time. Show the dust, the smell, the fear, the jokes. |
 | Tone | Dark when the story is dark, funny when it's funny. Don't soften the horror. |
-| Violence | Atrocities are **referenced, never shown.** Cut away on the blow and show the aftermath, the reaction or the sound. |
+| Violence: two cuts (decided 2026-12-17) | **YouTube cut** (also TikTok, Reels and Facebook): fully ad-safe. Atrocities are referenced, never shown. Cut away on the blow and show the reaction, the sound or the aftermath at a distance. No gore in thumbnails or the first 7 seconds. **Uncut** (Patreon, membership or our own app, 18+): the same episode with the key violent beats shown realistically. It is still faithful to the text and never adds violence the text doesn't describe. Every violent beat gets two shot versions in the shot list, `[YT]` and `[UNCUT]`, so both cuts come off one edit. |
+| Release spine (decided 2026-12-17) | **Long-form first.** Each arc is one 20–30 minute episode, written and narrated first. Shorts and TikToks are cut from it and reworked to stand alone. See the market research report. |
 | God | Never a human face. Shown through light, fire, wind, storm, silence and nature. |
 | Workflow | As much AI as possible. Cody spends 30–60 min a day and uses Claude, ChatGPT and free/open-source tools. |
 | Order | Research, then the world bible (the "sets"), then pilot plan, then scripts. Build the world before producing. |
