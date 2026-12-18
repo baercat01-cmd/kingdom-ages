@@ -63,10 +63,6 @@ The farmer looks from one brother to the other. Then he picks up his staff and t
 
 ## ACT 1: THE ROAD TO RAMAH (2:30–8:00)
 
-### EXT. RIDGE ROADS OF THE HILL COUNTRY – DAYS LATER – MORNING
-
-Dust on the ridges. Old men on foot and on donkeys, in small groups, converging from different directions onto one road: the elders of Israel [DOC: 8:4, the elders gather and come to Ramah; DRAMA: their journeys, costumes, tribes and the farmer's place among them]. Different wealth, work and country show in their clothes: a herder in a coarse goat-hair cloak, a man with dyed bands on his mantle, men in plain undyed wool (`peoples/tribes-of-israel.md` §11: no uniform tribal costume). Among them, walking alone with his staff: the farmer from Beersheba. (6 seconds)
-
 ### EXT. A SPRING BELOW RAMAH – NIGHT
 
 The night before they reach Samuel [DRAMA: the whole scene; the text gives only their arrival, 8:4]. A spring in a valley below a hill town. Donkeys hobbled. Three small fires. Around the biggest one, four men who will do the talking, and one who listens:
@@ -78,13 +74,7 @@ The night before they reach Samuel [DRAMA: the whole scene; the text gives only 
 
 **SOUND:** Fire. Donkeys shifting. A jackal far off.
 
-**EPHRAIM ELDER**
-Tomorrow we stand before Samuel. / Who will speak? [DRAMA]
-
-**SOUTHERN ELDER** *(bitter, tired)*
-I will tell him what I saw at Beersheba. // I brought a good case before his sons. / The other man brought silver. / The silver won. [DRAMA; built on 8:3]
-
-A silence. The Manasseh elder speaks without looking up from the fire.
+The old Manasseh elder speaks without looking up from the fire. The others have heard this before. They let him tell it.
 
 **MANASSEH ELDER** *(slow, very old)*
 I was a young man / when we went out against the Philistines / and camped at Ebenezer. [DRAMA: his presence; DOC: 4:1]
@@ -158,6 +148,9 @@ Hitherto hath the LORD helped us. [7:12; the KJV anchor]
 **EPHRAIM ELDER**
 That is why we go to Samuel. / Not to his sons. [DRAMA]
 
+**SOUTHERN ELDER** *(bitter, tired)*
+His sons. // I brought a good case before them at Beersheba. / The other man brought silver. / The silver won. [DRAMA; built on 8:3]
+
 **JUDAH ELDER** *(blunt)*
 And when Samuel is gone? // Look at our neighbours. / The Philistine cities have their lords. / Across the Jordan, Ammon has a king, / Nahash, / and he has come against us. [DRAMA: the speaker; DOC: 12:12, Samuel's retrospective account]
 
@@ -175,9 +168,13 @@ Gideon is dead. / The Philistines are not. [DRAMA]
 Then we ask Samuel for a king. // Like all the nations. [DRAMA]
 
 **EPHRAIM ELDER**
-Together, then. / All of us. [DRAMA]
+Tomorrow we stand before him. / Together, then. / All of us. [DRAMA]
 
 The southern elder pulls his mantle round him and lies down, eyes open. Hold for 3 seconds.
+
+### EXT. THE ROADS UP TO RAMAH – MORNING
+
+Dust on the ridges. Old men on foot and on donkeys, in small groups, climbing from the spring and converging from other roads onto the one that leads up to Ramah: the elders of Israel [DOC: 8:4, the elders gather and come to Ramah; DRAMA: their journeys, costumes, tribes and the farmer's place among them]. Different wealth, work and country show in their clothes: a herder in a coarse goat-hair cloak, a man with dyed bands on his mantle, men in plain undyed wool (`peoples/tribes-of-israel.md` §11: no uniform tribal costume). Among them, walking alone with his staff: the farmer from Beersheba. (6 seconds)
 
 ---
 
@@ -587,7 +584,7 @@ The Bible says Samuel's sons took bribes and that Samuel prayed; the case of the
 
 ## Notes for production
 
-- **Cold-open options for Cody** (this draft uses A):
+- **Cold open: A, the Beersheba bribe** (Cody, 2026-12-18). Act 1 opens straight on the elders' fire with the Manasseh elder's "I was a young man…". The options considered were:
   - **A. The bribe at Beersheba** (as written): a short context voice-over, then a tense, specific scene that ends on "Our father is old". The elders echo that line in Act 2, and the farmer becomes the southern elder who carries the grievance to Samuel.
   - **B. The elders' fire:** open on the Manasseh elder's "I was a young man the last time we went out against them without Samuel", with the context voice-over laid over the fire and the Ebenezer flashback before the title. Bigger and more cinematic, but it front-loads backstory.
   - **C. The empty pen:** open on Kish's "Saul!" and the doorway reveal, then jump back with "Some weeks earlier…". Leads with the star and the comedy, but delays the main conflict until after the title.

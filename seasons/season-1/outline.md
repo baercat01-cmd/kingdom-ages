@@ -14,9 +14,17 @@ Israel demands a king like the nations. God gives them the tallest, most impress
 
 David never appears. The last frame of the season is the setup for him (16:1).
 
+## Depth first (standing rule, Cody 2026-12-18)
+
+> "I don't want to skip things just to make something work. We can make more episodes. I'd rather have more episodes and have the story play out in more depth."
+
+- **Never cut story to hit a runtime.** Episodes run about **22–30 minutes**.
+- If an episode's material runs longer, **split it at a natural cliffhanger** and renumber. Season 1 can grow beyond 7 episodes (8–12 is fine).
+- The episode list below is therefore a **plan, not a count**: it moves as scripts are written and timed (`tools/tableread/`).
+
 ## Shape
 
-- **Seven episodes, about 25 minutes each** (20–30 min, per the market research), so about 3 hours in all. 1 Sam 8–15 is about 8 chapters, which works out to roughly one chapter per episode.
+- **Seven episodes planned, about 22–30 minutes each** (the count is flexible: see Depth first above). 1 Sam 8–15 is about 8 chapters, which works out to roughly one chapter per episode.
 - **The season runs in three movements:**
   - **The rise** (Ep 1–3): a nobody becomes king and wins.
   - **The crack** (Ep 4–6): impatience, then a rash oath, nearly killing his own son.
