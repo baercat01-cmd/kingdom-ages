@@ -65,7 +65,7 @@ All `[DRAMA]` within the Israelite range. Never to be confused with Samuel (long
 ## 5. Costumes
 
 - `costume/eli-priestly-linen`: plain white linen tunic, linen girdle, linen ephod over it [DRAMA ensemble, built on 1 Sam 2:18, 2:28, 22:18; Exod 28:39–42]. No Exod-28 high-priest vestments. Greyed, yellowed at the hem, strained at the belly.
-- `costume/eli-seat-mantle`: heavy undyed brown wool mantle; natural corner fringes each with a blue cord [PLAUS: Num 15:38–39; Deut 22:12]. Staff against the seat.
+- `costume/eli-seat-mantle`: heavy undyed brown wool mantle with natural corner fringes each with a blue cord, staff against the seat [DRAMA; the fringes PLAUS: Num 15:38–39; Deut 22:12].
 - `prop/eli-seat`: a heavy wooden chair with a back [DRAMA; a seat is DOC: 1:9, 4:13, 4:18].
 
 ## 7. Voice
@@ -80,4 +80,4 @@ Violence, if the death is shown in flashback [DOC: 4:18]: `[YT]` his face as the
 
 ## 12. Open questions
 
-- **Samuel's accent.** The Ephraimite group would also fit Samuel, who grew up at Shiloh, but `samuel.md` §7 says unaccented. Which wins? (decision for Cody)
+- **Samuel's accent.** The Ephraimite group would also fit Samuel, who grew up at Shiloh, but `samuel.md` §7 says unaccented. Until Cody decides, Samuel keeps his approved unaccented voice. (decision for Cody)

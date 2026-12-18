@@ -1,0 +1,103 @@
+---
+id: person/joel-son-of-samuel
+type: person
+names: [Joel, "Yo'el", "Vashni" (1 Chr 6:28 KJV, see §1)]
+role: Samuel's firstborn; a corrupt judge at Beer-sheba whose bribe-taking triggers the demand for a king
+tribe_or_people: people/israelites-iron-i
+home: place/beersheba (as judge); family home place/ramah
+lifespan: "Born c. 1080 BCE [DRAMA: about 40 when the elders come, c. 1040, on the working chronology in saul.md §4]"
+first_text: 1 Sam 8:2
+last_text: 1 Sam 8:5 (implied in "thy sons"); 1 Sam 12:2 ("my sons are with you")
+family:
+  father: person/samuel
+  brother: person/abiah-son-of-samuel
+  children: [person/heman-the-singer]   # 1 Chr 6:33
+age_stages: [stage/joel-judge]
+costumes: [costume/joel-judge]
+voice: Smooth, plausible, a little too warm; Ephraimite group, provisional (see §7)
+status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
+---
+
+# Joel, son of Samuel
+
+The trigger of Season 1. The episode opens on him and his brother.
+
+## 1. Who he is
+
+- "When Samuel was old, that he made his sons judges over Israel. Now the name of his firstborn was Joel; and the name of his second, Abiah: they were judges in Beer-sheba" [DOC: 1 Sam 8:1–2].
+- "His sons walked not in his ways, but turned aside after lucre, and took bribes, and perverted judgment" [DOC: 8:3].
+- The elders at Ramah: "Behold, thou art old, and thy sons walk not in thy ways: now make us a king to judge us like all the nations" [DOC: 8:4–5].
+- Samuel at his farewell: "and, behold, my sons are with you" [DOC: 12:2].
+- In 1 Chr 6:28 the KJV names Samuel's firstborn "Vashni"; 6:33 has "Joel" [DOC]. Joel's name probably dropped out in copying, and the next word, *we-sheni* ("and the second"), was then read as a name [PLAUS: NET textual note on 1 Chr 6:28].
+- His son is **Heman the singer**, one of the singers David appointed: "Heman a singer, the son of Joel, the son of Shemuel" [DOC: 1 Chr 6:33; 15:17].
+- His sin is a different one from Eli's sons': bribes and perverted justice, not abuse of the sacrifices (Codex Samuel review).
+
+## 2. What the text says about his body and appearance
+
+Nothing. Prosperous from "lucre" [DOC: 8:3] is our reading for his look [DRAMA].
+
+## 3. Identity lock
+
+All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose **with Samuel's small bump on the bridge** and the deep-set very dark eyes. Everything else is unlike his father: **soft, well-fed, short-haired** where Samuel is lean, still and long-locked. Distinct from Abiah (thin, nervous).
+
+| Feature | Locked description |
+|---|---|
+| Face shape | Long face gone **soft and fleshy**: full cheeks, a double chin |
+| Eyes | Deep-set, very dark brown (Samuel's), but quick and sliding, never steady |
+| Brows | Dark, thick, arched (not Samuel's straight brows; no scar) |
+| Nose | Samuel's: long, slightly aquiline, **small bump on the bridge** |
+| Mouth | Full, moist lips; an easy, practised smile |
+| Skin | Olive, smooth, little sun (a man who sits in the gate) |
+| Marks | **A raised brown mole on the left side of the nose** (continuity anchor) |
+| Hair | Dark brown, **cut short and oiled** (no Nazirite locks: Hannah's no-razor vow concerned Samuel alone, 1 Sam 1:11) |
+| Beard | Full, neatly trimmed and oiled, dark brown |
+| Build | Heavy, soft-bellied |
+| Height | About 168 cm |
+| Hands | Soft, ringed: **a heavy gold signet ring** on the right hand |
+| Bearing | Leans back on his seat at the gate; gestures with the ringed hand |
+
+## 4. Age stage
+
+| Stage ID | Age (est., DRAMA) | Story span | Look |
+|---|---|---|---|
+| `stage/joel-judge` | 38–45 | 1 Sam 8, 12 | §3, no grey |
+
+## 5. Costume
+
+- `costume/joel-judge`: a fine cream wool tunic, a mantle dyed **deep madder red** with a fringed border, a broad belt, gold signet ring, good sandals; a cushioned seat at a simple settlement entrance or open meeting place [DRAMA; justice at the gate, `levant-culture.md` §8; not the big Iron II gate excavated at Tel Beer-sheba]. A small bag of weighed silver tucked at the belt [DRAMA; silver is weighed, not coined, `israelites-iron-i.md` §7].
+
+## 6. Wants, fears, wound
+
+- **Wants:** "lucre" [DOC: 8:3]. **Fears / wound:** none written. Our reading: the son of a famous holy man, without the holiness [DRAMA].
+
+## 7. Voice
+
+Smooth, warm, plausible [DRAMA]. No recorded line. **Accent group (provisional):** Ephraimite, as Samuel's family is from "mount Ephraim" (`levant-culture.md` §21) [DRAMA]; this hangs on the open question of Samuel's own accent (see `eli.md` §12). Joel and Abiah should match whatever Samuel gets.
+
+## 8. Connections
+
+| ID | Link | Cite |
+|---|---|---|
+| person/samuel | Father; made him judge | 1 Sam 8:1–2 |
+| person/abiah-son-of-samuel | Brother, co-judge | 1 Sam 8:2 |
+| person/heman-the-singer | Son | 1 Chr 6:33 |
+| people/elders-of-israel | Their complaint precipitates the demand for a king (Samuel still judges all his life, 7:15) | 1 Sam 8:4–5 |
+
+## 9. Places
+
+`place/beersheba` (judges there, at the far south) · `place/ramah` (the elders come to Samuel).
+
+## 10. Under-told details
+
+- **Corruption came back through the prophet's own sons** [DOC: 8:3], and it's what the elders cite [DOC: 8:5].
+- **His son became one of David's appointed singers** [DOC: 1 Chr 6:31–33; 15:17]; reading it as the family's recovery is ours [DRAMA].
+- **Beer-sheba is the southern edge of Israel, well away from Ramah** [DOC: "from Dan even to Beer-sheba", 3:20; PLAUS geography]; out of his father's sight is our reading [DRAMA].
+
+## 11. AI prompt block
+
+> Joel son of Samuel, Iron Age Israelite judge about forty, long face gone soft and fleshy with full cheeks and a double chin, deep-set very dark brown quick eyes, thick dark arched brows, long slightly aquiline nose with a small bump on the bridge and a raised brown mole on its left side, full moist lips in a practised smile, smooth olive skin, short oiled dark brown hair, neatly trimmed oiled beard, heavy soft body, heavy gold signet ring, cream wool tunic and a deep madder-red mantle with a fringed border, seated on a cushioned seat at the simple entrance of a dry southern settlement, a farmer handing him a small bag of silver
+
+## 12. Open questions
+
+- **Accent** tied to Samuel's (see §7).
+- **"Vashni"** in 1 Chr 6:28: What's Real chip, or leave it?
