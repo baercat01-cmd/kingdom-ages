@@ -86,7 +86,8 @@ Shot list: `ep01-shots.csv` (UTF-8, one row per shot). Built 2026-12-18 from `ep
 - A closer variant of R3 for the town gate seen from the path (01-251).
 
 ### Other gaps
-- **Voices:** Ahinoam and Jonathan speak in draft 3, but the script's AI-voice list doesn't include them.
+- **Voices:** Ahinoam and Jonathan now have AI voices (added to the script's voice list, 2026-12-18). Both still need voice design from their cast files' §7.
+- **Continuity log conflict:** `ep01-continuity.md` Sc 32 still calls Ahinoam "Silent", but in draft 3 she speaks one line (01-187).
 - **Costumes:** the crowd costume IDs are still to be written (continuity costume list).
 
 ## Rules applied in the prompts
@@ -103,8 +104,12 @@ Shot list: `ep01-shots.csv` (UTF-8, one row per shot). Built 2026-12-18 from `ep
 - **YT/UNCUT:** violent beats (the Ebenezer rout, the Ark taken, Eli's fall) have a YT shot and an UNCUT alternate (shot IDs ending U).
 - **Prompt format:** the global style suffix (§9.2) ends every prompt. V-safe shots ask for the subject in the centre third. Saul's height rule is in every Saul shot's negative notes.
 
-## Problems found in the source files (not fixed here)
-1. **`cast/samuel.md` §11:** the old-stage prompt says "the hem torn on one side". The tear happens at 15:27 (Ep 7), so in Ep 1 the hem is intact. The shot list uses an intact hem. I didn't edit the file because another session has uncommitted changes in it.
-2. **`cast/kish.md` §11:** the identity core says "tall". Kish is 168 cm, so the shot list says "of middling height".
-3. **`cast/saul.md` §11:** the core says "king of Benjamin", and the chosen-stage line includes "walking behind oxen". Neither fits Ep 1. The shot list uses "farmer of Benjamin".
-4. **The Ark in the camp (Sc 05):** `show-look` §6 says it is covered in transport. The shot list shows it covered. Cody's call if the camp should see it bare.
+## Updates (2026-12-18)
+- **Ahinoam is visibly pregnant with Michal** in every farewell shot (01-181, 182, 186, 187, 194, 195), following timeline fix #10. Her prompt, notes and negative notes now say so.
+- **Saul's prompts** (39 rows) are synced to reference v5: a strong, square-ish face, slightly lean at the cheekbones and jaw, and an athletic build that is never bulky or giant.
+
+## Problems found in the source files (now resolved)
+1. Samuel's hem: torn only from Ep 7. Fixed in `cast/samuel.md` (70c2c1e).
+2. Kish is not tall (168 cm). Fixed in `cast/kish.md` (70c2c1e).
+3. Saul is not "king", and not behind the oxen, in Ep 1. Fixed in `cast/saul.md` (70c2c1e).
+4. **The Ark in the camp (Sc 05):** decided (Cody, 2026-12-18): it stays covered whenever it is carried (Num 4:5–6). The shot list is unchanged.

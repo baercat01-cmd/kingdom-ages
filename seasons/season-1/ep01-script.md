@@ -441,6 +441,8 @@ The Bible doesn't say. // But it doesn't *not* say.
   - Kish;
   - Saul (first stage);
   - Servant;
+  - Ahinoam (the farewell: dry, warm);
+  - Jonathan (youth, about 18; the farewell: trying to sound older);
   - Girls (3).
   - Voice design per `bible/cast/*` §7.
 - **Shorts cut from this episode:**
