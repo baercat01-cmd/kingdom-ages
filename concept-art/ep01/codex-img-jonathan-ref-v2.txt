@@ -1,0 +1,7 @@
+The attached image (jonathan-ref-v1.png) is a first try at Jonathan, son of Saul. Keep his face, hair, expression, pose, clothes, bow, quiver, background and light, but make these corrections:
+1. He is about EIGHTEEN, not older: a lanky youth not yet filled out, a younger, softer face, only a sparse first beard (light down along the jaw and chin, not a full short beard).
+2. His arms and shoulders are thinner and SCRAWNIER: long, lean, wiry arms with little muscle, a boy's frame that hasn't filled out yet.
+3. The chipped tooth is only a SMALL NICK off the corner of his upper-left front tooth (the tooth on the right side of the picture), barely noticeable in his grin; no gap, no missing tooth.
+4. His ears stick out only SLIGHTLY from his head: noticeable but natural, not prominent.
+5. He holds the bow in his LEFT hand (the hand on the right side of the picture), as a right-handed archer does.
+No scars, no jewellery, no buckles or metal fittings, no trousers. Photorealistic documentary film still, natural film grain, real skin texture, no text. Same size as the attached image. Save it in the current directory as jonathan-ref-v2.png.

@@ -65,7 +65,7 @@ ID qualified: there are many Jonathans (e.g. Jonathan son of Gershom, the priest
 
 ## 3. Identity lock (the face that never changes)
 
-All `[DRAMA]` within the Israelite range. **Family marker** with Saul, Kish and Michal: **warm amber-brown eyes** and a square jaw. **No cleft chin** (Saul's and Kish's mark), so the face model can tell father and son apart. Jonathan's own anchors: **a chipped corner on the upper-left front tooth** and **ears that stand out from his head**. Never confuse with Samuel or (later) David.
+All `[DRAMA]` within the Israelite range. **Family marker** with Saul, Kish and Michal: **warm amber-brown eyes** and a square jaw. **No cleft chin** (Saul's and Kish's mark), so the face model can tell father and son apart. Jonathan's own anchors: **a tiny nick off the corner of the upper-left front tooth** and **ears that stand out slightly** (Cody 2026-12-18: both subtle, never prominent, at every age). Never confuse with Samuel or (later) David.
 
 | Feature | Locked description |
 |---|---|
@@ -73,8 +73,8 @@ All `[DRAMA]` within the Israelite range. **Family marker** with Saul, Kish and 
 | Eyes | Saul's warm amber-brown, a little narrower, crinkled at the corners; quick, amused |
 | Brows | Dark, straight, more level and finer than Saul's |
 | Nose | Straight, narrow, long |
-| Mouth | Wide, mobile, quick to smile; **the chipped upper-left front tooth** shows when he grins |
-| Ears | **Stand out from the head**, visible even with hair tied back |
+| Mouth | Wide, mobile, quick to smile; **a tiny nick off the corner of the upper-left front tooth**, barely noticeable when he grins (no gap) |
+| Ears | **Stand out slightly** from the head: noticeable with the hair tied back, never prominent, at every age |
 | Skin | Olive-brown, sun-darkened; fine lines at the eyes |
 | Hair | Dark brown, **sun-lightened at the ends**, long and **tied up in a knot at the back of the head** |
 | Beard | Short, close-trimmed, dark brown |
@@ -146,8 +146,10 @@ All `[DRAMA]`. He commands a thousand men early in Saul's reign [DOC: 13:2] (how
 
 ## 11. AI prompt blocks
 
+**Reference candidate (youth stage, about 18), 2026-12-18: `concept-art/ep01/jonathan-ref-v2.png`** (lanky and scrawny, tooth nick and ears subtle per Cody), made from Saul's approved face. Aging check: `jonathan-aging-v2.png` (18, 22, 30, 37, 45); father-and-son check: `saul-jonathan-v2.png`.
+
 Shared identity core:
-> Jonathan son of Saul, Iron Age Israelite prince and archer of Benjamin, long rectangular face with high flat cheekbones and a smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth with a chipped corner on the upper-left front tooth, ears that stand out from his head, sun-darkened olive-brown skin, long dark brown hair sun-lightened at the ends tied up in a knot at the back of the head, short close-trimmed dark brown beard, tall lean archer's body with broad back and long arms, bowstring calluses on the right fingers
+> Jonathan son of Saul, Iron Age Israelite prince and archer of Benjamin, long rectangular face with high flat cheekbones and a smooth uncleft square jaw, warm amber-brown eyes crinkled at the corners, level fine dark brows, straight narrow long nose, wide mobile mouth with a tiny nick off the corner of the upper-left front tooth, ears that stand out slightly, sun-darkened olive-brown skin, long dark brown hair sun-lightened at the ends tied up in a knot at the back of the head, short close-trimmed dark brown beard, tall lean archer's body with broad back and long arms, bowstring calluses on the right fingers
 
 Per stage, add:
 - **michmash:** "young man about twenty-two, light beard, short undyed wool tunic girded high, quiver on his back, sword at his hip, climbing a steep limestone crag on hands and feet, scraped knees, his armour-bearer below him"
