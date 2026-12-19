@@ -1,13 +1,54 @@
 # S1 Ep 1: "Give Us a King": continuity log
 
-Built from `ep01-script.md` (draft 2) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`. Status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md).
+Built from `ep01-script.md` (draft 2) using the system in `bible/style/continuity-wear.md` (wear codes W0–W5, body codes D/H/S, marks with healing days). Sets: `bible/sets/ramah-samuel-house.md`, `bible/sets/gibeah-kish-compound.md`. Status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md; updated for script draft 4; draft 5 restructure mapped in the first section).
+
+## Draft 7 (2026-12-18): the master calendar and what changed (supersedes the draft 5 table below where they differ)
+
+**Master calendar** (shared with Ep 2; all [DRAMA] staging of an unstated interval):
+
+| Ep 1 | Ep 2 | Event | Light |
+|---|---|---|---|
+| Night 0 (dusk) | before the search | The elders' camp below Ramah; Kish finds the pen empty | Both open at the same dusk, then night |
+| Day 1 | Day A | Saul sets out at dawn; the elders reach Ramah | Morning |
+| Night 1 | Night A | Samuel's lamp and Shiloh; the hollow in the rocks (Shalisha) | Night |
+| Day 2 | Day B | The stone at first light; the warning (late morning); **Samuel alone on a road outside Ramah at midday: God's word, 9:16** (Ep 2 plays it); the last loaf (Shalim) | Midday on the road matches the Day 3 meeting |
+| Night 2 | Night B | The crumbs; Ahinoam hears feet pass; the roof (8:21–22) | Night |
+| Day 3 | Day C | Dawn: "Go home" (golden hour); Samuel takes another road on an errand; first light in Benjamin; Zuph; the girls; **midday: the gate** | Dawn, then midday |
+| — | Day D | The anointing; the signs; home | — |
+
+**What's new for the shot list in draft 7:**
+- **Cold open:** the hand on the stone **hesitates** (the thumb in a hollow; it starts to lift, then stops). The same gesture completes on Day 2. At Beersheba, the farmer has **three witnesses** (`costume/crowd-villager` W3, D2); the oldest steps forward and is cut off; **Abiah** speaks one line ("Your case.").
+- **Act 1:** opens at **dusk** at both places, then night. In the Aphek memory, a **young Manasseh elder** (same actor, aged down; `costume/crowd-militia`) shouting at the Ark's arrival beside a wounded man trying to stand. Eli's fall is sound only. A second opening of the Dagon temple doors. At Mizpah, the foreign figurines carried out and broken, fasting, water poured, then the plea. At Kish's: Saul **still chewing** in the doorway, then **steps over the hurdle**; "Was the grey one first?" (**one she-ass is grey**: match in Ep 2); Ahinoam offers to take Kish's supper to the gate; Jonathan asks to go. The Benjamin elder now speaks.
+- **Act 2:** the servant checks the **knot at his belt** at the farewell. Jonathan comes out with his bow, and Saul puts the **water jar** in his hands. At Ramah, the Ephraim elder waits for the farmer and they enter together; Samuel touches his arm. At the warning, **the young man and his father** (wrist), and **the baking woman** of Samuel's household appear in the illustration; the illustrated field has a **well-head**. In the hills: the **two tracks**; the **sandal strap** parting (servant, right foot), then the **raw heel**; **Saul carries the bag from Day 2 onward**. The Day 2 midday **road outside Ramah** (Samuel W1–W2, staff). The last loaf on Day 2 at Shalim. **Night 2 at Gibeah:** Jonathan brings the full jar; Ahinoam looks up at footsteps that pass.
+- **Act 3:** at the gate, Samuel's hand on the Ephraim elder's arm, and the elder pulls away. Samuel takes the other road at the fork (`costume/samuel-travel`; he changes into the mantle before midday). First light in Benjamin, with an empty enclosure and the sandal retied. Zuph is now **a rocky rise below the town**, with Saul already on the homeward path. The silver is shown on an **open palm in daylight**. The girls are three distinct girls.
+- **Cut:** the oil flask, the line over black, the Kish flash, the beat in the roar, the empty-courtyard hold.
+
+## Draft 5 (screenplay, 2026-12-18): what changed for continuity
+
+The script is now a drama (README Format row). **The scene logs below still hold for every scene that survives; this section lists the new order and what's new.** Scene numbers below are the existing ones.
+
+| New order | Scene | Old log | What's new |
+|---|---|---|---|
+| Cold open 1 | Aerial map, context voice-over | Sc 03 (map) | Ends on Beersheba |
+| Cold open 2 | **Beersheba: the case of the well** | Sc 15 | Now a dialogue scene. **The farmer** (`costume/crowd-villager`, W3, D2, patched mantle, sunburnt) **is the same man as the southern elder** of Sc 17a and Sc 18: one actor, one face, his hem picking up red-brown hill dust over the pale buff loess as he travels north. The **rich man** (`costume/crowd-householder-rich` W1) and **his servant** (who passes `prop/joel-bribe-silver`). Witnesses in the crowd. A well-head visible at the edge of frame is optional [DRAMA] |
+| Act 1 | Ridge roads; the elders' camp at the spring | Sc 17, Sc 17a | The farmer walks alone among the elders on the road. At the fire the Benjamin elder listens and doesn't speak |
+| Act 1 inserts (flashbacks, V.O. by the elders) | Ebenezer and the Ark; Eli at Shiloh; Dagon; Mizpah and the stone | Sc 04–08, 10, 13 | Shiloh's smoke (Sc 09), the cart and cows (Sc 11), Beth-shemesh (Sc 12) and the circuit dissolves (Sc 14) are **cut**. At Mizpah, Samuel (judge stage) **speaks** 7:12 on camera with his hand on the new stone |
+| Act 2 | Day 1 demand | Sc 18 | Samuel speaks first ("What has happened?") and last ("Stay in Ramah tonight"); the southern elder pushes to the front |
+| Act 2 | Night 1: Samuel's prayer, God's words, the Shiloh flash | Sc 01, Sc 02, Sc 19 | **Sc 01 is no longer the cold open**: it plays here, once. Samuel prays aloud [DRAMA]; same state as Sc 01 |
+| Act 2 | Day 2 dawn: the Ebenezer stone | Sc 19a | Samuel says "Hitherto" |
+| Act 2 | Day 2: the warning; the montage; "Nay" | Sc 20–28 | Two crowd beats: a young man grins at "chariots" and his father cuffs him; the Judah elder mutters about the Philistines |
+| Act 2 | Night 2 roof; Day 3 gate; empty courtyard | Sc 29–31 | Samuel speaks the elders' words back on the roof; the Ephraim elder asks "And the king?" |
+| Act 3 | Day 0: the pen, Kish calls "Saul!", the doorway | Sc 32 | Saul and Kish speak |
+| Act 3 | Night 0; Day A farewell; montage 1 with the hill farmer; Night A; montage 2; Zuph rock; the girls; the climb | Sc 32a, 32b, 33–36 | A farmer at a terrace wall (`costume/crowd-villager` W2) shakes his head and points north (no line); the girls' question is asked by **both** men together. At midday on Day A they share the first of the three loaves (on screen) |
+| End hook | The street | Sc 37–38 | Unchanged |
 
 **Season and month:** late April [DRAMA; reasoning in `gibeah-kish-compound` §8]. Barley ripening and the first of it being cut on the warmer slopes, wheat still green, grass drying, nights cool.
 
 **Story clock** [DRAMA unless tagged]:
-- **Ramah, Days 1–3:** the elders arrive (Day 1), Samuel prays that night (Night 1, the cold open), he warns them (Day 2), he takes their words to God on the roof (Night 2), and he sends them home (Day 3) [DOC: the sequence 8:4–22; the days and nights are our staging].
+- **Night 0, below Ramah:** the elders camp at a spring the night before they arrive (script draft 4) [DRAMA].
+- **Ramah, Days 1–3:** the elders arrive (Day 1), Samuel prays that night (Night 1, the cold open), Samuel walks to the Ebenezer stone at first light and back (Day 2 dawn, script draft 4) [DRAMA], he warns them (Day 2), he takes their words to God on the roof (Night 2), and he sends them home (Day 3) [DOC: the sequence 8:4–22; the days and nights are our staging].
 - **A gap** of unknown length.
-- **Gibeah to Ramah, Days A–C:** the asses lost and Saul sent out (Day A morning); two nights out; arrival at the town in the land of Zuph about midday on Day C [DOC: "thine asses that were lost three days ago", 9:20, counts from the loss; DRAMA: the two nights out and the exact days].
+- **Gibeah to Ramah, Days 0–C:** the asses found missing (Day 0, late afternoon); the family at the oven that night (Night 0); Saul sent out (Day A morning); two nights out; arrival at the town in the land of Zuph about midday on Day C [DOC: "thine asses that were lost three days ago", 9:20, counts from the loss; DRAMA: the two nights out and the exact days].
 - Act 1 flashbacks span decades and have their own looks; logged briefly.
 
 ---
@@ -77,8 +118,27 @@ Costume: `costume/crowd-elder` with tribe variants (heavier goat-hair cloaks for
 | Elders (about 40) | — | `costume/crowd-elder` | per table | per table | staffs, bags | Feet still dusty: they came straight in. Water jars brought out for their feet as the scene ends |
 | Samuel's household (extras) | — | `costume/crowd-villager` | W2 | D2 (flour, soot) | jars, bread | Baking for the guests |
 
+### Sc 17a: Night 0: the elders' camp at a spring below Ramah (new, draft 4) [DRAMA]
+- Set: a spring in a valley below Ramah's hill (land layer; `kit/water-and-storage`), small fires, donkeys hobbled. Night, firelight as key, moon low. **Before** Sc 18: the elders are at their **arrival state** (table above), feet still dusty: they wash at Samuel's on Day 1.
+
+| Speaker | Group (table above) | Costume | Wear | Body | Notes |
+|---|---|---|---|---|---|
+| Ephraim elder | Ephraim | `costume/crowd-elder` (Ephraim: dyed bands) | W3 | D2–D3 | **Same man as the speaking elder of Sc 18** (he speaks for them next morning) |
+| Southern elder | Far south (Beersheba region) | `costume/crowd-elder` (south) | W3 heavy | D3 H2 S1, pale buff dust on the hem under red-brown | The man who lost his case at Beersheba |
+| Benjamin elder | Benjamin | `costume/crowd-elder` | W1–W2 | D1 | Came up the ridge that afternoon |
+| Judah elder | Judah | `costume/crowd-elder` (Judah: heavy goat-hair herder's cloak) | W2 | D2 | Blunt; a herdsman's hands |
+| Manasseh elder | Manasseh | `costume/crowd-elder` (Manasseh) | W3 | D3 H2 | **The oldest man in the episode's crowds:** white beard, about 75; a staff he leans on with both hands |
+| Other elders (15–20) | mixed | per group | per table | per table | Asleep or listening round 3–4 fires |
+
 ### Sc 19: Night 1: the night room again (Act 2 reprise of Sc 01)
 Same as Sc 01. Continuity: the bread basket by the tannur empty, water jars tipped, the gate shut.
+
+### Sc 19a: Day 2, first light: Samuel at the Ebenezer stone (new, draft 4) [DRAMA]
+- Set: the ridge road north of Ramah toward Mizpah; the stone (`prop/ebenezer-stone`, as Sc 13 but **decades older**: weathered, lichen on the north face, a few stones fallen from its socket) [DOC: 7:12 "between Mizpeh and Shen"; DRAMA: that he goes, the look]. About 05:20–05:45 solar: **before sunrise, cool blue-grey**, the sun breaking the ridge only as he turns back. **Not golden hour** (Ep 1's is Sc 30).
+
+| Character | Stage | Costume | Wear | Body | Props | Notes |
+|---|---|---|---|---|---|---|
+| person/samuel | stage/samuel-old | costume/samuel-mantle | W1 | D1 H1, tired eyes (Night 1 without sleep) | `prop/samuel-staff` | Mantle pulled round him. Hand flat on the stone. Back in Ramah by Sc 20 (about 3.7 km each way to Mizpah's ridge on our map, so about 2 hours there and back [DRAMA]) |
 
 ### Sc 20: Day 2: "the manner of the king"
 - Set: courtyard, doorway and street packed, §6.3. Day 2, 10:30–11:30, hard high light. SOUND: the night-to-day transition before it carries dawn birds (no rooster); the scene itself plays in late morning.
@@ -128,8 +188,17 @@ Prints, dung, scattered straw, a forgotten staff, dust settling, the fig tree. N
 
 ## Act 3: The donkeys (Gibeah to Ramah, Days A–C)
 
-### Sc 32: Day A morning: the empty pen, Kish, Saul at the door
-- Set: `set/gibeah-kish-compound`. Day A, 08:00–09:00, side light from camera-right on shots facing the house (`gibeah-kish-compound` §8).
+### Sc 32: Day 0, late afternoon: the empty pen, Kish, Saul at the door (**relit in draft 4**)
+- Set: `set/gibeah-kish-compound`. **Day 0, about 15:30–16:30**: the donkeys are found missing the afternoon before Saul leaves (script draft 4). Sun in the west-south-west, about 30–40° up: on the facade (facing ~150°) the light now comes from **camera-left**, raking, warmer than morning; **not golden hour**. The doorway reveal holds for 10 s. States for Kish and Saul as in the first two rows below (Saul without his staff and travel gear: he's at home).
+
+### Sc 32a: Night 0: the family at the oven (new, draft 4) [DRAMA]
+- Same compound, night: the oven's glow and one lamp in the doorway as the only light; the pen gate a dark shape at the edge of frame.
+- **Present:** Kish (W2, D1, staff; keeps getting up), Saul (W2 day tunic, D1 H1), Ahinoam (**visibly pregnant**, W2, flour and ash; lowers herself carefully onto the mat), Merab (asleep across Ahinoam's knees), Jonathan (examining the bowstring of `prop/jonathan-youth-bow`, turning it between his fingers), the servant (eating fast at the edge; not yet chosen: Kish names a servant only in the morning, 9:3).
+- Props: the evening's bread and a pot on the mats; the lamp (`prop/gibeah-lamp`, as `prop/samuel-lamp`).
+- Saul at the gate beside Kish: the height pair (198 / 168 cm) in silhouette against the dark hills.
+
+### Sc 32b: Day A morning: Kish's order; the farewell
+- Set: `set/gibeah-kish-compound`. Day A, 08:00–09:00, side light from camera-right on shots facing the house (`gibeah-kish-compound` §8). (The Ep 1 shot list's morning set-ups for the order and farewell stand; only the doorway reveal moved to Sc 32.)
 
 | Character | Stage | Costume | Wear | Body | Props | Marks | Notes |
 |---|---|---|---|---|---|---|---|
@@ -146,7 +215,7 @@ Prints, dung, scattered straw, a forgotten staff, dust settling, the fig tree. N
 |---|---|---|---|---|
 | Map leaves Gibeah; the two on a ridge path | Day A, late morning | W1, D1 → D2 | W1, D2 | Bread bag full, skin full |
 | The farmer by the terrace wall shakes his head (`costume/crowd-villager` W2) | Day A, afternoon | W2, D2 | W2, D2 | |
-| Night A out, mantles as blankets | — | Mantle creased, grass seeds in the wool | same | Skin refilled at a spring [DRAMA] |
+| **Night A: the hollow in the rocks** (new scene, draft 4) [DRAMA]: small fire, mantles as blankets; Saul's feet stick out past his mantle; jackals | Night A | W2, D2, mantle creased, grass seeds in the wool | W2, D2 | **Bread: two loaves at the start of the scene; one torn and shared (Saul takes the smaller half); one left for Day B.** Skin refilled at a spring [DRAMA] |
 | The dry stream bed; goat prints | Day B, midday | W2 → W3, D2–D3; **thorn scratch, left forearm (d0)** | W3, D3; **blister, right heel (d0)** from the worn sandal | |
 | Evening fire in the rocks; the bread bag tipped out: crumbs | Day B, evening | W3, D3, H1 (dusty, starting to tangle) | W3, D3, H1 | **Bread bag empty from here on** [DOC: 9:7 "the bread is spent in our vessels"] |
 | Night B out | — | | | |
@@ -240,6 +309,8 @@ Saul and servant W3, D3, sweat fresh over old dust; the town's walls above.
 | `prop/crowd-staffs`, `prop/crowd-water-jars` | Generic | Varied, worn | Crowds |
 
 ## Flags for the script and concept art
+
+0. **Draft 4 (2026-12-18) changes for the shot list** (`ep01-shots.csv`): new scenes Sc 17a (elders' camp), Sc 19a (Ebenezer stone), Sc 32a (Night 0 at the oven), Night A in Sc 33; **the doorway reveal (Sc 32) moves from 08:00 to Day 0 late afternoon** and needs relighting; long holds (8–12 s) on Samuel's face (Sc 01, 18, 19), the empty courtyard (Sc 31), the doorway reveal (Sc 32) and the street meeting (Sc 37).
 
 1. ~~"His father comes up to his shoulder"~~ Resolved: Decided (Cody, 2026-12-18): Saul recast at **198 cm** and Kish at **168 cm**.
 2. **Saul barefoot** in the v4 doorway prompt: he's setting out on a three-day hill search; put him in sandals.
