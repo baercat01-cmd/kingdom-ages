@@ -50,7 +50,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 |---|---|---|---|---|
 | Q-301 | Ep 3 "Jabesh" (1 Sam 11–12): beats, continuity and script draft from `outline.md` | CPU | `claude/ep03-script` | done (2026-12-19, eb71ad4: `ep03-script.md` draft 1, beats, continuity, E03-01–10 in `ep03-DECISIONS.md`) |
 | Q-302 | Ep 3 sets: Bezek, the Jordan ford at night, Gilgal with its ring of stones, an Ephraim village threshing floor (`ep03-continuity.md` Sets); then the shot list | CPU | `claude/ep03-script` | sets done (2026-12-19, d2d4161: Bezek, the ford, Gilgal, a threshing floor; E03-12); the shot list waits on Q-306 |
-| Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | | open (Codex suits it) |
+| Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | `claude/ep03-fact-pass` (script-review session) | in progress |
 | Q-304 | Ep 3 table read of draft 1 (`tools/tableread/`; new roles NAHASH, ELDER OF JABESH, MESSENGER OF JABESH, MAN OF ISRAEL fall back to one voice) | CPU | `claude/ep03-script` | done (2026-12-19: 19:20, likely under 22 on screen; E03-13; `KingsData\tableread\ep03-d1\`) |
 | Q-305 | Merge branch `claude/ep03-script` into main | Cody | | waiting (Cody's go for main; after Q-303) |
-| Q-306 | Ep 3 draft 2: grow the story to the 22–30 range where the text leaves room (E03-13: the night inside Jabesh, Nahash's reason, the first hours at Bezek, Saul and Ahinoam at the basin), then a new table read; no padding | CPU | | open (do it with or after Q-303) |
+| Q-306 | Ep 3 draft 2: grow the story to the 22–30 range where the text leaves room (E03-13: the night inside Jabesh, Nahash's reason, the first hours at Bezek, Saul and Ahinoam at the basin), then a new table read; no padding | CPU | `claude/ep03-fact-pass` (script-review session) | claimed (after Q-303) |
