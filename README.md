@@ -69,5 +69,6 @@ We track the show like a produced series. Each department has a home in the repo
 ## Working rules for every session (Cody, 2026-12-18)
 
 - **Nothing that deletes, terminates, overwrites or spends money happens without Cody's explicit go in that moment.** That covers rented GPUs and their storage, files, accounts and purchases.
+- **Keep GitHub current (Cody, 2026-12-19):** commit and push working branches without asking, so Claude and Codex both see the latest state. Merging into or pushing to `main`, force-pushing and publishing still need his go.
 - **Show the result first.** Cody reviews what was made, then decides what's kept, iterated on or cleaned up.
 - A question you ask Cody is never answered by yourself.

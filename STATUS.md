@@ -15,7 +15,7 @@
   3. Retrain face models on Look v1 training images.
   4. Then the cast LoRAs (Saul, Kish, servant, Jonathan, David, the four elders).
 - **GPU:** Runpod account connected (about $19 credit). Rebuild per rental with `tests/acting-test-01/pod_setup.sh`; no persistent storage (cheapest). Acting test 01: under-acted bodies, narrow voice emotion (`tests/acting-test-01/notes.md`).
-- **Rules:** no delete, terminate, overwrite, spend, push or publish without Cody's explicit go; show results first.
+- **Rules:** no delete, terminate, overwrite, spend or publish without Cody's explicit go (pushing working branches is fine without asking, since 2026-12-19; `main` still needs his go); show results first.
 - **Waiting on Cody:**
   - Samuel realism sign-off;
   - Saul lineup v5 or reference (cast session);

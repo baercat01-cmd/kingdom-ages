@@ -3,7 +3,7 @@
 Cody ran out of Claude usage mid-task. This note is enough to continue. Read first: `README.md` (working rules), `STATUS.md`, `bible/style/character-pipeline.md` (the one process for every character).
 
 ## Rules you must keep
-- **Nothing deleted, overwritten, terminated, pushed, published or paid for without Cody's explicit go in that moment.** Show results first; never answer your own question to him. New files get new names (v2, v3...), never overwrite.
+- **Nothing deleted, overwritten, terminated, published or paid for without Cody's explicit go in that moment (working-branch pushes are fine without asking since 2026-12-19; `main` still needs his go).** Show results first; never answer your own question to him. New files get new names (v2, v3...), never overwrite.
 - One GPU job at a time on the laptop (8 GB card).
 - Commit locally with messages ending `Co-Authored-By: ...` as the repo does; **do not push** without Cody's go.
 - Cody's bar: **"like a professional studio, real actors and real scenes."** If it reads as AI (glossy, airbrushed, HDR, symmetrical model faces, sculpted beards), say so plainly; he would rather stop than ship slop.
