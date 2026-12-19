@@ -97,6 +97,8 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 
 ### Sets and places not built
 
+**Built 2026-12-19** (branch `claude/ep02-sets`, E02-01 to E02-05 in `ep02-DECISIONS.md`): every place below now has a set file in `bible/sets/` and a Blender file with cameras; `blender_camera` is filled in the CSV. The table is kept as it was for the record.
+
 | Place | Shots | Note |
 |---|---|---|
 | The feast hall at the high place (`kit/sanctuary`) | 18 | The Ramah Blender set has the high place but not the hall |
