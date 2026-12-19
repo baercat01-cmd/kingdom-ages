@@ -6,7 +6,7 @@ built_from: [kit/sanctuary (tent-shrine, Shiloh elements), bible/places/shiloh.m
 residents: [Samuel as a boy (about 12, `cast/samuel.md`), Eli asleep "in his place" (off screen)]
 episodes: [S1E1 shots 01-145 to 01-147 (card "Shiloh. When Samuel was a boy."), match-cut from and back to Samuel's lamp at Ramah (01-143/144, 01-148)]
 scale: "sanctuary house 13.5 × 4.5 m inside (30 × 10 cubits); holy place 9 × 4.5 m; inner room 4.5 m cube behind the veil; court 45 × 22.5 m"
-status: draft (2026-12-19, Claude; follows from E01-35; not yet reviewed)
+status: approved (Cody, 2026-12-19, E01-40, as proposed, with the seven-spout clay lamp)
 ---
 
 # Set: the sanctuary at Shiloh, at night (1 Samuel 3:1–10)
@@ -83,6 +83,8 @@ x along the house axis, doors at x 0 facing **east**, the house running west to 
 **Avoid:** Arch of Titus menorah, branched gold candelabrum, glowing Ark, light from the curtain, a figure, beams of light, candles, marble, columns.
 
 ## 8. Open questions for Cody
+
+**Settled 2026-12-19 (E01-40, approved as proposed):** the seven-spout clay lamp on a stand; Samuel in the holy place, outside the veil.
 
 1. **The lamp as a seven-spouted bowl on a stand** rather than a branched lampstand. It avoids the Herodian menorah and matches the CSV. Runner-up: a plain, non-Titus branched stand after Exod 25.
 2. **Samuel in the holy place, outside the veil** (the rabbinic reading). The alternative is a side chamber of the court.
