@@ -27,5 +27,5 @@ The follow moves for 01-045/046 (the Ark's entry) and 01-163 (Samuel's walk) are
 
 ## Not done
 
-- Eevee versions: run `blender -b <set>.blend --python blender/sets/_light_studies.py -- eevee` when the GPU is free; the script refuses while it is busy.
+- Eevee versions: **queued by the parent session, which owns the GPU queue** (no watcher of ours runs). Command, from the repo root: `for s in farmer_village_well aphek_israelite_camp shiloh_by_the_gate mizpah_and_the_stone ashdod_dagon_temple shiloh_sanctuary_night royal_kitchen_illustration; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done` (34 frames at 960 × 540 to `blender/previews/light_eevee/`, a few minutes in all; it refuses or stops itself if the GPU is busy).
 - No haze or volumetrics, no textures, no final lighting.
