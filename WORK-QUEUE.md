@@ -29,7 +29,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
 | Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
 | Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | open (Saul first: Q-106) |
-| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | in progress |
+| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | waiting (Cody: approve `training/saul-chosen/contact-sheet.jpg`, then train) |
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
@@ -41,7 +41,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
-| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`) | CPU | | open |
+| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | | open |
 
 ## Episode 3 and later
 
