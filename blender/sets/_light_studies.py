@@ -1,4 +1,7 @@
-"""Light studies of the new Ep 1 sets: flat colours, real sun / moon / lamp light, hero cameras only.
+"""Light studies of the new Ep 1 and Ep 2 sets: flat colours, real sun / moon / lamp / fire light, hero cameras only.
+Light modes: day, overcast, predawn, moon, lamp, dusk, fires (night: a point light at every visible *flame object);
+day@AZ/EL or moon@AZ/EL re-aims the sun for that shot (sets with several stations or times of day);
+a trailing +fires adds the fire lights to any mode (a hearth by day).
 
 Run on a built set:
   blender -b blender/sets/<set>.blend --python blender/sets/_light_studies.py -- [cycles_cpu|eevee] [--dry]
@@ -30,12 +33,12 @@ SPECS = {
         ("V5_wide_from_valley", ["STONE_closed", "O1_cold_open"], "day", 1),
         ("V6_look_up_to_landowner", ["STONE_open", "O2_barley"], "day", 1),
         ("V8_night_walk", ["STONE_closed", "O3_night_walk"], "moon", 1)]),
-    "aphek_israelite_camp": (["PLAIN_ark_taken"], [
+    "aphek_israelite_camp": (["PLAIN_ark_taken", "PLAIN_battle_049"], [
         ("A1_043_wounded_up_slope", [], "day", 1),
         ("A3_045_ark_in", [], "day", 1),
         ("A3_045_ark_in", [], "day", 360),
         ("A4_046_priests_from_behind", [], "day", 400),
-        ("A7_049_battle_from_spur", [], "day", 1),
+        ("A7_049_battle_from_spur", ["PLAIN_battle_049"], "day", 1),
         ("A9_051_foreign_hands_on_poles", ["PLAIN_ark_taken"], "day", 1)]),
     "shiloh_by_the_gate": (["S_runner_arrives", "S_runner_at_eli"], [
         ("S1_052_eli_from_behind", ["S_runner_arrives"], "day", 1),
@@ -60,6 +63,58 @@ SPECS = {
         ("SH2_146_boy_by_the_lamp", ["SET_curtains_above"], "lamp", 1)]),
     "royal_kitchen_illustration": (["SET_roof"], [
         ("K1_177_track_along_trough", ["SET_roof"], "day", 96)]),
+    # ---- Ep 2
+    "mizpah_assembly_ep02": (["EP02_dayM1_establish", "EP02_night_fires", "EP02_night_baggage", "EP02_assembly",
+                              "EP02_found", "EP02_saul_sitting_day", "EP02_saul_standing", "EP02_presented", "EP02_scroll"], [
+        ("Z2_200_pull_out", ["EP02_dayM1_establish"], "day@270/25", 1),
+        ("Z2_200_pull_out", ["EP02_dayM1_establish"], "day@270/25", 120),
+        ("Z3_201_family_fire", ["EP02_night_fires"], "fires", 1),
+        ("Z4_202_next_fire_over_jonathan", ["EP02_night_fires"], "fires", 1),
+        ("Z10_216_nook_toward_samuels_fire", ["EP02_night_baggage"], "fires", 1),
+        ("A1_222_assembly_ews", ["EP02_assembly"], "day", 1),
+        ("A2_223_samuel_from_the_crowd", ["EP02_assembly"], "day", 1),
+        ("A10_240_the_gap", ["EP02_assembly"], "day", 1),
+        ("A15_251_stands_tilt", ["EP02_found", "EP02_saul_standing"], "day", 48),
+        ("A18_256_over_them_to_the_crowd", ["EP02_presented", "EP02_assembly"], "day", 1),
+        ("A19_259_reed_on_scroll", ["EP02_scroll"], "day@180/75", 1)]),
+    "gibeah_hill_of_god": (["EP02_post", "EP02_street_band", "EP02_turn", "EP02_high_place_sitting", "EP02_lane_uncle",
+                            "EP02_roof_night"], [
+        ("P1_139_town_above_terraces", ["EP02_post"], "day", 1),
+        ("P2_140_spear_across", ["EP02_post"], "day", 1),
+        ("Q2_145_band_down_the_path", ["EP02_street_band"], "day", 1),
+        ("Q4_147_locked_off_cu", ["EP02_street_band"], "day", 1),
+        ("H1_155_over_saul_to_the_roofs", ["EP02_high_place_sitting"], "day@270/27", 1),
+        ("H2_156_sitting_locked_off", ["EP02_high_place_sitting"], "day@270/27", 1),
+        ("L1_157_into_the_lane", ["EP02_lane_uncle"], "day@270/27", 1),
+        ("R1_183_roof_match_r7b", ["EP02_roof_night"], "lamp", 1),
+        ("R6_192_hands_and_lamp", ["EP02_roof_night"], "lamp", 1)]),
+    "ramah_high_place_and_path": (["EP02_hall_morning", "EP02_hall_wash", "EP02_altar_blessing", "EP02_hall_meal",
+                                   "EP02_fold_dayC", "EP02_anointing_dawn", "EP02_fork_dayD"], [
+        ("A1_001_two_on_the_path_ws", ["EP02_anointing_dawn"], "day@72/4", 1),
+        ("A3_004_oil_ecu", ["EP02_anointing_dawn"], "day@72/4", 1),
+        ("A5_008_servant_down_the_path_135", ["EP02_anointing_dawn"], "day@72/4", 1),
+        ("F1_032_boy_starts_up_ws", ["EP02_fold_dayC"], "day@105/45", 1),
+        ("H1_035_high_place_ws", ["EP02_hall_morning"], "day", 1),
+        ("H7_060_altar_from_the_hall_door", ["EP02_altar_blessing"], "day@230/62", 1),
+        ("H8_061_down_the_hall_to_the_head", ["EP02_hall_meal"], "day@230/62+fires", 1),
+        ("H11_067_portion_ecu", ["EP02_hall_meal"], "day@230/62+fires", 1),
+        ("K1_097_fork_ms", ["EP02_fork_dayD"], "day@80/12", 1)]),
+    "benjamin_road_stations": (["R_rachel_day", "G_birth", "G_grave", "O_oak_meeting", "W_wall_bread", "M_road_home"], [
+        ("R1_100_pillar_ws", ["R_rachel_day"], "day@120/50", 1),
+        ("R7_113_saul_turns_cu", ["R_rachel_day"], "day@120/50", 1),
+        ("G1_107_roadside_ws", ["G_birth"], "overcast@200/40", 1),
+        ("G3_109_the_stone_on_the_grave", ["G_grave"], "overcast@200/40", 1),
+        ("O1_118_the_oak_ws", ["O_oak_meeting"], "day@135/62", 1),
+        ("O2_119_three_men_on_the_road", ["O_oak_meeting"], "day@135/62", 1),
+        ("W1_127_two_on_the_wall", ["W_wall_bread"], "day@180/75", 1),
+        ("M1_262_walking_toward_us_follow", ["M_road_home"], "day@285/12", 240),
+        ("M5_268_three_at_the_wall", ["M_road_home"], "day@285/12", 999)]),
+    "gilead_jabesh_hook": (["V_dusk_line", "J_night_arrival", "J_dawn_army"], [
+        ("V1_275_the_line_at_the_firelight", ["V_dusk_line"], "dusk@290/3+fires", 1),
+        ("V2_276_nahash_by_the_fire", ["V_dusk_line"], "dusk@290/3+fires", 1),
+        ("J1_279_through_the_gate_by_torchlight", ["J_night_arrival"], "fires", 1),
+        ("J2_280_jabesh_at_night_ews", ["J_night_arrival"], "fires", 1),
+        ("J3_281_from_the_wall_at_dawn", ["J_dawn_army"], "day@75/3", 1)]),
 }
 assert stem in SPECS, f"no light-study spec for {stem}"
 toggles, shots = SPECS[stem]
@@ -124,12 +179,22 @@ def aim_sun(az, el):
 
 
 lamp_light = None
+fire_lights = []
+
+
+def visible(o):
+    return any(not c.hide_render for c in o.users_collection)
 
 
 def light(mode):
     global lamp_light
     if lamp_light:
         lamp_light.hide_render = True
+    for o in fire_lights:
+        bpy.data.objects.remove(o)
+    fire_lights.clear()
+    mode, plus_fires = (mode[:-6], True) if mode.endswith("+fires") else (mode, False)
+    mode, _, ang = mode.partition("@")
     sun.rotation_euler = sun_rot
     sun.data.color = (1.0, 0.96, 0.9)
     if mode == "day":
@@ -151,6 +216,20 @@ def light(mode):
             sc.collection.objects.link(lamp_light)
             lamp_light.location = fl.matrix_world.translation + Vector((0, 0, .03))
         lamp_light.hide_render = False
+    elif mode == "dusk":      # Q-208: the last warm rim low in the west, a dark sky, so the fire keys the faces
+        sun.data.energy, sun.data.color, sky, strength = 0.35, (1.0, 0.55, 0.30), (0.03, 0.025, 0.04), 1.0
+    elif mode == "fires":     # Ep 2 nights: starlight, and the fires
+        sun.data.energy, sky, strength = 0.0, (0.004, 0.006, 0.012), 1.0
+    if mode == "fires" or plus_fires:
+        for fl in [o for o in bpy.data.objects if "flame" in o.name.lower() and o.type == "MESH" and visible(o)]:
+            ld = bpy.data.lights.new("Firelight", "POINT")
+            ld.energy, ld.color, ld.shadow_soft_size = 120.0, (1.0, 0.55, 0.25), 0.2
+            lo = bpy.data.objects.new("Firelight", ld)
+            sc.collection.objects.link(lo)
+            lo.location = fl.matrix_world.translation + Vector((0, 0, .1))
+            fire_lights.append(lo)
+    if ang:
+        aim_sun(*(float(v) for v in ang.split("/")))
     bg.inputs["Color"].default_value = (*sky, 1)
     bg.inputs["Strength"].default_value = strength
 

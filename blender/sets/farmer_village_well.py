@@ -13,7 +13,7 @@ import bpy
 from mathutils import Vector
 
 C.PALETTE.update(chalk=(0.78, 0.74, 0.64), girl=(0.85, 0.55, 0.65), farmer=(0.55, 0.40, 0.25),
-                 lmen=(0.70, 0.60, 0.20))
+                 lmen=(0.70, 0.60, 0.20), lime_plaster=(0.62, 0.52, 0.40))  # mid tone: apart from the chalk below and the houses behind
 sc = reset("Village_Well")
 set_root("VILLAGE_root", 0)
 
@@ -99,8 +99,13 @@ for i, (x0, x1, y0, y1) in enumerate([(-5, 12, 10.7, 11.3), (11.7, 12.3, -1, 3.2
 # landowner's compound (larger; the only plastered yard wall)
 house("Land_main", 24, 36, -30, -20, -25)
 house("Land_second", 38, 46, -28, -20, -24, t=.6)
-for i, (x0, x1, y0, y1) in enumerate([(24, 46, -6.6, -6), (45.4, 46, -20, -6), (24, 24.6, -20, -6)]):
-    box(f"Land_yard_wall{i}", x0, x1, y0, y1, 0, 1.6, "mud_plaster")
+LAND_GATE = (36.0, 2.0)  # centre x and width of the yard gate, in the south wall, facing down the slope to the well (V6)
+gx0, gx1 = LAND_GATE[0] - LAND_GATE[1] / 2, LAND_GATE[0] + LAND_GATE[1] / 2
+for i, (x0, x1, y0, y1) in enumerate([(24, gx0, -6.6, -6), (45.4, 46, -20, -6), (24, 24.6, -20, -6), (gx1, 46, -6.6, -6)]):
+    box(f"Land_yard_wall{i}", x0, x1, y0, y1, 0, 1.6, "lime_plaster")  # the only plastered yard wall
+for i, x in enumerate((gx0 - .5, gx1)):  # gateposts, a little higher than the wall
+    box(f"Land_gatepost{i}", x, x + .5, -6.8, -5.8, 0, 2.1, "limestone")
+box("Land_gate_leaf", gx0, gx0 + .12, -6.0, -4.4, 0, 1.6, "wood")  # one leaf standing open into the yard
 # north compound (neighbours)
 house("North_a", -40, -31, -24, -16, -20)
 house("North_b", -30, -23, -22, -15, -18.5, t=.6)
@@ -158,7 +163,9 @@ camera("V2_past_fig", (24, 44, zt(24, 44) + 1.2), (36, 68, zt(36, 68) + .8), 50)
 camera("V3_at_stones_low", (48.5, 94.0, zt(48.5, 94) + .6), (WELL[0], WELL[1], WZ + .9), 35)
 camera("V4_open_hand", (61.7, 109.6, WZ + 1.52), (59.0, 108.0, WZ + 1.15), 85)
 camera("V5_wide_from_valley", (45, 130, WZ + 1.6), (52, 62, -6.5), 35)
-camera("V6_look_up_to_landowner", (60.4, 111.0, WZ + 1.6), (35, -18, 3.0), 100)
+# V6 rises 5 m above the man's eye: the slope is steepest at the brow, so from eye level at the well the brow hides
+# the yard (walking uphill only makes it worse). Up here the pale yard wall and its gate clear the brow, top right.
+camera("V6_look_up_to_landowner", (60.4, 111.0, WZ + 6.6), (28, -4, -3.5), 100)
 camera("V7_from_farmers_roof", (4.6, -1.4, C.ROOF + 1.6), (52, 98, zt(52, 98) + .8), 135)
 camera("V8_night_walk", (66, 131, WZ + 1.6), (58, 113, WZ + 1.0), 35)
 camera("V9_O1b_barley_jar", (3.6, -5.0, 1.4), (BARLEY_JAR[0], BARLEY_JAR[1], .7), 35)       # inside, by the door

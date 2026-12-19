@@ -120,7 +120,7 @@ retry_on: REFUSED:|STOPPED before           # optional: output matching this reg
 - Point the job at a worktree outside OneDrive, not at a checkout another session is editing.
 - Test a job by hand first: `powershell -File tools\render-queue\runner.ps1 -Q <scratch folder>`.
 
-**Check-in (cheap Claude).** The scheduled task *Kings queue check-in* runs `checkin.ps1` every 3 hours:
+**Check-in (cheap Claude).** The scheduled task *Kings queue check-in* runs `checkin.ps1` every hour (it was every 3 hours until Cody tightened it on 2026-12-19):
 - It reads `WORK-QUEUE.md`, `STATUS.md` and the queue, writes jobs for GPU items that have become ready, and marks finished or failed items.
 - If no other session is working (no `codex exec` running and no commit on any branch in the last hour), it claims and does one CPU item.
 - If the queue has run dry, it says so in one line in `STATUS.md`.

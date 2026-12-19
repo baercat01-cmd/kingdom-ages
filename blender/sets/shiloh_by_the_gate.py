@@ -2,7 +2,7 @@
 
 Run:  blender -b --factory-startup --python blender/sets/shiloh_by_the_gate.py -- [--previews]
 Plan coords: north up, x east, y south (page down), metres. Origin = the passage centre at the old wall's inner face.
-The tell rises north; the road falls south to the valley (z -25 at y 120).
+The tell rises north; the road falls south to the valley (z -25 at y 120, -61 at y 300 where S4 stands).
 """
 import math, os, random, sys
 sys.dont_write_bytecode = True
@@ -39,11 +39,12 @@ def zt(x, y):
 
 
 use(ground)
-heightfield("Tell_and_slope", -90, 90, -100, 130, 90, 115, zt, "grass")
-for i in range(40):  # the road, a trodden strip
-    y = WALL_T + i * 3
-    x = 0.08 * max(0, y - 20)
-    box(f"Road_{i:02d}", x - ROAD_W / 2, x + ROAD_W / 2, y, y + 3.05, zt(x, y + 1.5) - .1, zt(x, y + 1.5) + .03, "bedrock")
+heightfield("Tell_and_slope", -90, 130, -100, 340, 110, 220, zt, "grass")  # to y 340: past S4's camera (y 300), no edge in frame
+# the road, a trodden strip draped on the slope down to the S4 camera, bending east below y 20
+road_dx = lambda y: 0.08 * max(0, y - 20)
+road = heightfield("Road", -ROAD_W / 2, ROAD_W / 2, WALL_T, 305, 2, 150, lambda x, y: zt(x + road_dx(y), y) + .04, "bedrock")
+for v in road.data.vertices:
+    v.co.x += road_dx(-v.co.y)
 box("Passage_floor", -GAP / 2, GAP / 2, -1, WALL_T, -.05, .02, "bedrock")
 box("Seat_flat", SEAT[0] - 1.2, SEAT[0] + 1.2, SEAT[1] - 1.2, SEAT[1] + 1.2, zt(*SEAT) - .1, zt(*SEAT) + .01, "earth")
 

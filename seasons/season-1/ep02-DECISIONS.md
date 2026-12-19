@@ -1,0 +1,44 @@
+# Episode 2 decision log
+
+Started 2026-12-19 by the Ep 2 sets session (branch `claude/ep02-sets`). Same rules as Ep 1's log (`ep01-review-v6/DECISIONS.md`): script, cast, set and bible questions are decided against the project's criteria (the Bible text, archaeology and research, the culture of the period, natural human behaviour and movement, the show's rules) and logged here, **decided on those criteria and reversible**. Cody reverses what he wants.
+
+## Sets (E02-01 to E02-05)
+
+| ID | Decision | State |
+| --- | --- | --- |
+| E02-01 | **Mizpah, 1 Sam 10:17–25** ([mizpah-assembly-ep02](../../bible/sets/mizpah-assembly-ep02.md), `blender/sets/mizpah_assembly_ep02.py`). Built on Ep 1's Mizpah: the same hill, unwalled village and altar. The tribes camp round the hill below the village, each toward home (Benjamin west, Judah beside it, Judah's fire the "next fire" 11 m across); baggage lines at the camp's edge, donkeys beyond. The people stand by tribes on the open west slope below the altar, Samuel on the brow 2.2–2.6 m above them; Benjamin by families with a gap where Saul should be. Saul's nook in Benjamin's baggage, 147 m from his family's place: at night he sits up on a pack and sees Samuel's fire; by day he sits on the ground and the packs hide him from Samuel, his family and the Judah block. No moon on Night M−1. The scroll written on a stone by the altar and laid at its foot. | **Decided 2026-12-19 by Claude on the criteria; reversible.** Runner-up for the assembly: everyone on the flat summit (too small, no "rise above"). |
+| E02-02 | **Gibeah as "the hill of God"** ([gibeah-hill-of-god](../../bible/sets/gibeah-hill-of-god.md), `blender/sets/gibeah_hill_of_god.py`). Built round the existing compound. A knoll 6.5 m above the village, 85 m NNW of the compound, carries the high place (from it the oven smoke of Kish's courtyard is in sight). The road comes up from the north past the Philistine post (a wall, a lookout heap, spears; a checkpoint, not a fort) 6.4 m below the top of the road. On Saul's roof both sit: seated, his crown is within her reach; the match with Samuel's roof is kept in composition, the camera 0.5 m lower. The uncle waits at his own gate across the lane. | **Decided 2026-12-19 by Claude; reversible.** Runner-up for the high place: a spur below the village (rejected: the band comes "down" from it into the town). |
+| E02-03 | **Ramah's high place hall, the fold, the dawn path and the fork** ([ramah-high-place-and-path](../../bible/sets/ramah-high-place-and-path.md), `blender/sets/ramah_high_place_and_path.py`). The hall (10 × 5 m inside, 36 bench places) stands east of the altar with its door facing it 10 m away; the chief place is the middle of the far (east) bench. Samuel blesses at the altar's north-east corner, his back to the hall. At the anointing Samuel stands downhill of Saul and Saul bows about 55° at the hips to bring his crown under the flask. The servant waits at the fork 64 m below. | **Decided 2026-12-19 by Claude; reversible.** |
+| E02-04 | **The road stations** ([benjamin-road-stations](../../bible/sets/benjamin-road-stations.md), `blender/sets/benjamin_road_stations.py`): Rachel's pillar (2.2 m, a heap of stones, no building), the Gen 35 roadside (its own ground, a caravan with two camels), the oak of Tabor (a single Palestine oak about 12 m high; its shade on the road at late morning), the terrace wall, the road home (the three at the wall 3.2 m from Saul's line). Generic plateau ground, not mapped sites: Zelzah and the oak are unknown, and What's Real says where we drew them. | **Decided 2026-12-19 by Claude; reversible.** Runner-up for the oak: a terebinth. |
+| E02-05 | **The end hook beyond the Jordan** ([gilead-jabesh-hook](../../bible/sets/gilead-jabesh-hook.md), `blender/sets/gilead_jabesh_hook.py`): a Gadite village at dusk (the witnesses 48 m off; nothing shown but movement toward the line), and Jabesh at Tell el-Maqlub, about 1 ha inside a 2.5 m wall, its gate on the south-east toward the wadi path; Nahash's tent on the slope across the side valley to the east, 34 m below the town, the dawn sun behind it. | **Decided 2026-12-19 by Claude; reversible.** Ep 3 can open the same file. |
+
+## Visual review fixes (Q-208, 2026-12-19; `reviews/visual-2026-12-19.md` on main)
+
+Each fix now has a check printed on build.
+- **Blocks:**
+  - 02-004/007: A3 aims at Saul's bowed head (the old aim assumed he stood upright).
+  - 02-067: H11 looks at the board from the north, clear of the cook.
+  - 02-110: the man eating now sits beside the man tying the load, 0.65 m apart, and R5 comes round the pillar from the north-east; R6 follows.
+- **Fixes:**
+  - 02-240: **Saul's empty place is now in the front row, at his father's side** (decided on the criteria, reversible: it is where a grown son stands with his father, and the gap reads); the rear rank is kept off A10's line through it.
+  - 02-249: Jonathan's eye is higher, so Saul's eyes clear the pack; concealment from the assembly still holds.
+  - 02-119: the three bearers are staggered, and O2 looks past Saul's shoulder.
+  - 02-140: the spear is a level shaft across the road at 1.05 m, and P2 looks up the road behind Saul.
+  - 02-061: H8 moved to the south side, clear of the posts.
+  - 02-259: an open scroll across his knees, two rolls and a reed.
+  - 02-275/276: a new `dusk` light mode (warm low rim, dark sky, the fire as key).
+
+## Shot list (Q-202, done 2026-12-19 on this branch)
+
+- `blender_camera` filled for 190 shots from `blender/sets/ep02-sets-cameras.md`; `set_id` set to the new set for the 163 rows that said "not built", terrain or land; each row's `notes` gains a `BLENDER:` line (file, collections to show, the decision ID), as Ep 1's Q-004. Every named camera was checked to exist in its `.blend`.
+- 02-281: `time_of_day` changed from "Night" to "Dawn, about a month later" (the script: "Dawn. From Jabesh's wall…"); noted in the row.
+
+## Retime (Q-206, done 2026-12-19 on this branch)
+
+- **Decided on the criteria, reversible:** the draft 7 table read (27:16) is not stretched onto the picture. The TTS read spends 16:57 reading stage directions; only the spoken cues (10:19) time anything, and the planned spoken shots (12:00) already hold them, apart from six one-word or short lines lengthened by a second (02-006, 186, 204, 210, 220, 250). The plan goes from 22:28 to 22:34. Runner-up: scale every scene to its read time (27:56), rejected because it squeezed the planned holds (the drum stopping, 02-233; the long reaction shots) to fit the read of their stage directions.
+
+## Still open
+
+- 02-010 to 02-013 reuse Ep 1's Day B road recipe; no camera here.
+- 02-001 to 02-008 now have cameras (the dawn path below the Ramah gate) although the CSV lists that set as built.
+- 02-059 to 02-070 are "early afternoon" in the CSV and "late afternoon" in continuity Sc 05–07; the set uses the CSV.
