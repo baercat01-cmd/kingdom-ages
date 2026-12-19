@@ -35,7 +35,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
-| Q-208 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | in progress |
+| Q-208 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | done (2026-12-19, d9c4bae: all 10, each with a build check; CPU light studies re-rendered; the Q-204 Eevee worktree moved to d9c4bae) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
@@ -45,15 +45,15 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | `claude/ep02-sets` | queued (render-queue: q204-eevee-*, 5 jobs in the detached worktree `KingsData\wt-ep02-sets`; output stays there until someone commits it) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
 | Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | `claude/ep02-sets` | done (2026-12-19, 85475e3: 22:34, not 27:16: the read's extra time is the voice reading stage directions; six short lines lengthened; `ep02-shots-summary.md`) |
-| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19) |
+| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | render-queue session | done (2026-12-19, merged by default on Cody's word) |
 
 ## Episode 3 and later
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
 | Q-301 | Ep 3 "Jabesh" (1 Sam 11–12): beats, continuity and script draft from `outline.md` | CPU | `claude/ep03-script` | done (2026-12-19, eb71ad4: `ep03-script.md` draft 1, beats, continuity, E03-01–10 in `ep03-DECISIONS.md`) |
-| Q-302 | Ep 3 sets: Bezek, the Jordan ford at night, Gilgal with its ring of stones, an Ephraim village threshing floor (`ep03-continuity.md` Sets); then the shot list | CPU | `claude/ep03-script` | sets done (2026-12-19, d2d4161: Bezek, the ford, Gilgal, a threshing floor; E03-12); the shot list waits on Q-306 |
-| Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | `claude/ep03-fact-pass` (script-review session) | in progress |
+| Q-302 | Ep 3 sets: Bezek, the Jordan ford at night, Gilgal with its ring of stones, an Ephraim village threshing floor (`ep03-continuity.md` Sets); then the shot list | CPU | `claude/ep03-script` (sets), `claude/ep03-fact-pass` (shot list) | sets done (d2d4161); shot list in progress (script-review session, from draft 2) |
+| Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | `claude/ep03-fact-pass` (script-review session) | done (2026-12-19, 238db23: `seasons/season-1/ep03-review-d1.md`) |
 | Q-304 | Ep 3 table read of draft 1 (`tools/tableread/`; new roles NAHASH, ELDER OF JABESH, MESSENGER OF JABESH, MAN OF ISRAEL fall back to one voice) | CPU | `claude/ep03-script` | done (2026-12-19: 19:20, likely under 22 on screen; E03-13; `KingsData\tableread\ep03-d1\`) |
-| Q-305 | Merge branch `claude/ep03-script` into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19; after Q-303) |
-| Q-306 | Ep 3 draft 2: grow the story to the 22–30 range where the text leaves room (E03-13: the night inside Jabesh, Nahash's reason, the first hours at Bezek, Saul and Ahinoam at the basin), then a new table read; no padding | CPU | `claude/ep03-fact-pass` (script-review session) | claimed (after Q-303) |
+| Q-305 | Merge branch `claude/ep03-script` into main | merge | | waiting (merge `claude/ep03-fact-pass`, which carries and supersedes `claude/ep03-script`) |
+| Q-306 | Ep 3 draft 2: grow the story to the 22–30 range where the text leaves room (E03-13: the night inside Jabesh, Nahash's reason, the first hours at Bezek, Saul and Ahinoam at the basin), then a new table read; no padding | CPU | `claude/ep03-fact-pass` (script-review session) | done (2026-12-19, 811cca9: draft 2, table read 23:34; E03-14–22) |
