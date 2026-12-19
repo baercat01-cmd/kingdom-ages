@@ -1,0 +1,21 @@
+file,similarity,verdict,checklist
+01-front-calm.png,0.758,PASS,pass
+02-34left-smile.png,0.735,PASS,pass
+03-34right-laugh.png,0.808,PASS,pass
+04-profile-left.png,0.549,PASS,pass
+05-closeup-worried.png,0.770,PASS,pass
+06-closeup-angry.png,0.691,PASS,pass
+07-closeup-afraid.png,0.751,PASS,pass
+08-closeup-grief.png,0.730,PASS,pass
+09-profile-right.png,0.572,PASS,pass
+10-dusty-sweaty.png,0.656,PASS,pass
+11-full-front.png,0.903,PASS,pass
+12-full-walking.png,0.738,PASS,pass
+13-medium-yoke.png,0.636,PASS,pass
+14-medium-doorway.png,0.734,PASS,pass
+15-medium-seated.png,0.766,PASS,pass
+16-night-lamp.png,0.714,PASS,pass
+17-wet-rain.png,0.769,PASS,pass
+18-messy-morning.png,0.684,PASS,REJECT rule 3: modern utility pole and a dressed-stone building with a window frame behind him
+19-speaking.png,0.731,PASS,pass
+20-back-34.png,,NOFACE,"back of head: judged by eye, pass"
