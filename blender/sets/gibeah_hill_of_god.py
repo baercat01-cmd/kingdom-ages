@@ -113,14 +113,15 @@ cyl("Post_fire_pit", POST[0] - 2.0 * ux + 3.5 * vx, POST[1] - 2.0 * uy + 3.5 * v
 use(post)
 SOLD = (POST[0] + .9 * vx, POST[1] + .9 * vy)
 man("Phil_soldier_spear", H["phil"], *SOLD, face_to(*SOLD, POST[0] - 3 * ux, POST[1] - 3 * uy), "phil")
-cyl("Phil_spear_across", SOLD[0] - .7 * vx - .8 * ux, SOLD[1] - .7 * vy - .8 * uy, ZP + 1.0, 2.0, .02, "wood", rot=(90, 0, -math.degrees(math.atan2(uy, ux))))
+SPEAR_C = (SOLD[0] - 1.0 * vx, SOLD[1] - 1.0 * vy)  # Q-208: level across the road at torso height, butt toward Saul
+cyl("Phil_spear_across", *SPEAR_C, ZP + 1.05 - 1.1, 2.2, .025, "wood", rot=(0, 90, math.degrees(math.atan2(vy, -vx))))
 man("Phil_lookout", H["phil"], *LOOK, face_to(*LOOK, *ROAD[1]), "phil", dz=1.5)
 man("Phil_at_wall", H["phil"], POST[0] + 1.2 * ux + 2.0 * vx, POST[1] + 1.2 * uy + 2.0 * vy, 200, "phil")
 SAUL_P = (POST[0] - 1.6 * ux - .3 * vx, POST[1] - 1.6 * uy - .3 * vy)
 man("Saul_at_post", H["saul"], *SAUL_P, face_to(*SAUL_P, *SOLD), "saul")
 man("Servant_at_post", H["servant"], SAUL_P[0] - .9 * ux - .8 * vx, SAUL_P[1] - .9 * uy - .8 * vy, face_to(*SAUL_P, *SOLD), "servant")
-box("Bag_at_post", SAUL_P[0] + .35 * ux, SAUL_P[0] + .35 * ux + .4, SAUL_P[1] + .35 * uy, SAUL_P[1] + .35 * uy + .3,
-    ZP + 1.0, ZP + 1.35, "bag")
+BAGP = (SAUL_P[0] + .25 * vx, SAUL_P[1] + .25 * vy)  # on his shoulder, held out to the soldier
+box("Bag_at_post", BAGP[0] - .2, BAGP[0] + .2, BAGP[1] - .15, BAGP[1] + .15, zg(*BAGP) + 1.15, zg(*BAGP) + 1.5, "bag")
 
 # ---------------------------------------------------------------- 02-144-153: the street, the band coming down
 use(street)
@@ -187,7 +188,7 @@ def eye_of(nm, h, seated_=False):  # mannequin root + 0.936 h, standing or sunk 
 R1 = (100.0, -175.0)
 P1E = lerp(R1, POST, .5)
 camera("P1_139_town_above_terraces", at(*P1E, 1.7), (62, -52, 1.5), 85)  # the houses on the north brow above the post
-camera("P2_140_spear_across", at(SAUL_P[0] - 3.0 * vx - 1.0 * ux, SAUL_P[1] - 3.0 * vy - 1.0 * uy, 1.5), at(*lerp(SAUL_P, SOLD, .5), 1.3), 50)
+camera("P2_140_spear_across", at(SAUL_P[0] - 3.6 * ux - 1.1 * vx, SAUL_P[1] - 3.6 * uy - 1.1 * vy, 1.5), (SPEAR_C[0], SPEAR_C[1], ZP + 1.15), 35)  # Q-208: up the road behind Saul's left shoulder: the shaft crosses the frame in front of him
 camera("P3_141_soldier", at(SAUL_P[0] - .3 * vx, SAUL_P[1] - .3 * vy, 1.75), eye_of("Phil_soldier_spear", H["phil"]), 50)
 camera("P4_142_loaf_in_the_bag", at(SAUL_P[0] + 1.0 * ux + .4 * vx, SAUL_P[1] + 1.0 * uy + .4 * vy, 1.5), (SAUL_P[0] + .55 * ux, SAUL_P[1] + .55 * uy, ZP + 1.2), 85)
 camera("P5_143_back_on_his_shoulder", at(SAUL_P[0] - 4.0 * ux + 1.5 * vx, SAUL_P[1] - 4.0 * uy + 1.5 * vy, 1.6), at(*SAUL_P, 1.4), 35)
@@ -252,6 +253,13 @@ check("155: from the high place he sees his own household's smoke", not blk,
       f"eye {e[2] - ZH:.2f} m above the levelled top, {ZH:.1f} m above the village; smoke at 6 m over the tannur {'clear' if not blk else 'blocked by ' + who}")
 check("The high place is above the town", ZH > 5, f"{ZH:.1f} m above the village floor, {math.dist(HP, TANNUR):.0f} m from Kish's oven")
 dg = show("EP02_post")
+from bpy_extras.object_utils import world_to_camera_view as w2c
+sp = bpy.data.objects["Phil_spear_across"]
+bpy.context.view_layer.update()
+ends = [sp.matrix_world @ Vector((0, 0, z)) for z in (-1.0, 1.0)]
+vv = [w2c(sc, bpy.data.objects["P2_140_spear_across"], e) for e in ends]
+check("140: the spear across the road reads in P2", all(.02 < v.x < .98 and .02 < v.y < .98 and v.z > 0 for v in vv) and abs(ends[0].z - ends[1].z) < .05,
+      f"both ends in frame at ({vv[0].x:.2f}, {vv[0].y:.2f}) and ({vv[1].x:.2f}, {vv[1].y:.2f}); level at {ends[0].z - ZP:.2f} m above the road")
 check("The post is near the top of the road", -9 < ZP < -3, f"{-ZP:.1f} m below the village floor, {math.dist(POST, N):.0f} m below where the road tops out")
 blk, who = ray(dg, at(*P1E, 1.7), (66, -60, 2.5))
 check("139: the town is in sight from the road below", not blk, "clear" if not blk else f"blocked by {who}")

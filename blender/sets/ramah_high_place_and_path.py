@@ -229,7 +229,17 @@ def head(nm, h):
 # the anointing, 02-001-008 (golden hour)
 camera("A1_001_two_on_the_path_ws", at(ANOINT[0] - 1.0, ANOINT[1] + 9.0, 1.6), at(*ANOINT, 1.4), 50)
 camera("A2_002_flask_ms", at(ANOINT[0] - .9 * diry * 3, ANOINT[1] + .9 * dirx * 3, 1.55), at(*ANOINT, 1.45), 50)
-camera("A3_004_oil_ecu", (SAUL_A[0] + .55 * diry, SAUL_A[1] - .55 * dirx, zr(*SAUL_A) + 1.6), head("Saul_bending", H["saul"]), 100)
+def posed_head(x, y, z, h, face, bow):
+    """Head centre of a mannequin bowed at the hip (head() assumes it stands upright)."""
+    hip, L = .53 * h, .47 * h - h / 15
+    f, b = math.radians(face), math.radians(bow)
+    return (x + math.cos(f) * math.sin(b) * L, y + math.sin(f) * math.sin(b) * L, z + hip + math.cos(b) * L)
+
+
+SAUL_HEAD = posed_head(*SAUL_A, zr(*SAUL_A), H["saul"], face_to(*SAUL_A, *SAM_A), 55)
+# Q-208: aim at the bowed crown, from Samuel's left, a little above: flask, oil on the hair, the beard below
+camera("A3_004_oil_ecu", (SAUL_HEAD[0] + .75 * diry + .25 * dirx, SAUL_HEAD[1] - .75 * dirx + .25 * diry, SAUL_HEAD[2] + .3),
+       (SAUL_HEAD[0], SAUL_HEAD[1], SAUL_HEAD[2] + .02), 100)
 camera("A4_006_samuel_mcu", (SAUL_A[0] - .4 * dirx + .5 * diry, SAUL_A[1] - .4 * diry - .5 * dirx, zr(*SAUL_A) + 1.55), head("Samuel_anointing", H["samuel"]), 50)
 A5E = (ANOINT[0] - 3.0 * dirx - 1.6 * diry, ANOINT[1] - 3.0 * diry + 1.6 * dirx)  # up the path and to the side of the pair
 camera("A5_008_servant_down_the_path_135", at(*A5E, 1.8), at(*SERV_F, 1.0), 135)
@@ -245,10 +255,10 @@ camera("H4_038_cook_mcu", (HX0 - 2.9, DOOR_Y + .6, ZT + 1.55), head("Cook_at_hal
 camera("H5_040_through_the_door_to_the_head", (HX0 - 2.6, DOOR_Y + .2, ZT + 1.6), (HEAD[0], HEAD[1], ZT + 1.0), 35)
 camera("H6_059_washing_at_the_door", (HX0 - 3.8, DOOR_Y - 2.4, ZT + 1.5), (HX0 - 1.0, DOOR_Y, ZT + .9), 35)
 camera("H7_060_altar_from_the_hall_door", (IX0 + .4, DOOR_Y, ZT + 1.5), (SAM_B[0], SAM_B[1], ZT + 1.2), 85)
-camera("H8_061_down_the_hall_to_the_head", (IX0 + .3, IY0 + .9, ZT + 1.7), (HEAD[0], HEAD[1], ZT + .9), 28)
+camera("H8_061_down_the_hall_to_the_head", (IX0 + .3, IY1 - .9, ZT + 1.7), (HEAD[0], HEAD[1] - .3, ZT + .9), 28)  # Q-208: the south side, clear of the posts
 camera("H9_062_samuel_both_of_you", (SAM_M[0] - 1.6, SAM_M[1] + 1.0, ZT + 1.5), head("Samuel_standing_by_head", H["samuel"]), 50)
 camera("H10_063_two_at_the_head", (HEAD[0] - 2.0, HEAD[1] + 1.4, ZT + 1.2), (HEAD[0], HEAD[1] + .3, ZT + .9), 35)
-camera("H11_067_portion_ecu", (PORTION[0] - .7, PORTION[1] + .5, PORTION[2] + .45), PORTION, 85)
+camera("H11_067_portion_ecu", (PORTION[0] + .15, PORTION[1] - 1.1, PORTION[2] + .8), (PORTION[0], PORTION[1], PORTION[2] + .06), 85)  # Q-208: from the north, clear of the cook
 camera("H12_069_saul_and_servant", (HEAD[0] - 1.6, HEAD[1] + .3, ZT + 1.0), (HEAD[0], HEAD[1] + .3, ZT + 1.0), 50)
 # the fork, 02-097-099
 camera("K1_097_fork_ms", at(FORK[0] + 3.5, FORK[1] - 2.5, 1.5), at(FORK[0] - .5, FORK[1] - .2, 1.0), 35)
@@ -306,14 +316,37 @@ check("002/003: Saul has to bend for the oil", crown_bow < pour < H["saul"],
 dg = show("EP02_fold_dayC")
 blk, who = ray(dg, at(BOY0[0] + 4.0, BOY0[1] + 3.0, 1.7), (GATE[0], GATE[1], zr(*GATE) + 2.0), ignore=("Shepherd", "Samuel_stops", "Young"))
 check("034: the town gate in sight from the fold path", not blk, f"{math.dist(BOY0, GATE):.0f} m up to the gate, {zr(*BOY0) - zr(*GATE):.1f} m climb; {'clear' if not blk else 'blocked by ' + who}")
+from bpy_extras.object_utils import world_to_camera_view as w2c
+
+
+def in_frame(cam_name, pt, ignore, dg):
+    cam = bpy.data.objects[cam_name]
+    wp = C.ROOT.matrix_world @ Vector((pt[0], -pt[1], pt[2]))
+    v = w2c(sc, cam, wp)
+    q = C.ROOT.matrix_world.inverted() @ cam.matrix_world.translation  # the camera in sheet coords
+    blk = ray(dg, (q.x, -q.y, q.z), pt, ignore)[0]
+    return 0.05 < v.x < .95 and .05 < v.y < .95 and v.z > 0, blk, v
+
+
+dg = show("EP02_anointing_dawn")
+ok, blk, v = in_frame("A3_004_oil_ecu", SAUL_HEAD, ("Saul_bending",), dg)
+check("004/007: the oil insert holds Saul's bowed head", ok and not blk, f"head at ({v.x:.2f}, {v.y:.2f}) of the frame, {v.z:.2f} m away; {'clear' if not blk else 'blocked'}")
+dg = show("EP02_hall_meal")
+ok, blk, v = in_frame("H11_067_portion_ecu", (PORTION[0], PORTION[1], PORTION[2] + .06), ("Portion",), dg)
+check("067: the portion on its board fills the insert", ok and not blk, f"at ({v.x:.2f}, {v.y:.2f}), {v.z:.2f} m; {'clear' if not blk else 'blocked'}")
+sv = bpy.data.objects["Servant_beside_him"].location
+svh = (sv.x, -sv.y, sv.z + .93 * H["servant"])
+ok, blk, v = in_frame("H8_061_down_the_hall_to_the_head", svh, ("Servant_beside",), dg)
+check("061: the servant beside Saul is seen down the hall", ok and not blk, f"his head at ({v.x:.2f}, {v.y:.2f}); {'clear' if not blk else 'blocked'}")
 show()
 finish(sc, __file__, ["TOP_site", "A1_001_two_on_the_path_ws", "A5_008_servant_down_the_path_135", "F1_032_boy_starts_up_ws",
                       "F3_034_follow_to_the_gate", "H1_035_high_place_ws", "H2_036_cook_and_samuel", "H6_059_washing_at_the_door",
                       "H7_060_altar_from_the_hall_door", "H8_061_down_the_hall_to_the_head", "H10_063_two_at_the_head",
-                      "K1_097_fork_ms"], "ramah_ep02",
+                      "K1_097_fork_ms", "A3_004_oil_ecu", "H11_067_portion_ecu"], "ramah_ep02",
        views={"TOP_site": ["EP02_anointing_dawn", "EP02_fold_dayC"], "A1_001_two_on_the_path_ws": ["EP02_anointing_dawn"],
               "A5_008_servant_down_the_path_135": ["EP02_anointing_dawn"], "F1_032_boy_starts_up_ws": ["EP02_fold_dayC"],
               "F3_034_follow_to_the_gate": ["EP02_fold_dayC"], "H1_035_high_place_ws": ["EP02_hall_morning"],
               "H2_036_cook_and_samuel": ["EP02_hall_morning"], "H6_059_washing_at_the_door": ["EP02_hall_wash", "EP02_hall_meal"],
               "H7_060_altar_from_the_hall_door": ["EP02_altar_blessing"], "H8_061_down_the_hall_to_the_head": ["EP02_hall_meal"],
-              "H10_063_two_at_the_head": ["EP02_hall_meal"], "K1_097_fork_ms": ["EP02_fork_dayD"]})
+              "H10_063_two_at_the_head": ["EP02_hall_meal"], "K1_097_fork_ms": ["EP02_fork_dayD"],
+              "A3_004_oil_ecu": ["EP02_anointing_dawn"], "H11_067_portion_ecu": ["EP02_hall_meal"]})

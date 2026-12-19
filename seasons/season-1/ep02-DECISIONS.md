@@ -12,6 +12,22 @@ Started 2026-12-19 by the Ep 2 sets session (branch `claude/ep02-sets`). Same ru
 | E02-04 | **The road stations** ([benjamin-road-stations](../../bible/sets/benjamin-road-stations.md), `blender/sets/benjamin_road_stations.py`): Rachel's pillar (2.2 m, a heap of stones, no building), the Gen 35 roadside (its own ground, a caravan with two camels), the oak of Tabor (a single Palestine oak about 12 m high; its shade on the road at late morning), the terrace wall, the road home (the three at the wall 3.2 m from Saul's line). Generic plateau ground, not mapped sites: Zelzah and the oak are unknown, and What's Real says where we drew them. | **Decided 2026-12-19 by Claude; reversible.** Runner-up for the oak: a terebinth. |
 | E02-05 | **The end hook beyond the Jordan** ([gilead-jabesh-hook](../../bible/sets/gilead-jabesh-hook.md), `blender/sets/gilead_jabesh_hook.py`): a Gadite village at dusk (the witnesses 48 m off; nothing shown but movement toward the line), and Jabesh at Tell el-Maqlub, about 1 ha inside a 2.5 m wall, its gate on the south-east toward the wadi path; Nahash's tent on the slope across the side valley to the east, 34 m below the town, the dawn sun behind it. | **Decided 2026-12-19 by Claude; reversible.** Ep 3 can open the same file. |
 
+## Visual review fixes (Q-208, 2026-12-19; `reviews/visual-2026-12-19.md` on main)
+
+Each fix now has a check printed on build.
+- **Blocks:**
+  - 02-004/007: A3 aims at Saul's bowed head (the old aim assumed he stood upright).
+  - 02-067: H11 looks at the board from the north, clear of the cook.
+  - 02-110: the man eating now sits beside the man tying the load, 0.65 m apart, and R5 comes round the pillar from the north-east; R6 follows.
+- **Fixes:**
+  - 02-240: **Saul's empty place is now in the front row, at his father's side** (decided on the criteria, reversible: it is where a grown son stands with his father, and the gap reads); the rear rank is kept off A10's line through it.
+  - 02-249: Jonathan's eye is higher, so Saul's eyes clear the pack; concealment from the assembly still holds.
+  - 02-119: the three bearers are staggered, and O2 looks past Saul's shoulder.
+  - 02-140: the spear is a level shaft across the road at 1.05 m, and P2 looks up the road behind Saul.
+  - 02-061: H8 moved to the south side, clear of the posts.
+  - 02-259: an open scroll across his knees, two rolls and a reed.
+  - 02-275/276: a new `dusk` light mode (warm low rim, dark sky, the fire as key).
+
 ## Shot list (Q-202, done 2026-12-19 on this branch)
 
 - `blender_camera` filled for 190 shots from `blender/sets/ep02-sets-cameras.md`; `set_id` set to the new set for the 163 rows that said "not built", terrain or land; each row's `notes` gains a `BLENDER:` line (file, collections to show, the decision ID), as Ep 1's Q-004. Every named camera was checked to exist in its `.blend`.

@@ -178,18 +178,31 @@ for i, tribe in enumerate(ORDER):
 # Benjamin by families: four groups with gaps; Matri (Kish's family) nearest Samuel, a gap where Saul should stand
 FAMS = [("Matri", 0.0), ("Fam2", 1.9), ("Fam3", 3.8), ("Fam4", 5.7)]
 SAUL_GAP = None
+A10_EYE = pol(56, 150.5)
+
+
+def behind_gap(x, y):
+    """Q-208: on A10's line through the empty place and beyond it (the rear rank must not fill the gap)."""
+    ex, ey = A10_EYE; gx, gy = SAUL_GAP
+    dx, dy = gx - ex, gy - ey; L = math.hypot(dx, dy)
+    t = ((x - ex) * dx + (y - ey) * dy) / L / L
+    lat = abs((x - ex) * dy - (y - ey) * dx) / L
+    return t > .9 and lat < .75
 for fam, off in FAMS:
     for k in range(5):
         th = BLOCK["Benjamin"] + 2.6 - off * .55 + (k % 3) * .55
         r = 62 + (k // 3) * 1.1 + (1.0 if fam != "Matri" else 0)
         x, y = pol(r, th)
         if fam == "Matri" and k in (0, 1, 2, 3):
-            nm, h, col = [("Kish_asm", H["kish"], "kish"), ("Uncle_asm", H["uncle"], "uncle"),
-                          ("Jonathan_asm", H["jonathan"], "jonathan"), (None, 0, None)][k]
+            # Q-208: Saul's empty place is in the front row, at his father's side; the uncle beyond it, Jonathan behind Kish
+            nm, h, col = [("Kish_asm", H["kish"], "kish"), (None, 0, None), ("Uncle_asm", H["uncle"], "uncle"),
+                          ("Jonathan_asm", H["jonathan"], "jonathan")][k]
             if nm is None:
                 SAUL_GAP = (x, y)
                 continue
         else:
+            if SAUL_GAP and behind_gap(x, y):
+                continue
             nm, h, col = f"Benjamin_{fam}_{k}", random.uniform(1.56, 1.70), "avg"
             crowd_h.append(h)
         man(nm, h, x, y, face_to(x, y, *SAM_RISE), col)
@@ -225,7 +238,12 @@ use(scrl)
 SC = (ALTAR[0] - 1.6, 1.4)
 box("Writing_stone", SC[0] - .35, SC[0] + .35, SC[1] - .3, SC[1] + .3, -.05, .45, "fieldstone")
 seated("Samuel_writing", H["samuel"], SC[0], SC[1], 180, "samuel")
-cyl("Scroll_on_knees", SC[0] - .35, SC[1], .55, .32, .035, "scroll", rot=(90, 0, 0))
+# Q-208: the scroll open across both knees, a roll at each end, the reed at the line he is writing
+box("Scroll_open_sheet", SC[0] - .62, SC[0] - .34, SC[1] - .22, SC[1] + .22, .5, .505, "scroll")
+for k, yy in enumerate((SC[1] - .25, SC[1] + .25)):
+    cyl(f"Scroll_roll{k}", SC[0] - .48, yy, .505, .3, .035, "scroll", rot=(0, 90, 0))
+cyl("Reed_pen", SC[0] - .5, SC[1] + .05, .56, .2, .005, "wood", rot=(0, 35, 20))
+REED_TIP = (SC[0] - .5, SC[1] + .05, .505)
 cyl("Scroll_laid_up", ALTAR[0] + .2, -.95, .0, .3, .05, "scroll", rot=(90, 0, 0))  # laid by the altar's foot [DRAMA]
 
 # ---------------------------------------------------------------- cameras
@@ -275,7 +293,7 @@ for f, th in ((1, 200), (120, 186)):
 kish = ob["Kish_asm"].location
 camera("A6_230_kish", (kish.x + 2.2, -kish.y + 1.0, kish.z + 1.5), (kish.x, -kish.y, kish.z + 1.55), 50)
 camera("A8_233_benjamin_last", at(*pol(55, 150), 1.7), at(*pol(64, 147), 1.2), 35)
-camera("A10_240_the_gap", at(*pol(59, 151), 1.6), at(*SAUL_GAP, 1.3), 35)
+camera("A10_240_the_gap", at(*A10_EYE, 1.6), at(*SAUL_GAP, 1.3), 35)
 camera("A11_245_samuel_locked", (SAM_RISE[0] - 2.4, .4, zm(*SAM_RISE) + 1.5), (SAM_RISE[0], 0, zm(*SAM_RISE) + 1.52), 85)
 a12 = camera("A12_247_follow_jonathan", at(RUN0[0] + 8 * ux, RUN0[1] + 8 * uy, 1.7), at(*RUN0, 1.2), 35)
 for f, (rx, ry) in ((1, RUN0), (120, RUN1)):
@@ -283,7 +301,7 @@ for f, (rx, ry) in ((1, RUN0), (120, RUN1)):
     a12.location, a12.rotation_euler = e, (t - e).to_track_quat("-Z", "Y").to_euler()
     a12.keyframe_insert("location", frame=f); a12.keyframe_insert("rotation_euler", frame=f)
 camera("A13_248_the_bag", P(2.2, .9, 1.25), BAG, 85)
-camera("A14_249_saul_among_packs", P(1.5, .35, 1.8), P(-.1, 0, .6), 50)  # over Jonathan's shoulder, down into the nook
+camera("A14_249_saul_among_packs", P(1.3, .35, 2.15), P(-.05, 0, .75), 50)  # Q-208: over Jonathan's shoulder and higher, so Saul's eyes clear the pack
 a15 = camera("A15_251_stands_tilt", P(1.5, -.2, 1.6), P(0, 0, 1.3), 35)  # eye-level in the crowd; tilts from chest to face
 e15 = a15.location.copy()
 for f, zt in ((1, 1.3), (48, 1.85)):
@@ -292,7 +310,7 @@ for f, zt in ((1, 1.3), (48, 1.85)):
     a15.keyframe_insert("rotation_euler", frame=f)
 camera("A17_253_samuel_beside_him", (SAM_RISE[0] - 4.5, 0, zm(SAM_RISE[0] - 4.5, 0) + 1.6), (SAM_RISE[0], 0, 1.4), 50)
 camera("A18_256_over_them_to_the_crowd", (SAM_RISE[0] + 3.0, -1.5, 2.2), at(*pol(66, 175), .8), 28)
-camera("A19_259_reed_on_scroll", (SC[0] - .9, SC[1] + .6, .95), (SC[0] - .35, SC[1], .6), 100)
+camera("A19_259_reed_on_scroll", (SC[0] - 1.0, SC[1] + .45, 1.05), REED_TIP, 100)  # Q-208: angled down to the contact point
 camera("A20_260_scroll_laid_up", (ALTAR[0] - .5, -1.9, .5), (ALTAR[0] + .2, -.95, .05), 85)
 camera("TOP_assembly", (-110, 60, 400), (-110, 60, 0), 50, ortho_scale=320)
 sun("Sun_EP02_morning", 95, 40)  # Day M about 08:30, early May: behind Samuel, on the people's faces
@@ -360,6 +378,14 @@ check("199: the bag fills the ECU", 0.3 < v.x < .7 and .3 < v.y < .7 and v.z < 1
 dg = show("EP02_night_baggage")
 blk, who = ray(dg, P(2.2, .9, 1.25), (BAG[0], BAG[1], BAG[2] + .2), ignore=("Ahinoam_bag",))
 check("248: Jonathan sees the bag as he comes", not blk, "clear" if not blk else f"blocked by {who}")
+dg = show("EP02_assembly")
+far = (SAUL_GAP[0] + 12 * (SAUL_GAP[0] - A10_EYE[0]) / math.dist(SAUL_GAP, A10_EYE), SAUL_GAP[1] + 12 * (SAUL_GAP[1] - A10_EYE[1]) / math.dist(SAUL_GAP, A10_EYE))
+blk, who = ray(dg, at(*A10_EYE, 1.6), at(*far, 1.3))
+check("240: the empty place reads in A10 (nobody behind it)", not blk, "open ground through the gap" if not blk else f"filled by {who}")
+dg = show("EP02_found", "EP02_saul_sitting_day")
+sd = bpy.data.objects["Saul_nook_day"].location
+blk, who = ray(dg, P(1.3, .35, 2.15), (sd.x, -sd.y, sd.z + .936 * H["saul"]), ignore=("Saul_nook_day",))
+check("249: Jonathan sees his father's eyes over the pack", not blk, "clear" if not blk else f"blocked by {who}")
 check("Camp counts", n_tent > 80, f"{n_tent} shelters, {n_fire} cooking fires, 12 baggage and donkey lines; the aisle up to Samuel kept open")
 
 show()

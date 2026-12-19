@@ -87,8 +87,9 @@ for j in range(14):  # the socket of small stones, and the heap travellers add t
 use(rach)
 donkey("R_donkey", PIL[0] + 1.8, 2.4, 90)
 man("R_man_tying_load", H["avg"], PIL[0] + 1.6, 1.8, 60, "avg", bow_deg=15)
-seated("R_man_eating", 1.66, PIL[0] + .9, -1.1, face_to(PIL[0] + .9, -1.1, X["R"], -4), "kish", seat=.35)
-box("R_eating_stone", PIL[0] + .65, PIL[0] + 1.15, -1.35, -.85, zl(PIL[0] + .9, -1.1) - .1, zl(PIL[0] + .9, -1.1) + .35, "fieldstone")
+EAT = (PIL[0] + 1.25, 1.25)  # Q-208: beside the man tying the load, within elbow reach, so one can nudge the other
+seated("R_man_eating", 1.66, *EAT, face_to(*EAT, X["R"], -4), "kish", seat=.35)
+box("R_eating_stone", EAT[0] - .25, EAT[0] + .25, EAT[1] - .25, EAT[1] + .25, zl(*EAT) - .1, zl(*EAT) + .35, "fieldstone")
 SAUL_R = (X["R"] + .5, -1.8)
 man("R_saul_slowing", H["saul"], *SAUL_R, face_to(*SAUL_R, *PIL), "saul")
 man("R_servant", H["servant"], X["R"] - .6, -3.6, 90, "servant")
@@ -132,14 +133,14 @@ SERV_O = (OX + 1.4, -2.6)  # in the shade pool on the road side, sandal off
 seated("O_servant_in_shade", H["servant"], *SERV_O, 90, "servant")
 SAUL_O = (OX + .2, -.8)
 man("O_saul_turning", H["saul"], *SAUL_O, 90, "saul")
-for j, (dx, dy) in enumerate([(.0, 5.0), (.9, 6.0), (-.7, 6.6)]):
+for j, (dx, dy) in enumerate([(-1.0, 5.0), (.4, 5.9), (1.6, 6.8)]):  # Q-208: staggered so each load has its own silhouette
     p = (OX + dx, dy)
     man(f"O_bethel_man{j}", random.uniform(1.6, 1.68), *p, -90, ["kish", "avg", "avg"][j])
-k0 = (OX, 5.0)
+k0 = (OX - 1.0, 5.0)
 for j, (dx, dz) in enumerate([(-.12, 1.15), (.12, 1.15), (.28, .95)]):  # two kids in the sling, one under his arm
     sphere(f"O_kid{j}", k0[0] + dx, k0[1] - .2, zl(*k0) + dz, .13, "kid", scale=(1.4, .8, .9))
-box("O_wineskin", OX + .7, OX + 1.1, 6.15, 6.45, zl(OX + .9, 6.3) + 1.0, zl(OX + .9, 6.3) + 1.45, "wine")
-box("O_bread_bundle", OX - .95, OX - .55, 6.5, 6.8, zl(OX - .7, 6.6) + 1.35, zl(OX - .7, 6.6) + 1.55, "bread")
+box("O_wineskin", OX + .2, OX + .6, 6.05, 6.35, zl(OX + .4, 6.2) + 1.0, zl(OX + .4, 6.2) + 1.45, "wine")
+box("O_bread_bundle", OX + 1.4, OX + 1.8, 6.65, 6.95, zl(OX + 1.6, 6.8) + 1.35, zl(OX + 1.6, 6.8) + 1.55, "bread")
 
 # ---------------------------------------------------------------- W: the terrace wall by the road, midday
 WX = X["W"]
@@ -197,15 +198,15 @@ camera("R1_100_pillar_ws", at(R0 - 7.5, 8.5, 1.6), at(R0 + 1.8, -.5, 1.3), 35)
 camera("R2_101_saul_slows", at(R0 - 3.2, 1.6, 1.6), head("R_saul_slowing", H["saul"]), 50)
 camera("R3_servant_mcu", at(R0 + 1.2, -2.4, 1.5), head("R_servant", H["servant"]), 50)
 camera("R4_saul_mcu", at(R0 - 1.2, -3.4, 1.6), head("R_saul_slowing", H["saul"]), 50)
-camera("R5_110_the_two_men", at(R0 - 3.0, 5.5, 1.5), at(PIL[0] + 1.2, 0.0, 1.0), 50)
-camera("R6_112_man_at_the_tomb", at(R0 + 1.4, -2.9, 1.5), head("R_man_eating", 1.66), 50)
+camera("R5_110_the_two_men", at(PIL[0] + 5.0, -2.5, 1.5), at(PIL[0] + 1.4, 1.6, 1.0), 50)  # Q-208: round the pillar from the north-east, both men and the nudge, the donkey beyond
+camera("R6_112_man_at_the_tomb", at(PIL[0] + 3.2, 3.2, 1.3), head("R_man_eating", 1.66), 50)
 camera("R7_113_saul_turns_cu", at(R0 + 2.2, -.9, 1.8), head("R_saul_slowing", H["saul"]), 85)
 camera("R8_117_saul_goes_on", at(R0 + 4.0, 12.0, 1.7), at(R0, -2.0, 1.3), 35)
 camera("G1_107_roadside_ws", at(GX + 12.0, 9.0, 1.6), at(GX + 2.5, 0.0, .8), 50)
 camera("G2_108_the_man_and_the_child", at(GX + 3.0, -1.6, 1.5), head("G_jacob_waiting", 1.72), 50)
 camera("G3_109_the_stone_on_the_grave", at(GX + 9.0, 6.0, 1.5), at(GRAVE[0] + 1.0, GRAVE[1], 1.0), 50)
 camera("O1_118_the_oak_ws", at(OX - 26.0, -30.0, 1.6), at(OAK[0] - 1.0, OAK[1], 4.0), 35)
-camera("O2_119_three_men_on_the_road", at(OX + .6, -3.4, 1.65), at(OX, 5.8, 1.3), 50)
+camera("O2_119_three_men_on_the_road", at(OX + 1.7, -3.2, 1.65), at(OX + .3, 5.9, 1.3), 50)  # Q-208: past his right shoulder
 camera("O3_120_the_third_kid", at(OX + 1.6, 3.2, 1.5), at(k0[0], k0[1], 1.0), 50)
 camera("O4_121_servant_mcu", at(SERV_O[0] + 1.0, SERV_O[1] + 1.4, .9), head("O_servant_in_shade", H["servant"]), 50)
 camera("O5_122_man_with_the_bread", at(OX + .1, 3.4, 1.6), head("O_bethel_man2", 1.64), 50)
@@ -258,6 +259,31 @@ check("118: the servant sits in the oak's shade at late morning", hit and who.st
 d_wall = math.dist((MX + .3, WALL_Y), (MX + 3.55, WALL_Y))
 f_pass = 1 + WALL_Y / SPEED * 24
 check("268/269: the three at the wall are within earshot as he passes", d_wall < 4.5, f"{d_wall:.1f} m from Saul's line to the men; he passes them at frame {f_pass:.0f} ({WALL_Y / SPEED:.0f} s into the walk at {SPEED} m/s)")
+from bpy_extras.object_utils import world_to_camera_view as w2c
+
+
+def seen(cam, nm, h, ignore, dg):
+    c = bpy.data.objects[cam].matrix_world.translation
+    hd = head(nm, h)
+    v = w2c(sc, bpy.data.objects[cam], Vector((hd[0], -hd[1], hd[2])))
+    hit, who = False, "-"
+    a = c.copy(); b = Vector((hd[0], -hd[1], hd[2])); d = b - a; n, left = d.normalized(), d.length - .12
+    while left > 0:
+        h_, loc, nrm, idx, o, mtx = sc.ray_cast(dg, a, n, distance=left)
+        if not h_:
+            break
+        if not any(o.name.startswith(i) for i in ignore):
+            hit, who = True, o.name; break
+        left -= (loc - a).length + .01; a = loc + n * .01
+    return (.03 < v.x < .97 and .03 < v.y < .97 and v.z > 0 and not hit), who
+
+
+dg = show("R_rachel_day")
+r = [seen("R5_110_the_two_men", n, 1.66, (n,), dg) for n in ("R_man_tying_load", "R_man_eating")]
+check("110: both men at the tomb read in R5", all(x[0] for x in r), f"tying {'seen' if r[0][0] else 'hidden by ' + r[0][1]}, eating {'seen' if r[1][0] else 'hidden by ' + r[1][1]}; {math.dist(EAT, (PIL[0] + 1.6, 1.8)):.2f} m apart")
+dg = show("O_oak_meeting")
+r = [seen("O2_119_three_men_on_the_road", f"O_bethel_man{j}", 1.64, (f"O_bethel_man{j}", "O_bread", "O_wine", "O_kid"), dg) for j in range(3)]  # a man's own load is his silhouette
+check("119: the three bearers each read past Saul", all(x[0] for x in r), ", ".join("seen" if x[0] else "hidden by " + x[1] for x in r))
 show()
 finish(sc, __file__, ["R1_100_pillar_ws", "R5_110_the_two_men", "G1_107_roadside_ws", "G3_109_the_stone_on_the_grave",
                       "O1_118_the_oak_ws", "O2_119_three_men_on_the_road", "W1_127_two_on_the_wall", "M1_262_walking_toward_us_follow",
