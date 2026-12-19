@@ -80,3 +80,7 @@ Pass: Cody sees one person in all 16, and the face-match report has no FAIL on f
 2. **Saul, chosen stage**: steps 4–9, the first full pass.
 3. **Samuel, old stage**: redo steps 4–9 in Look v1 (the current face model was trained before Look v1).
 4. Then Jonathan, David, Kish, the servant, the elders.
+
+## First portrait and close-up review
+
+Use the [portrait realism guide](portrait-realism-v1.md) when writing the first prompt in step 2 and reviewing images in steps 4 and 5. Adapt skin, hair and garment wear to the individual before starting a batch.
