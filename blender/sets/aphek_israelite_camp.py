@@ -130,7 +130,7 @@ for i, (x, y, f) in enumerate([(PX - 1.0, 1.5, 200), (PX + 1.5, 1.8, 250), (PX +
 
 # ---------------------------------------------------------------- cameras
 use(cams)
-camera("A1_043_wounded_up_slope", (-22, 30, 1.6), (-82, 8, -2.0), 135)
+camera("A1_043_wounded_up_slope", (-50, 22, 4.0), (-72, 9, zt(-72, 9) + 1.2), 135)  # outside the ring, on a rock at the brow (the convex top hides the slope from eye level)
 camera("A2_044_elders", (27, -11, 1.6), (17, -12, 1.5), 50)
 camera("A3_045_ark_in", (10, 2, 1.6), (AX + 1, 0, 1.3), 28)
 camera("A4_046_priests_from_behind", (AX + 5.5, .4, 1.7), (0, 0, 1.5), 35)

@@ -82,7 +82,7 @@ Season **spring** ("the time when kings go forth to battle", DOC: 2 Sam 11:1, la
 
 | Shot | Picture | Lens | Camera | Notes |
 |---|---|---|---|---|
-| 043 A1 | The defeated camp, men carrying the wounded up the slope; Aphek beyond | 135 mm | From the camp's west edge, eye level, looking down the slope at the wounded being carried up; the plain and the Philistine tents along the top of frame | Long lens compresses the plain and the enemy into the background |
+| 043 A1 | The defeated camp, men carrying the wounded up the slope; Aphek beyond | 135 mm | Just outside the ring on the west edge (inside it, the baggage fills the frame), raised 4 m on a rock at the brow (from eye level the convex top of the slope hides the men),  looking down the slope at the wounded being carried up; the plain and the Philistine tents along the top of frame | Long lens compresses the plain and the enemy into the background |
 | 044 A2 | Elders talking: "Why has the LORD struck us down?" | 50 mm | Inside the ring by the elders' tents | Backlit faces, the plain bright behind |
 | 045 A3 | The Ark carried in through the east gap | 28 mm | Inside the ring looking east | The blue covering, the poles, the crowd parting |
 | 046 A4 | Hophni and Phinehas from behind, walking beside the Ark | 35 mm | Behind them, looking west into the camp and the sun | Silhouettes |
