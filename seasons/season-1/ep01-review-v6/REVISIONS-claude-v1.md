@@ -12,14 +12,15 @@ Tags: **[DOC]** the cited text says it • **[PLAUS]** reconstruction from evide
 
 **Cody, 2026-12-19:** more like a film, less narration, but still trace the story back to Abraham so a new viewer is drawn in. This replaces the six-to-seven-minute narrated read in E01-02. Every era is kept. The method changes.
 
-**Spine.** Water and judgment run through the whole opening. Every era is shown through a well, a jar or a river, and through someone asking for a fair hearing. The narrator speaks only where the picture cannot carry the history: who these people are, and how many years pass. V6 has about 780 words of narration. This version has about 170. Estimated run time is 3½–4½ minutes, nearly all of it picture. Time it with a scratch read before locking.
+**Spine.** Water and judgment run through the whole opening. Every era is shown through a well, a jar or a river, and through someone asking for a fair hearing. The cold open (O1–O2) has a few spoken lines and no narration. From the night walk (O3) on, the narrator speaks only where the picture cannot carry the history: who these people are, and how many years pass. V6 has about 780 words of narration. This version has about 170. Estimated run time is 3½–4½ minutes, nearly all of it picture. Time it with a scratch read before locking.
 
 **The cut between eras is a match on water or hands.** The same frame position carries across each cut: a hand on a rope, a basket of earth, a jar lifted. Never use a map in this opening (E01-01).
 
 | # | Picture (silent action unless noted) | Narration | Tag |
 |---|---|---|---|
-| O1 | **Cold open, the Negev, first light.** A girl of about ten walks to a well with a jar on her hip. A stone has been rolled over the mouth. Two of the landowner’s men sit beside it. One holds out his open hand. She looks at it, then at the jar, and turns for home with it empty. We never hear what they say. | — | [DRAMA] Not in approved footage (handoff: optional). It answers Cody’s water question visually before a word is spoken. |
-| O2 | Her father walks back with her. At the stone he reaches into his belt. **Cut before payment is seen.** (No coins and no payment method, per handoff.) She draws water. He watches the men, not the jar. | — | [DRAMA] |
+| O1 | **Cold open: the Negev, first light. Day one only, in real time (60–90 s).** A girl of about ten walks to the well with her jar, as she does every day. The well is **within sight of the family’s houses**. A stone has been rolled over the mouth. Two of the landowner’s men sit beside it. One holds out his open hand. She looks at the hand, then the jar. She goes home with the jar empty. | MAN (hand out) — Not without something for it. / GIRL — We’ve always drawn here. / MAN — Not any more. | [DRAMA] Approved by Cody, 2026-12-19 (E01-30). |
+| O1b | Home. The farmer looks up from his work as she sets down the empty jar. He goes to the family’s storage jar and scoops a **small bundle of barley** into a cloth. | GIRL — They want something for the water. | [DRAMA] Barley shows what a farming household would pay with. No silver: that belongs to the bribe. |
+| O2 | Back at the well, the barley in the farmer’s hand. He hands it over without taking his eyes off the men. The stone is rolled back and she draws water. **The week passes in dialogue at the hearing, not on screen.** | FARMER — Who told you to do this? / MAN — Ask him. | [DRAMA] “Ask him” points at the landowner before we meet him, so his walk-up at the hearing lands. |
 | O3 | Night. The farmer, three old men and two neighbours with a travel water jar set out on a road south. The oldest rests a hand on the farmer’s shoulder. | About three thousand years ago, / in the days of Samuel, / Israel had no king. // When a man was wronged, / he walked to a judge. | [DOC] 1 Sam 7:15–8:3 [DRAMA] the walk |
 | O4 | Dawn on the same skyline, centuries earlier. Flocks and tents. A man and his servants at a newly dug well. Armed men take it over. | This was not the first quarrel over a well in this country. | [DOC] Gen 21:25 |
 | O5 | Abraham separates seven ewe lambs from his flock and sets them in front of a king and his commander. The king looks at the lambs, then at Abraham, and accepts them. | Abraham dug this well. / When a king’s servants seized it, / he set apart seven ewe lambs / as witness that the well was his. // The king accepted his witness. / They called the place Beersheba. | [DOC] Gen 21:22–31. **Don’t name Abimelech:** the elders later name Gideon’s son Abimelech, and two Abimelechs confuse new viewers. |
@@ -198,7 +199,7 @@ This is a cross-check of reading copy 6 against `bible/`, `timeline/`, `ep01-con
 
 ## 6. Still open
 
-1. **Cold open O1–O2** (the daughter at the well) is new footage the handoff calls optional. Recommended. Cody to approve.
+1. ~~Cold open O1–O2~~ **Approved by Cody, 2026-12-19 (E01-30)**, with spoken lines and barley as the payment. New footage is needed.
 2. **Run time.** The opening estimate is 3½–4½ minutes. The whole episode needs a fresh read-through clock (E01-12).
 3. **Sinai** gets no shot in §1. Add one wide shot if the read-through has room.
 4. **C1 Abiah or Abijah** and **C2 the translation rule**: decisions for Cody (§5).
