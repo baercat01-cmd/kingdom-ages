@@ -78,5 +78,6 @@ We track the show like a produced series. Each department has a home in the repo
   - the show's existing rules (this README, `bible/style/`, the bible files).
 
   It logs the choice in the episode's `DECISIONS.md` (Ep 1: `seasons/season-1/ep01-review-v6/DECISIONS.md`), marked **decided on those criteria and reversible**, with the reason, then keeps working. Cody reviews the log and reverses what he wants.
+- **Keep the queue moving (Cody, 2026-12-19, standing rule):** `WORK-QUEUE.md` is the shared list of open work. When a session finishes its task, it marks the item done there, claims the next unclaimed item it can do (owner and status, committed and pushed before it starts) and keeps working without waiting for anyone. It adds any new task it discovers. Only the items marked GPU wait for the GPU, and only one GPU job runs on the laptop at a time; CPU work never waits for it.
 - **Show the result first.** Cody reviews what was made, then decides what's kept, iterated on or cleaned up.
 - A question you ask Cody is never answered by yourself.
