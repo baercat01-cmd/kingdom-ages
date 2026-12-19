@@ -30,12 +30,12 @@ SPECS = {
         ("V5_wide_from_valley", ["STONE_closed", "O1_cold_open"], "day", 1),
         ("V6_look_up_to_landowner", ["STONE_open", "O2_barley"], "day", 1),
         ("V8_night_walk", ["STONE_closed", "O3_night_walk"], "moon", 1)]),
-    "aphek_israelite_camp": (["PLAIN_ark_taken"], [
+    "aphek_israelite_camp": (["PLAIN_ark_taken", "PLAIN_battle_049"], [
         ("A1_043_wounded_up_slope", [], "day", 1),
         ("A3_045_ark_in", [], "day", 1),
         ("A3_045_ark_in", [], "day", 360),
         ("A4_046_priests_from_behind", [], "day", 400),
-        ("A7_049_battle_from_spur", [], "day", 1),
+        ("A7_049_battle_from_spur", ["PLAIN_battle_049"], "day", 1),
         ("A9_051_foreign_hands_on_poles", ["PLAIN_ark_taken"], "day", 1)]),
     "shiloh_by_the_gate": (["S_runner_arrives", "S_runner_at_eli"], [
         ("S1_052_eli_from_behind", ["S_runner_arrives"], "day", 1),

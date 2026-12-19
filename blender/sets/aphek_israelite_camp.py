@@ -14,7 +14,8 @@ from mathutils import Vector
 
 random.seed(4)
 C.PALETTE.update(blue_cloth=(0.10, 0.20, 0.55), goathair=(0.10, 0.08, 0.07), grass=(0.42, 0.48, 0.26),
-                 marsh=(0.20, 0.38, 0.18), phil=(0.55, 0.50, 0.42), priest=(0.85, 0.82, 0.72))
+                 marsh=(0.20, 0.38, 0.18), phil=(0.55, 0.50, 0.42), priest=(0.85, 0.82, 0.72),
+                 israel_ranks=(0.16, 0.12, 0.09), phil_ranks=(0.78, 0.64, 0.42), dust=(0.86, 0.82, 0.72))
 sc = reset("Aphek_Camp")
 set_root("APHEK_root", 0)
 ground = collection("SET_ground")
@@ -23,6 +24,7 @@ aphek = collection("SET_aphek_far")
 crowd = collection("CROWD_camp")
 ark_in = collection("ARK_arrives")
 plain = collection("PLAIN_ark_taken", hide=True)
+battle = collection("PLAIN_battle_049", hide=True)
 cams = collection("CAMERAS")
 
 PLAIN_Z, SLOPE_TOP, SLOPE_BOT = -90.0, -50.0, -250.0
@@ -150,6 +152,46 @@ box("Pole_fallen", PX - 2.25, PX + 2.25, -.5, -.44, PZ, PZ + .06, "wood")
 for i, (x, y, f) in enumerate([(PX - 1.0, 1.5, 200), (PX + 1.5, 1.8, 250), (PX + .3, -2.2, 100)]):
     mannequin(f"Philistine{i}", 1.72, x, y, f, "phil", z=PZ)
 
+# ---------------------------------------------------------------- the plain: the second battle (049, A7)
+# Blocking for 200 mm from the spur at about 1.3 km: two lines across the frame, dark Israel (east, nearer)
+# and pale Philistia (west, behind), a break in Israel's line with the Philistines pushing into it, and the
+# broken men running back east toward the hills ("fled every man into his tent", 4:10) in two streams whose
+# dust trails splay apart. Clumps of about a dozen men each, not single figures: they read as masses.
+use(battle)
+IL, PL, LINE = -1350.0, -1420.0, 85.0  # Israel's and Philistia's front x; half-length of the lines in y
+GAP_Y = (-12.0, 22.0)                   # the break in Israel's line
+k = 0
+for row in range(4):
+    y = -LINE
+    while y < LINE:
+        w = random.uniform(2.0, 3.5)
+        if not GAP_Y[0] < y + w / 2 < GAP_Y[1]:
+            x = IL - row * 3.0 - random.uniform(0, 1.5)
+            box(f"Israel_clump{k:03d}", x - 1.2, x + 1.2, y, y + w, PLAIN_Z, PLAIN_Z + random.uniform(1.6, 1.8), "israel_ranks"); k += 1
+        y += w + random.uniform(.2, .8)
+for row in range(5):
+    y = -LINE
+    while y < LINE:
+        w = random.uniform(2.5, 4.0)
+        bulge = 45.0 * max(0.0, 1 - abs(y + w / 2 - sum(GAP_Y) / 2) / 30.0)  # the wedge driving into the break
+        x = PL + bulge - row * 3.0 - random.uniform(0, 1.0)
+        box(f"Phil_clump{k:03d}", x - 1.2, x + 1.2, y, y + w, PLAIN_Z, PLAIN_Z + random.uniform(1.7, 1.9), "phil_ranks"); k += 1
+        y += w + random.uniform(.1, .5)
+mid = sum(GAP_Y) / 2
+for side, spread in ((-1, 0.30), (1, 0.42)):  # two streams of fugitives, diverging north-east and south-east
+    for i in range(16):
+        t = i / 15
+        x = IL + 8 + t * 150 + random.uniform(-2, 2)
+        y = mid + side * (5 + t * 150 * spread) + random.uniform(-2, 2)
+        for j in range(max(1, int(5 * (1 - t)) + 1)):  # thinning out the further they run
+            bx, by = x + random.uniform(-2.5, 2.5), y + random.uniform(-2.5, 2.5)
+            box(f"Fugitive{side:+d}_{i:02d}_{j}", bx - .4, bx + .4, by - .4, by + .4, PLAIN_Z, PLAIN_Z + 1.7, "israel_ranks")
+        # the dust each knot kicks up hangs just behind it (west) and stays low: a pale trail back to the break
+        sphere(f"Dust{side:+d}_{i:02d}", x - 5, y, PLAIN_Z + 1.2, 2.0 + 1.2 * t, "dust", scale=(3.5, 1.6, .5))
+for i in range(6):  # a low haze where the lines meet in the break
+    x, y = random.uniform(IL - 35, IL - 5), mid + random.uniform(-15, 15)
+    sphere(f"Dust_break{i}", x, y, PLAIN_Z + 1.5, random.uniform(3, 5), "dust", scale=(1.6, 1.4, .35))
+
 # ---------------------------------------------------------------- cameras
 use(cams)
 camera("A1_043_wounded_up_slope", (-50, 22, 4.0), (-72, 9, zt(-72, 9) + 1.2), 135)  # outside the ring, on a rock at the brow (the convex top hides the slope from eye level)
@@ -195,4 +237,7 @@ check("The way in is clear for the Ark and the two priests", near > 2.6,
 check("045-046 timing", True, f"{START_DX:.1f} m at {PACE} m/s over {(END - 1) / FPS:.1f} s; the Ark reaches its rest pose at frame {END}")
 finish(sc, __file__, ["TOP_camp", "A1_043_wounded_up_slope", "A3_045_ark_in", "A4_046_priests_from_behind",
                       "A6_048_shout", "A7_049_battle_from_spur", "A8_050_ark_taken"], "aphek",
-       views={"A8_050_ark_taken": ["PLAIN_ark_taken"]})
+       views={cam: [] for cam in ("TOP_camp", "A1_043_wounded_up_slope", "A3_045_ark_in", "A4_046_priests_from_behind",
+                                  "A6_048_shout")} | {"A7_049_battle_from_spur": ["PLAIN_battle_049"],
+                                                      "A8_050_ark_taken": ["PLAIN_ark_taken"]},
+       frames={"A4_046_priests_from_behind": F045 + 40})  # the follow move: frame 1 has camera and Ark apart

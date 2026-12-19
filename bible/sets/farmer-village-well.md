@@ -62,7 +62,7 @@ North up. Origin (0, 0) is the centre of the farmer's courtyard, **on the spur t
 | Farmer's house | x −4 to 5, y −9 to −1 | 9 × 8 m external, `kit/pillared-house` small variant, door in the east wall at y −5, facing about 100° | Storage jars in the broad room at the back (O1b) |
 | Brother's house (the farmer's kin) | x −12 to −5, y 2 to 9 | 7 × 7 m, door facing east | Small; one room and a lean-to |
 | Farmer's courtyard | x −5 to 12, y −1 to 11 | About 17 × 12 m | Tannur, quern, loom, cistern mouth, a goat; the farmer's work place (O1b) |
-| Landowner's compound | x 22 to 46, y −30 to −6 | Two houses, 12 × 10 m and 8 × 8 m, a walled yard | The larger house and the only **plastered courtyard wall** in the village: the landowner is richer, not grander [DRAMA] |
+| Landowner's compound | x 22 to 46, y −30 to −6 | Two houses, 12 × 10 m and 8 × 8 m, a walled yard | The larger house and the only **plastered courtyard wall** in the village: the landowner is richer, not grander [DRAMA]. The yard gate is in the south wall, facing down the slope to the well (E01-42) |
 | North compound | x −40 to −22, y −24 to −8 | Two houses | Neighbours, smoke |
 | Threshing floor | (60, −20), 10 m across | Bedrock, cleared | On the spur's windy east edge (`kit/threshing-floor`); a stack of newly cut barley sheaves (O1, mid-April) |
 | Path down | From the courtyard gate (12, 4) south-west to the well | 1 m wide, worn into the chalk, steps on the steep part | The girl's route. Visible all the way from the courtyard |

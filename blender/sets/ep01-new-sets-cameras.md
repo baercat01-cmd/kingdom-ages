@@ -55,7 +55,7 @@ The cold open replaces 01-001 to 01-004 (E01-13, E01-30). These are the cameras 
 | O1b | `V10_O1b_courtyard` | `STONE_closed`, `O1_cold_open` | 35 | Sunrise | The farmer looks up from his work; she sets down the empty jar |
 | O1b | `V9_O1b_barley_jar` | `STONE_closed`, `O1_cold_open` | 35 | Sunrise shaft | Inside: he scoops barley from the jar in the shaft of sun |
 | O2 | `V4_open_hand` | `STONE_open`, `O2_barley` | 85 | Early morning | The barley handed over; the stone rolled aside |
-| O2 | `V6_look_up_to_landowner` | `STONE_open`, `O2_barley` | 100 | Early morning | "Ask him": the man's look up the slope to the landowner's walled yard |
+| O2 | `V6_look_up_to_landowner` | `STONE_open`, `O2_barley` | 100 | Early morning | "Ask him": the man's look up the slope to the landowner's walled yard. Camera 5 m above his eye (Q-008): from eye level the brow hides the yard |
 | O3 | `V8_night_walk` | `STONE_closed`, `O3_night_walk` | 35 | Moon, south-west | The party passes the well at night, the village above |
 
 **Also not in the CSV:** the opening eras (pictures only, `opening-story-v1/eras-v1.md`). 01-001 is retired (REVISIONS S6).
