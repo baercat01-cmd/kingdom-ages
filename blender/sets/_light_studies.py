@@ -5,7 +5,7 @@ Run on a built set:
 cycles_cpu (default): Cycles on the CPU, 6 threads, 32 samples, denoised. Never touches the GPU.
 eevee: only if the GPU is idle (nvidia-smi: under 15 % busy and 3 GB free); otherwise it refuses.
 --dry: set everything up and check cameras and collections, render nothing.
-Writes blender/previews/light/<set>_<camera>.jpg. The .blend is not saved.
+Writes blender/previews/light/<set>_<camera>.jpg (Eevee: previews/light_eevee/). The .blend is not saved.
 """
 import bpy, math, os, subprocess, sys
 from mathutils import Vector
@@ -15,7 +15,7 @@ ENGINE = "eevee" if "eevee" in args else "cycles_cpu"
 DRY = "--dry" in args
 stem = os.path.splitext(os.path.basename(bpy.data.filepath))[0]
 here = os.path.dirname(os.path.abspath(__file__))
-out = os.path.join(here, "..", "previews", "light")
+out = os.path.join(here, "..", "previews", "light_eevee" if ENGINE == "eevee" else "light")
 
 # stem: (collections this script toggles, [(camera, collections to show, light mode, frame)])
 SPECS = {
