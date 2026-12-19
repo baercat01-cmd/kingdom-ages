@@ -17,6 +17,10 @@ Started 2026-12-19 by the Ep 2 sets session (branch `claude/ep02-sets`). Same ru
 - `blender_camera` filled for 190 shots from `blender/sets/ep02-sets-cameras.md`; `set_id` set to the new set for the 163 rows that said "not built", terrain or land; each row's `notes` gains a `BLENDER:` line (file, collections to show, the decision ID), as Ep 1's Q-004. Every named camera was checked to exist in its `.blend`.
 - 02-281: `time_of_day` changed from "Night" to "Dawn, about a month later" (the script: "Dawn. From Jabesh's wall…"); noted in the row.
 
+## Retime (Q-206, done 2026-12-19 on this branch)
+
+- **Decided on the criteria, reversible:** the draft 7 table read (27:16) is not stretched onto the picture. The TTS read spends 16:57 reading stage directions; only the spoken cues (10:19) time anything, and the planned spoken shots (12:00) already hold them, apart from six one-word or short lines lengthened by a second (02-006, 186, 204, 210, 220, 250). The plan goes from 22:28 to 22:34. Runner-up: scale every scene to its read time (27:56), rejected because it squeezed the planned holds (the drum stopping, 02-233; the long reaction shots) to fit the read of their stage directions.
+
 ## Still open
 
 - 02-010 to 02-013 reuse Ep 1's Day B road recipe; no camera here.
