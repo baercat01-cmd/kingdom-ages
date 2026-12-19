@@ -337,7 +337,7 @@ Now therefore, / stand still and see this great thing / that the LORD will do be
 
 He looks up. The sky over the valley is white-blue and empty, as it is every day in early summer. [DRAMA; PLAUS: no rain in June]
 
-On the slopes above the valley, terraces of wheat half-cut, sheaves standing; men in the crowd with sickles still at their belts, chaff in their beards. [DOC: 12:17 wheat harvest; DRAMA: the sickles]
+Down here the valley's own fields are long since stubble. The men in the crowd have sickles still at their belts and chaff in their beards: they left their own wheat half-cut in the hills to come. [DOC: 12:17 wheat harvest; PLAUS: the valley harvests weeks before the hills, `land/jordan-valley-gilgal-jericho`; DRAMA: the sickles]
 
 **SAMUEL**
 I will call to the LORD, / and he will send thunder and rain, / and you will know and see / that the evil you have done is great / in the sight of the LORD, / in asking for yourselves a king. [12:17]
@@ -350,7 +350,7 @@ Heads turn. A darkness coming over the wall of Moab. Wind in the palms; dust lif
 
 **ON SCREEN:** "…the LORD sent thunder and rain that day: and all the people greatly feared the LORD and Samuel." 1 SAMUEL 12:18
 
-People crouching, covering their heads. Men looking up the valley toward their own fields, where the cut wheat is lying in the rain. A man drops to his knees. [DOC: 12:18; DRAMA: the cut wheat]
+People crouching, covering their heads. Men looking west, up toward the hills, where their own cut wheat is lying in the same rain. A man drops to his knees. [DOC: 12:18; DRAMA: the cut wheat]
 
 Saul doesn't move. The rain running down his face. [DRAMA]
 
