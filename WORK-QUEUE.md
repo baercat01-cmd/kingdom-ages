@@ -10,18 +10,20 @@ The shared list of open work toward production, so the laptop never sits idle. E
 - **Status values:** `open`, `claimed`, `in progress`, `waiting (reason)`, `done (…)`.
 
 ## Episode 1
+| Q-008 | Visual review 2026-12-19 (`reviews/visual-2026-12-19.md`), Ep 1 previews: Beersheba 01-006 reverse and plan export the same pixels as 01-005; Shiloh S4 ground ends above white space; Aphek A7 battle unreadable at delivery size; village V6 hides the landowner's yard | CPU | | open |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
 | Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | queued (render-queue: q001-kish-elder-training, q001-saul-servant-training) |
 | Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | queued (render-queue: q002-eevee-*, 7 jobs; runs after the q001 jobs) |
-| Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
+| Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19) |
 | Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | `claude/look-v1-saul` | done (2026-12-19: 51 rows get set, camera, lens and a BLENDER note; the cold-open rows O1–O3, including O1b, are not in the CSV yet, so their cameras wait in the table) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
 | Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | `claude/look-v1-saul` | done (2026-12-19: every face passes, none closer to Saul; backs and one profile judged by eye; `training/*/face-match.csv`) |
 | Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | `claude/look-v1-saul` | done (2026-12-19: cold open 5:04, hearing 4:09 against V5's 2:36, `ep01-review-v6/rehearsal-v6/`) |
 
 ## Cast and look
+| Q-107 | Visual review 2026-12-19, training images: Saul 11–15 and 19 show a cloth sash where the cast file says leather belt; Kish 08 and 13 mantle reads as towelling; Kish and servant 10–11 dense parallel terraces (show-look §5.5). Fix in the next regeneration; servant 13 (six fingers) already moved out of the training set | CPU | | open |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
@@ -29,10 +31,11 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
 | Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
 | Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | open (Saul first: Q-106) |
-| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | waiting (Cody: approve `training/saul-chosen/contact-sheet.jpg`, then train) |
+| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | queued (render-queue: q106-saul-chosen-v2-training, after the servant; Look v2 set in `ai-toolkit\datasets\saul-chosen-v2`; Cody approved training 2026-12-19; 01–04 kept until he decides on the curls) |
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
+| Q-207 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | open (for the Ep 2 sets session) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
@@ -52,5 +55,5 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-302 | Ep 3 sets: Bezek, the Jordan ford at night, Gilgal with its ring of stones, an Ephraim village threshing floor (`ep03-continuity.md` Sets); then the shot list | CPU | `claude/ep03-script` | sets done (2026-12-19, d2d4161: Bezek, the ford, Gilgal, a threshing floor; E03-12); the shot list waits on Q-306 |
 | Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | `claude/ep03-fact-pass` (script-review session) | in progress |
 | Q-304 | Ep 3 table read of draft 1 (`tools/tableread/`; new roles NAHASH, ELDER OF JABESH, MESSENGER OF JABESH, MAN OF ISRAEL fall back to one voice) | CPU | `claude/ep03-script` | done (2026-12-19: 19:20, likely under 22 on screen; E03-13; `KingsData\tableread\ep03-d1\`) |
-| Q-305 | Merge branch `claude/ep03-script` into main | Cody | | waiting (Cody's go for main; after Q-303) |
+| Q-305 | Merge branch `claude/ep03-script` into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19; after Q-303) |
 | Q-306 | Ep 3 draft 2: grow the story to the 22–30 range where the text leaves room (E03-13: the night inside Jabesh, Nahash's reason, the first hours at Bezek, Saul and Ahinoam at the basin), then a new table read; no padding | CPU | `claude/ep03-fact-pass` (script-review session) | claimed (after Q-303) |
