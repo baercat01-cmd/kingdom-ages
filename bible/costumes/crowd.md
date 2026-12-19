@@ -31,7 +31,8 @@ The generic costume IDs that the Ep 1 and Ep 2 continuity logs and shot lists na
   - bright white (white cloth takes work, `continuity-wear` §5).
 
 ## costume/crowd-elder
-- **Who:** village elders aged 50–75, travelling to Ramah or standing at Mizpah [DOC: 8:4].
+- **Who:** village elders, heads of households and clans, **about 45–65**, travelling to Ramah or standing at Mizpah [DOC: 8:4]. "Elder" is a standing in the clan, not an age [PLAUS: `levant-culture` §8]; few men in an Iron I village are very old (`israelites-iron-i` §2). **No extra is visibly older than the Manasseh elder** (about 60, white-bearded), who must read as the oldest man at the fire (E01-28, C10). The four speaking elders have their own files: `cast/ephraim-elder.md`, `cast/judah-elder.md`, `cast/benjamin-elder.md`, `cast/manasseh-elder.md`.
+- **Not the farmer.** The farmer at the fire (`person/southern-farmer`) wears `crowd-villager`, never `crowd-elder`: his patched mantle has to stand out among the elders' best ones (E01-28, C9).
 - **Layers:**
   - his **best** mantle for the occasion, over a plain wool tunic;
   - a cloth sash;
@@ -43,7 +44,7 @@ The generic costume IDs that the Ep 1 and Ep 2 continuity logs and shot lists na
   - plain undyed wool;
   - the oldest men in heavier cloaks.
 - **Wear:** by distance travelled. See the arrival table in `ep01-continuity.md` (Benjamin W1–W2 up to the far south at W3, heavy).
-- **Prompt:** "Iron Age Israelite village elder aged {age}, white or grey beard, {his best plain wool mantle | a coarse dark goat-hair herder's cloak | a wool mantle with a few dyed bands}, knee-length wool tunic, cloth sash, sandals, a wooden staff, road dust on the hem"
+- **Prompt:** "Iron Age Israelite village elder aged {45–65}, {dark beard streaked with grey | grey beard}, {his best plain wool mantle | a coarse dark goat-hair herder's cloak | a wool mantle with a few dyed bands}, knee-length wool tunic, cloth sash, sandals, a wooden staff, road dust on the hem"
 
 ## costume/crowd-villager
 - **Who:** farmers, reapers, household extras, witnesses, the wall-mender, the townspeople of Gibeah, the household boy, the men at Rachel's tomb, the messenger.
@@ -57,7 +58,7 @@ The generic costume IDs that the Ep 1 and Ep 2 continuity logs and shot lists na
   - sleeves pushed up for work;
   - flour or ash on the forearms.
 - **Children:** a short tunic, or nothing when small; barefoot.
-- **Wear:** W2 at work. W3 for the poor or after travel. The Beersheba farmer has a patched mantle at W3.
+- **Wear:** W2 at work. W3 for the poor or after travel. The farmer (`person/southern-farmer`) wears this costume in every scene of Ep 1, the hearing and the camp alike (E01-28, C9): a patched mantle at W3.
 - **Prompt:** "Iron Age Israelite villager, {short | knee-length} undyed wool tunic hitched into a cord belt, {barefoot | worn sandals}, lived-in, lightly dusty, mended everyday clothing"
 
 ## costume/crowd-village-girl
@@ -69,19 +70,21 @@ The generic costume IDs that the Ep 1 and Ep 2 continuity logs and shot lists na
   - barefoot;
   - at most a few clay or stone beads [PLAUS].
 - **Wear:** W2. Wet feet and hems at the spring.
+- **Child variant (about 8–11):** the same, shorter (mid-calf, let down as she grows: a visible let-out hem line), a smaller jar sized for a child. Worn by the farmer's daughter (`person/southern-farmer-daughter`) [DRAMA].
 - **Prompt:** "Iron Age Israelite village girl aged {14–17}, bare-headed, long dark hair {loose | in a braid}, ankle-length undyed wool tunic with a cord belt, barefoot, a clay water jar on her shoulder"
 
 ## costume/crowd-householder-rich
-- **Who:** the rich man at Beersheba, and the fine man in the montage vineyard.
+- **Who:** the landowner at Beersheba (`person/southern-landowner`), and the fine man in the montage vineyard.
 - **Layers:**
   - a fine cream wool tunic;
-  - a mantle **dyed or bordered in madder red**;
+  - a mantle **dyed or bordered in madder red** (the vineyard man only; the landowner's variant is below);
   - a broad wrapped belt;
   - good sandals;
   - a bronze armlet;
   - oiled hair and beard [PLAUS: dyed cloth as status, `continuity-wear` §5.1].
 - **Wear:** W1.
 - **Prompt:** "well-fed Iron Age Israelite landowner, oiled trimmed beard, fine cream wool tunic, a mantle with a madder-red border, broad wrapped belt, good sandals, a bronze armlet"
+- **The landowner's variant (Ep 1, E01-28 S3): never red.** Joel's mantle must carry "the red fold" alone in the hearing. The landowner wears an **undyed mid-brown wool mantle with a woven ochre-yellow border** over the cream tunic, plus a dark goat-hair travelling cloak that he hands to his servant on arrival. Yellow is plausible from weld (*Reseda luteola*, native to the Levant), safflower (known in Egyptian textiles of the second millennium) or pomegranate rind [PLAUS: dye-plant botany and Egyptian finds; no Iron I Levantine yellow textile is cited here (verify)]. Keep it a dull ochre, not lemon. Full entry: `cast/southern-landowner.md`.
 
 ## costume/crowd-runner
 - **Who:** the Benjamite runner from Ebenezer to Shiloh.
@@ -93,7 +96,7 @@ The generic costume IDs that the Ep 1 and Ep 2 continuity logs and shot lists na
 - **Prompt:** "Iron Age Israelite runner, short wool tunic girded high and torn at the neck, earth and dust on his head and hair, barefoot, sweat-soaked"
 
 ## costume/crowd-militia
-- **Who:** the Israelite line at Ebenezer, the young Manasseh elder in the camp, and the men who follow Saul home from Mizpah [DOC: 10:26].
+- **Who:** the Israelite line at Ebenezer, the Manasseh elder as a young man in that camp (his memory; `cast/manasseh-elder.md`), and the men who follow Saul home from Mizpah [DOC: 10:26].
 - **Layers:**
   - the villager's tunic, girded high;
   - a mantle rolled and tied across the body;

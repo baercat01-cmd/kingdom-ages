@@ -11,7 +11,7 @@ last_text: 1 Sam 14:50
 family:
   father: person/ahimaaz-father-of-ahinoam
   spouse: person/saul
-  children: unstated; we cast her as mother of Jonathan, Michal and Merab [DRAMA]
+  children: unstated; we cast her as mother of Jonathan, Malchishua, Abinadab, Ish-bosheth, Merab and Michal [DRAMA] (the three middle sons added 2026-12-19, E01-28 C8)
 age_stages: [stage/ahinoam-wife, stage/ahinoam-queen]
 costumes: [costume/ahinoam-household, costume/ahinoam-queen]
 voice: Low, quiet, measured; Southern group
@@ -35,7 +35,7 @@ Nothing.
 
 ## 3. Identity lock
 
-All `[DRAMA]`. **Family marker** passed to Michal: **thick dark straight brows that almost meet**. Not Saul's amber eyes (those come from his side). Her own anchor: **a narrow white streak of hair from the left temple** and **a long, elegant neck**.
+All `[DRAMA]`. **Family marker** passed to Michal (and to Abinadab): **thick dark straight brows that almost meet**. Not Saul's amber eyes (those come from his side). Her own anchor: **a narrow white streak of hair from the left temple** and **a long, elegant neck**, both passed to **Ish-bosheth** (`cast/ish-bosheth.md`; a white forelock runs in families, PLAUS).
 
 | Feature | Locked description |
 |---|---|

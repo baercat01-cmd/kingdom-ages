@@ -1,0 +1,49 @@
+# Work queue
+
+The shared list of open work toward production, so the laptop never sits idle. Every session reads it, claims, works and updates it (README, Working rules: "Keep the queue moving"). Items that need Cody are in `REVIEW-QUEUE.md`; here they are only marked **Cody**.
+
+**How to use it**
+- **Claim:** put your owner name (your branch, or `Codex`) in *Owner*, set *Status* to `claimed`, commit and push before you start, so two sessions never take the same item.
+- **Finish:** set *Status* to `done (date, commit or branch)` and take the next `open` item from the top that you can do.
+- **Add:** append new tasks you find at the bottom of their section with the next free ID; never renumber.
+- **GPU items:** *Needs* = `GPU`. One GPU job runs at a time on the laptop: check `nvidia-smi` and the *Status* column; only claim a GPU item when no other GPU item is `in progress`. CPU items never wait for the GPU.
+- **Status values:** `open`, `claimed`, `in progress`, `waiting (reason)`, `done (…)`.
+
+## Episode 1
+
+| ID | Task | Needs | Owner | Status |
+|---|---|---|---|---|
+| Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | in progress |
+| Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | waiting (after Q-001) |
+| Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
+| Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | | open (after Q-003, or read the file on the branch) |
+| Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
+| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (needs the two OpenCV Zoo model files: download needs Cody's go) | Cody, CPU | | waiting (Cody: download) |
+| Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | | open |
+
+## Cast and look
+
+| ID | Task | Needs | Owner | Status |
+|---|---|---|---|---|
+| Q-101 | Lock Look v1 (preset plus film-finish script, in show-look) | Cody | | waiting (Samuel realism sign-off) |
+| Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
+| Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
+| Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | waiting (Q-101) |
+| Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
+
+## Episode 2
+
+| ID | Task | Needs | Owner | Status |
+|---|---|---|---|---|
+| Q-201 | Ep 2 sets: build every unbuilt place in `ep02-shots-summary.md` "Sets and places not built" (feast hall, Gibeah street + high place + Philistine post, oak of Tabor, Rachel's tomb road, Mizpah 1 Sam 10 assembly and baggage lines, Gilead village and Jabesh, Saul's roof, the roads) | CPU | `claude/ep02-sets` | in progress |
+| Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | | waiting (Q-201) |
+| Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
+| Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
+| Q-205 | Ep 2 table read retime against draft 7 | CPU | | open |
+
+## Episode 3 and later
+
+| ID | Task | Needs | Owner | Status |
+|---|---|---|---|---|
+| Q-301 | Ep 3 "Jabesh" (1 Sam 11–12): beats, continuity and script draft from `outline.md` | CPU | | open |
+| Q-302 | Ep 3 shot list and sets, after Q-301 | CPU | | waiting (Q-301) |

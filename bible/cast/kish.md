@@ -42,7 +42,7 @@ A small part with a big job: he is the face Saul's face comes from. He is seen i
 
 ## 3. Identity lock (the face that never changes)
 
-All `[DRAMA]`. **Family marker** with Saul: the **deep cleft chin**, the broad square jaw and the **amber-brown eyes** (also Jonathan's and Michal's). His own anchor is the **drooping left eyelid**, which Saul does not have. Never confuse with Samuel (narrow, aquiline, rope locks).
+All `[DRAMA]`. **Family marker** with Saul: the **deep cleft chin**, the broad square jaw and the **amber-brown eyes** (also Jonathan's and Michal's). His own anchor is the **drooping left eyelid**, which Saul does not have. Never confuse with Samuel (narrow, aquiline, long combed hair tied at the nape).
 
 | Feature | Locked description |
 |---|---|

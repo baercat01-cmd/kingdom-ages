@@ -500,12 +500,17 @@ All of these are modern typefaces; none claims ancient authenticity. They are ou
 
 ### 8.4 Scripture on screen
 
-- **Short:** at most about 15 words on screen at once; break longer verses into two cards.
-- **Translation per episode:** KJV or WEB, never mixed (charter). The divine name follows that translation ("the LORD" or "Yahweh").
+- **Short:** at most about 15 words on screen at once; break longer verses into two cards. Worked example, 1 Sam 8:3 (19 words): card 1 "And his sons walked not in his ways, but turned aside after lucre," card 2 "and took bribes, and perverted judgment." `1 SAMUEL 8:3 · KJV` under the second.
+- **Translation (decided 2026-12-19, C2 / E01-29; replaces "KJV or WEB, never mixed"):**
+  - **On-screen scripture cards are KJV only**, every episode. KJV cards are part of the brand.
+  - **Voiced lines** (dialogue, God's words, narration that quotes the text) may use **our own close rendering** in plain modern English, under the README dialogue rule: every element kept, nothing added, softened or dropped, checked against the Hebrew. The famous lines keep their familiar KJV wording.
+  - **The divine name is "the LORD"** in both, never "Yahweh", so the two never mix names.
+  - The WEB is no longer used on screen. It may be a starting point for a voiced rendering.
+  - A gloss of a Hebrew name ("Ebenezer: Stone of Help") is a label, not a scripture card, and may sit beside a KJV voiced line.
 - EB Garamond Italic, centred in the lower-middle of the frame (the 9:16-safe middle band), reference below in Inter small caps: `1 SAMUEL 3:10 · KJV`.
 - **On-screen time:** about one second per three words, plus one second.
 - Background: a held, darkened shot from the scene, never a black card, except for the single hardest-hitting line of an episode.
-- Cody reads the line at the same time, or the text appears in silence. Never different wording on screen and in the voice.
+- Cody reads the line at the same time, or the text appears in silence. **When a card is on screen, any voice reading that verse reads the card's KJV words.** Different wording for the same verse never plays at the same moment. A voiced own-rendering of one verse and a KJV card of another verse in the same scene is fine (for example, 8:7–9 voiced, the 8:3 card).
 
 ### 8.5 "What's Real" lower-thirds
 
@@ -671,6 +676,10 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 ### 10.2 Decided by Cody (2026-12-18)
 
 1. **The voice of God.** Decided (Cody, 2026-12-18): a mix. Cody's narration voice carries God's words; the one peak line of a scene is shown on screen as scripture while the sound drops away. Still fixed: never an AI character voice, never a booming reverb, never a face (charter). **Test it on 1 Sam 8:7–9** ("they have not rejected thee, but they have rejected me"), the first line God speaks in our story, not on 1 Sam 3, which is now backstory.
+
+### 10.3 Decided 2026-12-19
+
+1. **Translation (C2 / E01-29).** Cody had Claude choose, and Claude took the recommended option: KJV-only cards, our own close rendering for voiced lines, and "the LORD" throughout (§8.4). Logged in `seasons/season-1/ep01-bible-fixes-v1.md` §5. To change it, edit both places.
 
 ---
 

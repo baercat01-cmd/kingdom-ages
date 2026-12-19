@@ -4,8 +4,8 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
-| 2026-12-19 | Abiah or Abijah (C1) | `seasons/season-1/ep01-review-v6/REVISIONS-claude-v1.md` §5 | Your 12-18 decision says Abiah; reading copy 6 says Abijah. Reading copy 7 uses Abiah until you say otherwise. |
-| 2026-12-19 | Translation rule (C2, E01-29) | same file, §5 | Changing the charter is your call. Recommendation: allow our own close rendering in voiced lines, with KJV only on screen. |
+| ~~2026-12-19~~ | ~~Abiah or Abijah (C1)~~ **Done 2026-12-19: "Abiah"** (see `ep01-bible-fixes-v1.md` §5) | `seasons/season-1/ep01-review-v6/REVISIONS-claude-v1.md` §5 | Your 12-18 decision says Abiah; reading copy 6 says Abijah. Reading copy 7 uses Abiah until you say otherwise. |
+| ~~2026-12-19~~ | ~~Translation rule (C2, E01-29)~~ **Done 2026-12-19: KJV cards, own rendering in the voice** (`show-look` §8.4) | same file, §5 | Changing the charter is your call. Recommendation: allow our own close rendering in voiced lines, with KJV only on screen. |
 
 ## In progress (no action needed yet)
 
