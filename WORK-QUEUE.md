@@ -35,7 +35,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
-| Q-208 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | open (for the Ep 2 sets session) |
+| Q-208 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | in progress |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
