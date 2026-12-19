@@ -85,4 +85,4 @@ All `[DRAMA]`. **Family marker** with Samuel: Samuel's **long, lean, narrow face
 
 - Decided (Cody, 2026-12-18): "Abiah" keeps the KJV spelling everywhere (`samuel.md` updated); the old ID `person/abijah-son-of-samuel` stays as an alias.
 - Decided (2026-12-18): accent follows Samuel's, so Ephraimite, like Joel.
-- Applied (2026-12-19, E01-28 C3/C4): he sits beside Joel and leads the questioning; both sons carry Samuel's narrow band. **Open for Cody (C1):** reading copy 6 spells him "Abijah"; this file keeps "Abiah" until Cody decides.
+- Applied (2026-12-19, E01-28 C3/C4): he sits beside Joel and leads the questioning; both sons carry Samuel's narrow band. **C1 decided 2026-12-19: "Abiah"** everywhere, on screen and in the voice, as Cody's 2026-12-18 entry says. Reading copy 6's "Abijah" is reverted in reading copy 7. Reasons are in `seasons/season-1/ep01-bible-fixes-v1.md` §5.

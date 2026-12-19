@@ -197,7 +197,7 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 
 ## 11. Open questions for Cody
 
-1. **Samuel's household:** the text never mentions a wife (he had sons, 8:2). Do we show a woman of the house at the oven (unnamed, never featured), or only a servant and kin? Recommend: an older woman glimpsed at the tannur, never named.
-2. **How many elders:** about 40 in the yard on Day 1, about 100 in the yard and street on Day 2 (our numbers). OK?
+1. ~~Samuel's household~~ **Decided 2026-12-19: an older woman of the household at the tannur, never named.** Reading copy 6 already shows her ("the woman of Samuel's household who has been baking for the visitors since dawn", and in the 8:13 illustration). The text names no wife, so we give her no title [DOC: silence; DRAMA: her].
+2. ~~How many elders~~ **Decided 2026-12-19: about 40 in the yard on Day 1, about 100 in the yard and street on Day 2.** The Blender check fits 40 at about 0.7 m spacing (§9). "All the elders of Israel" [DOC: 8:4] means representatives, not every elder.
 3. ~~The night before vs the night after~~ Settled by reading copy 6 (E01-28 S5): the night room on Night 1, the roof on Night 2; on Night 2 elders sleep in the courtyard and the lane below the roof, the rest around the town.
-4. **The town gate** for 9:18 (Ep 2): a simple gap-and-door gate as above, with the high place outside it (our staging), or no gate at all and "the gate" played as the entrance to Samuel's own compound?
+4. ~~The town gate~~ **Decided 2026-12-19: the simple gap-and-door gate** (§6.6), with the high place outside it. Saul meets Samuel "in the gate" [DOC: 9:18], so the town needs one. Al-Ram is unexcavated, so there is no wall (E01-23, §6.7) [PLAUS: `kit/hill-village` §2].

@@ -3,7 +3,7 @@
 2026-12-19 • Applies the cast and set audit in [REVISIONS-claude-v1.md](ep01-review-v6/REVISIONS-claude-v1.md) §5 (C3–C10, S1–S10, T1, H1–H3), the §3 set note and the E01-31 geography to the reference files. Cody approved all of them on 2026-12-19 (E01-28). Branch `claude/ep01-bible-fixes-f03ecd`.
 
 **Not touched (other sessions own them):** `ep01-review-v6/`, `ep01-shots.csv`, the episode scripts, `blender/`. Shot-note changes the audit asks for (for example "the 005 notes", "fix the 164/166 notes") are left for the reading copy 7 and shot list session.
-**Open for Cody, unchanged:** C1 (Abiah or Abijah: the bible keeps "Abiah"), C2 (the translation rule in `show-look.md` §8.4).
+**C1 and C2:** decided 2026-12-19 by Claude at Cody's request, choosing the recommended option each time. See §5. Both can be reversed.
 
 Line numbers are for this branch after the edits.
 
@@ -93,3 +93,59 @@ No images were made.
 
 - **Shot notes the audit names:** 005 (Abiah's bearing), 164/166 (re-anchor the stone hand to 085), 001 (retire), 111/117/185 (bag and scratch). These belong to the reading copy 7 and shot list session.
 - **New sets:** the farmer's village and well, the Beersheba open place, and the shared spring below Ramah (`ramah-samuel-house` §6.7 records the rule). These belong to the sets session.
+
+## 5. Decided at Cody's request (2026-12-19): C1 and C2
+
+Cody asked Claude to choose the recommended option for both and record each choice here so it can be changed later. **To reverse either, edit this section and the files listed under it.**
+
+### C1 • The name: **"Abiah"** (decided)
+
+- **Choice:** "Abiah" everywhere, in the script, on screen, in the voice and in the bible. The ID `person/abiah-son-of-samuel` stays, with `person/abijah-son-of-samuel` as an alias.
+- **Why:**
+  - It is the spelling in 1 Sam 8:2 KJV, and C2 below makes KJV the only on-screen translation, so card and dialogue spell him the same.
+  - It honours Cody's own recorded decision (2026-12-18).
+  - Changing it would touch every Ep 1 file for no gain.
+  - "Abijah" (1 Chr 6:28 in most modern versions) is the same Hebrew name, *Aviyah*, so nothing about the history changes.
+- **Files:** `bible/cast/abiah-son-of-samuel.md:88`; `REVIEW-QUEUE.md` (struck through). Reading copy 6 says "Abijah": the reading copy 7 session reverts it (not my file). `ep01-review-v6/DECISIONS.md` E01-04 / E01-28 still lists C1 as open; that file belongs to the review session.
+- **To reverse:** set the name in the abiah file's `names:` and §12, then search and replace in the scripts and the shot CSV.
+
+### C2 • The translation rule: **KJV cards, our own close rendering in the voice** (decided)
+
+- **Choice (the recommended exception):**
+  - On-screen scripture cards are **KJV only**.
+  - Voiced lines (dialogue, God's words, narration quotes) may use **our own close rendering**, under the README dialogue rule. The famous lines keep their KJV wording.
+  - The divine name is **"the LORD"** everywhere, never "Yahweh".
+  - When a verse is on screen, any voice reading that verse reads the card's words.
+  - Name glosses such as "Stone of Help" are labels, not cards.
+  - **The 8:3 card is split in two** (the ~15-word cap): "And his sons walked not in his ways, but turned aside after lucre," / "and took bribes, and perverted judgment."
+- **Why:**
+  - KJV cards are part of the brand (REVISIONS §5 C2).
+  - The README already lets dialogue and God's words use a close modern rendering (Cody, 2026-12-18), so the old "KJV or WEB, never mixed" rule contradicted it.
+  - One divine name avoids the WEB's "Yahweh" sitting next to KJV's "the LORD".
+- **Files:**
+  - `bible/style/show-look.md:503–513` (§8.4) and `:680` (§10.3);
+  - `README.md:17` (charter Translation row);
+  - `REVIEW-QUEUE.md` (struck through).
+  - `ep01-review-v6/DECISIONS.md` E01-29 still says "Cody to decide"; that file belongs to the review session. The split 8:3 card goes into reading copy 7 and the shot list.
+- **To reverse (cards in the voiced wording instead):** restore "never different wording on screen and in the voice" in §8.4 and README row 17, and re-render the cards.
+
+## 6. Other bible work done on this pass (2026-12-19, second commit)
+
+- **New `bible/places/beersheba.md`**, which `place/beersheba` (7 references) pointed to but which didn't exist. It covers:
+  - the text (Gen 21, 26, 46; Josh 15, 19; 1 Sam 8:2);
+  - Tel Beer Sheva's strata: Iron I unwalled (IX–VII), the gate, four-room grid and horned altar all Iron II;
+  - Tel Masos as the bigger Iron I site;
+  - the loess basin, about 77 km to Ramah, the Ep 1 open place and bench, and a prompt block.
+
+  Elevation and rainfall are marked `(verify)`.
+- **Set open questions settled from research or the script:**
+  - `gibeah-kish-compound.md` §12:
+    - facade kept at about 150° (Faust 2001: Iron Age entrances face east and almost never west);
+    - late April;
+    - the second house is Saul's own;
+    - four she-asses, one grey.
+  - `ramah-samuel-house.md` §11:
+    - an unnamed older woman at the tannur (reading copy 6 already shows her);
+    - 40 and then 100 elders;
+    - the simple gap-and-door town gate, with no wall.
+  - Still open: Gibeah Q6 (the Ep 4–6 household), not needed for Ep 1.
