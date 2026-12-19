@@ -1,0 +1,35 @@
+# Light studies of the new Ep 1 sets (2026-12-19)
+
+34 frames, 960 × 540, made by `blender/sets/_light_studies.py` from each set's `.blend`. **Cycles on the CPU** (6 threads, 32 samples, denoised): the GPU was at 100 % with ComfyUI and 7.6 of 8.1 GB in use, so Eevee was refused by the script's GPU check (one GPU job at a time). Flat palette colours, real light only: the set's own sun, a moon, a predawn sky or one oil flame. They test light, shadow and sight lines, not looks; the look comes from the AI pass.
+
+| Set | Frames | Light | What it shows |
+|---|---|---|---|
+| Farmer's village | V1–V10 (all but V8 by day) | V1 predawn; V5/V6 sunrise sun at 80° / 4°; V8 moon in the south-west | The girl's path from the gate in shadowless blue; the village above the well; the night walk past the well, chalk path pale in moonlight |
+| Aphek camp | A1, A3 (frames 1 and 360), A4 (frame 400), A7, A9 | Late afternoon from the west (280° / 20°) | Wounded carried up the slope with the plain behind (A1 camera moved: see below); the Ark coming in; the battle 1.2 km out with Aphek beyond |
+| Shiloh by the gate | S1, S3 | Late afternoon (255° / 18°) | Eli from behind facing the road; his face lit from his right, the old wall behind |
+| Mizpah and the stone | M3, M4, M8, D1 (frames 1 and 96), M9, D2 | M3 overcast; D1/M9 predawn | Samuel and the Philistine line in one frame under a flat grey sky; the stone on the empty ridge road before sunrise |
+| Dagon at Ashdod | T1, T2, T4, T5, T6, T7 | Early sun 82° / 10° down the axis | **The shaft from the doors lands on the fallen statue**, the servants' shadows thrown down the hall; the head and palms on the threshold against the bright doorway |
+| Shiloh sanctuary | SH1, SH2 | One 6 W oil flame, sky almost black | The flame on the seven-spout bowl; the light dies within 3–4 m, the boy just readable |
+| King's kitchen | K1 (frame 96) | Mid-morning 160° / 45° through the high openings | Her face between two backs at the end of the track. **The shafts don't read without haze**: the AI pass must ask for "dust and smoke in the light shafts" |
+
+## Changes the studies forced
+
+- **Aphek A1 (01-043):** inside the baggage ring the baggage fills the frame, and from eye level the convex top of the slope hides the men coming up. The camera now stands just outside the ring, 4 m up on a rock at the brow (`aphek_israelite_camp.py`, set file §7).
+- **Village V1 (O1):** lit as predawn, matching the set file (the sun breaks as she reaches the well).
+
+## Added later the same day
+
+Cameras for six shots that had none (01-051, 01-060, 01-061, 01-063, 01-080, 01-165); the full shot-to-camera table is `blender/sets/ep01-new-sets-cameras.md`. The GPU was still at 100 % (ComfyUI), so these are CPU Cycles too.
+
+## Follow moves and the cold open
+
+The follow moves for 01-045/046 (the Ark's entry) and 01-163 (Samuel's walk) are keyed; frames are named `_f0001` etc. Village cameras V2–V10 added, including O1b: **the sunrise shaft through the east door lands on the barley jar** only after the jar was moved out of the broad room (the partition blocks it there; ray-checked).
+
+## Full pass
+
+All 34 frames re-rendered in one pass on 2026-12-19, CPU Cycles, 192 s in all, no errors. The GPU was at 100 % (training queued by the parent session), so no Eevee.
+
+## Not done
+
+- Eevee versions: **queued by the parent session, which owns the GPU queue** (no watcher of ours runs). Command, from the repo root: `for s in farmer_village_well aphek_israelite_camp shiloh_by_the_gate mizpah_and_the_stone ashdod_dagon_temple shiloh_sanctuary_night royal_kitchen_illustration; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done` (34 frames at 960 × 540 to `blender/previews/light_eevee/`, a few minutes in all; it refuses or stops itself if the GPU is busy).
+- No haze or volumetrics, no textures, no final lighting.
