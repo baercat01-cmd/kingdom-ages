@@ -201,7 +201,7 @@ This is a cross-check of reading copy 6 against `bible/`, `timeline/`, `ep01-con
 ## 6. Still open
 
 1. ~~Cold open O1–O2~~ **Approved by Cody, 2026-12-19 (E01-30)**, with spoken lines and barley as the payment. New footage is needed.
-2. **Run time.** The opening estimate is 3½–4½ minutes. The whole episode needs a fresh read-through clock (E01-12).
+2. **Run time.** The opening estimate is 4–5 minutes. The whole episode needs a fresh read-through clock (E01-12).
 3. **Sinai** gets no shot in §1. Add one wide shot if the read-through has room.
 4. **C1 Abiah or Abijah** and **C2 the translation rule**: decisions for Cody (§5).
 5. **Farmer’s name.** He is still unnamed. That is fine for Ep 1. Decide before he speaks again in later episodes.
