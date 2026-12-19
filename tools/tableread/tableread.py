@@ -28,7 +28,7 @@ VOICES = {
     "JONATHAN": [("am_liam", 1.05)], "UNCLE": [("bm_fable", 1.05)],
     "MAN AT THE TOMB": [("am_eric", 1.0)], "MAN WITH THE BREAD": [("am_echo", 1.0)],
     "TOWNSMAN": [("am_eric", 1.02)], "TOWNSMAN 2": [("am_adam", 1.0)], "OLD MAN": [("bm_daniel", 0.95)],
-    "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "COOK": [("am_fenrir", 0.95)], "MAN AT THE WALL": [("am_santa", 1.0)], "ABIAH": [("am_liam", 0.95)], "SECOND MAN AT THE TOMB": [("am_adam", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)], "VOICES": [("am_adam", 1.0), ("am_eric", 0.97)], "ISRAELITES AT MIZPAH": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)], "YOUNG MAN": [("am_puck", 1.0)], "FIRST GIRL": [("af_bella", 1.05)], "SECOND GIRL": [("af_sky", 1.0)], "THIRD GIRL": [("af_nicole", 1.08)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
+    "MAN": [("am_fenrir", 1.0)], "MESSENGER": [("am_echo", 1.08)], "GUEST": [("bm_daniel", 1.0)], "COOK": [("am_fenrir", 0.95)], "MAN AT THE WALL": [("am_santa", 1.0)], "ABIAH": [("am_liam", 0.95)], "ABIJAH": [("am_liam", 0.95)], "LANDOWNER": [("am_santa", 0.95)], "SECOND MAN AT THE TOMB": [("am_adam", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)], "VOICES": [("am_adam", 1.0), ("am_eric", 0.97)], "ISRAELITES AT MIZPAH": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)], "YOUNG MAN": [("am_puck", 1.0)], "FIRST GIRL": [("af_bella", 1.05)], "SECOND GIRL": [("af_sky", 1.0)], "THIRD GIRL": [("af_nicole", 1.08)], "TOWNSWOMAN": [("bf_isabella", 1.05)], "PHILISTINE SOLDIER": [("am_santa", 1.0)], "NEIGHBOUR": [("am_eric", 1.0)],
     "JOEL": [("am_echo", 0.98)], "RICH MAN": [("am_santa", 0.95)], "FARMER": [("am_eric", 0.93)], "HILL FARMER": [("am_adam", 1.05)],
     "EPHRAIM ELDER": [("bm_daniel", 0.95)], "SOUTHERN ELDER": [("am_eric", 0.93)], "BENJAMIN ELDER": [("am_adam", 0.97)],
     "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
@@ -123,25 +123,35 @@ def parse(path):
     Reads two formats: the narrated drafts (**NARR:** / **NAME (AI):** / **PICTURE:** lines) and the
     screenplay drafts (### SLUGLINE, plain action paragraphs, a **NAME** cue line followed by dialogue).
     """
-    ev, act, cont, speaker = [], "Start", None, None
+    ev, act, cont, speaker, narr_block = [], "Start", None, None, False
     lines = open(path, encoding="utf-8").read().splitlines()
     for n, raw in enumerate(lines, 1):
         line = raw.strip()
         if line.startswith("## "):
             if "Notes for production" in line: break
-            act = line[3:].strip(); cont = speaker = None; continue
+            act = line[3:].strip(); cont = speaker = None; narr_block = False; continue
         if not act or act == "Start" or line == "---":
             cont = speaker = None; continue
         if line.startswith("### "):                       # screenplay slugline
+            narr_block = False
             ev.append(["scene", "SCENE", line[4:].strip(), n, act]); cont = speaker = None; continue
         if line.startswith("#"):
             cont = speaker = None; continue
         if speaker is not None:                            # dialogue lines under a **NAME** cue
+            if not line and speaker[0] == "narr" and not speaker[2]:
+                narr_block = True; speaker = None; continue  # "**NARRATOR • DIRECTION**" then a blank: a narration block
             if line:
                 if speaker[2]: speaker[2] += " "
                 speaker[2] += clean(line); continue
             ev.append(speaker[:]); speaker = None; continue
-        cue = re.match(r"^\*\*([A-Z][A-Z0-9 '\-]*?)(?:\s*\((?:V\.O\.|O\.S\.)\))?\*\*(?:\s*\*\([^)]*\)\*)?\s*$", line)
+        if narr_block:  # paragraphs are narration, "> " lines are the picture under it, until the next cue
+            if line.startswith("**"):
+                narr_block = False
+            else:
+                if line and not line.startswith((">", "-", "|")):
+                    ev.append(["narr", "NARR", clean(line), n, act])
+                continue
+        cue = re.match(r"^\*\*([A-Z][A-Z0-9 '\-]*?)(?:\s*\((?:V\.O\.|O\.S\.)\))?(?:\s*•[^*]*)?\*\*(?:\s*\*\([^)]*\)\*)?\s*$", line)
         if cue:
             name = cue.group(1).strip()
             kind = "narr" if name in ("NARRATOR", "NARR") else "god" if name == "GOD" else "line"

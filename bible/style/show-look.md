@@ -653,6 +653,18 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 - **Vignette:** barely there.
 - **Export** the 4K master at a high bitrate (well above YouTube's recommended 35–45 Mbps for 2160p SDR H.264) to give the re-encode the best source; it still can't guarantee the grain survives, so keep the private-upload test; 9:16 clips are reframed from the same graded master (2.4).
 
+### 9.7 Look v1: the locked preset for every character still (2026-12-19)
+
+Every character image (training sets, test sheets, scene stills) is made in **Look v1**. Full spec and the reasons behind it: `character-pipeline.md` § Look v1. In short:
+
+- Z-Image Turbo bf16 (weights fp8_e4m3fn), 12 steps, res_multistep / simple, cfg 1, shift 3, 1344×768; the character's face model at strength 0.7.
+- The realism block, the set rules and the costume in full, all in **positive wording only** (9.1): say what is there.
+- Night shots swap in the firelight block (3.4).
+- The film finish after every render (`tools/film_finish.py`).
+- Tools: `tools/look.py` (renders a shot list), `tools/comfy/look_v1_api.json` (the workflow), `tools/film_finish.py`.
+
+A change to the look is a new version (Look v2), approved by Cody, never an edit in place: images made in v1 must stay matchable.
+
 ---
 
 ## 10. Decisions and open questions
@@ -680,6 +692,7 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 ### 10.3 Decided 2026-12-19
 
 1. **Translation (C2 / E01-29).** Cody had Claude choose, and Claude took the recommended option: KJV-only cards, our own close rendering for voiced lines, and "the LORD" throughout (§8.4). Logged in `seasons/season-1/ep01-bible-fixes-v1.md` §5. To change it, edit both places.
+2. **Look v1 locked** (Cody's go, 2026-12-19): the preset in §9.7 and `character-pipeline.md`. Changes become Look v2.
 
 ---
 

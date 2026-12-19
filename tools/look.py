@@ -27,6 +27,12 @@ FINISHED = Path(r"C:/Users/baerc/KingsData/look")
 REALISM = ("candid documentary photograph, caught mid-moment, off-centre framing, natural light, 35mm film, "
            "slightly soft lens, real weathered skin with sun damage and age spots, unretouched, flat natural light, "
            "ordinary and imperfect, slightly asymmetric face, natural uneven hair")
+# Night (show-look.md 3.4): fire is the only key, most of the frame is black, never a blue grade.
+# ponytail: a shot line containing "night" swaps the light words; add a flag only if a day shot ever says "night".
+REALISM_NIGHT = ("candid documentary photograph, caught mid-moment, off-centre framing, 35mm film, slightly soft lens, "
+                 "lit only by the small warm flame of a clay oil lamp, warm firelight on one side of the face, "
+                 "the rest of the frame falls into deep black shadow, coarse film grain, real weathered skin with "
+                 "sun damage and age spots, unretouched, ordinary and imperfect, slightly asymmetric face, natural uneven hair")
 SET_RULES = ("ancient Iron Age hill-country village of rough mud-plastered houses with flat roofs made of wooden beams "
              "covered with packed clay and a low mud parapet, small square openings with wooden shutters, "
              "lamps are small open saucer-shaped clay oil lamps; clothing is coarse hand-woven matte wool and linen, "
@@ -80,7 +86,7 @@ if __name__ == "__main__":
         if "|" in line and "x" in line.split("|", 1)[0]:
             size, text = [x.strip() for x in line.split("|", 1)]
             w, h = map(int, size.split("x"))
-        prompt = ", ".join(x for x in (text, a.costume, REALISM) if x) + "; " + SET_RULES
+        prompt = ", ".join(x for x in (text, a.costume, REALISM_NIGHT if "night" in text.lower() else REALISM) if x) + "; " + SET_RULES
         for _ in range(a.seeds):
             seed = a.seed if a.seed is not None else random.randrange(2**31)
             t0 = time.time()

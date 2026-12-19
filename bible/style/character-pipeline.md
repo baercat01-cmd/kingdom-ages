@@ -21,15 +21,16 @@
 
 Large files (raw sets, checkpoints) stay out of the repo (disk is tight); only shot lists, captions, sheets and reports are committed.
 
-## Look v1 (proposal, awaiting Cody's approval)
+## Look v1 (locked 2026-12-19, Cody's go; summary in `show-look.md` §9.7)
 
 Built from what worked on Samuel (realism tests, `training/samuel-old/realism-*.jpg`).
 
 - **Base model:** Z-Image Turbo **bf16** (`z_image_turbo_bf16.safetensors`, weight_dtype `fp8_e4m3fn`). Not the nvfp4 file: on nvfp4 the face model barely takes.
 - **Settings:** 12 steps, res_multistep / simple, cfg 1, shift 3, 1344×768 (16:9) unless a shot says otherwise.
 - **Face model:** `LoraLoaderModelOnly` between the base and ModelSamplingAuraFlow, **strength 0.7**.
-- **Realism block** (appended to every prompt): *candid documentary photograph, caught mid-moment, off-centre framing, natural light, 35mm film, slightly soft lens, real skin with sun damage and age spots, not retouched, no beauty lighting, ordinary and imperfect, slightly asymmetric face, natural uneven hair.*
-- **Costume named in full** in every prompt, with the material: *coarse hand-woven wool, matte, not towelling.*
+- **Realism block** (appended to every prompt): *candid documentary photograph, caught mid-moment, off-centre framing, natural light, 35mm film, slightly soft lens, real weathered skin with sun damage and age spots, unretouched, flat natural light, ordinary and imperfect, slightly asymmetric face, natural uneven hair.* The exact text lives in `tools/look.py`.
+- **Night block** (any shot line containing "night"; `show-look.md` §3.4): the light words become *lit only by the small warm flame of a clay oil lamp, warm firelight on one side of the face, the rest of the frame falls into deep black shadow, coarse film grain.* Fire is the only key; never a blue grade.
+- **Costume named in full** in every prompt, with the material: *coarse hand-woven wool with a matte, visible weave.*
 - **Set rules** (appended): rough mud-plastered houses with flat roofs of wooden beams under packed clay and a low mud parapet; small square openings with wooden shutters; open saucer clay lamps; coarse hand-woven matte wool and linen; knee-length tunic, bare legs below the knee, plain sandals or bare feet.
 - **Positive wording only.** Z-Image runs at cfg 1, with no negative guidance, so a phrase like "no tiled roofs" *adds* tiles (first Look v1 test, `training/look-v1-proposal.jpg`). Prompts say what is there; the reject list is for screening, never for the prompt.
 - **Film finish** (`tools/film_finish.py`, after every render): blacks lifted to 4%; 35% blend with a 1.1 px blur; faint warm halation on highlights; luminance grain σ 0.035.
@@ -38,6 +39,8 @@ Built from what worked on Samuel (realism tests, `training/samuel-old/realism-*.
 ## Screening (step 5)
 
 **Face match:** OpenCV YuNet detector (MIT) + SFace recogniser (Apache-2.0), CPU. **Not InsightFace** (non-commercial licence). Cosine similarity of each image's face to the stage reference. Starting threshold 0.45 (SFace's own same-person line is 0.363); calibrate per character on the first approved sheet and record the number in the character file. Profiles and backs of heads score low or NOFACE by nature: those shots are judged by the checklist only.
+
+**First calibration (2026-12-19; Saul, Kish, the servant).** Same person: 0.65–0.91 for front and three-quarter shots, 0.50–0.55 for profiles. Different people: 0.17–0.41, **except relatives:** Kish against Saul's reference scores 0.50, above the threshold. So always screen with `--others` (the references of relatives and the other leads in the same scenes): an image that scores at least as high against another reference is marked `CLOSER` and rejected. Detection runs on a 640 px copy (YuNet misses faces that fill a large frame). Reports: `training/<char>/face-match.csv`.
 
 **Rule checklist** (each image; any fail = reject):
 1. One person in frame (unless the shot is a pair test).

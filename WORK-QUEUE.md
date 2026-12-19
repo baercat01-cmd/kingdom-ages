@@ -13,33 +13,36 @@ The shared list of open work toward production, so the laptop never sits idle. E
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | in progress |
-| Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | waiting (after Q-001) |
+| Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | queued (render-queue: q001-kish-elder-training, q001-saul-servant-training) |
+| Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | queued (render-queue: q002-eevee-*, 7 jobs; runs after the q001 jobs) |
 | Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
-| Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | | open (after Q-003, or read the file on the branch) |
+| Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | `claude/look-v1-saul` | done (2026-12-19: 51 rows get set, camera, lens and a BLENDER note; the cold-open rows O1–O3, including O1b, are not in the CSV yet, so their cameras wait in the table) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
-| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (needs the two OpenCV Zoo model files: download needs Cody's go) | Cody, CPU | | waiting (Cody: download) |
-| Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | | open |
+| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | `claude/look-v1-saul` | done (2026-12-19: every face passes, none closer to Saul; backs and one profile judged by eye; `training/*/face-match.csv`) |
+| Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | `claude/look-v1-saul` | done (2026-12-19: cold open 5:04, hearing 4:09 against V5's 2:36, `ep01-review-v6/rehearsal-v6/`) |
 
 ## Cast and look
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-101 | Lock Look v1 (preset plus film-finish script, in show-look) | Cody | | waiting (Samuel realism sign-off) |
+| Q-101 | Lock Look v1 (preset plus film-finish script, in show-look) | Cody | `claude/look-v1-saul` | done (2026-12-19, f1e276e; show-look §9.7) |
 | Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
 | Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
-| Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | waiting (Q-101) |
+| Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | open (Saul first: Q-106) |
+| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | waiting (Cody: approve `training/saul-chosen/contact-sheet.jpg`, then train) |
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-201 | Ep 2 sets: build every unbuilt place in `ep02-shots-summary.md` "Sets and places not built" (feast hall, Gibeah street + high place + Philistine post, oak of Tabor, Rachel's tomb road, Mizpah 1 Sam 10 assembly and baggage lines, Gilead village and Jabesh, Saul's roof, the roads) | CPU | `claude/ep02-sets` | in progress |
-| Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | | waiting (Q-201) |
-| Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
-| Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
-| Q-205 | Ep 2 table read retime against draft 7 | CPU | | open |
+| Q-201 | Ep 2 sets: build every unbuilt place in `ep02-shots-summary.md` "Sets and places not built" (feast hall, Gibeah street + high place + Philistine post, oak of Tabor, Rachel's tomb road, Mizpah 1 Sam 10 assembly and baggage lines, Gilead village and Jabesh, Saul's roof, the roads) | CPU | `claude/ep02-sets` | done (2026-12-19, d2127b3: five sets, E02-01–05 in `seasons/season-1/ep02-DECISIONS.md`; cameras for every shot in `blender/sets/ep02-sets-cameras.md`; waiting on Q-207 to reach main) |
+| Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | `claude/ep02-sets` | in progress |
+| Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | done (2026-12-19: 43 frames, `blender/previews/light/README.md` on the branch) |
+| Q-204 | Eevee pass of the Ep 2 light studies | GPU | `claude/ep02-sets` | queued (render-queue: q204-eevee-*, 5 jobs in the detached worktree `KingsData\wt-ep02-sets`; output stays there until someone commits it) |
+| Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
+| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | | open |
+| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
 
 ## Episode 3 and later
 
