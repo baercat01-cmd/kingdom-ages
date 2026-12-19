@@ -35,7 +35,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
-| Q-207 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | open (for the Ep 2 sets session) |
+| Q-208 | Visual review 2026-12-19, Ep 2 cameras. **Blocks:** Ramah 02-004 oil insert shows only sky (A3 aims at standing head height while Saul bends); Ramah 02-067 portion insert loses the board; Rachel's tomb 02-110 two men 2.98 m apart, only one reads. **Fixes:** Mizpah 02-240 gap filled by rear rank, 02-249 pack hides Saul's eyes; road 02-119 three bearers hidden by Saul's back; Gibeah 02-140 spear does not read; Ramah 02-061 post hides the servant; 02-259 no open scroll for the reed; Jabesh 02-275/276 still reads as day | CPU | `claude/ep02-sets` | open (for the Ep 2 sets session) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | `claude/ep02-sets` | queued (render-queue: q204-eevee-*, 5 jobs in the detached worktree `KingsData\wt-ep02-sets`; output stays there until someone commits it) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
 | Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | `claude/ep02-sets` | done (2026-12-19, 85475e3: 22:34, not 27:16: the read's extra time is the voice reading stage directions; six short lines lengthened; `ep02-shots-summary.md`) |
-| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
+| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19) |
 
 ## Episode 3 and later
 
