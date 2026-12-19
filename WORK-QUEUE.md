@@ -18,17 +18,18 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
 | Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | | open (after Q-003, or read the file on the branch) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
-| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (needs the two OpenCV Zoo model files: download needs Cody's go) | Cody, CPU | | waiting (Cody: download) |
+| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | | open |
 | Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | | open |
 
 ## Cast and look
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-101 | Lock Look v1 (preset plus film-finish script, in show-look) | Cody | | waiting (Samuel realism sign-off) |
+| Q-101 | Lock Look v1 (preset plus film-finish script, in show-look) | Cody | `claude/look-v1-saul` | done (2026-12-19, f1e276e; show-look §9.7) |
 | Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
 | Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
-| Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | waiting (Q-101) |
+| Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | open (Saul first: Q-106) |
+| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | in progress |
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
