@@ -138,6 +138,7 @@ camera("A5_047_young_man", (-26, 6, 1.5), (-35, 8, 1.1), 50)
 camera("A6_048_shout", (0, -52, 4.0), (0, 0, 1.0), 24)
 camera("A7_049_battle_from_spur", (-52, 0, 1.6), (-1200, 0, PLAIN_Z), 200)
 camera("A8_050_ark_taken", (PX + 5, 6, PZ + 1.0), (PX, 0, PZ + .6), 35)
+camera("A9_051_foreign_hands_on_poles", (PX + 1.0, -1.7, PZ + .7), (PX + .3, -.47, PZ + .05), 85)  # added for the CSV shot list
 camera("TOP_camp", (0, 0, 150), (0, 0, 0), 50, ortho_scale=120)
 sun("Sun_late_afternoon_west", 280, 20)
 sc.camera = bpy.data.objects["A1_043_wounded_up_slope"]

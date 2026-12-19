@@ -27,18 +27,25 @@ SPECS = {
     "aphek_israelite_camp": (["PLAIN_ark_taken"], [
         ("A1_043_wounded_up_slope", [], "day", 1),
         ("A3_045_ark_in", [], "day", 1),
-        ("A7_049_battle_from_spur", [], "day", 1)]),
+        ("A7_049_battle_from_spur", [], "day", 1),
+        ("A9_051_foreign_hands_on_poles", ["PLAIN_ark_taken"], "day", 1)]),
     "shiloh_by_the_gate": (["S_runner_arrives", "S_runner_at_eli"], [
         ("S1_052_eli_from_behind", ["S_runner_arrives"], "day", 1),
         ("S3_054_eli_face", ["S_runner_at_eli"], "day", 1)]),
     "mizpah_and_the_stone": (["MIZPAH_1056", "STONE_1056_new", "STONE_1038_day2"], [
         ("M3_079_toward_samuel_and_line", ["MIZPAH_1056"], "overcast", 1),
+        ("M4_080_crying_out", ["MIZPAH_1056"], "overcast", 1),
+        ("M8_084_raising", ["STONE_1056_new"], "overcast", 1),
         ("D1_163_ridge_road_first_light", ["STONE_1038_day2"], "predawn", 1),
-        ("M9_085_D2_164_hand_on_stone", ["STONE_1038_day2"], "predawn", 1)]),
+        ("M9_085_D2_164_hand_on_stone", ["STONE_1038_day2"], "predawn", 1),
+        ("D2_165_samuel_face", ["STONE_1038_day2"], "predawn", 1)]),
     "ashdod_dagon_temple": (["SET_roof", "MORNING1_fallen", "MORNING2_stump", "DAGON_standing"], [
         ("T1_doors_open_behind_servants", ["SET_roof", "MORNING1_fallen"], "day", 1),
         ("T2_push_in_from_doorway", ["SET_roof", "MORNING1_fallen"], "day", 1),
-        ("T4_head_and_palms_on_threshold", ["SET_roof", "MORNING2_stump"], "day", 1)]),
+        ("T4_head_and_palms_on_threshold", ["SET_roof", "MORNING2_stump"], "day", 1),
+        ("T5_060_wide_push_from_doorway", ["SET_roof", "MORNING1_fallen"], "day", 1),
+        ("T6_061_doors_again_second_morning", ["SET_roof", "MORNING2_stump"], "day", 1),
+        ("T7_063_head_ecu", ["SET_roof", "MORNING2_stump"], "day", 1)]),
     "shiloh_sanctuary_night": (["SET_curtains_above"], [
         ("SH1_145_flame_ecu", ["SET_curtains_above"], "lamp", 1),
         ("SH2_146_boy_by_the_lamp", ["SET_curtains_above"], "lamp", 1)]),

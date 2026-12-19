@@ -124,11 +124,13 @@ camera("M2_078_fasting_summit", (34, 26, 1.6), (-20, 0, 1.0), 35)
 M3_EYE = (-20.0, 2.0, 6.0)  # raised: a rock or a roof behind the crowd
 camera("M3_079_toward_samuel_and_line", M3_EYE, (-200, 0, -25), 135)  # aimed between the two angles
 camera("M5_081_lamb", (ALTAR[0] + 1, 7, 1.6), (ALTAR[0], 0, 1.0), 35)
+camera("M4_080_crying_out", (ALTAR[0] + 3.5, 1.0, 1.6), (-25, 0, 1.5), 35)  # CSV 01-080: into the faces, Samuel behind camera
 camera("M6_082_thunder_west", (25, 0, .6), (-400, 0, 70), 24)
 camera("M7_083_line_breaks", (-92, 10, zm(-92, 10) + 1.6), (LINE_X + 40, 0, zm(LINE_X + 40, 0) + 1), 135)
 camera("M8_084_raising", (SX + 8, SY + 4, ZS + 1.6), (SX, SY, ZS + 1.0), 35)
 camera("M9_085_D2_164_hand_on_stone", (SX + 1.3, SY - 1.2, ZS + 1.45), HOLLOW, 50)
 camera("D1_163_ridge_road_first_light", (1.0, SY + 30, ZS + 1.6), (SX + 1, SY, ZS + 1.2), 35)
+camera("D2_165_samuel_face", (SX - .2, SY + 1.6, ZS + 1.55), (SX + .62, SY + .05, ZS + 1.55), 85)  # CSV 01-165: his face past the stone
 camera("D3_166_hand_ecu", (SX + .75, SY + .45, ZS + 1.3), HOLLOW, 100)
 camera("TOP_mizpah", (-150, 0, 300), (-150, 0, 0), 50, ortho_scale=760)
 camera("TOP_stone", (SX, SY, 30), (SX, SY, 0), 50, ortho_scale=12)

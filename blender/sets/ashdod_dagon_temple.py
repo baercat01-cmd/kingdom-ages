@@ -87,6 +87,9 @@ camera("T1_doors_open_behind_servants", (9.0, .3, 1.6), (-7.0, -.15, .3), 35)
 camera("T2_push_in_from_doorway", (3.5, 0, 1.5), (-7.0, -.15, .3), 50)
 camera("T3_servant_from_inside", (-3, 1.8, 1.0), (5.2, .6, 1.55), 50)
 camera("T4_head_and_palms_on_threshold", (-.9, .55, .35), (.45, -.05, .15), 50)
+camera("T5_060_wide_push_from_doorway", (4.8, 0, 1.6), (-7.0, -.15, .3), 28)       # CSV 01-060: WS 28
+camera("T6_061_doors_again_second_morning", (9.0, .3, 1.6), (-7.0, -.15, .3), 35)  # CSV 01-061: as T1, second morning
+camera("T7_063_head_ecu", (-1.4, .4, .35), (.45, -.05, .15), 85)                   # CSV 01-063: ECU 85
 camera("TOP_plan", (-2.5, 0, 30), (-2.5, 0, 0), 50, ortho_scale=28)
 sun("Sun_early_morning", SUN_AZ, SUN_EL)
 sc.camera = bpy.data.objects["T1_doors_open_behind_servants"]
