@@ -45,7 +45,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | `claude/ep02-sets` | queued (render-queue: q204-eevee-*, 5 jobs in the detached worktree `KingsData\wt-ep02-sets`; output stays there until someone commits it) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
 | Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | `claude/ep02-sets` | done (2026-12-19, 85475e3: 22:34, not 27:16: the read's extra time is the voice reading stage directions; six short lines lengthened; `ep02-shots-summary.md`) |
-| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (no longer needs Cody: merge to main by default, README rule 2026-12-19) |
+| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | render-queue session | done (2026-12-19, merged by default on Cody's word) |
 
 ## Episode 3 and later
 
