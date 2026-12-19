@@ -36,16 +36,20 @@ The shared list of open work toward production, so the laptop never sits idle. E
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-201 | Ep 2 sets: build every unbuilt place in `ep02-shots-summary.md` "Sets and places not built" (feast hall, Gibeah street + high place + Philistine post, oak of Tabor, Rachel's tomb road, Mizpah 1 Sam 10 assembly and baggage lines, Gilead village and Jabesh, Saul's roof, the roads) | CPU | `claude/ep02-sets` | in progress |
-| Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | | waiting (Q-201) |
-| Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
-| Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
+| Q-201 | Ep 2 sets: build every unbuilt place in `ep02-shots-summary.md` "Sets and places not built" (feast hall, Gibeah street + high place + Philistine post, oak of Tabor, Rachel's tomb road, Mizpah 1 Sam 10 assembly and baggage lines, Gilead village and Jabesh, Saul's roof, the roads) | CPU | `claude/ep02-sets` | done (2026-12-19, d2127b3: five sets, E02-01–05 in `seasons/season-1/ep02-DECISIONS.md`; cameras for every shot in `blender/sets/ep02-sets-cameras.md`; waiting on Q-207 to reach main) |
+| Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | `claude/ep02-sets` | done (2026-12-19, d61afe4: 190 shots, every camera checked in its .blend; 02-281 set to dawn) |
+| Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | done (2026-12-19: 43 frames, `blender/previews/light/README.md` on the branch) |
+| Q-204 | Eevee pass of the Ep 2 light studies | GPU | `claude/ep02-sets` | queued (render-queue: q204-eevee-*, 5 jobs in the detached worktree `KingsData\wt-ep02-sets`; output stays there until someone commits it) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
-| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | | open |
+| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | `claude/ep02-sets` | done (2026-12-19, 85475e3: 22:34, not 27:16: the read's extra time is the voice reading stage directions; six short lines lengthened; `ep02-shots-summary.md`) |
+| Q-207 | Merge branch `claude/ep02-sets` (Ep 2 sets E02-01–05, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
 
 ## Episode 3 and later
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-301 | Ep 3 "Jabesh" (1 Sam 11–12): beats, continuity and script draft from `outline.md` | CPU | | open |
-| Q-302 | Ep 3 shot list and sets, after Q-301 | CPU | | waiting (Q-301) |
+| Q-301 | Ep 3 "Jabesh" (1 Sam 11–12): beats, continuity and script draft from `outline.md` | CPU | `claude/ep03-script` | done (2026-12-19, eb71ad4: `ep03-script.md` draft 1, beats, continuity, E03-01–10 in `ep03-DECISIONS.md`) |
+| Q-302 | Ep 3 sets: Bezek, the Jordan ford at night, Gilgal with its ring of stones, an Ephraim village threshing floor (`ep03-continuity.md` Sets); then the shot list | CPU | `claude/ep03-script` | in progress (the shot list after Q-304) |
+| Q-303 | Ep 3 fact pass and script-doctor pass (`writing.md` §7) on `ep03-script.md` draft 1 (branch `claude/ep03-script`) | CPU | | open (Codex suits it) |
+| Q-304 | Ep 3 table read of draft 1 (`tools/tableread/`; new roles NAHASH, ELDER OF JABESH, MESSENGER OF JABESH, MAN OF ISRAEL fall back to one voice) | CPU | `claude/ep03-script` | in progress |
+| Q-305 | Merge branch `claude/ep03-script` into main | Cody | | waiting (Cody's go for main; after Q-303) |
