@@ -37,6 +37,20 @@ Each fix now has a check printed on build.
 
 - **Decided on the criteria, reversible:** the draft 7 table read (27:16) is not stretched onto the picture. The TTS read spends 16:57 reading stage directions; only the spoken cues (10:19) time anything, and the planned spoken shots (12:00) already hold them, apart from six one-word or short lines lengthened by a second (02-006, 186, 204, 210, 220, 250). The plan goes from 22:28 to 22:34. Runner-up: scale every scene to its read time (27:56), rejected because it squeezed the planned holds (the drum stopping, 02-233; the long reaction shots) to fit the read of their stage directions.
 
+## Faces (Q-105, 2026-12-19; waiting on Cody)
+
+One Codex portrait per character (pipeline step 2), finished in Look v2, in `concept-art/ep02/<id>-ref-v1.png`, with the prompt beside each one. Scores against the five leads are in `face-screen.csv` there. Attempts that were dropped stay outside the repo in `KingsData\codex\ep02-faces\first|second|third\`.
+- **The extras' faces were decided on the criteria** (speaking extras get a fixed face, `ep02-shots-summary.md`; variety is on purpose, `character-pipeline.md` "Crowds and extras"; `israelites-iron-i` §1 range; no extra scores ≥ 0.45 against a lead). Each one is built to differ from the others in age, build and hair:
+  - the cook: heavy, about 55, round jowly face;
+  - the tomb speaker: wiry, about 55, flat nose, iron-grey hair;
+  - the second tomb man: plump, about 38, a moon face;
+  - the bread man: stocky, about 40, short greying hair;
+  - the man at the wall: gaunt, about 30, cropped hair, a broken nose.
+- **Redone for being too close to a lead.** The first pass gave long dark hair and a beard to four of the extras, and SFace put them near Saul or Jonathan (0.45–0.53). The second tomb man was near the servant, and then near Jonathan. The fix was short or cropped hair and different face shapes, not a different style.
+- **Nahash stays at 0.46 against Saul and Kish** on every try (0.59, 0.48, 0.46). A heavy-bearded big man seems to land near Saul for SFace, much as Kish and Saul score 0.50. He is kept, and flagged for Cody.
+- **The uncle's missing upper-left canine** was added by a Codex edit (a 9×10 px retouch) after the generation showed full teeth.
+- Codex's style reference was `servant-ref-v1.png` finished in v2, with an instruction not to copy his face. No local GPU was used.
+
 ## Still open
 
 - 02-010 to 02-013 reuse Ep 1's Day B road recipe; no camera here.
