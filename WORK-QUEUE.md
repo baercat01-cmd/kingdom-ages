@@ -10,7 +10,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 - **Status values:** `open`, `claimed`, `in progress`, `waiting (reason)`, `done (…)`.
 
 ## Episode 1
-| Q-008 | Visual review 2026-12-19 (`reviews/visual-2026-12-19.md`), Ep 1 previews: Beersheba 01-006 reverse and plan export the same pixels as 01-005; Shiloh S4 ground ends above white space; Aphek A7 battle unreadable at delivery size; village V6 hides the landowner's yard | CPU | claude/determined-saha-64051e | claimed |
+| Q-008 | Visual review 2026-12-19 (`reviews/visual-2026-12-19.md`), Ep 1 previews: Beersheba 01-006 reverse and plan export the same pixels as 01-005; Shiloh S4 ground ends above white space; Aphek A7 battle unreadable at delivery size; village V6 hides the landowner's yard | CPU | claude/determined-saha-64051e | done (2026-12-19, branch `claude/determined-saha-64051e`, E01-42: Beersheba previews render each camera at its marker frame, 005/006/plan hashes differ; Shiloh ground past S4; Aphek A7 battle blocked; V6 raised 5 m with a yard gate; CPU Cycles light studies redone for Aphek, village and Shiloh gate. Eevee versions of the changed studies (Q-002 jobs) are now stale) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|

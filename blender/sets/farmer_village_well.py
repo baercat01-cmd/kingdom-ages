@@ -13,7 +13,7 @@ import bpy
 from mathutils import Vector
 
 C.PALETTE.update(chalk=(0.78, 0.74, 0.64), girl=(0.85, 0.55, 0.65), farmer=(0.55, 0.40, 0.25),
-                 lmen=(0.70, 0.60, 0.20), lime_plaster=(0.82, 0.78, 0.68))
+                 lmen=(0.70, 0.60, 0.20), lime_plaster=(0.62, 0.52, 0.40))  # mid tone: apart from the chalk below and the houses behind
 sc = reset("Village_Well")
 set_root("VILLAGE_root", 0)
 
@@ -102,7 +102,7 @@ house("Land_second", 38, 46, -28, -20, -24, t=.6)
 LAND_GATE = (36.0, 2.0)  # centre x and width of the yard gate, in the south wall, facing down the slope to the well (V6)
 gx0, gx1 = LAND_GATE[0] - LAND_GATE[1] / 2, LAND_GATE[0] + LAND_GATE[1] / 2
 for i, (x0, x1, y0, y1) in enumerate([(24, gx0, -6.6, -6), (45.4, 46, -20, -6), (24, 24.6, -20, -6), (gx1, 46, -6.6, -6)]):
-    box(f"Land_yard_wall{i}", x0, x1, y0, y1, 0, 1.6, "lime_plaster")  # the only plastered yard wall: pale against the houses
+    box(f"Land_yard_wall{i}", x0, x1, y0, y1, 0, 1.6, "lime_plaster")  # the only plastered yard wall
 for i, x in enumerate((gx0 - .5, gx1)):  # gateposts, a little higher than the wall
     box(f"Land_gatepost{i}", x, x + .5, -6.8, -5.8, 0, 2.1, "limestone")
 box("Land_gate_leaf", gx0, gx0 + .12, -6.0, -4.4, 0, 1.6, "wood")  # one leaf standing open into the yard
