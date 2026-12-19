@@ -1,0 +1,906 @@
+{
+"title": "ep01-v6-hearing",
+"mp3": "ep01-v6-hearing.mp3",
+"cues": [
+{
+"t": 0.0,
+"dur": 6.41,
+"kind": "narr",
+"who": "NARR",
+"text": "About three thousand years ago, in the days of Samuel, Israel had no king.",
+"line": 8,
+"act": "Before Israel had a king"
+},
+{
+"t": 6.41,
+"dur": 7.24,
+"kind": "narr",
+"who": "NARR",
+"text": "For much of his life, Samuel had traveled from town to town as a judge, settling disputes among the people.",
+"line": 10,
+"act": "Before Israel had a king"
+},
+{
+"t": 13.65,
+"dur": 6.68,
+"kind": "narr",
+"who": "NARR",
+"text": "Now Samuel was an old man. And in the south, a farmer had come to Beersheba to ask for justice.",
+"line": 14,
+"act": "Before Israel had a king"
+},
+{
+"t": 20.33,
+"dur": 4.85,
+"kind": "narr",
+"who": "NARR",
+"text": "His father had dug a well. Now another man claimed the ground it stood on.",
+"line": 16,
+"act": "Before Israel had a king"
+},
+{
+"t": 25.18,
+"dur": 9.84,
+"kind": "narr",
+"who": "NARR",
+"text": "Long before there was a people called Israel, another man stood here in Beersheba with a complaint about a well. He took it to the king of Gerar.",
+"line": 18,
+"act": "Before Israel had a king"
+},
+{
+"t": 35.01,
+"dur": 1.84,
+"kind": "narr",
+"who": "NARR",
+"text": "His name was Abraham.",
+"line": 20,
+"act": "Before Israel had a king"
+},
+{
+"t": 36.85,
+"dur": 8.6,
+"kind": "narr",
+"who": "NARR",
+"text": "God had called him away from his home and his family, and promised to make a great nation of him. Abraham went to the land of Canaan.",
+"line": 22,
+"act": "Before Israel had a king"
+},
+{
+"t": 45.44,
+"dur": 5.64,
+"kind": "narr",
+"who": "NARR",
+"text": "The king’s name was Abimelech. His servants had taken a well that Abraham had dug.",
+"line": 24,
+"act": "Before Israel had a king"
+},
+{
+"t": 51.09,
+"dur": 11.34,
+"kind": "narr",
+"who": "NARR",
+"text": "When the two men made peace, Abraham set seven ewe lambs apart from the rest of his flock. He asked the king to take them as witness that he had dug the well.",
+"line": 26,
+"act": "Before Israel had a king"
+},
+{
+"t": 62.43,
+"dur": 12.5,
+"kind": "narr",
+"who": "NARR",
+"text": "Abraham had a son, Isaac. And years later, in the valley of Gerar, Isaac opened up wells his father's servants had dug. After Abraham died, the wells had been filled with earth.",
+"line": 30,
+"act": "Before Israel had a king"
+},
+{
+"t": 74.93,
+"dur": 5.28,
+"kind": "narr",
+"who": "NARR",
+"text": "Isaac's son was Jacob. And God gave Jacob another name.",
+"line": 32,
+"act": "Before Israel had a king"
+},
+{
+"t": 80.21,
+"dur": 1.17,
+"kind": "narr",
+"who": "NARR",
+"text": "Israel.",
+"line": 34,
+"act": "Before Israel had a king"
+},
+{
+"t": 81.38,
+"dur": 2.71,
+"kind": "narr",
+"who": "NARR",
+"text": "The children of Israel were his family.",
+"line": 36,
+"act": "Before Israel had a king"
+},
+{
+"t": 84.09,
+"dur": 7.3,
+"kind": "narr",
+"who": "NARR",
+"text": "One of his sons, Joseph, was sold into slavery and taken down to Egypt. His father believed him dead.",
+"line": 40,
+"act": "Before Israel had a king"
+},
+{
+"t": 91.39,
+"dur": 12.07,
+"kind": "narr",
+"who": "NARR",
+"text": "Years passed. Joseph came to be the man Pharaoh put in charge of storing up grain against a famine. And when the famine came, people from other lands came to Egypt to buy grain.",
+"line": 42,
+"act": "Before Israel had a king"
+},
+{
+"t": 103.46,
+"dur": 2.75,
+"kind": "narr",
+"who": "NARR",
+"text": "Among them were Joseph's brothers.",
+"line": 44,
+"act": "Before Israel had a king"
+},
+{
+"t": 106.2,
+"dur": 5.12,
+"kind": "narr",
+"who": "NARR",
+"text": "They stood before him. He knew them. They had no idea who he was.",
+"line": 46,
+"act": "Before Israel had a king"
+},
+{
+"t": 111.32,
+"dur": 4.81,
+"kind": "narr",
+"who": "NARR",
+"text": "When at last Joseph told them, he sent them home to bring back his father.",
+"line": 50,
+"act": "Before Israel had a king"
+},
+{
+"t": 116.13,
+"dur": 7.75,
+"kind": "narr",
+"who": "NARR",
+"text": "On the way to Egypt, Jacob stopped here, at Beersheba, and offered sacrifices to the God of his father Isaac.",
+"line": 52,
+"act": "Before Israel had a king"
+},
+{
+"t": 123.88,
+"dur": 9.84,
+"kind": "narr",
+"who": "NARR",
+"text": "Down in Egypt, in the land of Goshen, Joseph went out to meet him. He put his arms around his father's neck and wept a long time.",
+"line": 54,
+"act": "Before Israel had a king"
+},
+{
+"t": 133.72,
+"dur": 6.57,
+"kind": "narr",
+"who": "NARR",
+"text": "Joseph died. So did his brothers, and all that generation. Their children grew into a people.",
+"line": 58,
+"act": "Before Israel had a king"
+},
+{
+"t": 140.28,
+"dur": 9.03,
+"kind": "narr",
+"who": "NARR",
+"text": "Then a king came to power in Egypt who knew nothing of Joseph. He feared that if war came, the Israelites might join his enemies.",
+"line": 60,
+"act": "Before Israel had a king"
+},
+{
+"t": 149.31,
+"dur": 5.95,
+"kind": "narr",
+"who": "NARR",
+"text": "He set taskmasters over them. They worked in the fields. They mixed mortar and made bricks.",
+"line": 62,
+"act": "Before Israel had a king"
+},
+{
+"t": 155.26,
+"dur": 4.67,
+"kind": "narr",
+"who": "NARR",
+"text": "God heard their cries and sent Moses to bring them out of Egypt.",
+"line": 64,
+"act": "Before Israel had a king"
+},
+{
+"t": 159.93,
+"dur": 10.43,
+"kind": "narr",
+"who": "NARR",
+"text": "When Moses went to Pharaoh, the work got harder. Now the people had to find their own straw. And at the end of the day, they still owed Pharaoh the same number of bricks.",
+"line": 66,
+"act": "Before Israel had a king"
+},
+{
+"t": 170.36,
+"dur": 6.53,
+"kind": "narr",
+"who": "NARR",
+"text": "By then, when Moses spoke to them of freedom, they were so worn down they couldn't listen.",
+"line": 68,
+"act": "Before Israel had a king"
+},
+{
+"t": 176.89,
+"dur": 3.11,
+"kind": "narr",
+"who": "NARR",
+"text": "It took ten plagues before Pharaoh let them go.",
+"line": 72,
+"act": "Before Israel had a king"
+},
+{
+"t": 180.0,
+"dur": 6.2,
+"kind": "narr",
+"who": "NARR",
+"text": "They left in such haste that the dough they carried on their shoulders hadn't had time to rise.",
+"line": 74,
+"act": "Before Israel had a king"
+},
+{
+"t": 186.19,
+"dur": 8.78,
+"kind": "narr",
+"who": "NARR",
+"text": "Pharaoh sent his army after them. And God opened a way through the sea. The children of Israel walked across on dry ground.",
+"line": 76,
+"act": "Before Israel had a king"
+},
+{
+"t": 194.98,
+"dur": 6.48,
+"kind": "narr",
+"who": "NARR",
+"text": "Three days into the wilderness, they still hadn't found water. When they did, it was too bitter to drink.",
+"line": 80,
+"act": "Before Israel had a king"
+},
+{
+"t": 201.45,
+"dur": 5.5,
+"kind": "narr",
+"who": "NARR",
+"text": "God made the water sweet. Later, when they were hungry, he gave them manna to eat.",
+"line": 82,
+"act": "Before Israel had a king"
+},
+{
+"t": 206.95,
+"dur": 4.93,
+"kind": "narr",
+"who": "NARR",
+"text": "At Mount Sinai, God made a covenant with Israel and gave them his law.",
+"line": 84,
+"act": "Before Israel had a king"
+},
+{
+"t": 211.88,
+"dur": 10.87,
+"kind": "narr",
+"who": "NARR",
+"text": "Forty years they spent in the wilderness. Then, under Joshua, they crossed the Jordan into Canaan, the land where Abraham had once pitched his tents.",
+"line": 88,
+"act": "Before Israel had a king"
+},
+{
+"t": 222.75,
+"dur": 8.44,
+"kind": "narr",
+"who": "NARR",
+"text": "In the generations after Joshua, the people turned away from the Lord and served other gods. Enemies came and plundered them.",
+"line": 92,
+"act": "Before Israel had a king"
+},
+{
+"t": 231.19,
+"dur": 5.95,
+"kind": "narr",
+"who": "NARR",
+"text": "The Lord heard them groaning under those who oppressed them. And he raised up judges to deliver them.",
+"line": 94,
+"act": "Before Israel had a king"
+},
+{
+"t": 237.14,
+"dur": 6.5,
+"kind": "narr",
+"who": "NARR",
+"text": "While the judge lived, the Lord was with that judge. When the judge died, the people turned away again.",
+"line": 96,
+"act": "Before Israel had a king"
+},
+{
+"t": 243.64,
+"dur": 13.97,
+"kind": "narr",
+"who": "NARR",
+"text": "We know where one of those judges used to sit. Under a palm tree, between Ramah and Bethel, in the hill country. Her name was Deborah. The people of Israel came up to her to have their disputes settled.",
+"line": 98,
+"act": "Before Israel had a king"
+},
+{
+"t": 257.61,
+"dur": 10.99,
+"kind": "narr",
+"who": "NARR",
+"text": "Generations later, Samuel traveled a circuit every year, hearing cases at Bethel, Gilgal and Mizpah. Then he'd come home to Ramah and judge the people there.",
+"line": 102,
+"act": "Before Israel had a king"
+},
+{
+"t": 268.61,
+"dur": 12.41,
+"kind": "narr",
+"who": "NARR",
+"text": "The farmer waiting here in Beersheba would have his case heard by two judges. Samuel had appointed them himself. They were his sons. Joel, his firstborn, and his younger brother, Abijah.",
+"line": 104,
+"act": "Before Israel had a king"
+},
+{
+"t": 281.02,
+"dur": 13.5,
+"kind": "action",
+"who": "ACTION",
+"text": "On Joel’s name, we find the older brother in a deep red mantle, making room on the stone bench. Abijah settles beside him in indigo. The same narrow border runs along both mantles. Joel has Samuel’s dark eyes and the small rise in the bridge of his nose. Abijah has his father’s long face and high cheekbones. Both brothers incline one ear toward a quiet speaker, just as Samuel does.",
+"line": 107,
+"act": "Before Israel had a king"
+},
+{
+"t": 294.52,
+"dur": 9.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The narrator falls silent. Wind in the courtyard. A staff scrapes in the dirt. Abijah beckons the two men forward.",
+"line": 109,
+"act": "Before Israel had a king"
+},
+{
+"t": 304.02,
+"dur": 0.6,
+"kind": "scene",
+"who": "SCENE",
+"text": "BEERSHEBA • THE OPEN PLACE • DAY",
+"line": 113,
+"act": "The hearing"
+},
+{
+"t": 304.62,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Three witnesses stand behind the farmer. The landowner hands his travelling cloak to his servant, who folds it over one arm. A small leather pouch hangs at the servant’s belt.",
+"line": 115,
+"act": "The hearing"
+},
+{
+"t": 312.12,
+"dur": 9.5,
+"kind": "action",
+"who": "ACTION",
+"text": "At the edge of the hearing, a woman sets down a water jar with a chipped handle. A neighbor keeps a place beside her. Two more petitioners wait farther back. Leave the path to the bench open.",
+"line": 117,
+"act": "The hearing"
+},
+{
+"t": 321.62,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "As the two men approach the bench, the landowner falls into step beside the farmer. He speaks quietly, as if they might still settle this between them.",
+"line": 119,
+"act": "The hearing"
+},
+{
+"t": 327.12,
+"dur": 4.75,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "Send your daughter back in the morning. I’ll tell my men to move the stone.",
+"line": 121,
+"act": "The hearing"
+},
+{
+"t": 331.87,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The farmer stops. For the first time he looks directly at him.",
+"line": 124,
+"act": "The hearing"
+},
+{
+"t": 337.37,
+"dur": 1.94,
+"kind": "line",
+"who": "FARMER",
+"text": "And she can draw water?",
+"line": 126,
+"act": "The hearing"
+},
+{
+"t": 339.31,
+"dur": 1.9,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "As much as she can carry.",
+"line": 129,
+"act": "The hearing"
+},
+{
+"t": 341.21,
+"dur": 1.75,
+"kind": "line",
+"who": "FARMER",
+"text": "What will you charge her?",
+"line": 132,
+"act": "The hearing"
+},
+{
+"t": 342.96,
+"dur": 1.81,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "Same as everyone else.",
+"line": 135,
+"act": "The hearing"
+},
+{
+"t": 344.78,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The woman turns to her neighbor. He gives a small nod. She stays to hear the ruling.",
+"line": 138,
+"act": "The hearing"
+},
+{
+"t": 352.28,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The farmer turns to the bench.",
+"line": 140,
+"act": "The hearing"
+},
+{
+"t": 355.78,
+"dur": 3.13,
+"kind": "line",
+"who": "FARMER",
+"text": "He wants me to pay him for water from my own well.",
+"line": 142,
+"act": "The hearing"
+},
+{
+"t": 358.9,
+"dur": 1.62,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "It’s on my land.",
+"line": 145,
+"act": "The hearing"
+},
+{
+"t": 360.52,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Abijah raises a finger. Both men fall quiet.",
+"line": 148,
+"act": "The hearing"
+},
+{
+"t": 366.02,
+"dur": 2.48,
+"kind": "line",
+"who": "ABIJAH",
+"text": "How long has he been taking payment?",
+"line": 150,
+"act": "The hearing"
+},
+{
+"t": 368.5,
+"dur": 7.68,
+"kind": "line",
+"who": "FARMER",
+"text": "A week ago my daughter came home with an empty jar. I went down there myself. His men had rolled a stone over the mouth of the well.",
+"line": 153,
+"act": "The hearing"
+},
+{
+"t": 376.18,
+"dur": 3.24,
+"kind": "line",
+"who": "JOEL",
+"text": "You called it your well. How did it come to be yours?",
+"line": 156,
+"act": "The hearing"
+},
+{
+"t": 379.42,
+"dur": 4.06,
+"kind": "line",
+"who": "FARMER",
+"text": "His father gave mine that piece of ground. My father dug the well.",
+"line": 159,
+"act": "The hearing"
+},
+{
+"t": 383.47,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The landowner draws breath. Joel raises the same finger his brother did.",
+"line": 162,
+"act": "The hearing"
+},
+{
+"t": 388.97,
+"dur": 1.65,
+"kind": "line",
+"who": "JOEL",
+"text": "Let him finish.",
+"line": 164,
+"act": "The hearing"
+},
+{
+"t": 390.62,
+"dur": 6.47,
+"kind": "line",
+"who": "FARMER",
+"text": "I was a boy. I used to empty the baskets for him. By the time I got back down the hill, he’d have another one waiting.",
+"line": 167,
+"act": "The hearing"
+},
+{
+"t": 397.09,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Joel turns an open hand toward the landowner.",
+"line": 170,
+"act": "The hearing"
+},
+{
+"t": 400.59,
+"dur": 6.39,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "His father asked mine for leave to dig. He gave him leave to dig. The land stayed with us.",
+"line": 172,
+"act": "The hearing"
+},
+{
+"t": 406.98,
+"dur": 2.65,
+"kind": "line",
+"who": "ABIJAH",
+"text": "And what was your father to have in return?",
+"line": 175,
+"act": "The hearing"
+},
+{
+"t": 409.63,
+"dur": 3.33,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "Water for his flock. As much as he needed.",
+"line": 178,
+"act": "The hearing"
+},
+{
+"t": 412.96,
+"dur": 1.23,
+"kind": "line",
+"who": "FARMER",
+"text": "That’s right.",
+"line": 181,
+"act": "The hearing"
+},
+{
+"t": 414.19,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "He says it so readily that both brothers look at him.",
+"line": 184,
+"act": "The hearing"
+},
+{
+"t": 417.69,
+"dur": 7.23,
+"kind": "line",
+"who": "FARMER",
+"text": "From where the fig tree stands now, down to the stones. That was the ground he gave us. And his sheep drank first. Even in a dry year.",
+"line": 186,
+"act": "The hearing"
+},
+{
+"t": 424.91,
+"dur": 2.22,
+"kind": "line",
+"who": "JOEL",
+"text": "Who heard him give you the ground?",
+"line": 189,
+"act": "The hearing"
+},
+{
+"t": 427.13,
+"dur": 3.36,
+"kind": "line",
+"who": "FARMER",
+"text": "These three. They were there when the two of them walked the boundary.",
+"line": 192,
+"act": "The hearing"
+},
+{
+"t": 430.49,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "He puts his hand on the oldest man’s shoulder.",
+"line": 195,
+"act": "The hearing"
+},
+{
+"t": 433.99,
+"dur": 2.37,
+"kind": "line",
+"who": "FARMER",
+"text": "This one planted the fig tree.",
+"line": 197,
+"act": "The hearing"
+},
+{
+"t": 436.36,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The neighbor shifts half a step to see the old man. From here the servant’s back hides Joel’s belt.",
+"line": 200,
+"act": "The hearing"
+},
+{
+"t": 441.86,
+"dur": 2.5,
+"kind": "line",
+"who": "ABIJAH",
+"text": "Come up here, then. There’s room by me.",
+"line": 202,
+"act": "The hearing"
+},
+{
+"t": 444.36,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The old man works his way past the farmer. A sandal catches on the foot of the staff. The farmer moves it aside for him.",
+"line": 205,
+"act": "The hearing"
+},
+{
+"t": 451.86,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The landowner leans toward his servant, close enough to speak without raising his voice.",
+"line": 207,
+"act": "The hearing"
+},
+{
+"t": 455.36,
+"dur": 2.6,
+"kind": "line",
+"who": "LANDOWNER",
+"text": "The silver. Give it to Joel.",
+"line": 209,
+"act": "The hearing"
+},
+{
+"t": 457.96,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The servant shifts the folded cloak to his other arm and frees the pouch. He walks the few paces along the side of the bench while the old man finds his footing. We stay wide enough to see where he came from.",
+"line": 212,
+"act": "The hearing"
+},
+{
+"t": 465.46,
+"dur": 1.92,
+"kind": "line",
+"who": "JOEL",
+"text": "You remember the day?",
+"line": 214,
+"act": "The hearing"
+},
+{
+"t": 467.38,
+"dur": 15.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The old man draws breath. The servant’s sleeve crosses the edge of our view. We follow it down. Joel raises his elbow a little. The pouch slips inside the red fold at his belt. Wool drags softly across the leather. The hand comes away empty.",
+"line": 217,
+"act": "The hearing"
+},
+{
+"t": 482.88,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Abijah’s eyes follow the hand back to the landowner. He looks at Joel. Joel settles his arm against his side.",
+"line": 219,
+"act": "The hearing"
+},
+{
+"t": 490.38,
+"dur": 1.53,
+"kind": "line",
+"who": "JOEL",
+"text": "That’s enough.",
+"line": 221,
+"act": "The hearing"
+},
+{
+"t": 491.91,
+"dur": 3.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The old man waits, his mouth still open.",
+"line": 224,
+"act": "The hearing"
+},
+{
+"t": 495.41,
+"dur": 3.29,
+"kind": "line",
+"who": "JOEL",
+"text": "The ground is his. The well goes with the ground.",
+"line": 226,
+"act": "The hearing"
+},
+{
+"t": 498.7,
+"dur": 13.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The woman picks up the jar. Her neighbor starts down the path to the well. She catches his sleeve and holds out an empty palm. He understands. They turn back toward the houses together. The farmer is still trying to speak.",
+"line": 229,
+"act": "The hearing"
+},
+{
+"t": 512.2,
+"dur": 1.77,
+"kind": "line",
+"who": "FARMER",
+"text": "He hasn’t answered you.",
+"line": 231,
+"act": "The hearing"
+},
+{
+"t": 513.97,
+"dur": 2.59,
+"kind": "line",
+"who": "JOEL",
+"text": "I heard you. You had leave to dig.",
+"line": 234,
+"act": "The hearing"
+},
+{
+"t": 516.56,
+"dur": 2.19,
+"kind": "line",
+"who": "FARMER",
+"text": "I said he gave us the ground.",
+"line": 237,
+"act": "The hearing"
+},
+{
+"t": 518.75,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Joel has already turned away. The farmer looks to the end of the bench where Abijah made room for the old man.",
+"line": 240,
+"act": "The hearing"
+},
+{
+"t": 524.25,
+"dur": 2.48,
+"kind": "line",
+"who": "FARMER",
+"text": "Abijah. You asked him to come up here.",
+"line": 242,
+"act": "The hearing"
+},
+{
+"t": 526.73,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "Abijah leans in. For a moment the farmer thinks he’s going to hear him out.",
+"line": 245,
+"act": "The hearing"
+},
+{
+"t": 532.23,
+"dur": 1.51,
+"kind": "line",
+"who": "ABIJAH",
+"text": "Mind the step.",
+"line": 247,
+"act": "The hearing"
+},
+{
+"t": 533.74,
+"dur": 5.5,
+"kind": "action",
+"who": "ACTION",
+"text": "He steadies the old man by the elbow as he guides him back down. Then he opens his hand to the next man, just as Joel did.",
+"line": 250,
+"act": "The hearing"
+},
+{
+"t": 539.24,
+"dur": 1.39,
+"kind": "line",
+"who": "ABIJAH",
+"text": "Your case.",
+"line": 252,
+"act": "The hearing"
+},
+{
+"t": 540.63,
+"dur": 7.5,
+"kind": "action",
+"who": "ACTION",
+"text": "The next man has to go around the farmer. We stay with the four men as they leave. Behind them, the brothers have begun again.",
+"line": 255,
+"act": "The hearing"
+},
+{
+"t": 548.13,
+"dur": 2.0,
+"kind": "screen",
+"who": "ON SCREEN",
+"text": "\"And his sons walked not in his ways, but turned aside after lucre, and took bribes, and perverted judgment.\" 1 SAMUEL 8:3",
+"line": 257,
+"act": "The hearing"
+},
+{
+"t": 550.13,
+"dur": 1.5,
+"kind": "screen",
+"who": "TITLE",
+"text": "KINGS OF ISRAEL",
+"line": 259,
+"act": "The hearing"
+},
+{
+"t": 551.63,
+"dur": 1.5,
+"kind": "screen",
+"who": "SUBTITLE",
+"text": "Season 1 · Give Us a King",
+"line": 260,
+"act": "The hearing"
+}
+]
+}

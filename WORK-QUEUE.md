@@ -19,7 +19,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | `claude/look-v1-saul` | done (2026-12-19: 51 rows get set, camera, lens and a BLENDER note; the cold-open rows O1–O3, including O1b, are not in the CSV yet, so their cameras wait in the table) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
 | Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | `claude/look-v1-saul` | done (2026-12-19: every face passes, none closer to Saul; backs and one profile judged by eye; `training/*/face-match.csv`) |
-| Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | | open |
+| Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | `claude/look-v1-saul` | done (2026-12-19: cold open 5:04, hearing 4:09 against V5's 2:36, `ep01-review-v6/rehearsal-v6/`) |
 
 ## Cast and look
 
