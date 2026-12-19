@@ -141,6 +141,14 @@ Ages are `[DRAMA]`, from the birth years in §1 (with the §2 fixes). "—" mean
 | Nahash | 1080 (fix 8) | 42 (offscreen; already a threat, 12:12) | 42 | 44 | 47 | King of Ammon; alive until c. 997 |
 | Ahiah | 1061 | 23 | 23 | 25 | 28 | Priest with the ephod in Ep 5–6 |
 | Jonathan's armour-bearer | 1054 | 16 | 16 | 18 | 21 | Ep 5 |
+| The farmer (`southern-farmer`) | 1082 | 44 | — | — | — | Ep 1 only so far [DRAMA] |
+| The farmer's daughter | 1048 | 10 | — | — | — | Ep 1 cold open [DRAMA] |
+| The landowner (`southern-landowner`) | 1088 | 50 | — | — | — | Ep 1 [DRAMA] |
+| The landowner's servant | 1066 | 28 | — | — | — | Ep 1 [DRAMA] |
+| The Ephraim elder | 1093 | 55 | 55 | 57 | 60 | Ep 1–2; **about 37 at Mizpah (1056), beard still dark** (E01-28 C10) [DRAMA] |
+| The Judah elder | 1095 | 57 | — | — | — | Ep 1 [DRAMA] |
+| The Benjamin elder | 1088 | 50 | — | — | — | Ep 1 [DRAMA] |
+| The Manasseh elder | 1098 | 60 | 60 | 62 | 65 | Ep 1–2; **about 21 at Aphek (1077)**: the oldest at the fire, no longer 75 (E01-28 C10) [DRAMA] |
 | Agag | 1080 | 42 | 42 | 44 | 47 (dies) | Killed by Samuel at Gilgal |
 | David | 1040 | 2 | 2 | 4 | 7 | In Bethlehem, offscreen |
 | Eli | 1175 | — (d. 1077) | — | — | — | Flashback only |

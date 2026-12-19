@@ -83,7 +83,7 @@ status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex
 
 ## 3. Identity lock (the face that never changes)
 
-All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), except height (bounded by DOC). **Family marker** shared with Kish, Jonathan and Michal: **warm amber-brown eyes** (lighter than most around them) and a strong square jaw. Saul and Kish also share a **cleft chin**. Saul must never be confused with Samuel (narrow, aquiline, rope locks, eyebrow scar) or David (later file).
+All `[DRAMA]`, within the Israelite range (`israelites-iron-i.md` §1–2), except height (bounded by DOC). **Family marker** shared with Kish, Jonathan and Michal: **warm amber-brown eyes** (lighter than most around them) and a strong square jaw. Saul and Kish also share a **cleft chin**. Saul must never be confused with Samuel (narrow, aquiline, long combed hair tied at the nape, eyebrow scar) or David (later file).
 
 | Feature | Locked description |
 |---|---|

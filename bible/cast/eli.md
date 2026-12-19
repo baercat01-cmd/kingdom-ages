@@ -38,7 +38,7 @@ Season 1 starts at 1 Sam 8 (Cody, 2026-12-17). Eli appears only in brief flashba
 
 ## 3. Identity lock (the face that never changes)
 
-All `[DRAMA]` within the Israelite range. Never to be confused with Samuel (long lean narrow face, rope locks, eyebrow scar).
+All `[DRAMA]` within the Israelite range. Never to be confused with Samuel (long lean narrow face, long combed hair tied at the nape, eyebrow scar).
 
 | Feature | Locked description |
 |---|---|

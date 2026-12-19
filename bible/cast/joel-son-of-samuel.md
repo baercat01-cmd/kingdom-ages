@@ -38,7 +38,7 @@ Nothing. Prosperous from "lucre" [DOC: 8:3] is our reading for his look [DRAMA].
 
 ## 3. Identity lock
 
-All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose **with Samuel's small bump on the bridge** and the deep-set very dark eyes. Everything else is unlike his father: **soft, well-fed, short-haired** where Samuel is lean, still and long-locked. Distinct from Abiah (thin, nervous).
+All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose **with Samuel's small bump on the bridge** and the deep-set very dark eyes. Everything else is unlike his father: **soft, well-fed, short-haired** where Samuel is lean, still and long-haired (combed, tied at the nape). Distinct from Abiah (thin, nervous).
 
 | Feature | Locked description |
 |---|---|
@@ -64,7 +64,10 @@ All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose *
 
 ## 5. Costume
 
-- `costume/joel-judge`: a fine cream wool tunic, a mantle dyed **deep madder red** with a fringed border, a broad belt, gold signet ring, good sandals; a cushioned seat at a simple settlement entrance or open meeting place [DRAMA; justice at the gate, `levant-culture.md` §8; not the big Iron II gate excavated at Tel Beer-sheba]. A small bag of weighed silver tucked at the belt [DRAMA; silver is weighed, not coined, `israelites-iron-i.md` §7].
+- `costume/joel-judge`: a fine cream wool tunic, a mantle dyed **deep madder red**, a broad belt, gold signet ring, good sandals [DRAMA].
+  - **The family band** (E01-28, C4; replaces the fringed border): the hem carries **the same narrow dark-red woven band as Samuel's mantle** (`samuel.md` §5), with a thread-thin undyed edge either side so it reads against the red. Abiah's indigo mantle has the identical band [DRAMA; PLAUS: Timna banded textiles].
+  - **Where he sits** (E01-28, S1): a plain **stone bench** in the open place of a small, unwalled settlement, shared with Abiah, with **one cushion, under Joel only**: one cushion between two brothers says who is senior [DRAMA; justice at the gate or open place, `levant-culture.md` §8]. **Not** the Iron II gate, four-room-house street grid or horned altar excavated at Tel Beer-sheba: Iron I Beersheba (strata IX–VII) was pits, small houses and at most a ring of joined houses, without a fortification wall [PLAUS: Herzog's excavation reports; E01-28 §3 set note].
+  - **The bribe** (`prop/joel-bribe-silver`): a small **leather pouch** of weighed hacksilver, handed over by **the landowner's servant** (`person/southern-landowner-servant`); it slips into the red fold at his belt [DRAMA; silver is weighed, not coined, `israelites-iron-i.md` §7].
 
 ## 6. Wants, fears, wound
 
@@ -95,9 +98,10 @@ Smooth, warm, plausible [DRAMA]. No recorded line. **Accent:** **Ephraimite**, k
 
 ## 11. AI prompt block
 
-> Joel son of Samuel, Iron Age Israelite judge about forty, long face gone soft and fleshy with full cheeks and a double chin, deep-set very dark brown quick eyes, thick dark arched brows, long slightly aquiline nose with a small bump on the bridge and a raised brown mole on its left side, full moist lips in a practised smile, smooth olive skin, short oiled dark brown hair, neatly trimmed oiled beard, heavy soft body, heavy gold signet ring, cream wool tunic and a deep madder-red mantle with a fringed border, seated on a cushioned seat at the simple entrance of a dry southern settlement, a farmer handing him a small bag of silver
+> Joel son of Samuel, Iron Age Israelite judge about forty, long face gone soft and fleshy with full cheeks and a double chin, deep-set very dark brown quick eyes, thick dark arched brows, long slightly aquiline nose with a small bump on the bridge and a raised brown mole on its left side, full moist lips in a practised smile, smooth olive skin, short oiled dark brown hair, neatly trimmed oiled beard, heavy soft body, heavy gold signet ring, cream wool tunic and a deep madder-red mantle with one narrow dark-red woven band at the hem, seated on a cushion on a plain stone bench in the open place of a small dry southern settlement, a rich man's servant slipping a small leather pouch into the red fold at his belt
 
 ## 12. Open questions
 
 - Decided (2026-12-18): accent follows Samuel's, so Ephraimite (§7).
 - Decided (Cody, 2026-12-18): "Vashni" (1 Chr 6:28) gets a What's Real chip.
+- Applied (2026-12-19, E01-28 C4, S1, S2): the family band replaces the fringed border; one cushion on a stone bench; the bribe is a leather pouch from the landowner's servant.
