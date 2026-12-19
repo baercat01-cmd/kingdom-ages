@@ -109,6 +109,12 @@ SPECS = {
         ("W1_127_two_on_the_wall", ["W_wall_bread"], "day@180/75", 1),
         ("M1_262_walking_toward_us_follow", ["M_road_home"], "day@285/12", 240),
         ("M5_268_three_at_the_wall", ["M_road_home"], "day@285/12", 999)]),
+    "gilead_jabesh_hook": (["V_dusk_line", "J_night_arrival", "J_dawn_army"], [
+        ("V1_275_the_line_at_the_firelight", ["V_dusk_line"], "overcast@290/3+fires", 1),
+        ("V2_276_nahash_by_the_fire", ["V_dusk_line"], "overcast@290/3+fires", 1),
+        ("J1_279_through_the_gate_by_torchlight", ["J_night_arrival"], "fires", 1),
+        ("J2_280_jabesh_at_night_ews", ["J_night_arrival"], "fires", 1),
+        ("J3_281_from_the_wall_at_dawn", ["J_dawn_army"], "day@75/3", 1)]),
 }
 assert stem in SPECS, f"no light-study spec for {stem}"
 toggles, shots = SPECS[stem]
