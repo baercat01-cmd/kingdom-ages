@@ -41,7 +41,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
 | Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
-| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`) | CPU | | open |
+| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`). The CSV's 32 scene IDs (02a, 28c…) do not map one-to-one to the script's 29 sluglines, so map scenes by hand first; best done by the CSV's owner | CPU | | open |
 
 ## Episode 3 and later
 
