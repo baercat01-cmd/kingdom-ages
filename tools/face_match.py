@@ -32,10 +32,16 @@ class Matcher:
 
     def embed(self, img):
         """Embedding of the largest face, or None."""
-        h, w = img.shape[:2]
-        self.det.setInputSize((w, h))
-        _, faces = self.det.detect(img)
-        if faces is None:
+        for pad in (0, 1):  # a close-up face fills the frame and YuNet misses it; retry with a wide border
+            if pad:
+                b = max(img.shape[:2]) // 2
+                img = cv2.copyMakeBorder(img, b, b, b, b, cv2.BORDER_CONSTANT, value=(128, 128, 128))
+            h, w = img.shape[:2]
+            self.det.setInputSize((w, h))
+            _, faces = self.det.detect(img)
+            if faces is not None:
+                break
+        else:
             return None
         face = max(faces, key=lambda f: f[2] * f[3])
         return self.rec.feature(self.rec.alignCrop(img, face))
