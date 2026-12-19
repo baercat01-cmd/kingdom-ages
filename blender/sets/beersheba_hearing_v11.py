@@ -3,6 +3,8 @@
 Review note: bible/sets/beersheba-open-place.md (why: Tel Beer-sheba Strata IX-VIII, pits and first houses).
 Run (from the folder that holds v10_final):
   blender -b beersheba_hearing_v10_final.blend --python beersheba_hearing_v11.py -- [--previews]
+Previews only, on the saved v11 (builds nothing, saves nothing):
+  blender -b beersheba_hearing_v11.blend --python beersheba_hearing_v11.py -- --previews
 Writes beersheba_hearing_v11.blend next to this script; refuses to overwrite. Plan coords as v6-v10: bench centre
 (0, 0), +y toward the petitioners (Blender -Y). Workbench previews only (GPU rule).
 """
@@ -11,10 +13,55 @@ from pathlib import Path
 from mathutils import Vector
 
 here = Path(__file__).resolve()
-assert Path(bpy.data.filepath).stem == "beersheba_hearing_v10_final", "open v10_final first"
+stem = Path(bpy.data.filepath).stem
+assert stem in ("beersheba_hearing_v10_final", "beersheba_hearing_v11"), "open v10_final (build) or v11 (previews)"
 out = here.with_name("beersheba_hearing_v11.blend")
-assert not out.exists(), "version the study before rebuilding"
 sc = bpy.context.scene
+
+
+def previews():
+    """Workbench stills of 01-005, 01-006 and an orthographic plan. Run after saving: changes are not kept.
+
+    The scene's timeline markers bind a camera to each shot's first frame (01-005 at frame 1, 01-006 at 121, ...),
+    and a render re-evaluates them, so a camera picked at frame 1 snaps back to 01-005. Each shot renders at its
+    own marker frame; the plan renders with the marker bindings cleared.
+    """
+    sc.render.engine = "BLENDER_WORKBENCH"
+    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 960, 540, 100
+    sc.display.shading.color_type = "MATERIAL"
+    sc.display.shading.show_shadows = True
+    sc.render.image_settings.file_format = "JPEG"
+    prev = here.parent.parent / "previews"
+    prev.mkdir(exist_ok=True)
+    frame = {m.camera.name: m.frame for m in sc.timeline_markers if m.camera}
+    for name in ("01-005", "01-006"):
+        cam = bpy.data.objects[name]
+        sc.frame_set(frame.get(name, sc.frame_current))
+        sc.camera = cam
+        write(prev / f"beersheba_v11_{name}.jpg", cam)
+    plan = bpy.data.objects.new("v11 plan", bpy.data.cameras.new("v11 plan"))
+    sc.collection.objects.link(plan)
+    plan.data.type = "ORTHO"; plan.data.ortho_scale = 90
+    plan.location, plan.rotation_euler = (0, 0, 60), (0, 0, 0)  # straight down, north (+Y) up
+    for m in sc.timeline_markers:
+        m.camera = None
+    sc.frame_set(1)
+    sc.camera = plan
+    write(prev / "beersheba_v11_v11_plan.jpg", plan)
+
+
+def write(path, cam):
+    sc.render.filepath = str(path)
+    bpy.ops.render.render(write_still=True)
+    assert sc.camera == cam, f"render used {sc.camera.name}, not {cam.name}"
+    print("preview:", path)
+
+
+if stem == "beersheba_hearing_v11":
+    assert "--previews" in sys.argv, "v11 is already built; only --previews runs on it"
+    previews()
+    raise SystemExit
+assert not out.exists(), "version the study before rebuilding"
 coll = bpy.data.collections.new("v11 • Iron I dressing (Strata IX-VIII)")
 sc.collection.children.link(coll)
 COLS = {"pit": (0.30, 0.25, 0.19), "silo": (0.46, 0.43, 0.38), "lid": (0.62, 0.58, 0.50),
@@ -105,19 +152,5 @@ sc.name = "Beersheba • v11 • Iron I dressing"
 bpy.ops.wm.save_as_mainfile(filepath=str(out), compress=True)
 print("saved:", out)
 
-if "--previews" in sys.argv:  # Workbench only, after saving, so the saved scene keeps its render settings
-    sc.render.engine = "BLENDER_WORKBENCH"
-    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 960, 540, 100
-    sc.display.shading.color_type = "MATERIAL"
-    sc.display.shading.show_shadows = True
-    sc.render.image_settings.file_format = "JPEG"
-    prev = here.parent.parent / "previews"
-    prev.mkdir(exist_ok=True)
-    plan = bpy.data.objects.new("v11 plan", bpy.data.cameras.new("v11 plan"))
-    sc.collection.objects.link(plan)
-    plan.data.type = "ORTHO"; plan.data.ortho_scale = 90; plan.location = (0, 0, 60)
-    for cam in [plan] + [o for o in cams if o.name in ("01-005", "01-006")]:
-        sc.camera = cam
-        sc.render.filepath = str(prev / f"beersheba_v11_{cam.name.replace(' ', '_')}.jpg")
-        bpy.ops.render.render(write_still=True)
-        print("preview:", sc.render.filepath)
+if "--previews" in sys.argv:
+    previews()
