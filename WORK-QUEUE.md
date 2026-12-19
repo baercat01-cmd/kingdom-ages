@@ -18,7 +18,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
 | Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | | open (after Q-003, or read the file on the branch) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
-| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | | open |
+| Q-006 | Screen the Kish and servant training sets with `tools/face_match.py` (models downloaded 2026-12-19 to `C:\Users\baerc\KingsData\models\`) | CPU | `claude/look-v1-saul` | done (2026-12-19: every face passes, none closer to Saul; backs and one profile judged by eye; `training/*/face-match.csv`) |
 | Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | | open |
 
 ## Cast and look

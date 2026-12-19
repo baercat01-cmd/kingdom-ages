@@ -40,6 +40,8 @@ Built from what worked on Samuel (realism tests, `training/samuel-old/realism-*.
 
 **Face match:** OpenCV YuNet detector (MIT) + SFace recogniser (Apache-2.0), CPU. **Not InsightFace** (non-commercial licence). Cosine similarity of each image's face to the stage reference. Starting threshold 0.45 (SFace's own same-person line is 0.363); calibrate per character on the first approved sheet and record the number in the character file. Profiles and backs of heads score low or NOFACE by nature: those shots are judged by the checklist only.
 
+**First calibration (2026-12-19; Saul, Kish, the servant).** Same person: 0.65–0.91 for front and three-quarter shots, 0.50–0.55 for profiles. Different people: 0.17–0.41, **except relatives:** Kish against Saul's reference scores 0.50, above the threshold. So always screen with `--others` (the references of relatives and the other leads in the same scenes): an image that scores at least as high against another reference is marked `CLOSER` and rejected. Detection runs on a 640 px copy (YuNet misses faces that fill a large frame). Reports: `training/<char>/face-match.csv`.
+
 **Rule checklist** (each image; any fail = reject):
 1. One person in frame (unless the shot is a pair test).
 2. Costume as the character file (no trousers, buttons, buckles, metal fittings, towelling cloth, shirtless frames).
