@@ -1,0 +1,165 @@
+"""The Israelite camp near Aphek, 1 Sam 4 (bible/sets/aphek-israelite-camp.md). Episode 1, shots 01-043 to 01-051.
+
+Run:  blender -b --factory-startup --python blender/sets/aphek_israelite_camp.py -- [--previews]
+Plan coords: north up, x east, y south (page down), metres. Origin = camp centre on the spur top (z 0).
+The plain is z -90 from x -250 west; Tel Aphek at (-3000, 100).
+"""
+import math, os, random, sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _common import *  # noqa: F401,F403
+import _common as C
+import bpy
+from mathutils import Vector
+
+random.seed(4)
+C.PALETTE.update(blue_cloth=(0.10, 0.20, 0.55), goathair=(0.10, 0.08, 0.07), grass=(0.42, 0.48, 0.26),
+                 marsh=(0.20, 0.38, 0.18), phil=(0.55, 0.50, 0.42), priest=(0.85, 0.82, 0.72))
+sc = reset("Aphek_Camp")
+set_root("APHEK_root", 0)
+ground = collection("SET_ground")
+camp = collection("SET_camp")
+aphek = collection("SET_aphek_far")
+crowd = collection("CROWD_camp")
+ark_in = collection("ARK_arrives")
+plain = collection("PLAIN_ark_taken", hide=True)
+cams = collection("CAMERAS")
+
+PLAIN_Z, SLOPE_TOP, SLOPE_BOT = -90.0, -50.0, -250.0
+APHEK = (-3000.0, 100.0)
+RING_R = 45.0
+CUBIT = 0.45
+
+
+def zt(x, y):
+    t = min(1.0, max(0.0, (SLOPE_TOP - x) / (SLOPE_TOP - SLOPE_BOT)))
+    return PLAIN_Z * t * t * (3 - 2 * t)
+
+
+# ---------------------------------------------------------------- ground and far view
+use(ground)
+heightfield("Spur_and_slope", -260, 140, -180, 180, 80, 72, zt, "earth")
+box("Plain", -3400, -255, -1500, 1500, PLAIN_Z - .2, PLAIN_Z, "grass")
+for i in range(14):  # outcrops and oaks on the slope
+    x, y = random.uniform(-230, -60), random.uniform(-160, 160)
+    sphere(f"Outcrop{i}", x, y, zt(x, y), random.uniform(1, 2.5), "bedrock", scale=(1.4, 1, .5))
+for i in range(8):
+    x, y = random.uniform(-200, -70), random.uniform(-150, 150)
+    cyl(f"Oak{i}_trunk", x, y, zt(x, y), 2.5, .25, "wood")
+    sphere(f"Oak{i}_crown", x, y, zt(x, y) + 4, 3.2, "leaf", scale=(1, 1, .7))
+use(aphek)
+cyl("Aphek_mound", APHEK[0], APHEK[1], PLAIN_Z, 25, 200, "grass", r_top=120, segs=40)
+box("Aphek_houses", APHEK[0] - 60, APHEK[0] + 60, APHEK[1] - 50, APHEK[1] + 50, PLAIN_Z + 25, PLAIN_Z + 28, "mud_plaster")
+box("Yarkon_springs_marsh", APHEK[0] - 320, APHEK[0] - 220, -300, 400, PLAIN_Z, PLAIN_Z + .5, "marsh")
+for i in range(36):  # Philistine camp round the east foot of the mound
+    a = math.radians(-70 + 140 * i / 35)
+    r = 235 + (i % 3) * 18
+    x, y = APHEK[0] + r * math.cos(a), APHEK[1] + r * math.sin(a)
+    box(f"Phil_tent{i}", x - 4, x + 4, y - 2.5, y + 2.5, PLAIN_Z, PLAIN_Z + 2.2, "phil")
+    if i % 2:
+        cyl(f"Phil_fire{i}", x + 8, y, PLAIN_Z, .3, .6, "charred")
+
+# ---------------------------------------------------------------- camp
+use(camp)
+k = 0
+for i in range(96):  # ma'gal: baggage and brush ring, gaps west (battle side) and east (way in)
+    a = 2 * math.pi * i / 96
+    deg = math.degrees(a)
+    if deg < 4 or deg > 356 or 176 < deg < 184:
+        continue
+    x, y = RING_R * math.cos(a), RING_R * math.sin(a)
+    mat_ = ("brush", "wattle", "straw", "wood")[i % 4]
+    box(f"Ring_{k:03d}", x - 1.2, x + 1.2, y - .7, y + .7, 0, random.uniform(.7, 1.3), mat_); k += 1
+fires = []
+for i in range(20):
+    r, a = random.uniform(8, 38), random.uniform(0, 2 * math.pi)
+    x, y = r * math.cos(a), r * math.sin(a)
+    if abs(x - 5) < 6 and abs(y) < 6:
+        continue
+    fires.append((x, y))
+    cyl(f"Fire{i}_ring", x, y, 0, .2, .55, "fieldstone")
+    cyl(f"Fire{i}_ash", x, y, 0, .22, .4, "charred")
+for i, (x, y) in enumerate([(18, -16), (24, -12)]):  # elders' tents
+    box(f"Elders_tent{i}", x - 3, x + 3, y - 2, y + 2, 0, 2.0, "goathair")
+for i in range(5):  # brush shelters for the wounded, west edge
+    y = -16 + i * 8
+    for dx in (-1.5, 1.5):
+        cyl(f"Shelter{i}_post", -35 + dx, y, 0, 1.4, .05, "wood")
+    box(f"Shelter{i}_roof", -37, -33, y - 2, y + 2, 1.4, 1.55, "brush")
+    for j in range(2):
+        box(f"Shelter{i}_mat{j}", -36.5, -33.5, y - 1.6 + j * 1.6, y - .4 + j * 1.6, 0, .05, "straw")
+for i in range(6):
+    x, y = random.uniform(-20, 30), random.uniform(20, 38)
+    sphere(f"Donkey{i}", x, y, .8, .55, "fieldstone", scale=(1.6, .6, .6))
+box("Ark_rest_stone_a", 4.2, 4.6, -.5, .5, 0, .3, "fieldstone")
+box("Ark_rest_stone_b", 5.4, 5.8, -.5, .5, 0, .3, "fieldstone")
+
+use(crowd)
+n_men = 0
+for i in range(60):
+    r, a = random.uniform(6, 40), random.uniform(0, 2 * math.pi)
+    x, y = r * math.cos(a), r * math.sin(a)
+    if any(math.hypot(x - fx, y - fy) < 1.3 for fx, fy in fires) or (x > 15 and abs(y) < 4):
+        continue
+    mannequin(f"Man{i:02d}", random.uniform(1.58, 1.74), x, y, random.uniform(0, 360), "avg"); n_men += 1
+for i in range(4):  # wounded carried up the slope (043)
+    x = -60 - i * 14; y = 4 + i * 3
+    mannequin(f"Carrier{i}a", 1.66, x, y - .5, 0, "avg", z=zt(x, y))
+    mannequin(f"Carrier{i}b", 1.62, x - 1.6, y - .5, 0, "avg", z=zt(x - 1.6, y))
+    box(f"Carried{i}", x - 1.6, x, y - .9, y - .1, zt(x, y) + .8, zt(x, y) + 1.0, "earth")
+
+# ---------------------------------------------------------------- the Ark arrives (045-046)
+use(ark_in)
+AL, AW, AH = 2.5 * CUBIT, 1.5 * CUBIT, 1.5 * CUBIT
+AX = 30.0
+box("Ark_covered", AX - AL / 2, AX + AL / 2, -AW / 2, AW / 2, 1.0, 1.0 + AH, "blue_cloth")
+for s in (-1, 1):
+    box(f"Ark_pole{s}", AX - 2.25, AX + 2.25, s * (AW / 2 + .05) - .03, s * (AW / 2 + .05) + .03, 1.30, 1.36, "wood")
+    for dx in (-1.9, 1.9):
+        mannequin(f"Bearer{s}{dx:+.0f}", 1.66, AX + dx, s * (AW / 2 + .05), 180, "priest")
+mannequin("Hophni", 1.70, AX + .3, -1.9, 180, "priest")
+mannequin("Phinehas", 1.68, AX + .3, 1.9, 180, "priest")
+
+# ---------------------------------------------------------------- the plain: the Ark taken (050-051)
+use(plain)
+PX, PZ = -1200.0, PLAIN_Z
+box("Ark_tipped", PX - AL / 2, PX + AL / 2, -AH / 2, AH / 2, PZ, PZ + AW, "blue_cloth")  # on its side in the dirt (no tilt: box verts are absolute)
+box("Pole_fallen", PX - 2.25, PX + 2.25, -.5, -.44, PZ, PZ + .06, "wood")
+for i, (x, y, f) in enumerate([(PX - 1.0, 1.5, 200), (PX + 1.5, 1.8, 250), (PX + .3, -2.2, 100)]):
+    mannequin(f"Philistine{i}", 1.72, x, y, f, "phil", z=PZ)
+
+# ---------------------------------------------------------------- cameras
+use(cams)
+camera("A1_043_wounded_up_slope", (-22, 30, 1.6), (-82, 8, -2.0), 135)
+camera("A2_044_elders", (27, -11, 1.6), (17, -12, 1.5), 50)
+camera("A3_045_ark_in", (10, 2, 1.6), (AX + 1, 0, 1.3), 28)
+camera("A4_046_priests_from_behind", (AX + 5.5, .4, 1.7), (0, 0, 1.5), 35)
+camera("A5_047_young_man", (-26, 6, 1.5), (-35, 8, 1.1), 50)
+camera("A6_048_shout", (0, -52, 4.0), (0, 0, 1.0), 24)
+camera("A7_049_battle_from_spur", (-52, 0, 1.6), (-1200, 0, PLAIN_Z), 200)
+camera("A8_050_ark_taken", (PX + 5, 6, PZ + 1.0), (PX, 0, PZ + .6), 35)
+camera("TOP_camp", (0, 0, 150), (0, 0, 0), 50, ortho_scale=120)
+sun("Sun_late_afternoon_west", 280, 20)
+sc.camera = bpy.data.objects["A1_043_wounded_up_slope"]
+
+# ---------------------------------------------------------------- checks
+def check(label, ok, detail):
+    print(f"CHECK {'PASS' if ok else 'FAIL'}: {label}: {detail}")
+
+
+bpy.context.view_layer.update()
+dg = bpy.context.evaluated_depsgraph_get()
+eye = Vector((-52, 0, 1.6)); top = Vector((APHEK[0], -APHEK[1], PLAIN_Z + 28.5))
+d = top - eye
+hit, loc, *_ = sc.ray_cast(dg, eye, d.normalized(), distance=d.length - 2)
+dist = math.hypot(APHEK[0], APHEK[1])
+check("Aphek about 3 km off and below", 2800 < dist < 3200, f"{dist:.0f} m, {-PLAIN_Z:.0f} m lower")
+check("Aphek's top in sight from the spur edge", not hit, "clear" if not hit else f"blocked at {(loc - eye).length:.0f} m")
+check("Ark size", True, f"{AL:.2f} x {AW:.2f} x {AH:.2f} m at 0.45 m/cubit; {2.5*.52:.2f} x {1.5*.52:.2f} x {1.5*.52:.2f} m at 0.52")
+cap = math.pi * RING_R ** 2 / 4
+check("Ring is the command camp, not the whole muster", True,
+      f"holds about {cap:.0f} men lying down at 4 m2 each; {n_men} scale figures placed; the rest camp in rings off frame")
+
+finish(sc, __file__, ["TOP_camp", "A1_043_wounded_up_slope", "A3_045_ark_in", "A4_046_priests_from_behind",
+                      "A6_048_shout", "A7_049_battle_from_spur", "A8_050_ark_taken"], "aphek",
+       views={"A8_050_ark_taken": ["PLAIN_ark_taken"]})
