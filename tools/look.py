@@ -1,7 +1,7 @@
 """Render stills in Look v1 (bible/style/character-pipeline.md) with the local ComfyUI.
 
-Look v1 = Z-Image Turbo bf16 base (fp8_e4m3fn), 12 steps, 1344x768 (or WxH per line), the realism block,
-the set rules, optional face model at 0.7, then tools/film_finish.py.
+Look v2 = Z-Image Turbo bf16 base (fp8_e4m3fn), 12 steps, 1344x768 (or WxH per line), the realism block,
+the set rules, optional face model at 0.7, then tools/film_finish.py (v2). Look v1 = the same with the v1 wording and finish.
 
 Shot file: one shot per line, "WxH | subject and action" or just "subject and action"; '#' lines are comments.
 The script appends the costume line (--costume), the realism block and the set rules to every shot.
@@ -24,14 +24,14 @@ FINISHED = Path(r"C:/Users/baerc/KingsData/look")
 
 # ponytail: positive wording only. Z-Image runs at cfg 1 (no negative guidance), so "no tiled roofs" ADDS tiles.
 # Say what IS there; keep the reject list (show-look.md 9.3) for screening, not for the prompt.
-REALISM = ("candid documentary photograph, caught mid-moment, off-centre framing, natural light, 35mm film, "
-           "slightly soft lens, real weathered skin with sun damage and age spots, unretouched, flat natural light, "
+REALISM = ("candid documentary photograph, caught mid-moment, off-centre framing, natural light, sharp clear frame "
+           "from a film, matte dry skin, dry matte hair, real weathered skin with sun damage and age spots, unretouched, flat natural light, "
            "ordinary and imperfect, slightly asymmetric face, natural uneven hair")
 # Night (show-look.md 3.4): fire is the only key, most of the frame is black, never a blue grade.
 # ponytail: a shot line containing "night" swaps the light words; add a flag only if a day shot ever says "night".
-REALISM_NIGHT = ("candid documentary photograph, caught mid-moment, off-centre framing, 35mm film, slightly soft lens, "
+REALISM_NIGHT = ("candid documentary photograph, caught mid-moment, off-centre framing, sharp clear frame from a film, "
                  "lit only by the small warm flame of a clay oil lamp, warm firelight on one side of the face, "
-                 "the rest of the frame falls into deep black shadow, coarse film grain, real weathered skin with "
+                 "the rest of the frame falls into deep black shadow, matte dry skin, dry matte hair, real weathered skin with "
                  "sun damage and age spots, unretouched, ordinary and imperfect, slightly asymmetric face, natural uneven hair")
 SET_RULES = ("ancient Iron Age hill-country village of rough mud-plastered houses with flat roofs made of wooden beams "
              "covered with packed clay and a low mud parapet, small square openings with wooden shutters, "

@@ -21,6 +21,13 @@
 
 Large files (raw sets, checkpoints) stay out of the repo (disk is tight); only shot lists, captions, sheets and reports are committed.
 
+## Look v2 (Cody's go, 2026-12-19; `show-look.md` §9.8)
+
+Look v1 below, with three changes:
+- a sharp, matte finish with no grain (`tools/film_finish.py`, the default);
+- *sharp clear frame from a film, matte dry skin, dry matte hair* in the realism block;
+- no grain in the night block.
+
 ## Look v1 (locked 2026-12-19, Cody's go; summary in `show-look.md` §9.7)
 
 Built from what worked on Samuel (realism tests, `training/samuel-old/realism-*.jpg`).

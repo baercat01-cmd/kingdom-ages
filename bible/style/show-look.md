@@ -665,6 +665,23 @@ Every character image (training sets, test sheets, scene stills) is made in **Lo
 
 A change to the look is a new version (Look v2), approved by Cody, never an edit in place: images made in v1 must stay matchable.
 
+### 9.8 Look v2: sharp and matte (Cody's go, 2026-12-19)
+
+Cody, on the Saul training set in v1: *the images are just grainy; they need to be a clear, sharp photo, without the shiny skin and hair, a little haze and imperfection on the skin, like a frame from a video of a real person.* He approved the side-by-side test (`B-clean-matte`) as **"about perfect"**. Look v2 replaces v1 for every new character still. Everything in 9.7 stays the same except:
+
+- **Finish:** `tools/film_finish.py` (v2 is the default):
+  - no grain and no softening blur, so the image stays sharp;
+  - highlights pulled down (a soft knee above 72 % luminance), which takes the shine off skin and hair;
+  - a faint haze (8 % of a 25 px blur, so fine detail survives);
+  - blacks lifted to 2.5 %.
+  - `--look v1` reproduces the old finish.
+- **Prompt wording** (`tools/look.py`):
+  - *35mm film, slightly soft lens* becomes *sharp clear frame from a film*;
+  - *matte dry skin, dry matte hair* is added;
+  - the night block drops *coarse film grain*.
+- **Training sets** are finished in v2 (or left clean): no grain is ever trained into a face model.
+- **Grade and edit** (colour, contrast, any grain for the cut) are decided later, on assembled sequences, not baked into stills.
+
 ---
 
 ## 10. Decisions and open questions

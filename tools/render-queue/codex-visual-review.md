@@ -11,7 +11,7 @@ Everything visual made since the newest report in `C:\Users\baerc\KingsData\revi
 
 Read them in `C:\Users\baerc\KingsData\wt-render-queue` (latest `main`):
 - `README.md`: charter and truth tags.
-- `bible/style/show-look.md`: §5.1 the lived-in checklist for every frame, §5.5 land and terraces, the §9 reject list, Look v1 in §9.7.
+- `bible/style/show-look.md`: §5.1 the lived-in checklist for every frame, §5.5 land and terraces, the §9 reject list, Look v2 in §9.8 (sharp, matte, no grain: shiny skin or hair, or grain baked into a still, is a `fix`).
 - `bible/style/character-pipeline.md` (screening) and `bible/style/portrait-realism-v1.md`.
 - `bible/style/continuity-wear.md`.
 - The cast file for every face (`bible/cast/<id>.md`: §3 identity lock, §5 costumes).
