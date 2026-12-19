@@ -40,7 +40,8 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-202 | Ep 2 shot list: fill `blender_camera` from the Q-201 camera table | CPU | | waiting (Q-201) |
 | Q-203 | CPU light studies of the Ep 2 sets | CPU | `claude/ep02-sets` | claimed |
 | Q-204 | Eevee pass of the Ep 2 light studies | GPU | | waiting (Q-203, GPU) |
-| Q-205 | Ep 2 table read retime against draft 7 | CPU | | open |
+| Q-205 | Ep 2 table read retime against draft 7 | CPU | `claude/look-v1-saul` | done (2026-12-19: 27:16, plan says 22:28; `ep02-shots-summary.md`) |
+| Q-206 | Ep 2 shot list: stretch shot durations to the draft 7 table read (27:16; cue sheet in `KingsData\tableread\ep02-d7\cues.md`) | CPU | | open |
 
 ## Episode 3 and later
 
