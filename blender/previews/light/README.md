@@ -25,6 +25,10 @@ Cameras for six shots that had none (01-051, 01-060, 01-061, 01-063, 01-080, 01-
 
 The follow moves for 01-045/046 (the Ark's entry) and 01-163 (Samuel's walk) are keyed; frames are named `_f0001` etc. Village cameras V2–V10 added, including O1b: **the sunrise shaft through the east door lands on the barley jar** only after the jar was moved out of the broad room (the partition blocks it there; ray-checked).
 
+## Full pass
+
+All 34 frames re-rendered in one pass on 2026-12-19, CPU Cycles, 192 s in all, no errors. The GPU was at 100 % (training queued by the parent session), so no Eevee.
+
 ## Not done
 
 - Eevee versions: **queued by the parent session, which owns the GPU queue** (no watcher of ours runs). Command, from the repo root: `for s in farmer_village_well aphek_israelite_camp shiloh_by_the_gate mizpah_and_the_stone ashdod_dagon_temple shiloh_sanctuary_night royal_kitchen_illustration; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done` (34 frames at 960 × 540 to `blender/previews/light_eevee/`, a few minutes in all; it refuses or stops itself if the GPU is busy).
