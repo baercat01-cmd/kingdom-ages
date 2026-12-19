@@ -5,7 +5,7 @@ place: "place/ebenezer (ʿIzbet Sartah, the camp) facing place/aphek (Tel Aphek 
 built_from: [kit/tents-and-camps (Israelite camp, ma'gal ring; Philistine camp), terrain (the western edge of the Samaria hills above the Sharon plain)]
 episodes: [S1E1 the Manasseh elder's memory, shots 01-043 to 01-051 (card "Near Aphek. Decades earlier.", E01-16)]
 scale: "camp on a hill spur about 120 × 80 m; Aphek about 3 km west and about 90 m lower"
-status: draft (2026-12-19, Claude; not yet reviewed by Codex or Cody)
+status: approved (Cody, 2026-12-19, E01-34, as proposed)
 ---
 
 # Set: the Israelite camp near Aphek (1 Samuel 4)
@@ -102,6 +102,8 @@ Season **spring** ("the time when kings go forth to battle", DOC: 2 Sam 11:1, la
 **Avoid:** Ottoman fort on the mound, castles, Roman camp, armour, crested helmets on the Israelites, swords in every hand, banners, the Ark glowing or uncovered, gold showing.
 
 ## 10. Open questions for Cody
+
+**Settled 2026-12-19 (E01-34, approved as proposed):** the first defeat only as its aftermath in the camp; the blue cloth stands.
 
 1. **How much of the battle to show.** The script shows the Ark falling (050–051); the plain set piece is a separate small build. Do you want the first defeat (4:2) shown too, or only its aftermath in the camp (current)?
 2. **The blue cloth** on the Ark: Num 4:6 gives it, and it makes the Ark readable from 3 km in 049. Approve the colour.

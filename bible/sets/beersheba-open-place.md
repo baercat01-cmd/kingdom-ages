@@ -5,7 +5,7 @@ place: place/beersheba   # Tel Beer-sheba (Tell es-Sebaʿ), atlas/places.json; a
 built_from: [kit/pillared-house (small houses), kit/water-and-storage (pits and silos), kit/tents-and-camps (fold)]
 episodes: [S1E1 hearing 01-005 to 01-019; opening O15–O16]
 scale: "open place about 30 × 30 m around the bench; the whole Iron I settlement under about 1 ha"
-status: review of the v10 hearing study against Iron I evidence (2026-12-19, Claude). v10 files untouched; v11 adds dressing only
+status: approved (Cody, 2026-12-19, E01-33, as proposed)
 ---
 
 # Set: Beersheba, the open place (review of v10)
@@ -60,6 +60,8 @@ Previews: `blender/previews/beersheba_v11_*.jpg` (Workbench, 960 × 540). The pi
 **Avoid:** city wall, gate, gate towers, paved street, rows of four-room houses, ashlar, horned altar, stone well-head, plaza, colonnade, dome.
 
 ## 6. Open questions for Cody
+
+**Settled 2026-12-19 (E01-33, approved as proposed):** scattered Stratum VIII houses; no v12 scheduled.
 
 1. **Ring of houses (Stratum VII) or scattered houses (VIII)?** We keep VIII (scattered houses and pits). If you'd like a stronger silhouette behind the bench, a curved line of joined house backs is defensible but its date is uncertain.
 2. **Thicker house walls** for close shots: a geometry change for whoever owns the hearing study next (v12), with the sight-line checks re-run.

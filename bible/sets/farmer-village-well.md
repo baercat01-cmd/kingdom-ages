@@ -6,7 +6,7 @@ built_from: [kit/pillared-house, kit/hill-village (hamlet variant), kit/water-an
 residents: [the farmer, his daughter (about 10), his household, the landowner's household (compound across the spur), the landowner's two men, the three old witnesses, the woman with the chipped jar and her neighbour]
 episodes: [S1E1 cold open O1, O1b, O2; the night walk south O3]
 scale: "village about 0.4 ha on a spur; the well about 125 m from the farmer's door and 12 m lower; the farmer's ground a strip about 45 m long from the fig tree down to the boundary stones"
-status: draft (2026-12-19, Claude; not yet reviewed by Codex or Cody)
+status: approved (Cody, 2026-12-19, E01-32, as proposed)
 ---
 
 # Set: the farmer's village and the well
@@ -152,6 +152,8 @@ Season: **mid-April**, about nine days before the Beersheba hearing (late April,
 **Avoid:** well with a roof, winch, pulley, bucket on a frame, stone well-house, olive groves, palm trees, chickens, green lush fields, fortified walls, fences of planks, the Tel Beersheba stone well.
 
 ## 12. Open questions for Cody
+
+**Settled 2026-12-19 (E01-32, approved as proposed):** the stone leaned unused until the dispute; 125 m kept. The girl stays unnamed for now.
 
 1. **The cover stone's history:** we have it leaning unused against the kerb for years until the dispute (its clean underside shows it was moved recently). The alternative is a stone that was always there and always moved by whoever came; then the landowner's men simply refuse to move it. Ours makes the change visible.
 2. **How far:** 125 m and in plain view. A shorter distance (50–60 m) makes the cold open more intimate but makes it odd that the farmer didn't see the men arrive. Kept at 125 m.

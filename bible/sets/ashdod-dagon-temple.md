@@ -6,7 +6,7 @@ built_from: [kit/philistine-temple (Tell Qasile Temple 131, enlarged), kit/phili
 residents: [Dagon's priests and temple servants (no names), the Ark]
 episodes: [S1E1 the Judah elder's story, shots around 01-058 to 01-059 (card "Ashdod."); later: 1 Sam 5:6–12 if Ashdod returns]
 scale: "temple about 16.5 × 9 m external; main hall 10 × 7 m inside; doorway to statue 15 m"
-status: draft (2026-12-19, Claude; not yet reviewed by Codex or Cody)
+status: approved (Cody, 2026-12-19, E01-37, as proposed)
 ---
 
 # Set: the house of Dagon at Ashdod (1 Samuel 5:2–5)
@@ -98,6 +98,8 @@ The axis runs **east–west**, doors to the east. Origin (0, 0) = the centre of 
 **Avoid:** fish-tailed god, Greek temple, columns with capitals, marble, Egyptian pylons, the Ark glowing, light coming from the Ark, the statue falling, blood.
 
 ## 9. Open questions for Cody
+
+**Settled 2026-12-19 (E01-37, approved as proposed):** pillars side by side; gold through a torn covering; Dagon a dark wooden human figure.
 
 1. **Pillars side by side across the hall** (our build) or one behind the other down the centre line (as at Tell Qasile)? Ours keeps the axis clear for the push-in and matches Samson taking hold of both at once (Judg 16:29). The Qasile layout blocks the view of the statue from the doors.
 2. **The Ark uncovered in Ashdod:** we show the gold through a torn covering. Alternatively it stays fully covered even here.

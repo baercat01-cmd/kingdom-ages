@@ -6,7 +6,7 @@ built_from: [terrain (the Shiloh tell and its southern approach), kit/walls-and-
 residents: [Eli (98, blind, heavy), the Benjamite runner, the townspeople of Shiloh]
 episodes: [S1E1 shots 01-052 to 01-054 ("what he heard afterwards"); later Shiloh scenes reuse the terrain]
 scale: "the gap in the old wall 4 m wide; Eli's seat 3 m west of the road and 2 m outside the wall face"
-status: draft (2026-12-19, Claude; not yet reviewed by Codex or Cody)
+status: approved (Cody, 2026-12-19, E01-35, as proposed)
 ---
 
 # Set: Shiloh, by the gate (1 Samuel 4:12–18)
@@ -94,6 +94,8 @@ The runner leaves the battle and arrives **the same day** (4:12): about 31 km by
 **Avoid:** gate towers, wooden gate doors, arches, battlements, a throne, a chair with a high back, marble, columns, Eli looking at the camera.
 
 ## 10. Open questions for Cody
+
+**Settled 2026-12-19 (E01-35, approved as proposed):** the south passage through the old wall; the empty-seat insert stays optional.
 
 1. **Gate on the south, through the old wall:** the excavated Iron I evidence doesn't give a gate. The alternative is the ABR's proposed north gate (debated). South fits the road from Ebenezer and the gentle approach.
 2. **Show the empty seat after the fall?** The script plays it on sound only. An insert of the empty seat is offered as an option, not required.

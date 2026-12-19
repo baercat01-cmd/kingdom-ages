@@ -6,7 +6,7 @@ built_from: [terrain (the Benjamin plateau, `land/benjamin-plateau-and-michmash`
 residents: [Samuel (middle years, about 50), the assembled Israelites, the Ephraim elder (beard still dark, REVISIONS C10), the Philistine line]
 episodes: [S1E1 Mizpah memory 01-077 to 01-085 (card "Mizpah. About twenty years after the Ark was taken.", E01-17); Day 2 stone 01-163 to 01-166 (card "Between Mizpah and Shen. First light.", E01-20)]
 scale: "Mizpah's Iron I village about 2–3 ha on the hilltop; the stone 1.2 km north of the village by the ridge road; Ramah to the stone about 4.9 km"
-status: draft (2026-12-19, Claude; not yet reviewed by Codex or Cody)
+status: approved (Cody, 2026-12-19, E01-36, as proposed)
 ---
 
 # Set: Mizpah, and the stone between Mizpah and Shen (1 Samuel 7)
@@ -112,6 +112,8 @@ Origin (0, −1200): 1.2 km north of the summit, on the ridge road toward Jeshan
 **Avoid:** town wall, gate, Judean pillar figurines, carved or inscribed stone, obelisk, menhir circle, glowing light from the altar, lightning aimed like a weapon.
 
 ## 10. Open questions for Cody
+
+**Settled 2026-12-19 (E01-36, approved as proposed):** the stone 1.2 km north; late autumn; a natural hollow.
 
 1. **Where the stone stands:** 1.2 km north of Mizpah by the ridge road toward Jeshanah. Closer (a few hundred metres) makes Day 2's walk shorter; farther toward Burj el-Isaneh (13 km) makes it impossible as a dawn walk. 1.2 km keeps it "between Mizpah and Shen" and walkable.
 2. **Season of the battle:** late autumn (thunder at the start of the rains, grey sky in the script). The alternative is spring (the usual campaign season).
