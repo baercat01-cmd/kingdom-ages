@@ -16,3 +16,4 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 - Kish face model: training locally (`C:\Users\baerc\ai-toolkit\output\kish_elder_v1`, 1500 steps, about 2 h). A test sheet follows.
 - Gibeah test shots 029–040: disk space is now free. The GPU runs one job at a time, so the empty-pen dusk still comes after Kish's training, and Cody sees it before any video is made.
 - Candidate looks for the new and uncast characters: queued after the cast entries are written.
+- GPU queue (one job at a time): Kish training (running) → servant training → Gibeah dusk still for Cody → the sets session's Eevee light studies (34 frames, a few minutes; the command is in `blender/previews/light/README.md` on branch `claude/ep01-new-sets-d220c5`).
