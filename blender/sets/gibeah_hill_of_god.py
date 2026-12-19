@@ -211,7 +211,7 @@ camera("R2_184_stair_head", (31.2, 15.3, ROOF + .9), (28.4, 12.2, ROOF + .8), 35
 camera("R3_185_her_hand_at_his_crown", (SR[0] + .3, SR[1] + 1.4, ROOF + .95), (SR[0] + .25, SR[1], ROOF + .9), 50)
 camera("R4_188_ahinoam_cu", (SR[0] - .2, SR[1] + .95, ROOF + .85), eye_of("Ahinoam_roof", H["ahinoam"], True), 85)
 camera("R5_190_saul_cu", (AH[0] + .3, SR[1] + .95, ROOF + .9), eye_of("Saul_roof", H["saul"], True), 85)
-camera("R6_192_hands_and_lamp", (SR[0] + .3, SR[1] + .7, ROOF + .55), (LAMP[0], LAMP[1], ROOF + .15), 85)
+camera("R6_192_hands_and_lamp", (SR[0] + .3, SR[1] + .45, ROOF + .6), (LAMP[0], LAMP[1], ROOF + .15), 85)
 camera("TOP_hill", (40, -80, 400), (40, -80, 0), 50, ortho_scale=330)
 sun("Sun_EP02_afternoon", 250, 35)  # Day D afternoon at the post and in the street
 sc.camera = bpy.data.objects["P1_139_town_above_terraces"]

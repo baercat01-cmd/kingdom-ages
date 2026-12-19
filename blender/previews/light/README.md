@@ -39,9 +39,9 @@ All 34 frames re-rendered in one pass on 2026-12-19, CPU Cycles, 192 s in all, n
 43 CPU Cycles frames for the five Ep 2 sets (GPU at 100 % with training): `mizpah_assembly_ep02_*` (11), `gibeah_hill_of_god_*` (9), `ramah_high_place_and_path_*` (9), `benjamin_road_stations_*` (9), `gilead_jabesh_hook_*` (5). New light modes in `_light_studies.py`: `day@AZ/EL` re-aims the sun per shot, `fires` is a night lit only by the visible `*flame` objects, and `+fires` adds them to any mode (the hall's hearth by day). What they show:
 
 - Mizpah, 216: from Saul's seat in the nook, Samuel's fire is a single point of light up the dark hill; the rest is black. 201: the family fire lights four faces, Saul outside its reach.
-- Gibeah, 183/192: the one lamp lights the two faces and the parapet; the village below is dark.
-- Ramah, 001/008: the 4° golden sun comes straight up the path; the fork below is still in the ridge's shadow.
+- Gibeah, 183/192: from behind the pair the lamp is only a glow between them against the dark village; 192 is the lamp and her hand in its light (camera moved off the parapet after the first pass rendered black).
+- Ramah, 001/008: the 4° sun comes straight up the path and throws long shadows uphill (no colour grade: the gold is the AI pass's job). The terrain has no eastern ridge, so the fork is not in shadow.
 - Roads, 118: the oak's shade covers the servant at late morning (ray-checked in the build).
-- Jabesh, 281: the sun rises behind Nahash's camp; from the wall the tents are in silhouette.
+- Jabesh, 281: the slope opposite fills the frame; with the sun just up behind it the tents read dark against the lit grass. Ramah, 061: the hall lit by the door, the smoke hole and the hearth.
 
 Eevee for Ep 2 (Q-204 in `WORK-QUEUE.md`), when the GPU is free: `for s in mizpah_assembly_ep02 gibeah_hill_of_god ramah_high_place_and_path benjamin_road_stations gilead_jabesh_hook; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done`
