@@ -165,3 +165,30 @@ Every episode gets `seasons/season-N/epNN-continuity.md` with one block per scen
 2. A mark heals on the §2.4 clock across scenes and episodes.
 3. A prop that is used up (bread, water, oil, silver) stays used up.
 4. When a still is approved, it becomes the reference for that character's state in that scene; the next scene's prompt starts from it.
+
+## 9. Following the cast across years
+
+Apply this to every character, including returning background players and younger appearances in memories. Follow each person's story order even when production or episode order differs. A single appearance needs only its scene entry. On a return, start with the previous appearance in that person's life.
+
+### Before the first shot of a return
+
+1. Find the cast file, stage and last approved still for that point in the story. Keep identity features and established asymmetries on the correct side. For flashbacks, use the earlier state. Keep references for both sides of a time jump.
+2. Record the elapsed time and what happened off screen. If the interval is uncertain, write a range or "unknown". Mark invented grooming events and ages as [DRAMA]. Check the text and character constraints first.
+3. Carry the current cut, beard outline where applicable, hair length and grey pattern independently of H. H describes grooming condition. Washing, oiling or tying hair can change H without changing length. Across days, show loose strands and softer edges. Across weeks or months, allow length to change, a trim and regrowth, or maintained grooming according to habit and circumstances. A time jump alone does not require a haircut.
+4. Across years, compare with the stage reference and adjacent stages. Consider growth, build, sun exposure, changes in hair density, age lines, posture, stride and how the person handles familiar tools. Choose only changes supported by that person's life. Carry established marks, handedness, garment repairs and prop wear forward until a recorded event changes them.
+5. Check the scene before and after each transition at the same angle and comparable light. Then watch the cut at playback speed. Check that the face holds through turns and speech, that hands keep their grip, and that hair, cloth, wounds and sweat stay consistent through motion and reverse angles. Save the approved reference and outgoing state in the scene log.
+
+### Copy into the episode log at a change or return
+
+| Person and stage | Prior scene and still | Story interval and cause | Changes since prior appearance | Details to carry forward | New scene and approved still |
+|---|---|---|---|---|---|
+| person/... / stage/... | episode, scene, frame | time or range, event, evidence | cut, growth, movement, clothing | side, length, marks, W/D/H/S, props | episode, scene, frame or pending |
+
+### Examples for different lives
+
+- **Saul** in the search for the donkeys keeps the same cut throughout the journey. Dust and loose strands accumulate. After the anointing, follow the oil into his hair and collar (§4). A later trim and regrowth can mark a longer interval [DRAMA].
+- **Samuel** keeps his hair uncut under his cast file. Let age, greying, the cord and how the hair falls show time. Use the stage-specific timing for his left eyebrow mark.
+- **David** moves from early facial down to a light court beard and fuller growth in exile. Follow his own stages for the timing.
+- **Ahinoam** retains the narrow white streak at her left temple when visible. Follow the episode timeline for pregnancy and changes in garment fit.
+
+For a return years later, try repeating an earlier action at the same location. A changed reach to a lintel, a slower rise from a bench or a worn threshold can show elapsed time without dialogue. Use the earlier framing as a comparison and let the performance determine the shot.

@@ -84,3 +84,9 @@ Pass: Cody sees one person in all 16, and the face-match report has no FAIL on f
 ## First portrait and close-up review
 
 Use the [portrait realism guide](portrait-realism-v1.md) when writing the first prompt in step 2 and reviewing images in steps 4 and 5. Adapt skin, hair and garment wear to the individual before starting a batch.
+
+## Cast continuity across years
+
+At steps 1–2 and 8, use [the story-time continuity procedure](continuity-wear.md#9-following-the-cast-across-years) for all returning characters. Record each transition in the existing episode log. Use the cast file for identity and age stages, and the log for changes within a stage.
+
+For each stage, test a familiar angle and expression with the usual grooming and one plausible variation. If the model reproduces a fixed hairstyle regardless of direction, add a small number of approved same-stage examples with specific grooming captions. Vary only what that character could change. Keep age stages separate. Check identity across grooming changes and test motion before approving a scene. A still-image similarity score alone cannot verify a performance.
