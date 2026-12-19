@@ -6,7 +6,7 @@ built_from: [kit/water-and-storage (storage jars), kit/pillared-house (pillars, 
 residents: [the woman of Samuel's household (crowd/villager W2, the same face as shot 01-176), women from other villages, an overseer, a scribe]
 episodes: [S1E1 shot 01-177 (between 01-176 in Samuel's yard and 01-178, her cold oven at home); reusable later for Saul's or David's household]
 scale: "kitchen court about 24 × 18 m: a roofed working hall 24 × 8 m beside an open oven court 24 × 10 m"
-status: draft (2026-12-19, Claude; proposed as E01-41)
+status: decided (Claude, 2026-12-19, E01-41, as proposed, at Cody's direction; reversible)
 ---
 
 # Set: the king's kitchen (an illustration of 1 Samuel 8:13)
@@ -82,12 +82,14 @@ The CSV gives **"hot light from high openings and ovens"**. Mid-morning, sun abo
 
 ## 8. Open questions for Cody
 
+**Decided 2026-12-19 (E01-41, Claude at Cody\'s direction, reversible):** early royal, not Solomonic; the strangers are women of other Israelite villages, not foreigners.
+
 1. **Early royal, not Solomonic:** we keep it to stone and mudbrick and let size carry the threat. A grander look (ashlar, cedar) would point at Solomon, which the warning ultimately also describes.
 2. **Strangers:** shown as women of mixed ages, slightly different dress and headcloths (different villages and clans). No foreign (Philistine or Egyptian) women unless you want the "strangers" read literally.
 
 ## Decisions
 
-- 2026-12-19 (proposed, E01-41): The illustration is an early royal kitchen of fieldstone and mudbrick: a roofed working hall open through a pillar row to an oven court, high openings in the back wall, eight tannurs, one 6 m kneading trough at knee height. Reason: 1 Sam 8:13; the kit's era rule (no ashlar or cedar before Solomon); the CSV's "hot light from high openings and ovens". Runner-up: a Solomonic palace kitchen (1 Kgs 4:22–23 scale), rejected as out of era.
-- 2026-12-19 (proposed, E01-41): The women kneel or bend at a low trough, after the Iron Age kneading figurines (Achziv) and Egyptian bakery models. Reason: the documented posture; a waist-high modern table would read wrong.
-- 2026-12-19 (proposed, E01-41): The court lies north and the openings face south, so the morning sun shafts fall on her row; the track runs 3 m and ends on her. Reason: the Blender light and sight checks.
-- 2026-12-19 (proposed, E01-41): "Royal" is shown by numbers (one trough, too many ovens, too many strangers, a scribe counting), never by gold. Reason: the warning is about what the king takes, not what he owns.
+- 2026-12-19 (decided, E01-41, reversible): The illustration is an early royal kitchen of fieldstone and mudbrick: a roofed working hall open through a pillar row to an oven court, high openings in the back wall, eight tannurs, one 6 m kneading trough at knee height. Reason: 1 Sam 8:13; the kit's era rule (no ashlar or cedar before Solomon); the CSV's "hot light from high openings and ovens". Runner-up: a Solomonic palace kitchen (1 Kgs 4:22–23 scale), rejected as out of era.
+- 2026-12-19 (decided, E01-41, reversible): The women kneel or bend at a low trough, after the Iron Age kneading figurines (Achziv) and Egyptian bakery models. Reason: the documented posture; a waist-high modern table would read wrong.
+- 2026-12-19 (decided, E01-41, reversible): The court lies north and the openings face south, so the morning sun shafts fall on her row; the track runs 3 m and ends on her. Reason: the Blender light and sight checks.
+- 2026-12-19 (decided, E01-41, reversible): "Royal" is shown by numbers (one trough, too many ovens, too many strangers, a scribe counting), never by gold. Reason: the warning is about what the king takes, not what he owns.
