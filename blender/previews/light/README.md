@@ -1,13 +1,13 @@
 # Light studies of the new Ep 1 sets (2026-12-19)
 
-24 frames, 960 × 540, made by `blender/sets/_light_studies.py` from each set's `.blend`. **Cycles on the CPU** (6 threads, 32 samples, denoised): the GPU was at 100 % with ComfyUI and 7.6 of 8.1 GB in use, so Eevee was refused by the script's GPU check (one GPU job at a time). Flat palette colours, real light only: the set's own sun, a moon, a predawn sky or one oil flame. They test light, shadow and sight lines, not looks; the look comes from the AI pass.
+34 frames, 960 × 540, made by `blender/sets/_light_studies.py` from each set's `.blend`. **Cycles on the CPU** (6 threads, 32 samples, denoised): the GPU was at 100 % with ComfyUI and 7.6 of 8.1 GB in use, so Eevee was refused by the script's GPU check (one GPU job at a time). Flat palette colours, real light only: the set's own sun, a moon, a predawn sky or one oil flame. They test light, shadow and sight lines, not looks; the look comes from the AI pass.
 
 | Set | Frames | Light | What it shows |
 |---|---|---|---|
-| Farmer's village | V1, V5, V6, V8 | V1 predawn; V5/V6 sunrise sun at 80° / 4°; V8 moon in the south-west | The girl's path from the gate in shadowless blue; the village above the well; the night walk past the well, chalk path pale in moonlight |
-| Aphek camp | A1, A3, A7, A9 | Late afternoon from the west (280° / 20°) | Wounded carried up the slope with the plain behind (A1 camera moved: see below); the Ark coming in; the battle 1.2 km out with Aphek beyond |
+| Farmer's village | V1–V10 (all but V8 by day) | V1 predawn; V5/V6 sunrise sun at 80° / 4°; V8 moon in the south-west | The girl's path from the gate in shadowless blue; the village above the well; the night walk past the well, chalk path pale in moonlight |
+| Aphek camp | A1, A3 (frames 1 and 360), A4 (frame 400), A7, A9 | Late afternoon from the west (280° / 20°) | Wounded carried up the slope with the plain behind (A1 camera moved: see below); the Ark coming in; the battle 1.2 km out with Aphek beyond |
 | Shiloh by the gate | S1, S3 | Late afternoon (255° / 18°) | Eli from behind facing the road; his face lit from his right, the old wall behind |
-| Mizpah and the stone | M3, M4, M8, D1, M9, D2 | M3 overcast; D1/M9 predawn | Samuel and the Philistine line in one frame under a flat grey sky; the stone on the empty ridge road before sunrise |
+| Mizpah and the stone | M3, M4, M8, D1 (frames 1 and 96), M9, D2 | M3 overcast; D1/M9 predawn | Samuel and the Philistine line in one frame under a flat grey sky; the stone on the empty ridge road before sunrise |
 | Dagon at Ashdod | T1, T2, T4, T5, T6, T7 | Early sun 82° / 10° down the axis | **The shaft from the doors lands on the fallen statue**, the servants' shadows thrown down the hall; the head and palms on the threshold against the bright doorway |
 | Shiloh sanctuary | SH1, SH2 | One 6 W oil flame, sky almost black | The flame on the seven-spout bowl; the light dies within 3–4 m, the boy just readable |
 | King's kitchen | K1 (frame 96) | Mid-morning 160° / 45° through the high openings | Her face between two backs at the end of the track. **The shafts don't read without haze**: the AI pass must ask for "dust and smoke in the light shafts" |
@@ -20,6 +20,10 @@
 ## Added later the same day
 
 Cameras for six shots that had none (01-051, 01-060, 01-061, 01-063, 01-080, 01-165); the full shot-to-camera table is `blender/sets/ep01-new-sets-cameras.md`. The GPU was still at 100 % (ComfyUI), so these are CPU Cycles too.
+
+## Follow moves and the cold open
+
+The follow moves for 01-045/046 (the Ark's entry) and 01-163 (Samuel's walk) are keyed; frames are named `_f0001` etc. Village cameras V2–V10 added, including O1b: **the sunrise shaft through the east door lands on the barley jar** only after the jar was moved out of the broad room (the partition blocks it there; ray-checked).
 
 ## Not done
 

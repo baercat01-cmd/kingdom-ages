@@ -21,22 +21,31 @@ out = os.path.join(here, "..", "previews", "light")
 SPECS = {
     "farmer_village_well": (["STONE_closed", "STONE_open", "O1_cold_open", "O2_barley", "O3_night_walk"], [
         ("V1_gate_whole_slope", ["STONE_closed", "O1_cold_open"], "predawn", 1),
+        ("V2_past_fig", ["STONE_closed", "O1_cold_open"], "predawn", 1),
+        ("V3_at_stones_low", ["STONE_closed", "O1_cold_open"], "day", 1),
+        ("V4_open_hand", ["STONE_closed", "O1_cold_open"], "day", 1),
+        ("V7_from_farmers_roof", ["STONE_closed", "O1_cold_open"], "day", 1),
+        ("V9_O1b_barley_jar", ["STONE_closed", "O1_cold_open"], "day", 1),
+        ("V10_O1b_courtyard", ["STONE_closed", "O1_cold_open"], "day", 1),
         ("V5_wide_from_valley", ["STONE_closed", "O1_cold_open"], "day", 1),
         ("V6_look_up_to_landowner", ["STONE_open", "O2_barley"], "day", 1),
         ("V8_night_walk", ["STONE_closed", "O3_night_walk"], "moon", 1)]),
     "aphek_israelite_camp": (["PLAIN_ark_taken"], [
         ("A1_043_wounded_up_slope", [], "day", 1),
         ("A3_045_ark_in", [], "day", 1),
+        ("A3_045_ark_in", [], "day", 360),
+        ("A4_046_priests_from_behind", [], "day", 400),
         ("A7_049_battle_from_spur", [], "day", 1),
         ("A9_051_foreign_hands_on_poles", ["PLAIN_ark_taken"], "day", 1)]),
     "shiloh_by_the_gate": (["S_runner_arrives", "S_runner_at_eli"], [
         ("S1_052_eli_from_behind", ["S_runner_arrives"], "day", 1),
         ("S3_054_eli_face", ["S_runner_at_eli"], "day", 1)]),
-    "mizpah_and_the_stone": (["MIZPAH_1056", "STONE_1056_new", "STONE_1038_day2"], [
+    "mizpah_and_the_stone": (["MIZPAH_1056", "STONE_1056_new", "STONE_1038_day2", "DAY2_163_walk"], [
         ("M3_079_toward_samuel_and_line", ["MIZPAH_1056"], "overcast", 1),
         ("M4_080_crying_out", ["MIZPAH_1056"], "overcast", 1),
         ("M8_084_raising", ["STONE_1056_new"], "overcast", 1),
-        ("D1_163_ridge_road_first_light", ["STONE_1038_day2"], "predawn", 1),
+        ("D1_163_ridge_road_first_light", ["DAY2_163_walk"], "predawn", 1),
+        ("D1_163_ridge_road_first_light", ["DAY2_163_walk"], "predawn", 96),
         ("M9_085_D2_164_hand_on_stone", ["STONE_1038_day2"], "predawn", 1),
         ("D2_165_samuel_face", ["STONE_1038_day2"], "predawn", 1)]),
     "ashdod_dagon_temple": (["SET_roof", "MORNING1_fallen", "MORNING2_stump", "DAGON_standing"], [
@@ -156,7 +165,8 @@ for cam, show, mode, frame in shots:
     light(mode)
     sc.frame_set(frame)
     sc.camera = bpy.data.objects[cam]
-    path = os.path.join(out, f"{stem}_{cam}.jpg")
+    repeat = sum(1 for c, *_ in shots if c == cam) > 1
+    path = os.path.join(out, f"{stem}_{cam}" + (f"_f{frame:04d}" if repeat else "") + ".jpg")
     if DRY:
         print(f"DRY {stem} {cam}: show {show or 'all'}, light {mode}, frame {frame} -> {path}")
         continue

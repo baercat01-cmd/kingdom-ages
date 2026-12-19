@@ -94,12 +94,12 @@ Origin (0, −1200): 1.2 km north of the summit, on the ridge road toward Jeshan
 | 083 M7 | The Philistine line breaking; Israel pouring down the slope | 135 mm | From the west brow, looking down the slope |
 | 084 M8 | Samuel and men raising the stone by the ridge road | 35 mm | From the road, south-east of the stone |
 | 085 M9 | Samuel's hand flat on the new stone | 50 mm | Beside the stone, the road behind |
-| 163 D1 | Samuel walking alone on the ridge road at first light, the stone ahead | 35 mm | On the road, 30 m south of the stone |
+| 163 D1 | Samuel walking alone on the ridge road at first light, the stone ahead | 35 mm | **Following** 6 m behind him and 1.8 m to his right (keyed, frames 1–96); he walks 4.1 m at 1.0 m/s, veering toward the stone, which stays in frame throughout (check) |
 | 164–166 D2/D3 | His hand on the stone, thumb in the hollow; his face; he takes his hand away | 50 / 85 / 100 mm | Beside the stone, the same angle as 085 (match: hand, hollow, angle) |
 
 ## 8. Blender build note
 
-**Built (2026-12-19):** `blender/sets/mizpah_and_the_stone.py` → `mizpah_and_the_stone.blend`. Two terrain patches (the Mizpah hilltop and valley; the ridge at the stone) and the road between; the summit, the field altar, house clusters with silos and cisterns (no wall), a crowd of about 80 scale figures with Samuel at the altar, the Philistine line in the valley, the stone with its hollow as a marker, in two collections: `STONE_1056_new` (fresh socket, men raising it) and `STONE_1038_day2` (Samuel alone). Cameras M1–M9 and D1–D3, top views, a grey west light. Checks: Ramah to the stone, Mizpah to the stone, the hollow's height against Samuel's hand, and the line of sight from the west brow to the Philistine line. Workbench previews only.
+**Built (2026-12-19):** `blender/sets/mizpah_and_the_stone.py` → `mizpah_and_the_stone.blend`. Two terrain patches (the Mizpah hilltop and valley; the ridge at the stone) and the road between; the summit, the field altar, house clusters with silos and cisterns (no wall), a crowd of about 80 scale figures with Samuel at the altar, the Philistine line in the valley, the stone with its hollow as a marker, in two collections: `STONE_1056_new` (fresh socket, men raising it) and `STONE_1038_day2` (Samuel alone). Cameras M1–M9 and D1–D3 (plus M4 and D2), top views, a grey west light; Samuel's Day 2 walk (`DAY2_163_walk`) and the D1 follow keyed over frames 1–96. Checks: Ramah to the stone, Mizpah to the stone, the hollow's height against Samuel's hand, and the line of sight from the west brow to the Philistine line. Workbench previews only.
 
 ## 9. AI prompt blocks (stills)
 

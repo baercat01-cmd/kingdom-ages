@@ -119,6 +119,28 @@ for s in (-1, 1):
         mannequin(f"Bearer{s}{dx:+.0f}", 1.66, AX + dx, s * (AW / 2 + .05), 180, "priest")
 mannequin("Hophni", 1.70, AX + .3, -1.9, 180, "priest")
 mannequin("Phinehas", 1.68, AX + .3, 1.9, 180, "priest")
+# 045-046: the procession walks in from outside the east gap and reaches AX at the end of 046 (the static pose above)
+FPS, F045, F046 = 24, 15 * 24, 3 * 24
+END = F045 + F046
+PACE = 1.1  # m/s, a slow procession under a load [DRAMA]
+START_DX = PACE * (END - 1) / FPS
+carry = bpy.data.objects.new("ARK_carry", None)
+ark_in.objects.link(carry)
+carry.parent = C.ROOT
+for ob in list(ark_in.objects):
+    if ob is not carry and ob.parent is C.ROOT:
+        ob.parent = carry
+bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"  # steady walking pace
+for f, dx in ((1, START_DX), (END, 0.0)):
+    carry.location.x = dx
+    carry.keyframe_insert("location", frame=f)
+sc.frame_start, sc.frame_end, sc.render.fps = 1, END, FPS
+sc.timeline_markers.new("01-045", frame=1)
+sc.timeline_markers.new("01-046", frame=F045 + 1)
+
+
+def ark_x(f):
+    return AX + START_DX * (END - f) / (END - 1)
 
 # ---------------------------------------------------------------- the plain: the Ark taken (050-051)
 use(plain)
@@ -132,8 +154,13 @@ for i, (x, y, f) in enumerate([(PX - 1.0, 1.5, 200), (PX + 1.5, 1.8, 250), (PX +
 use(cams)
 camera("A1_043_wounded_up_slope", (-50, 22, 4.0), (-72, 9, zt(-72, 9) + 1.2), 135)  # outside the ring, on a rock at the brow (the convex top hides the slope from eye level)
 camera("A2_044_elders", (27, -11, 1.6), (17, -12, 1.5), 50)
-camera("A3_045_ark_in", (10, 2, 1.6), (AX + 1, 0, 1.3), 28)
-camera("A4_046_priests_from_behind", (AX + 5.5, .4, 1.7), (0, 0, 1.5), 35)
+LEAD = 9.0  # 045: the camera backs up 9 m ahead of the Ark, inside the ring, a little off the axis
+a3 = camera("A3_045_ark_in", (ark_x(1) - LEAD, 2.5, 1.6), (ark_x(1) + 1, 0, 1.3), 28)
+a4 = camera("A4_046_priests_from_behind", (ark_x(F045 + 1) + 5.5, .4, 1.7), (ark_x(F045 + 1) - 30, 0, 1.5), 35)
+for cam, frames, off in ((a3, (1, F045), -LEAD), (a4, (F045 + 1, END), 5.5)):
+    for f in frames:
+        cam.location.x = ark_x(f) + off
+        cam.keyframe_insert("location", frame=f)
 camera("A5_047_young_man", (-26, 6, 1.5), (-35, 8, 1.1), 50)
 camera("A6_048_shout", (0, -52, 4.0), (0, 0, 1.0), 24)
 camera("A7_049_battle_from_spur", (-52, 0, 1.6), (-1200, 0, PLAIN_Z), 200)
@@ -161,6 +188,11 @@ cap = math.pi * RING_R ** 2 / 4
 check("Ring is the command camp, not the whole muster", True,
       f"holds about {cap:.0f} men lying down at 4 m2 each; {n_men} scale figures placed; the rest camp in rings off frame")
 
+blockers = [o for o in bpy.data.objects if o.name.startswith(("Man", "Ring_")) and o.parent is C.ROOT]
+near = min((abs(o.matrix_world.translation.y) for o in blockers if 28 <= o.matrix_world.translation.x <= START_DX + AX + 2), default=99)
+check("The way in is clear for the Ark and the two priests", near > 2.6,
+      f"nearest man or baggage to the procession's line: {near:.1f} m (priests walk at 1.9 m, outer edge about 2.2 m)")
+check("045-046 timing", True, f"{START_DX:.1f} m at {PACE} m/s over {(END - 1) / FPS:.1f} s; the Ark reaches its rest pose at frame {END}")
 finish(sc, __file__, ["TOP_camp", "A1_043_wounded_up_slope", "A3_045_ark_in", "A4_046_priests_from_behind",
                       "A6_048_shout", "A7_049_battle_from_spur", "A8_050_ark_taken"], "aphek",
        views={"A8_050_ark_taken": ["PLAIN_ark_taken"]})

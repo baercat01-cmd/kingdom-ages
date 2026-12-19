@@ -85,7 +85,8 @@ The `kit/pillared-house` small variant: 9 × 8 m external, walls 0.7 m, three-ro
 |---|---|
 | Door | 0.9 m wide, 1.70 m clear, raised threshold 0.15 m, in the east wall at the central space; faces about 100° [DRAMA: chosen for the first light] |
 | Ceiling | Beams at about 1.95 m |
-| Broad room (back, west) | 7.6 × 2.4 m inside; **three collared-rim jars** along the back wall, one with barley (O1b), a basket, mats |
+| Broad room (back, west) | 7.6 × 2.4 m inside; two collared-rim jars along the back wall, a basket, mats |
+| Barley jar (O1b) | A third collared-rim jar **against the partition's east face, just south of the broad-room door**, in the central space. The sunrise shaft through the east door reaches it; it can't reach the broad room, where the partition blocks it (Blender ray check from all three broad-room spots) |
 | Roof | Flat, 2.5 m; low parapet; flax and dung cakes drying; the farmer can stand on it and see the well |
 | Walls | Pale chalky fieldstone socle to 1.2 m, mudbrick above, mud plaster, cracked; nothing squared (`_dressing-checklist` §12) |
 
@@ -140,10 +141,12 @@ Season: **mid-April**, about nine days before the Beersheba hearing (late April,
 | V6 | O2 reverse: the man's look up the slope to the landowner's walled yard | 85–135 mm from the well | The landowner's compound in frame top right |
 | V7 | From the farmer's roof: the girl a small figure walking up the path with the empty jar | 135 mm, roof 2.5 + 1.6 m | Seen from home |
 | V8 | O3: the party passes the well at night, the village above | 35 mm, 1.6 m | Moonlight; the stone on the mouth again |
+| V9 | O1b: inside, the low sun through the door on the barley jar; the dark broad-room door beside it | 35 mm, 1.4 m, just inside the door | Added 2026-12-19. The farmer scoops barley from this jar |
+| V10 | O1b: the courtyard: the farmer looks up from his work; the empty jar by the door | 35 mm, 1.6 m | Added 2026-12-19 |
 
 ## 10. Blender build note
 
-**Built (2026-12-19):** `blender/sets/farmer_village_well.py` makes `farmer_village_well.blend` (Blender 5.3.1, background, `--factory-startup`). A spur-and-valley heightfield (spur top z 0, valley bed z −12), the farmer's compound, the landowner's compound, a neighbour compound, the threshing floor, the path, the fig tree, the strip, five boundary stones, the well with kerb, cover stone (closed and open states in separate collections), troughs and spoil heap; scale figures (the girl 1.35 m, the farmer 1.70 m, the landowner's men 1.66 and 1.72 m); cameras V1–V8 and a top view; the O1 sunrise sun. Collections: `O1_stone_closed`, `O2_stone_open`, `O3_night_walk`. Checks print on build: the door-to-well distance, the drop, a ray-cast line of sight from the courtyard gate and the roof to the well, and the cover stone's mass against what the girl and two men can move. Workbench previews only (GPU rule).
+**Built (2026-12-19):** `blender/sets/farmer_village_well.py` makes `farmer_village_well.blend` (Blender 5.3.1, background, `--factory-startup`). A spur-and-valley heightfield (spur top z 0, valley bed z −12), the farmer's compound, the landowner's compound, a neighbour compound, the threshing floor, the path, the fig tree, the strip, five boundary stones, the well with kerb, cover stone (closed and open states in separate collections), troughs and spoil heap; scale figures (the girl 1.35 m, the farmer 1.70 m, the landowner's men 1.66 and 1.72 m); cameras V1–V10 and a top view; the O1 sunrise sun. Collections: `O1_stone_closed`, `O2_stone_open`, `O3_night_walk`. Checks print on build: the door-to-well distance, the drop, a ray-cast line of sight from the courtyard gate and the roof to the well, the cover stone's mass against what the girl and two men can move, and that the sunrise shaft reaches the barley jar (O1b). Workbench previews only (GPU rule).
 
 ## 11. AI prompt block (stills)
 
@@ -167,4 +170,5 @@ Season: **mid-April**, about nine days before the Beersheba hearing (late April,
 - 2026-12-19: The farmer's house door faces about 100° (east), so the O1b sunrise shaft falls through it onto the storage jar. Reason: light [DRAMA]; east-facing entrances are common but not a rule.
 - 2026-12-19: Geography of the dispute: the fig tree (top) and the boundary stones (bottom) bound the farmer's strip; the well is about 13 m beyond the stones on the landowner's ground, with the spoil heap from the farmer's father's digging beside it. Reason: it makes every script line literal on screen ("from where the fig tree stands now, down to the stones"; "the well goes with the ground"; the boy emptying baskets).
 - 2026-12-19: The cover stone is 0.9 m × 0.2 m, about 300 kg: two men tip and roll it, a child cannot (Gen 29:3, 29:8). It leaned unused against the kerb until the week of the dispute.
+- 2026-12-19: The barley jar stands in the central space against the partition, not in the broad room. Reason: the O1b sunrise shaft through the east door can only reach it there (ray check); jars along the walls of the central space are ordinary [PLAUS]. Runner-up: keep it in the broad room and light O1b by the door's spill, losing the shaft.
 - 2026-12-19: Cold open season mid-April, O1 at first light into sunrise (azimuth about 78°); O3 at about 03:00 under a near-full moon. Reason: southern barley harvest, barley as the payment, and enough moonlight to walk by.

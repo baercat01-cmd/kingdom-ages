@@ -84,8 +84,10 @@ def house(tag, x0, x1, y0, y1, door_y, t=0.7):
 house("Farmer", -4, 5, -9, -1, DOOR[1])
 wall("Farmer_partition", -8.3, -1.7, -1.4, -.9, 0, C.BEAM_UNDER, "y", "mud_plaster", [(-5.45, -4.55, 0, 1.7)])
 pillar_row("Farmer_row", -6.2, [0.4, 2.2, 3.9], along="x", y_span=(-.9, 4.3))
-for i, y in enumerate((-7.9, -6.9, -2.6)):   # collared-rim jars in the broad room (O1b)
+for i, y in enumerate((-7.9, -6.9)):   # collared-rim jars in the broad room
     cyl(f"Farmer_jar{i}", -2.9, y, 0, 1.05, .27, "pottery", r_top=.12)
+BARLEY_JAR = (-0.55, -3.9)  # against the partition's east face, beside the broad-room door: where the sunrise shaft lands (O1b)
+cyl("Farmer_jar_barley", BARLEY_JAR[0], BARLEY_JAR[1], 0, 1.05, .27, "pottery", r_top=.12)
 house("Kin", -12, -5, 2, 9, 5.5)
 # courtyard
 cyl("Tannur", 7.5, 2.0, 0, .8, .38, "charred", r_top=.3)
@@ -159,6 +161,8 @@ camera("V5_wide_from_valley", (45, 130, WZ + 1.6), (52, 62, -6.5), 35)
 camera("V6_look_up_to_landowner", (60.4, 111.0, WZ + 1.6), (35, -18, 3.0), 100)
 camera("V7_from_farmers_roof", (4.6, -1.4, C.ROOF + 1.6), (52, 98, zt(52, 98) + .8), 135)
 camera("V8_night_walk", (66, 131, WZ + 1.6), (58, 113, WZ + 1.0), 35)
+camera("V9_O1b_barley_jar", (3.6, -5.0, 1.4), (BARLEY_JAR[0], BARLEY_JAR[1], .7), 35)       # inside, by the door
+camera("V10_O1b_courtyard", (9.5, .5, 1.6), (4.5, -2.5, 1.0), 35)                              # farmer at work, the door, the empty jar
 camera("TOP_plan", (40, 50, 120), (40, 50, 0), 50, ortho_scale=190)
 sun("Sun_O1_sunrise", 80, 4)
 sc.camera = bpy.data.objects["V1_gate_whole_slope"]
@@ -194,6 +198,12 @@ for label, eye in (("courtyard gate, eye 1.6 m", w(GATE[0], GATE[1], 1.6)),
 mass = math.pi * COVER_R ** 2 * COVER_T * 2400
 check("Cover stone: two men, not a child", 200 < mass < 400,
       f"{mass:.0f} kg; tipping it on edge takes about half its weight at the rim ({mass*9.81/2/1000:.1f} kN): two men, never a 10-year-old")
+a_, e_ = math.radians(80), math.radians(4)  # the O1 sunrise sun
+to_sun = Vector((math.sin(a_) * math.cos(e_), math.cos(a_) * math.cos(e_), math.sin(e_)))
+jar_pt = w(BARLEY_JAR[0] + .2, BARLEY_JAR[1], .9)
+hit, loc, nrm, idx, ob, mtx = sc.ray_cast(dg, jar_pt + to_sun * .05, to_sun, distance=200)
+check("O1b: the sunrise shaft through the east door lands on the barley jar", not hit,
+      "clear to the sun through the door" if not hit else f"blocked by {ob.name} at {(loc - jar_pt).length:.1f} m")
 o1.hide_viewport = False
 check("Girl can draw over the kerb", KERB_H < 0.45 * H["girl"], f"kerb {KERB_H} m against her hip at about {0.53*H['girl']:.2f} m")
 

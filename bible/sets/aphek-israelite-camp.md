@@ -84,8 +84,8 @@ Season **spring** ("the time when kings go forth to battle", DOC: 2 Sam 11:1, la
 |---|---|---|---|---|
 | 043 A1 | The defeated camp, men carrying the wounded up the slope; Aphek beyond | 135 mm | Just outside the ring on the west edge (inside it, the baggage fills the frame), raised 4 m on a rock at the brow (from eye level the convex top of the slope hides the men),  looking down the slope at the wounded being carried up; the plain and the Philistine tents along the top of frame | Long lens compresses the plain and the enemy into the background |
 | 044 A2 | Elders talking: "Why has the LORD struck us down?" | 50 mm | Inside the ring by the elders' tents | Backlit faces, the plain bright behind |
-| 045 A3 | The Ark carried in through the east gap | 28 mm | Inside the ring looking east | The blue covering, the poles, the crowd parting |
-| 046 A4 | Hophni and Phinehas from behind, walking beside the Ark | 35 mm | Behind them, looking west into the camp and the sun | Silhouettes |
+| 045 A3 | The Ark carried in through the east gap | 28 mm | Inside the ring looking east, **backing up 9 m ahead of the Ark** (keyed, frames 1–360) | The procession walks 1.1 m/s from 4.8 m outside the gap; the blue covering, the poles, the crowd parting |
+| 046 A4 | Hophni and Phinehas from behind, walking beside the Ark | 35 mm | 5.5 m behind them, **following** (keyed, frames 361–432), looking west into the camp and the sun | Silhouettes. The Ark arrives at its rest pose on the last frame |
 | 047 A5 | A young man of Manasseh shouting; a wounded man on a mat tries to stand | 50 mm | West edge, near the shelters | |
 | 048 A6 | The whole camp's shout | 24 mm | Raised, from a rock on the spur's north edge | All arms up, dust |
 | 049 A7 | The second battle on the plain; Israel breaking | 200 mm | From the spur edge, looking west down onto the plain | Tiny figures, dust lines, the mound behind |
@@ -93,7 +93,7 @@ Season **spring** ("the time when kings go forth to battle", DOC: 2 Sam 11:1, la
 
 ## 8. Blender build note
 
-**Built (2026-12-19):** `blender/sets/aphek_israelite_camp.py` → `aphek_israelite_camp.blend`. Spur-and-slope heightfield, the plain as a flat plane to x −3400, Aphek mound with the springs' marsh strip and a Philistine tent proxy ring, the *ma'gal* ring, fires, elders' tents, wounded shelters, the Ark (with poles and four bearers, Hophni and Phinehas), a crowd of 60 scale figures, cameras A1–A8 and a top view, a late-afternoon sun. Checks: the camp-to-Aphek distance and drop, a sight line from the spur edge to the top of the mound, the Ark's size in both cubits, and whether the ring holds the crowd. Workbench previews only.
+**Built (2026-12-19):** `blender/sets/aphek_israelite_camp.py` → `aphek_israelite_camp.blend`. Spur-and-slope heightfield, the plain as a flat plane to x −3400, Aphek mound with the springs' marsh strip and a Philistine tent proxy ring, the *ma'gal* ring, fires, elders' tents, wounded shelters, the Ark (with poles and four bearers, Hophni and Phinehas), a crowd of 60 scale figures, cameras A1–A9 and a top view, a late-afternoon sun; the procession and the 045/046 follow cameras keyed over frames 1–432 (markers `01-045`, `01-046`). Checks: the camp-to-Aphek distance and drop, a sight line from the spur edge to the top of the mound, the Ark's size in both cubits, and whether the ring holds the crowd. Workbench previews only.
 
 ## 9. AI prompt block (stills)
 

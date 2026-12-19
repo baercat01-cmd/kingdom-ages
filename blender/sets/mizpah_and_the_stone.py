@@ -115,6 +115,17 @@ use(s1038)
 cyl("Socket_grassed", SX, SY, ZS - .02, .1, .6, "grass")
 box("Lichen_north_face", SX - .18, SX + .18, SY - .29, SY - .27, ZS + .2, ZS + STONE_H - .1, "lichen")
 mannequin("Samuel_day2", H_SAM, SX + .62, SY + .05, 180, "samuel", z=ZS, bow_deg=8)
+walk163 = collection("DAY2_163_walk", hide=True)
+use(walk163)
+# 163 (4 s): Samuel walks north up the road toward the stone at an old man's pace; 164 cuts to him at the stone
+W0, W1, F163 = (0.3, SY + 10.5), (-0.9, SY + 6.6), 4 * 24
+bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
+walker = mannequin("Samuel_walking_163", H_SAM, W0[0], W0[1], 260, "samuel", z=zs(*W0), bow_deg=6)
+for f, (wx, wy) in ((1, W0), (F163, W1)):
+    walker.location = (wx, -wy, zs(wx, wy))
+    walker.keyframe_insert("location", frame=f)
+sc.frame_start, sc.frame_end, sc.render.fps = 1, F163, 24
+sc.timeline_markers.new("01-163", frame=1)
 
 # ---------------------------------------------------------------- cameras
 use(cams)
@@ -129,7 +140,11 @@ camera("M6_082_thunder_west", (25, 0, .6), (-400, 0, 70), 24)
 camera("M7_083_line_breaks", (-92, 10, zm(-92, 10) + 1.6), (LINE_X + 40, 0, zm(LINE_X + 40, 0) + 1), 135)
 camera("M8_084_raising", (SX + 8, SY + 4, ZS + 1.6), (SX, SY, ZS + 1.0), 35)
 camera("M9_085_D2_164_hand_on_stone", (SX + 1.3, SY - 1.2, ZS + 1.45), HOLLOW, 50)
-camera("D1_163_ridge_road_first_light", (1.0, SY + 30, ZS + 1.6), (SX + 1, SY, ZS + 1.2), 35)
+FOLLOW = (1.8, 6.0)  # 163: 6 m behind him and 1.8 m to his right (east), eye level, looking past him up the road
+d1 = camera("D1_163_ridge_road_first_light", (W0[0] + FOLLOW[0], W0[1] + FOLLOW[1], ZS + 1.6), (W0[0] - 1.5, W0[1] - 8, ZS + 1.2), 35)
+for f, (wx, wy) in ((1, W0), (F163, W1)):
+    d1.location = (wx + FOLLOW[0], -(wy + FOLLOW[1]), ZS + 1.6)
+    d1.keyframe_insert("location", frame=f)
 camera("D2_165_samuel_face", (SX - .2, SY + 1.6, ZS + 1.55), (SX + .62, SY + .05, ZS + 1.55), 85)  # CSV 01-165: his face past the stone
 camera("D3_166_hand_ecu", (SX + .75, SY + .45, ZS + 1.3), HOLLOW, 100)
 camera("TOP_mizpah", (-150, 0, 300), (-150, 0, 0), 50, ortho_scale=760)
@@ -169,6 +184,16 @@ a_line = math.degrees(math.atan2(zm(LINE_X, 0) + 1 - M3_EYE[2], M3_EYE[0] - LINE
 check("079 holds both in one frame", abs(a_sam - a_line) < vfov * .9,
       f"Samuel {a_sam:.1f}°, the line {a_line:.1f}°, frame height {vfov:.1f}° at {cam.data.lens:.0f} mm (200 mm: {math.degrees(2*math.atan(10.125/200)):.1f}°)")
 
+from bpy_extras.object_utils import world_to_camera_view
+stone_top = bpy.data.objects["The_stone"].matrix_world @ Vector((SX, -SY, ZS + STONE_H - .1))
+pos = {}
+for f in (1, F163):
+    sc.frame_set(f)
+    pos[f] = world_to_camera_view(sc, d1, stone_top)
+walk = math.dist(W0, W1)
+check("163: the stone stays ahead in frame as he walks", all(0 < v.x < 1 and 0 < v.y < 1 and v.z > 0 for v in pos.values()),
+      f"stone top at x {pos[1].x:.2f} then {pos[F163].x:.2f} of frame width; he walks {walk:.1f} m in 4 s ({walk / 4:.1f} m/s)")
+sc.frame_set(1)
 finish(sc, __file__, ["TOP_mizpah", "M2_078_fasting_summit", "M3_079_toward_samuel_and_line", "M6_082_thunder_west",
                       "M7_083_line_breaks", "M8_084_raising", "M9_085_D2_164_hand_on_stone", "D1_163_ridge_road_first_light",
                       "TOP_stone"], "mizpah",
@@ -176,4 +201,4 @@ finish(sc, __file__, ["TOP_mizpah", "M2_078_fasting_summit", "M3_079_toward_samu
               "M3_079_toward_samuel_and_line": ["MIZPAH_1056"], "M6_082_thunder_west": ["MIZPAH_1056"],
               "M7_083_line_breaks": ["MIZPAH_1056"], "M8_084_raising": ["STONE_1056_new"],
               "M9_085_D2_164_hand_on_stone": ["STONE_1038_day2"], "D1_163_ridge_road_first_light": ["STONE_1038_day2"],
-              "TOP_stone": ["STONE_1038_day2"]})
+              "TOP_stone": ["STONE_1038_day2"]})  # D1 previews show only the old stone; the walk is in DAY2_163_walk
