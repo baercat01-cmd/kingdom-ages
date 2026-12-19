@@ -31,7 +31,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-102 | Saul's aging: one portrait per age from `saul-ref-v6.png` | GPU | | open |
 | Q-103 | Candidate looks for the new and uncast characters (from the cast entries) | GPU | | open |
 | Q-104 | Retrain face models on Look v1 images, then cast LoRAs: Saul, Jonathan, David, the four elders | GPU | | open (Saul first: Q-106) |
-| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | queued (render-queue: q106-saul-chosen-v2-training, after the servant; Look v2 set in `ai-toolkit\datasets\saul-chosen-v2`; Cody approved training 2026-12-19; 01–04 kept until he decides on the curls) |
+| Q-106 | Saul training set: Codex images 01–20 from `saul-ref-v6.png`, screen, film finish, contact sheet for Cody | CPU | `claude/look-v1-saul` | queued (render-queue: q106-saul-chosen-v2-training, after the servant; Look v2 set in `ai-toolkit\datasets\saul-chosen-v2`; Cody approved training 2026-12-19; 15 images, 01–04 dropped: Cody chose the looser waves) |
 | Q-105 | Ep 2 faces with no model: Ahinoam (pregnant), Saul's uncle, Nahash (scar is an overlay); fixed references for the speaking extras (cook, men at the tomb, man with the bread, man at the wall) | GPU | | open |
 
 ## Episode 2
