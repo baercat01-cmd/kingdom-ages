@@ -1,4 +1,4 @@
-# Cheap Claude check-in for the render queue. Task Scheduler runs it every 3 hours (install.ps1).
+# Cheap Claude check-in for the render queue. Task Scheduler runs it every hour (install.ps1).
 # Calls `claude -p` only when it can do something useful, and never near the weekly usage limit.
 param(
     [string]$Repo = 'C:\Users\baerc\KingsData\wt-render-queue',
