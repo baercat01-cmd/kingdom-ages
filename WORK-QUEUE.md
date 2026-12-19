@@ -13,8 +13,8 @@ The shared list of open work toward production, so the laptop never sits idle. E
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
-| Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | in progress |
-| Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | waiting (after Q-001) |
+| Q-001 | Kish and servant face-model training (ai-toolkit) | GPU | Ep 1 script review session | queued (render-queue: q001-kish-elder-training, q001-saul-servant-training) |
+| Q-002 | Eevee pass of the 34 light-study frames for the seven new Ep 1 sets (command in `blender/previews/light/README.md`, branch `claude/ep01-new-sets-d220c5`; CPU Cycles versions exist) | GPU | Ep 1 script review session | queued (render-queue: q002-eevee-*, 7 jobs; runs after the q001 jobs) |
 | Q-003 | Merge branch `claude/ep01-new-sets-d220c5` (Ep 1 sets E01-32–41, cameras, light studies) into main | Cody | | waiting (Cody's go for main) |
 | Q-004 | Ep 1 shot list: fill `blender_camera` from `blender/sets/ep01-new-sets-cameras.md`; apply E01-39 staging changes (01-079 at 135 mm, 01-146 at 35 mm, 01-043 raised camera, O1b barley shaft in the store room); 01-177 now has a set | CPU | `claude/look-v1-saul` | done (2026-12-19: 51 rows get set, camera, lens and a BLENDER note; the cold-open rows O1–O3, including O1b, are not in the CSV yet, so their cameras wait in the table) |
 | Q-005 | Gibeah test shots 01-029–040 | GPU | | waiting (laptop disk space) |
