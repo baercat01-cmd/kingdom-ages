@@ -6,9 +6,11 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Your narration take for the opening.** Read `seasons/season-1/ep01-prologue-read.md` aloud and save it as `prologue-take1.m4a` in the Kings voice drop folder. Unblocks: timing the opening to your voice. Also the Episode 1 narrator lines and one Samuel test line (sent in chat 2026-12-20) as `narrator-ep01-take1`; the Samuel line is the first voice-conversion test (E01-61).
+- 2026-12-20 **Episode 1 narrator lines and the Samuel test line.** Record them (sent in chat 2026-12-20) as `narrator-ep01-take1` in the Kings voice drop folder. Unblocks: the narrator track for the episode, and the Samuel line is the first voice-conversion test (E01-61). (The opening narration itself is done: recorded 2026-12-20 17:01.)
 
 ## Answered and older items
+
+- ~~2026-12-20 Your narration take for the opening~~ **Done 2026-12-20 17:01:** recorded (`Kings voice drop\WhatsApp Audio 2026-12-20 at 17.01.27.mp4`, untouched; working copy `KingsData\voices\narration\prologue-take1.m4a`, 194.7 s). Being cleaned and cut to picture.
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
