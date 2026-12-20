@@ -46,6 +46,10 @@ CAST = {
     "joel": ("ephraimite", "A man of about forty-two. Smooth, plausible, pleasant and a little too warm."),
     "abiah": ("ephraimite", "A man of about thirty-nine. Thin, fast and defensive, a light tenor."),
     "rich_man": ("southern", "A landowner of about fifty. Quiet, reasonable and smooth, never raised; sure of himself."),
+    "daughter": ("southern", "A village girl of about ten, the farmer's daughter. A real child's voice, small and clear, "
+                 "not a stage child; polite but sure of herself, a little puzzled."),
+    "landowner_man": ("southern", "A hired man of about thirty-five. Flat, bored and unhurried, low; he does not need to raise "
+                      "his voice because he holds the well. A little contempt, no menace acted."),
     "girl1": ("southern", "A young woman of about seventeen. Bright and quick, friendly, a little breathless."),
     "girl2": ("southern", "A young woman of about nineteen. Practical and matter-of-fact, clear mid voice."),
     "girl3": ("southern", "A girl of about fourteen. Shy and soft, the youngest."),
@@ -57,6 +61,8 @@ SAMPLE = {  # what each candidate says (in character, not a script line), about 
               "to Ramah. The road does not change. It is the men on it who change.",
     "ahinoam": "He went out after the donkeys three days ago and the house has been quiet since. I keep the bread, "
                "I keep the fire, and I listen for the gate.",
+    "daughter": "Every morning I take the jar down to the well, before the sun is up. My mother says I walk too slowly, "
+                "but the path is steep and the jar is heavy when it is full.",
     "girl1": "The water is cold this early, and the path is steep, so we go down together. If you are looking for "
              "someone, ask us. We see everyone who comes to the spring.",
     "girl2": "The water is cold this early, and the path is steep, so we go down together. If you are looking for "
@@ -69,7 +75,7 @@ VOICE = {k: f"{v[1]} {GROUP[v[0]]}. {BASE}" for k, v in CAST.items()}
 ACCENT_B = ("A light Levantine Middle Eastern accent in clear English: a flavour, never a caricature. "
             "Natural, unpolished, unhurried speech of a real person, not a narrator, announcer or actor on a stage.")
 VOICE.update({k + "_b": f"{v[1]} {ACCENT_B}" for k, v in CAST.items()})
-AB_LINES = {"samuel": ["s1_here_then", "s2_my_sons", "s4_stay"], "ephraim": ["e1_demand"], "southern": ["f1_witnesses", "f3_walk_again"]}
+AB_LINES = {"samuel": ["s1_here_then", "s2_my_sons", "s4_stay"], "ephraim": ["e1_demand"], "southern": ["f0_who_told", "f1_witnesses", "f3_walk_again"]}
 
 
 def design():
@@ -97,8 +103,22 @@ def lock():
         print(cid, c, round(len(y) / sr, 1), "s")
 
 
-# id, shot, role, text, direction (what he feels and does with the line; from the script and the slice)
+# id, shot, role, text, direction (what he feels and does with the line; from the script of record, ep01-review-v7)
 LINES = [
+    # Part A: the cold open at the well (O1-O2)
+    ("m1_not_without", "01-O01-1", "landowner_man", "Not without something for it.",
+     "Sitting by the covered well, his hand held out. Flat and unhurried, almost bored; to a child. No threat in the voice: he doesn't need one."),
+    ("g1_always", "01-O01-2", "daughter", "We've always drawn here.",
+     "A ten-year-old, puzzled more than afraid: this is simply how things are. Polite, a little indignant, small voice."),
+    ("m2_not_any_more", "01-O01-3", "landowner_man", "Not any more.",
+     "Short and final, quieter than before. He looks away as he says it."),
+    ("g2_something", "01-O01b-1", "daughter", "They want something for the water.",
+     "Home, setting down the empty jar. Quiet, not crying; reporting it to her father, unsure what it means."),
+    ("f0_who_told", "01-O02-1", "southern", "Who told you to do this?",
+     "Holding out the barley, his eyes on the man. Low and level, controlled anger under it; he already knows the answer."),
+    ("m3_ask_him", "01-O02-2", "landowner_man", "Ask him.",
+     "Two words, with the faintest smile, pointing up the slope with his chin. Easy, sure of himself."),
+    # Part B: the elders at Samuel's door (01-122 to 01-135)
     ("s1_here_then", "01-126", "samuel", "Here, then.",
      "He had come out to greet an old friend and has just seen the whole lane full of elders. Quiet, slower at the "
      "end, the warmth draining out: he understands this is a delegation. Almost to himself."),
