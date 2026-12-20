@@ -45,3 +45,13 @@ All 34 frames re-rendered in one pass on 2026-12-19, CPU Cycles, 192 s in all, n
 - Jabesh, 281: the slope opposite fills the frame; with the sun just up behind it the tents read dark against the lit grass. Ramah, 061: the hall lit by the door, the smoke hole and the hearth.
 
 Eevee for Ep 2 (Q-204 in `WORK-QUEUE.md`), when the GPU is free: `for s in mizpah_assembly_ep02 gibeah_hill_of_god ramah_high_place_and_path benjamin_road_stations gilead_jabesh_hook; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done`
+
+## Episode 3 (branch `claude/ep03-light`, 2026-12-19, Q-308)
+
+29 CPU Cycles frames, one per scene and station, on the Q-307 coverage files (`gibeah_hill_of_god_ep03`, `gilead_jabesh_hook_ep03`, `ep03_new_sets_ep03`); named `<file>_<shot id>.jpg`. Sun angles come from the shot list's light column (E03-24).
+- Jabesh by day (041, 186, 189, 194): day sun, Ep 2 night staging hidden; the gate road reads pale under the noon sun with short shadows.
+- Nights (049, 056, 063, 069, 122, 163): moonlight only; 122 at the parapet is nearly black, so the still needs a moon key on the faces.
+- Dusks (020, 120, 140, 148, 154): the warm rim is low and the figures go dark against the sky.
+- Gilgal storm (278, 283): a flat grey sky only; the dark over Moab is left to the AI pass.
+
+Eevee for Ep 3 (Q-309), when the GPU is free: `for s in gibeah_hill_of_god_ep03 gilead_jabesh_hook_ep03 ep03_new_sets_ep03; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done`

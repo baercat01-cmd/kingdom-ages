@@ -47,7 +47,8 @@ One Codex portrait per character (pipeline step 2), finished in Look v2, in `con
   - the bread man: stocky, about 40, short greying hair;
   - the man at the wall: gaunt, about 30, cropped hair, a broken nose.
 - **Redone for being too close to a lead.** The first pass gave long dark hair and a beard to four of the extras, and SFace put them near Saul or Jonathan (0.45–0.53). The second tomb man was near the servant, and then near Jonathan. The fix was short or cropped hair and different face shapes, not a different style.
-- **Nahash stays at 0.46 against Saul and Kish** on every try (0.59, 0.48, 0.46). A heavy-bearded big man seems to land near Saul for SFace, much as Kish and Saul score 0.50. He is kept, and flagged for Cody.
+- **Nahash v1 stayed at 0.46 against Saul and Kish** on every try (0.59, 0.48, 0.46): a heavy-bearded big man lands near Saul for SFace, much as Kish and Saul score 0.50.
+- **Nahash v2 (redo asked for on 2026-12-19): `nahash-ref-v2.png`, 0.275 against Saul, max 0.362 against a lead.** Four variants were tried, all inside the §3 lock (wide heavy face, small pale-brown eyes, hair in a tail, square grizzled beard, huge build); the pear-shaped, mostly grey-bearded one was furthest from Saul. Two others came near Kish (0.48, 0.46). The v1 background had a castle-like walled town; a Codex edit replaced it with a low mud-brick town with no battlements (face unchanged, 0.995 against the unedited image). He scores 0.51 against the cook: kept, because the cook is a Ramah extra who never shares a scene with him. v1 stays in the folder; v2 is the reference.
 - **The uncle's missing upper-left canine** was added by a Codex edit (a 9×10 px retouch) after the generation showed full teeth.
 - Codex's style reference was `servant-ref-v1.png` finished in v2, with an instruction not to copy his face. No local GPU was used.
 

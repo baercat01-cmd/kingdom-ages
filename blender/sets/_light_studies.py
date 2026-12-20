@@ -123,9 +123,44 @@ SPECS = {
         ("G1_gilgal_ring_ws", ["G_gilgal_farewell"], "day@250/40", 1),
         ("G2_samuel_from_the_people", ["G_gilgal_farewell"], "overcast@90/30", 1),
         ("T1_threshing_floor_faces", ["T_threshing_floor"], "day@110/50", 1)]),
+    # ---- Ep 3 coverage files (Q-308): one frame per scene and station, the widest camera, light from the CSV's light column.
+    # Toggles None = every collection a shot here shows. Jabesh by day (E03-24): the Ep 2 night and dusk staging stays hidden.
+    "gibeah_hill_of_god_ep03": (None, [
+        ("03-002", ["EP03_lane_at_the_gate"], "day@280/10", 1),
+        ("03-020", ["EP03_threshold_above_elbow_line"], "dusk@290/3", 1),
+        ("03-063", ["EP03_outbound_runners_above_shoulders"], "moon@150/40", 1),
+        ("03-069", ["EP03_basin_at_the_gate"], "moon@150/40", 1)]),
+    "gilead_jabesh_hook_ep03": (None, [
+        ("03-041", ["EP03_gate_path"], "day@95/30", 1),
+        ("03-049", ["EP03_rope_station"], "moon@200/35", 1),
+        ("03-056", ["EP03_open_river_path"], "moon@200/35", 1),
+        ("03-122", ["EP03_watch_at_the_parapet"], "moon@220/45", 1),
+        ("03-140", ["EP03_rope_return"], "dusk@285/3", 1),
+        ("03-148", ["EP03_sentry_line"], "dusk@285/1", 1),
+        ("03-165", ["EP03_wadi_fork"], "predawn", 1),
+        ("03-172", ["EP03_tent_mouth", "J_dawn_army"], "predawn+fires", 1),
+        ("03-186", ["EP03_bare_eastern_ridge"], "day@180/78", 1),
+        ("03-189", ["EP03_relief_at_the_gate"], "day@180/80", 1),
+        ("03-194", ["EP03_crowd_below_the_gate"], "day@240/50", 1)]),
+    "ep03_new_sets_ep03": (None, [
+        ("03-059", ["EP03_westward_crossing"], "day@80/3", 1),
+        ("03-080", ["EP03_floor_above_the_kerb"], "day@115/35", 1),
+        ("03-090", ["EP03_ridge_road"], "day@150/55", 1),
+        ("03-107", ["EP03_muster_slope", "B_bezek_muster"], "day@180/75", 1),
+        ("03-114", ["EP03_Samuel_arrival"], "day@255/25", 1),
+        ("03-120", ["EP03_north_approach"], "dusk@285/3", 1),
+        ("03-137", ["EP03_brow_reverse"], "day@80/5", 1),
+        ("03-154", ["EP03_parallel_landings"], "dusk@280/3", 1),
+        ("03-163", ["EP03_waterline_downstream", "F_ford_chain"], "moon@260/15", 1),
+        ("03-208", ["EP03_offering_ground"], "day@240/40", 1),
+        ("03-269", ["EP03_east_rise_and_listeners", "G_gilgal_farewell"], "day@240/40", 1),
+        ("03-245", ["EP03_listeners_during_history", "G_gilgal_farewell"], "day@240/40", 1),
+        ("03-278", ["EP03_weather_over_the_ring", "G_gilgal_farewell"], "overcast@90/30", 1),
+        ("03-283", ["EP03_rain_on_the_assembly", "G_gilgal_farewell"], "overcast@90/30", 1)]),
 }
 assert stem in SPECS, f"no light-study spec for {stem}"
 toggles, shots = SPECS[stem]
+toggles = toggles or sorted({c for _, show, _, _ in shots for c in show})
 sc = bpy.context.scene
 
 
