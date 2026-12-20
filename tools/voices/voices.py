@@ -65,6 +65,11 @@ SAMPLE = {  # what each candidate says (in character, not a script line), about 
              "someone, ask us. We see everyone who comes to the spring.",
 }
 VOICE = {k: f"{v[1]} {GROUP[v[0]]}. {BASE}" for k, v in CAST.items()}
+# Route B for Cody's taste test (2026-12-19): a light Levantine flavour instead of §21's English group texture.
+ACCENT_B = ("A light Levantine Middle Eastern accent in clear English: a flavour, never a caricature. "
+            "Natural, unpolished, unhurried speech of a real person, not a narrator, announcer or actor on a stage.")
+VOICE.update({k + "_b": f"{v[1]} {ACCENT_B}" for k, v in CAST.items()})
+AB_LINES = {"samuel": ["s1_here_then", "s2_my_sons", "s4_stay"], "ephraim": ["e1_demand"], "southern": ["f1_witnesses", "f3_walk_again"]}
 
 
 def design():
@@ -74,7 +79,7 @@ def design():
     for cid in sys.argv[2:] or CAST:
         for k in range(3):
             torch.manual_seed(100 + k)
-            wavs, sr = m.generate_voice_design(text=SAMPLE.get(cid, SAMPLE["default"]), language="English", instruct=VOICE[cid])
+            wavs, sr = m.generate_voice_design(text=SAMPLE.get(cid.removesuffix("_b"), SAMPLE["default"]), language="English", instruct=VOICE[cid])
             sf.write(f"{K}/cast/{cid}_c{k}.wav", wavs[0], sr)
             print(cid, k, round(len(wavs[0]) / sr, 1), "s", flush=True)
 
@@ -146,6 +151,37 @@ def direct():
         print("qd", lid, flush=True)
 
 
+def abtest():
+    """A/B taste test: for each AB_LINES role and version (a = §21, b = light Levantine), clone the lines from
+    cast/<role>[_b]_c0.wav, 3 takes each, keep the first take whose words are right, join with 0.8 s gaps
+    -> ab/<role>_<A|B>.wav. Needs `design samuel samuel_b ...` first."""
+    import numpy as np
+    from chatterbox.tts import ChatterboxTTS
+    from faster_whisper import WhisperModel
+    m, asr = ChatterboxTTS.from_pretrained(device=DEV), WhisperModel("small.en", device="cpu", compute_type="int8")
+    os.makedirs(K + "/ab", exist_ok=True)
+    line = {l[0]: l for l in LINES}
+    for role, ids in AB_LINES.items():
+        for ver, cid in (("A", role), ("B", role + "_b")):
+            parts = []
+            for lid in ids:
+                _, _, _, text, _ = line[lid]
+                best = None
+                for t in range(3):
+                    torch.manual_seed(7 + t)
+                    w = m.generate(text, audio_prompt_path=f"{K}/cast/{cid}_c0.wav", exaggeration=0.6, cfg_weight=0.35, temperature=0.8)
+                    w = w.squeeze(0).cpu().numpy()
+                    sf.write(f"{K}/ab/tmp.wav", w, m.sr)
+                    heard = " ".join(x.text for x in asr.transcribe(f"{K}/ab/tmp.wav", language="en")[0])
+                    best = w if best is None else best
+                    if norm(heard) == norm(text):
+                        best = w
+                        break
+                parts += [best, np.zeros(int(0.8 * m.sr))]
+            sf.write(f"{K}/ab/{role}_{ver}.wav", np.concatenate(parts), m.sr)
+            print("ab", role, ver, flush=True)
+
+
 def norm(t):
     return re.sub(r"[^a-z ]", "", t.lower()).split()
 
@@ -183,4 +219,4 @@ def convert():
 
 
 if __name__ == "__main__":
-    {"design": design, "lock": lock, "perform": perform, "direct": direct, "screen": screen, "convert": convert}[sys.argv[1]]()
+    {"design": design, "lock": lock, "abtest": abtest, "perform": perform, "direct": direct, "screen": screen, "convert": convert}[sys.argv[1]]()
