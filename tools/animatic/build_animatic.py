@@ -3,6 +3,8 @@
   python tools/animatic/build_animatic.py [--plan] [--only FIRST LAST NAME]
   --plan: write the timeline only, no video.  --only 01-122 01-135 ep01-slice-v1: export just that run of shots
   (same timing, voices and music as in the full cut) as KingsData/animatic/NAME.mp4.
+  --clean: voices only (no temp music) and no shot numbers, captions or notes on screen; cards stay.
+  Used by tools/pitch/build_pitch.py, which lays real demo music under it.
 
 Picture and sound sources (README of Q-009, seasons/season-1/ep01-pacing-notes-v1.md):
 - Opening and hearing: the v6 rehearsal (approved spoken cold open, V6 blocking) played as recorded.
@@ -423,7 +425,8 @@ for t0, t1, mood, note in notes:
     s, e = int(t0 * SR), min(N, int(t1 * SR))
     if e > s:
         music[s:e] += synth(mood, e - s, rng)
-mix = voice / max(1e-6, np.abs(voice).max()) * 0.9 + music * duck * 0.16
+CLEAN = "--clean" in sys.argv
+mix = voice / max(1e-6, np.abs(voice).max()) * 0.9 + (0 if CLEAN else music * duck * 0.16)
 mix = np.clip(mix, -1, 1)
 
 # ---------- pictures per shot ----------
@@ -465,10 +468,11 @@ def text_box(d, xy, txt, f, anchor="la", pad=6, fill=(235, 235, 230)):
 def overlay(s, cardtxt, notetxt):
     o = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(o)
-    text_box(d, (18, H - 20), "%s  %s" % (s["id"], s["cap"]), F_CAP, "ld")
-    if s.get("sound"):
+    if not CLEAN:
+        text_box(d, (18, H - 20), "%s  %s" % (s["id"], s["cap"]), F_CAP, "ld")
+    if s.get("sound") and not CLEAN:
         text_box(d, (18, 18), "sound: " + short(s["sound"], 60), F_NOTE)
-    if notetxt:
+    if notetxt and not CLEAN:
         text_box(d, (W - 18, 18), notetxt, F_NOTE, "ra", fill=(240, 215, 160))
     if s.get("desc"):
         text_box(d, (W // 2, H // 2 - 20), "\n".join(textwrap.wrap(s["desc"], 52)[:6]) if "\n" not in s["desc"] else s["desc"],
