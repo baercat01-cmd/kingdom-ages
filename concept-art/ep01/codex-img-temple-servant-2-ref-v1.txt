@@ -1,0 +1,17 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the land of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated (unless the character says otherwise).
+BACKGROUND, softly out of focus: rough mud-plastered stone houses, low and scattered, with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows, battlements, crenellated or castle walls, towers, or rows of stone terraces.
+Leave out entirely: any fresh cut, wound or blood; any scar on the face; text; watermarks.
+
+CHARACTER: an older servant of the temple of Dagon at Ashdod, about forty-five. He is a PHILISTINE of the coastal plain, not an Israelite: CLEAN-SHAVEN (no beard, no moustache). A WIDE, HEAVY, SQUARE face with a broad flat chin; heavy-lidded, serious dark eyes; thick straight grey-black brows; a broad, short, slightly hooked nose; a thin, downturned mouth; olive skin with deep lines across the forehead; short grey-black hair, thinning at the crown; heavy-set, thick-armed.
+COSTUME: a short, wrapped undyed linen kilt to the knee with a plain tasselled edge; a sleeveless undyed linen tunic; barefoot. A clay water jar held against his hip.
+POSE: standing in the doorway, stopped short, staring ahead with a grim, shocked stillness.
+BACKGROUND (instead of the village): the open double wooden doors of a Philistine temple: thick mud-brick walls with white plaster and plain painted red and black bands, a dim hall behind, out of focus. Cool early-morning daylight on his face from the open air.
+
+ADJUST (overrides the face above where they differ): a LONG, GAUNT face with sunken cheeks and a long narrow jaw; a SHAVEN head; small dark eyes close together; a long hooked nose; a thin wide mouth; lean and sinewy, not heavy.
+
+Generate one image and save it in the current directory as temple-servant-2-ref-v1.png.

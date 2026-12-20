@@ -1,0 +1,16 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the land of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated (unless the character says otherwise).
+BACKGROUND, softly out of focus: rough mud-plastered stone houses, low and scattered, with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows, battlements, crenellated or castle walls, towers, or rows of stone terraces.
+Leave out entirely: any fresh cut, wound or blood; any scar on the face; text; watermarks.
+
+CHARACTER: Merab, a little Israelite girl of about TWO years old, a real toddler. A ROUND, full-cheeked face with a small chin and a faint dimple in it; wide AMBER-BROWN eyes; fine, arched brows set well apart; a short, small nose (no ring, no jewellery); a small soft mouth; light olive skin; dark brown, wavy, tousled toddler hair; chubby arms.
+COSTUME: a small, plain undyed wool shift; barefoot.
+FRAMING (instead of knees up): the whole child, seated on a woven reed mat, the face large in frame.
+POSE: sitting on the mat, reaching up with one hand toward something above her, half-sleepy.
+BACKGROUND (instead of the village): the earthen courtyard of a farmhouse at dusk, a clay bread oven glowing softly far behind, out of focus. Soft last daylight on her face.
+
+Generate one image and save it in the current directory as merab-child-ref-v1.png.
