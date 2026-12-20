@@ -10,6 +10,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Decisions log:** `seasons/season-1/ep01-review-v6/DECISIONS.md`. Every decision goes here, with a date and who made it.
 - **The opening (E01-52, Cody, 2026-12-20):** a history prologue of about 3 to 3½ minutes (a Bible on a table, the ink of Genesis 12 drawing the road into Canaan, then moving snapshots from Abraham to Samuel, ending "here at Beersheba, where Abraham dug his well"), then a hard cut to the girl at the well (O1–O2), then the road south with music only (O3), then Beersheba (O15–O16).
   - Source: `opening-story-v1/prologue-plan-v2.md` (beats, narration, Codex review). The book shot is generated first, not filmed. The eras' look: `opening-story-v1/eras-v1.md` (E01-38), except its rule 6 (no maps) for the one ink-map moment.
+  - **Top priority (Cody, 2026-12-20): the opening plus a 60–90 s trailer.** Narration page for Cody to read: `ep01-prologue-read.md` (his read is the voice track; no synthetic voices). Stills in Look v2: `concept-art/ep01/prologue/` (Codex, prompts beside them; ancestors wide, from behind or silhouetted, only Samuel close and from his model). First six sent 2026-12-20: P01 book and page, P02 land, P03 Abraham walking and the stars, P07 brick fields. Then P04 Ishmael, Isaac, the lambs at the well; P05 the Jabbok, the family camp; P06 the pit; P08 Passover, the sea; P09 manna, Sinai, the Jordan (v2), the boundary stone; P06 the embrace (v2); P10 Deborah, Midian, Gideon; P12 Beersheba from above. Samuel (beat 11) queued from his model: `samuel-model-shots.txt`, job q010.
   - Superseded: REVISIONS-claude-v1 §1's era sequence (O4–O14) and `opening-story-v1/narration-v1.md`.
   - **The hand on the standing stone is NOT the opening.** It is shots 01-163 and 01-164 only.
 - **Shot list:** `seasons/season-1/ep01-shots.csv`. The well and the road are the `01-O01…O03` rows; O04–O14 are superseded by the prologue, whose rows are added after Cody's timed scratch read. Rows 01-001 to 01-004 are superseded by O1–O16.
@@ -28,7 +29,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Every final shot of a trained character uses that character's face model** (Cody, 2026-12-20). A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character are tests, never finals.
 
 ## Voices
-- **REJECTED (E01-52, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
+- **REJECTED (E01-54, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.
 

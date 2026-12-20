@@ -1,0 +1,6 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+SHOT (P02, the land from above): an aerial view from very high, looking down and ahead over the southern Levant in the Middle Bronze Age, early morning: a vast open pale loess plain and soft brown hills, dry wadi beds threading through, patches of thin spring green, no roads, no towns except one small walled hill town far off. A faint dusty track runs from the north into the distance. Long low dawn shadows, haze in the valleys. Like a real drone shot, not a painting or a map.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P02-land.png.
