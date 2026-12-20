@@ -34,6 +34,9 @@ VOICES = {
     "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
     "MESSENGER OF JABESH": [("am_echo", 1.05)], "ELDER OF JABESH": [("bm_daniel", 0.9)], "NAHASH": [("am_santa", 0.9)],
     "CAPTAIN": [("am_adam", 1.05)], "MAN OF GAD": [("am_fenrir", 0.97)], "MAN OF ISRAEL": [("am_eric", 1.0)],
+    "ELDER OF BEZEK": [("bm_daniel", 0.9)], "FARMER OF GIBEAH": [("am_eric", 0.97)], "PHILISTINE SMITH": [("bm_lewis", 0.9)],
+    "RUNNER": [("am_puck", 1.05)], "VOICE": [("am_adam", 1.0)], "ARMOURBEARER": [("am_liam", 1.1)],
+    "PHILISTINE SCOUT": [("am_fenrir", 1.05)], "PHILISTINE OFFICER": [("am_santa", 0.95)],
     "CROWD": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)],
     "GIRLS": [("af_bella", 1.08), ("af_sky", 1.05)],
 }
