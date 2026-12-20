@@ -6,7 +6,6 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Saul's servant, retrained at about 28.** Look at `KingsData\look\model-tests\saul_servant_v2\` (4 pictures, sent). Answer: does his face and age look right? Unblocks: the servant's shots in the hearing and the road scenes.
 - 2026-12-20 **Voice approach** (all synthetic voices rejected, E01-54). Answer: pick one of (1) you or someone else performs each line and voice conversion changes the voice, (2) ElevenLabs, (3) hired voice actors. Recommended: try (1) with one Samuel line. Unblocks: every spoken line.
 - 2026-12-20 **Your narration take for the opening.** Read `seasons/season-1/ep01-prologue-read.md` aloud and save it as `prologue-take1.m4a` in the Kings voice drop folder. Unblocks: timing the opening to your voice.
 - 2026-12-20 **Beersheba: the whole village layout (v12).** Look at `blender/previews/beersheba_v12_Plan-village-labelled.jpg` (sent; a grey layout model, not a picture). Answer: is the size, spread, paths and the wells in the wadi right, or which way to change it? Unblocks: every Beersheba picture (the opening's aerial, the establishing shot, the arrival, the hearing backgrounds) is painted over this one model. Meanwhile the aerial is being made from it after Codex's review.
@@ -15,6 +14,7 @@ Read this first. Each line says what to look at, what to answer, and what moves 
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
+| 2026-12-20 | **Saul's servant at about 28: approved** (Cody, E01-59) | `KingsData\look\model-tests\saul_servant_v2\` | Done. |
 | ~~2026-12-19~~ | ~~Abiah or Abijah (C1)~~ **Done 2026-12-19: "Abiah"** (see `ep01-bible-fixes-v1.md` §5) | `seasons/season-1/ep01-review-v6/REVISIONS-claude-v1.md` §5 | Your 12-18 decision says Abiah; reading copy 6 says Abijah. Reading copy 7 uses Abiah until you say otherwise. |
 | ~~2026-12-19~~ | ~~Translation rule (C2, E01-29)~~ **Done 2026-12-19: KJV cards, own rendering in the voice** (`show-look` §8.4) | same file, §5 | Changing the charter is your call. Recommendation: allow our own close rendering in voiced lines, with KJV only on screen. |
 | 2026-12-19 | ~~**Kish training set** (20 Codex images, scores 0.53–0.87)~~ **Approved by Cody; training started on 19 images (16 dropped)** | `training/kish-elder/contact-sheet-candidates-v1.jpg` (selected 19: `contact-sheet-selected-v1.jpg`) | Approve before face training. Proposed: drop 16 (a modern-looking candle cup, not an open clay saucer lamp). Hair runs fuller than “thinning” in 03, 07; keep unless you object. |
