@@ -68,6 +68,8 @@ We track the show like a produced series. Each department has a home in the repo
 
 ## Working rules for every session (Cody, 2026-12-18)
 
+- **Deep first (Cody, 2026-12-19, overrides the rules below):** Episode 1 only; one hard scene taken to final first (`seasons/season-1/ep01-slice-v1.md`); a fixed order per scene; at most four sessions; commit everything; reuse before remaking; reviews only of new images; GPU rentals in batches. Full text: `CLAUDE.md`, "How we build".
+
 - **Nothing that deletes, terminates, overwrites or spends money happens without Cody's explicit go in that moment.** That covers rented GPUs and their storage, files, accounts and purchases.
 - **Push without asking (Cody, 2026-12-19, standing rule):** sessions push their own committed work to GitHub without asking, with a normal push to their own branches, so Claude and Codex both see the latest state. **Never force-push, and never delete a branch.** Deleting, publishing and spending still need a go first (rule above).
 - **Merge to main by default (Cody, 2026-12-19, standing rule):** when a session's work on its branch is done (or reaches a solid point), it merges the branch into `main` and pushes `main` without asking. First merge `origin/main` into the branch and resolve any conflict, then make a normal fast-forward push to `main`. Never force-push. If a conflict can't be resolved cleanly, leave `main` alone and say so.

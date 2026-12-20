@@ -1,5 +1,7 @@
 # Work queue
 
+> **Paused (Cody, 2026-12-19):** every Episode 2–6 item stays where it is until Episode 1 is finished (CLAUDE.md, "How we build"). Their render jobs are in `KingsData\render-queue\held\`. Work only Episode 1 items, in the slice order.
+
 The shared list of open work toward production, so the laptop never sits idle. Every session reads it, claims, works and updates it (README, Working rules: "Keep the queue moving"). Items that need Cody are in `REVIEW-QUEUE.md`; here they are only marked **Cody**.
 
 **How to use it**
