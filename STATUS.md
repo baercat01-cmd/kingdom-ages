@@ -1,6 +1,6 @@
 # Showrunner status / handoff (2026-12-18, evening)
 
-> **Focus (Cody, 2026-12-19): Episode 1 only, deep first.** Episodes 2–6 are paused. The slice, `seasons/season-1/ep01-slice-v1.md` (the elders come to Samuel, 01-122–135), is made to final quality first, and its recipe is written to `bible/style/production-recipe.md`. Rules: `CLAUDE.md`, "How we build". Ep 1 lead for now: the render-queue session (it coordinates faces, training, the animatic and the slice) until a slice session is started.
+> **Focus (Cody, 2026-12-19): Episode 1 only, deep first.** Episodes 2–6 are paused. The slice, `seasons/season-1/ep01-slice-v1.md` (the elders come to Samuel, 01-122–135), is made to final quality first, and its recipe is written to `bible/style/production-recipe.md`. Rules: `CLAUDE.md`, "How we build". **Ep 1 lead (from 2026-12-19, late): the slice session** (Claude, worktree `zealous-raman-9547f2`, branch `claude/zealous-raman-9547f2`). It owns the order of work, the slice and `bible/style/production-recipe.md`. Others take only what it hands them: `ep01-faces` (missing faces), `ep01-animatic` (the animatic; gets the slice voices from the lead), the render-queue session (laptop GPU queue and tonight's training card).
 
 
 ## Where things stand
