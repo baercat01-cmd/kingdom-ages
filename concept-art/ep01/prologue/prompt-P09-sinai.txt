@@ -1,0 +1,6 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+SHOT (P09, Sinai, Ex 19:16-18): an extreme wide shot on a 35 mm lens. A great crowd of people, small, stands at the foot of a dark granite mountain massif wrapped in thick black storm cloud, lightning flickering inside the cloud, smoke rising from the mountain. Real storm photography, no beams of light, no glowing summit, no figures on the mountain. A generic granite desert mountain, not a recognisable peak. Wind, dust.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P09-sinai.png.
