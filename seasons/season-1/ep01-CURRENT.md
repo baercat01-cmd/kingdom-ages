@@ -19,7 +19,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Faces:** `concept-art/ep01/*-ref-v1.png`, plus `face-screen.csv`. Who gets a face model and who stays reference-only: E01-43 to E01-45 (rule: ten or more shots of their own across the season).
   - Joel and Abiah were redone as brothers dressed as judges.
   - The farmer, the landowner, the old witness and the Ephraim elder are carried over from the casting and the acting test.
-- **Trained face models:** `KingsData\trained\`. Samuel `samuel_old_v8_20_v1` (step 1250), Saul `saul_chosen_L24_v1`, Jonathan `jonathan_youth_v7_24_v1`, Kish `ai-toolkit\output\kish_elder_v1`.
+- **Trained face models:** `KingsData\trained\`. Samuel `samuel_old_v8_20_v1` (step 1250; approved in Look v2 by Cody, E01-48, no retrain), Saul `saul_chosen_L24_v1`, Jonathan `jonathan_youth_v7_24_v1`, Kish `ai-toolkit\output\kish_elder_v1`.
   - Training on the rented card tonight: Saul (Look v2), the servant, the eight Episode 2 faces, then the Ephraim, Judah and Manasseh elders and the farmer.
 
 - **Every still passes the gate in `production-recipe.md` §4 before Cody sees it** (hair and beard soft, skin matte, plain cloth, natural surfaces, period props, hands, the "less perfect" rule, face_match, film_finish v2). **Less perfect** is a standing rule for every character (Cody, 2026-12-20): wear, dust, sweat and dirt in the prompt, face model at about 0.7, flat light; never a retrain for it.
