@@ -27,6 +27,19 @@ Work was lost because a session followed an old plan that a newer decision had r
 4. **Check before you brief.** Before telling another session what to build, check the brief against `ep01-CURRENT.md`.
 5. **Commit the same day.** Uncommitted work in Cody's main checkout is invisible to every other session.
 
+## When work waits on Cody, tell him (Cody, 2026-12-20)
+
+Cody: "when things are waiting on me, that needs to be brought to my attention, so I know exactly what I need to verify to keep going. These sessions need to be more proactive."
+
+1. **Ask once, in his words.** The moment your next step needs Cody's eye, add one line at the top of `REVIEW-QUEUE.md`, under "Open now":
+   - what to look at, by file path;
+   - what to answer (for example "name any you don't like");
+   - what moves forward once he answers.
+2. **Notify him.** Send a push notification with the same line (PushNotification, status proactive), and send him the pictures themselves (SendUserFile), one by one, not a contact sheet. End your turn with that question as your last line.
+3. **Don't sit idle while you wait.** Keep doing whatever doesn't depend on his answer, and say what that is.
+4. **Read before asking.** Check `REVIEW-QUEUE.md`, DECISIONS.md and `ep01-CURRENT.md` first. If he has already answered, even in another session, act on that answer and never ask again.
+5. **Close it when answered.** Write his answer into DECISIONS.md, quoting him, and move the line from "Open now" to the table below with the date.
+
 ## Standing rules
 
 - **Codex model choice.** Keep the selected lead. With GPT-6.3 Astra, keep hard decisions, ambiguous debugging and final review with the lead. Use one GPT-6.2 Sol worker at Medium, Standard speed for substantial, bounded work such as tests, comparisons and contained patches. Give it just the relevant context and acceptance checks. Review its results before integrating. Handle small steps directly and run deterministic tools without a model. Count workers and check-ins toward the four active sessions across both apps. The Episode 1 lead still owns scene order.
