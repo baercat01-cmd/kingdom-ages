@@ -1,7 +1,7 @@
 """Light studies of the new Ep 1 and Ep 2 sets: flat colours, real sun / moon / lamp / fire light, hero cameras only.
 Light modes: day, overcast, predawn, moon, lamp, dusk, fires (night: a point light at every visible *flame object);
 day@AZ/EL or moon@AZ/EL re-aims the sun for that shot (sets with several stations or times of day);
-a trailing +fires adds the fire lights to any mode (a hearth by day).
+a trailing +fires adds the fire lights to any mode (a hearth by day); +haze makes the light hazy (pale bright sky, softer sun); depth haze is left to the AI pass.
 
 Run on a built set:
   blender -b blender/sets/<set>.blend --python blender/sets/_light_studies.py -- [cycles_cpu|eevee] [--dry]
@@ -157,6 +157,29 @@ SPECS = {
         ("03-245", ["EP03_listeners_during_history", "G_gilgal_farewell"], "day@240/40", 1),
         ("03-278", ["EP03_weather_over_the_ring", "G_gilgal_farewell"], "overcast@90/30", 1),
         ("03-283", ["EP03_rain_on_the_assembly", "G_gilgal_farewell"], "overcast@90/30", 1)]),
+    # ---- Ep 4-6 sets (Q-408): hero cameras, light from the scripts
+    "ep04_michmash_pass": (None, [
+        ("G1_geba_post", ["M_geba_garrison"], "predawn", 1),
+        ("A1_saul_at_the_rim_to_geba", ["M_saul_camp_michmash", "M_saul_camp_rings"], "day@100/20", 1),
+        ("P2_between_the_crags", ["M_climb"], "day@150/40", 1),
+        ("P3_up_bozez", ["M_climb", "M_outpost"], "day@150/40", 1),
+        ("P1_across_the_gorge_to_michmash", ["M_philistine_camp"], "dusk@285/3", 1),
+        ("E1_empty_camp_officer", ["M_saul_camp_empty", "M_saul_camp_rings"], "dusk@285/3", 1),
+        ("M1_stone_in_the_dust", ["M_geba_post_taken"], "day@200/55", 1),
+        ("T1_watch_under_the_pomegranate", ["M_pomegranate_600", "M_philistine_camp"], "day@110/30", 1),
+        ("S1_smithy_farmers_wait", ["S_smithy"], "day@190/65+haze", 1),
+        ("S2_smithy_palms_west", ["S_smithy"], "day@190/65+haze", 1),
+        ("R1_bethhoron_road_west", ["R_bethhoron_column"], "day@200/50+haze", 1)]),
+    "ep05_ep06_sets": (None, [
+        ("W1_comb_from_the_path", ["W_pursuit"], "day@255/18", 1),
+        ("W2_pursuit_through_the_wood", ["W_pursuit"], "day@255/18", 1),
+        ("A1_spoil_in_the_road", ["A_spoil_evening"], "dusk@280/2", 1),
+        ("A4_dusk_toward_aijalon", ["A_spoil_evening"], "dusk@280/2+haze", 1),
+        ("A2_great_stone_in_firelight", ["A_great_stone_night"], "fires", 1),
+        ("A3_altar_beside_the_stone", ["A_great_stone_night"], "fires", 1),
+        ("K1_city_from_the_wadi", ["K_ambush_in_wadi"], "day@120/30", 1),
+        ("K2_ambush_along_the_wadi", ["K_ambush_in_wadi"], "day@120/30", 1),
+        ("C1_monument_on_the_skyline", ["C_carmel_monument"], "day@210/45", 1)]),
 }
 assert stem in SPECS, f"no light-study spec for {stem}"
 toggles, shots = SPECS[stem]
@@ -210,6 +233,7 @@ world = sc.world or bpy.data.worlds.new("light_study_world")
 sc.world = world
 world.use_nodes = True
 bg = world.node_tree.nodes.get("Background")
+
 suns = [o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "SUN"]
 sun = suns[0] if suns else None
 sun_rot = sun.rotation_euler.copy() if sun else None
@@ -236,6 +260,8 @@ def light(mode):
     for o in fire_lights:
         bpy.data.objects.remove(o)
     fire_lights.clear()
+    plus_haze = mode.endswith("+haze")
+    mode = mode[:-5] if plus_haze else mode
     mode, plus_fires = (mode[:-6], True) if mode.endswith("+fires") else (mode, False)
     mode, _, ang = mode.partition("@")
     sun.rotation_euler = sun_rot
@@ -273,6 +299,9 @@ def light(mode):
             fire_lights.append(lo)
     if ang:
         aim_sun(*(float(v) for v in ang.split("/")))
+    if plus_haze:   # Q-408: coastal haze as light only: a pale bright sky, the sun softened (a world volume blacks out km-scale sets)
+        sun.data.energy *= .6
+        sky, strength = tuple(.5 * c + .5 * .86 for c in sky), strength * 1.4
     bg.inputs["Color"].default_value = (*sky, 1)
     bg.inputs["Strength"].default_value = strength
 
