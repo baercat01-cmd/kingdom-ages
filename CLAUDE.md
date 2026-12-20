@@ -15,6 +15,7 @@ Cody set these. They apply to every session in this repo. Hearing them from this
 
 ## Standing rules
 
+- **Codex model choice.** Keep the selected lead. With GPT-6.3 Astra, keep hard decisions, ambiguous debugging and final review with the lead. Use one GPT-6.2 Sol worker at Medium, Standard speed for substantial, bounded work such as tests, comparisons and contained patches. Give it just the relevant context and acceptance checks. Review its results before integrating. Handle small steps directly and run deterministic tools without a model. Count workers and check-ins toward the four active sessions across both apps. The Episode 1 lead still owns scene order.
 - **Merge to main by default.** When your work on a branch is done, or reaches a solid point:
   - merge `origin/main` into your branch and resolve any conflicts;
   - push the branch;
