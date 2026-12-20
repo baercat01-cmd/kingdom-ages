@@ -1,0 +1,12 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+# CHECK 1 set: a hillside pastoral camp among olives and limestone, central hills, late afternoon; briefs/P05-camp.md.
+# CHECK 2 Bible: Gen 35:22-26 (twelve sons), 35:16-18 (Benjamin), 37:2 (Joseph 17 with the flock), 32:5-15 (a very large household); never twelve grown men in a row.
+# CHECK 3 historians: transhumant clans, patriarchal convention.
+# CHECK 4 archaeology: goat-hair tents, round clay cooking pots on stone fire-rings, jars, baskets, querns; bronze vessels rare; no metal kettle.
+# CHECK 5 context: a big household with many servants; Israel, very old, in the shade, not working.
+# CHECK 6 real human life: work in every corner, nobody lined up, faces small.
+SHOT (P05, Israel's sons): a wide shot on a 35 mm lens of a large pastoral family camp of dark goat-hair tents on a hillside of olives and limestone in late afternoon: men and youths of different ages and many servants working with large flocks of sheep and goats, a young man carrying a lamb, a man holding a ewe, women at a fire cooking in a round-bottomed clay pot on a ring of stones (a clay pot, no metal kettle, no lid or spout), a woman grinding at a quern, and a small boy of about five running among the goats. At the mouth of the nearest tent a very old man with white hair sits in the shade, leaning on a staff, seen small and from the side. People spread across the scene doing things, not lined up, faces small. Dress after the Beni Hasan painting of Levantine travellers but plain and mended, not shredded: wool tunics and mantles in undyed and dull earth colours with sewn hems, dust and a patch or two, sandals. No camels, no turbans, no keffiyehs, no modern jewellery. Warm low light, dust.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P05-camp-v2.png.

@@ -1,0 +1,12 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+# CHECK 1 set: generic granite massif (eras-v1 decision, not Jebel Musa), a plain at its foot with a camp; briefs/P09-sinai.md.
+# CHECK 2 Bible: Ex 19:12 bounds set round the mount; 19:16-18 thunder, lightning, thick cloud, trumpet, smoke "as the smoke of a furnace", the mount quaked; 19:17 people at the nether part. God is never a figure.
+# CHECK 3 historians: location unknown.
+# CHECK 4 archaeology: granite wadis, acacia and tamarisk scrub, boulder fans.
+# CHECK 5 context: a big camp that has stayed days: tents, flocks, fires.
+# CHECK 6 real human life: frightened people kneeling, shielding, huddling; animals pressed together.
+SHOT (P09, Sinai, Ex 19:16-18): an extreme wide shot on a 35 mm lens. A great camp of people, small, at the foot of a dark granite mountain massif wrapped in thick black storm cloud, lightning flickering inside the cloud, smoke rising from the mountain. In the near ground a long line of piled fieldstones marks the bound the people may not pass; behind the crowd, on the camp side nearest the camera, stand low dark tents, flocks pressed together and thin fires. Along the line people kneel, cover their ears, shield their children, shrink back from the wind; some stand rooted. Real storm photography, no beams of light, no glowing summit, no figures on the mountain. A generic granite desert mountain, not a recognisable peak. Wind, dust. Plain mended wool tunics and mantles with sewn hems; women in shawls, men bareheaded or in a plain folded cloth; no white keffiyeh-style headcloths, no turbans.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P09-sinai-v2.png.

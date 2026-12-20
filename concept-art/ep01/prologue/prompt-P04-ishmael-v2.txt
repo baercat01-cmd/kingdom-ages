@@ -1,0 +1,12 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+# CHECK 1 set: stony desert south of Beersheba (the wilderness of Beersheba, then Paran); no Blender set; briefs/P04-ishmael.md.
+# CHECK 2 Bible: Gen 21:14, 20-21: he grew, dwelt in the wilderness and became an archer, in the wilderness of Paran.
+# CHECK 3 historians: Paran = Sinai-Negev fringe; patriarchal convention.
+# CHECK 4 archaeology: short bow, reed arrows in a quiver, wool tunic, sandals, a small water skin; Beni Hasan dress; no camels.
+# CHECK 5 context: a young man of about 16-20 who lives off the land.
+# CHECK 6 real human life: walking with purpose to a hunting ground, not wandering; one small wild animal track in the dust.
+SHOT (P04, Ishmael, Gen 21:20): a wide shot on a 35 mm lens. A lean young man of about eighteen walks away from camera across a vast stony wilderness, seen from behind and from a little to the side, about one-sixth of the frame height: a short wooden hunting bow held out clearly in his left hand, away from his body and against open ground, a quiver of reed arrows on his back, a small water skin at his hip. The ground is dark flint and fine gravel desert pavement with a few smooth pale boulders and dry thornbush, and a faint wadi track. Late afternoon, long shadows, haze. No repeating textures, no pitted or popcorn-textured rocks, no scales. Dress after the Beni Hasan painting of Levantine travellers but plain and mended, not shredded: wool tunics and mantles in undyed and dull earth colours with sewn hems, dust and a patch or two, sandals. No camels, no turbans, no keffiyehs, no modern jewellery. Hot dry air.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P04-ishmael-v2.png.

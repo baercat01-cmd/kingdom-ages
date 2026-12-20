@@ -1,0 +1,12 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+# CHECK 1 set: wilderness of Sin at dawn, stony ground, low dark tents; briefs/P09-manna.md.
+# CHECK 2 Bible: Ex 16:13-14 dew first, then "a small round thing, as small as the hoar frost"; 16:31 "like coriander seed, white"; 16:16-21 an omer a head, gathered every morning, melts in the sun.
+# CHECK 3 historians: tamarisk manna is the natural parallel; the wonder is the daily supply.
+# CHECK 4 archaeology: shallow woven baskets, clay bowls, shawls, tents.
+# CHECK 5 context: hundreds of families gathering before the sun.
+# CHECK 6 real human life (the dew has just gone up, 16:14): women, children and men all bent over the ground with baskets and bowls.
+SHOT (P09, manna, Ex 16:14): a medium shot on a 50 mm lens at dawn in the wilderness. A woman kneels on pale stony ground, faintly damp where the last dew is lifting, sprinkled with a thin layer of tiny round white-grey grains the size of coriander seeds, like hoar frost, picking them into a shallow woven basket; beside her a small child holds a clay bowl, both with faces turned down. Behind them, low dark tents and other families stooping in the grey-pink dawn, a man with a skin and a girl with a basket among them. Plain mended wool shawls, tunics and mantles in undyed and dull earth colours with sewn hems, sandals. No camels, no turbans, no keffiyehs, no modern jewellery. Cold dawn light.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P09-manna-v2.png.
