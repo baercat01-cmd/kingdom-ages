@@ -26,6 +26,7 @@ Started 2026-12-20 (Q-601, branch `claude/ep06-script`). Same rules as Eps 1–5
 | E06-20 | **The sword handed over in both cuts; Agag's death [UNCUT] cut on the first stroke** (not "once"). The dawn replay shows only the torn edge, the sword and Agag's line, now over Saul watching. | Decided; reversible. |
 | E06-21 | **What's Real (review):** the ban defined for this chapter; Mesha (Louvre AO 5066, lines 14–18) as a later boast by another king, no corroboration of Saul; the map marks Shur, Havilah (uncertain) and Telaim (approximate), no route arrows; "no inscription securely identified as theirs"; *yad* beside the words of 2 Sam 18:18; the Esther link made explicit (Kish, Benjamite) and called a later Jewish reading; the reconstruction cards shortened; "the messenger" throughout. | Decided; reversible. |
 | E06-22 | **Guide read of draft 2: 18:54** (18:08 with lines 10 % faster; cold open 0:42, Act 1 6:16, Act 2 3:24, Act 3 5:58, What's Real 2:32; narration 35 %, God 6 %). Shot list (Q-603) gives the plan. Guide track `KingsData\tableread\ep06-d2\`. | Decided; reversible. |
+| E06-23 | **Draft 2 shot plan (Q-603) runs 20:50 in either cut.** 358 rows, 357 shots per cut. Choose 06-293 (YT, Agag?s face) or 06-294 (UNCUT, cut on the first stroke). Drama and title run 18:13, What?s Real and end card 2:37. That is 1:56 over the guide read, 0:50 above 20:00 and 1:10 below 22:00. Keep the action at this pace under E06-13 and check it against the performances at lock. | Decided, reversible. |
 
 ## Next (in `WORK-QUEUE.md`)
 
