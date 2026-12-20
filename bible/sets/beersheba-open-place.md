@@ -93,6 +93,8 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 
 **Daily life, v13 (E01-63):** midday on a hearing day in the barley harvest, built in `blender/sets/beersheba_village_v13.blend` on top of v12. 241 animals: the main flocks out on the north-east and south bands with shepherds and dogs; ewes with young lambs and goats in milk penned at home; goats and sheep at the well troughs; five petitioners' donkeys tethered at the old fold by the open place with a boy minding them; a donkey or two tethered in most yards; kids and lambs in the yards; village dogs; two oxen treading sheaves on the west floor (Deut 25:4) and winnowers on the other. Work: women at saddle querns in seven yards, two upright looms, storage jars and baskets in every yard, grain drying on roofs; eight reapers with sickles and two gleaners in the barley strips, sheaves stacked, three donkeys carrying sheaves in; women drawing at the wells and a girl leading a donkey with water skins up the track. No chickens (not attested in Iron I Judah).
 
+**Folds kept in repair (Cody, 2026-12-20: "not broken down at all ... up fairly high to keep goats in"):** all five folds are complete rings of dry stone about 1.4 m high with thorn brush piled along the top to about 2 m, one closed woven-hurdle gate each [PLAUS: Num 32:16; 1 Sam 24:3; traditional Levantine folds]. v12's folds had open arcs from a script error; v13 replaces them.
+
 **How images are made from it:** render the shot's camera; Codex reviews the brief (six checks, E01-55); Codex generates over the render keeping its land, layout and camera; check the result against the brief. Same land and layout every time; only the surface changes.
 
 ## Decisions

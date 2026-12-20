@@ -5,7 +5,7 @@ Midday on a hearing day in the barley harvest (late spring). Adds animals, work 
 Plan of record: bible/sets/beersheba-open-place.md §7 ("Daily life, v13"). No chickens (not attested in Iron I Judah).
   blender -b blender/sets/beersheba_village_v12.blend --python blender/sets/beersheba_village_v13.py -- --previews
 """
-import bpy, math, random, sys
+import bpy, math, random, re, sys
 from pathlib import Path
 from mathutils import Vector
 
@@ -142,7 +142,7 @@ for i in range(3):
 
 # the petitioners' donkeys tethered at the old fold beside the open place (v11 fold, compass (20, 24))
 herd({"donkey": 1}, 20, 24, 3.5, 5, 200, "Petitioners' donkeys", 90)
-person("Boy minding the donkeys", 25, 20, 160, H=1.25)
+person("Boy minding the donkeys", 27.5, 18, 160, H=1.25)
 
 # penned at home: ewes with young lambs, goats in milk, a ram
 herd({"sheep": 3, "goat": 1}, -62, -22, 4.5, 22, 30, "Fold W penned", 180)
@@ -180,6 +180,34 @@ for k in range(2):
 for k, (x, n) in enumerate([(100, -55), (70, -40), (120, -62)]):
     beast("donkey", x, n, 160, f"Donkey with sheaves {k}"); sheaves(f"Load on donkey {k}", x - .3, n + .4, 2)
     person(f"Man leading donkey {k}", x - 1.5, n + .5, 160)
+
+# Folds kept in working order (Cody, 2026-12-20: "not broken down at all ... up fairly high to keep goats in"): v12's fold()
+# left open arcs (its gap argument was read as degrees of missing wall). Every fold is now a full ring of dry stone 1.4 m
+# high with thorn brush piled along the top to about 2 m (goats climb and jump; brush keeps out jackals), and one woven
+# hurdle gate 1.2 m wide, shut. [PLAUS: Num 32:16 "sheepfolds" built of stone; 1 Sam 24:3; traditional Levantine folds]
+def fold_wall(tag, cx, cn, r, gate_deg):
+    k = max(16, int(2 * math.pi * r / 0.9))
+    step = 360 / k
+    for i in range(k):
+        a = i * step
+        if abs((a - gate_deg + 180) % 360 - 180) < step * 0.7:
+            gx, gn = cx + r * math.cos(math.radians(a)), cn + r * math.sin(math.radians(a))
+            frame(gx, gn, a + 90, f"{tag} gate"); c.box(f"{tag} hurdle", -.6, .6, -.06, .06, 0, 1.5, "wattle"); done()
+            continue
+        x, n = cx + r * math.cos(math.radians(a)), cn + r * math.sin(math.radians(a))
+        L = 2 * math.pi * r / k + .1
+        frame(x, n, a + 90, f"{tag} wall {i}")
+        c.box(f"{tag} stones {i}", -L / 2, L / 2, -.35, .35, 0, 1.4, "fieldstone")
+        c.sphere(f"{tag} thorn {i}", 0, 0, 1.6, .45, "brush", scale=(L / .8, .9, .7))
+        done()
+
+
+for o in bpy.data.objects:  # retire the old open-arc stone rings (v11 and v12 folds) from render; the new walls replace them
+    if re.fullmatch(r"Fold stone\d+|Fold (W|SE|NE|S) s\d+", o.name):
+        o.hide_render = True; o.hide_viewport = True
+for tag, cx, cn, r, gate in [("Fold old (v11)", 20, 24, 6, 250), ("Fold W", -62, -22, 6, 60), ("Fold SE", 66, -44, 5.5, 150),
+                             ("Fold NE", 68, 22, 7, 30), ("Fold S", -22, -62, 5, 80)]:
+    fold_wall(tag, cx, cn, r, gate)
 
 # O15 establishing, re-framed (v12's was too far: the village a strip behind an empty field): a crane-height wide from
 # the south-west, the threshing floors and the road north in the left third, the village filling the middle
