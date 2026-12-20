@@ -1,8 +1,24 @@
-# Episode 1 · The slice: the elders come to Samuel (01-122 to 01-135)
+# Episode 1 · The slice: the opening and the elders at Samuel's door
 
 Cody, 2026-12-19: go deep on one hard scene before anything else, so that the easier scenes follow its rules. This file names the scene, the problems it has to solve, and the order of work. Every solution goes into `bible/style/production-recipe.md`. Rules: `CLAUDE.md`, "How we build".
 
-## Why this scene
+## Part A · The opening (sets the tone): 01-001, paid off at 01-163 and 01-164
+
+Cody wants the opening worked out first, because it sets the tone for the series.
+- **01-001 (5 s).** An extreme close-up on a 100 mm lens, locked off, with blue-grey light before sunrise and no sun. An old man's hand rests on a rough standing stone, the thumb in a shallow hollow. Lichen, and wind in the grass beyond. The hand starts to leave, then stops. No face, and the only sound is wind.
+- **01-163 and 01-164, at 12:13.** The payoff. Samuel walks alone at first light, the camera following (`D1_163_ridge_road_first_light`). He puts his hand on the stone and his thumb finds the hollow. Now we see his face. The hand, the hollow and the angle must match 01-001 exactly.
+
+Problems it solves:
+- an AI hand in macro, the hardest thing to make look real;
+- skin, stone and lichen texture at full screen;
+- tiny, natural motion;
+- pre-dawn light that isn't golden hour;
+- a match across 12 minutes of film;
+- the lead walking on a follow shot;
+- the show's first frame, which is the look and the title mood.
+
+## Part B · The elders at Samuel's door (01-122 to 01-135): talking, crowds, acting
+
 
 This is about 64 seconds and 14 shots at Samuel's house in Ramah, in daylight. The elders climb to the town and fill the yard, Samuel comes out, the Ephraim elder asks for a king, and the farmer tells of the failed hearing. It is the turn of the episode, and it holds nearly every problem the rest of Episode 1 will meet:
 
@@ -15,7 +31,7 @@ This is about 64 seconds and 14 shots at Samuel's house in Ramah, in daylight. T
 - **Faces in three tiers.** Samuel has a trained model. The Ephraim elder and the farmer are carried-over faces from the casting. The crowd of elders uses no face models.
 - **Continuity.** Costumes, the farmer's shoulder mend and staff, sun direction and dust have to match across every cut.
 
-Night and firelight are not covered here. The fire scene at the spring (17a) is the second slice, once this recipe holds.
+Night and firelight are not covered by either part. The fire scene at the spring (17a) is the second slice, once this recipe holds.
 
 ## Order of work
 
