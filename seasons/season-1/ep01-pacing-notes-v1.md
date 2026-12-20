@@ -36,4 +36,4 @@ The Ebenezer memory (10:31 to 12:00), the Ark arriving, the shout and Eli, is th
 
 ## Limits of this animatic
 
-Many shots still have no camera: the spring below Ramah (the elders' camp), the spring below the town, the illustrations of the field and the chariot, and most of the Ramah courtyard reactions show either a card or a borrowed still of the same scene, dimmed, with the shot's description. The hearing's picture is the draft 7 blocking cut by who is speaking, not the V6 blocking. Sounds (jackals, thunder, the shout) are written on screen, not heard.
+Many shots still have no camera: the spring below Ramah (the elders' camp), the spring below the town, the illustrations of the field and the chariot, and most of the Ramah courtyard reactions show either a card or a borrowed still of the same scene, dimmed, with the shot's description. The hearing's picture is the draft 7 blocking cut by who is speaking, not the V6 blocking. Sounds (jackals, thunder, the shout) are written on screen, not heard. The Aphek camera `A2_044_elders` renders solid black from inside the set (it seems to sit inside geometry), so 01-044 borrows the camp still; logged as Q-010.
