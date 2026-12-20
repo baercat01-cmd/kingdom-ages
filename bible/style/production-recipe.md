@@ -61,6 +61,19 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 ## 4. Stills: lead with a face model, carried-over face, crowd with no model
 *In progress (slice Part A, 01-001 / 163 / 164, 2026-12-19). Not yet approved by Cody.*
 
+**Which route makes a final (Cody, 2026-12-20).** A trained character's final shots always use that character's face model. A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character (Samuel, the farmer) are tests, never finals. Tell Cody which route made every still you send him.
+
+**The gate: every still passes all of these before it goes to Cody.** Check at full size, side by side with the approved Look v2 references (`KingsData\codex\saul-chosen\finished-v2\`) and the character's reference portrait. One fail means regenerate.
+1. **Hair and beard:** soft, real hair with flyaways, thinning where the character is old (Samuel: thinning hair, a sparse beard). Fail: crisp, wiry, over-defined strands, a crunchy or too-thick beard. (Cody on 01-164: "the hair in his beard and hair on top of his head and just his skin... not the way it was done when we made the critiques to Saul".)
+2. **Skin:** matte and dry, natural unevenness, a faint haze, like a frame of video of a real actor. Fail: crispy or over-sharpened texture, a rash of dark spots, shine, or a render-like level of detail.
+3. **Cloth:** plain, loosely woven, undyed wool or linen with visible single threads. Fail: embossed, jacquard or patterned weave, terry towelling, fleece.
+4. **Surfaces:** stone, plaster and lichen irregular and natural. Fail: repeating scales, "popcorn", sequins, ringed or spiral hollows.
+5. **Props and set:** small open saucer clay lamps only, belts tied or knotted leather, wooden shutters on small square openings, flat clay roofs. Fail: a glass or metal lantern, a metal buckle, bars or glass in a window, tiled roofs, arches.
+6. **Hands:** one thumb and four fingers, and the character's hand marks where there is a hand sheet.
+7. **Less perfect (the standing rule, Cody 2026-12-20 on Saul v2: "a little too perfect... dirt, sweat, whatever, without retraining"):** the shot's wear from `continuity-wear.md`, plus visible pores, uneven sun-darkened skin, chapped lips, dust in the beard and neck creases, sweat-damp hair with frizz and broken strands, dirt under the nails, sweat-stained and dusty cloth; nothing clean or polished. Face model at about 0.7, flat and unflattering light, off-centre framing. Do not retrain for it.
+8. **Identity:** `tools/face_match.py` against the character's reference passes (0.45 or more), and no one else in the frame shares the face.
+9. **Finish:** `tools/film_finish.py` (v2) on every still before it is sent or animated. `tools/look.py` does it automatically; Codex stills get it by hand: `python tools/film_finish.py in.png --out DIR` (writes `<name>_film.png`).
+
 **Route 1: Codex image generation (no GPU, no rental).** `codex exec -m gpt-6.3-astra` with the images attached by `-i`, one run per folder, prompts in `tests/slice-01/codex-prompts/`. About 1 to 2 minutes per image; four run in parallel. Cost: Codex plan usage only (about 20 k tokens per image), no rental.
 - **What to attach:** the Look v2 style still (`style-v2.png`, style only), the character's locked reference (`concept-art/ep01/samuel-ref-v8.png`) and the Blender camera preview (`blender/previews/light/<set>_<camera>.jpg`) as a layout guide. Say in words what each image is for. The grey blockout steers the angle and placement well enough; it does not have to look like anything.
 - **Face:** Codex holds Samuel from the v8 reference without a LoRA: face_match 0.65 to 0.71 against v8 on four 01-164 stills (pass is 0.45).
