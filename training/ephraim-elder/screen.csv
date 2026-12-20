@@ -1,0 +1,14 @@
+file,similarity,verdict
+01-front-calm.png,0.752,PASS
+02-34left-smile.png,0.741,PASS
+03-34right-laugh.png,0.629,PASS
+04-profile-left.png,0.610,PASS
+05-closeup-worried.png,0.851,PASS
+06-closeup-angry.png,0.694,PASS
+07-profile-right.png,0.691,PASS
+08-back-34.png,,NOFACE
+11-full-34.png,0.861,PASS
+12-seated.png,0.899,PASS
+13-medium-speaking.png,0.749,PASS
+16-night-lamp.png,0.679,PASS
+17-dusk-fire.png,0.834,PASS
