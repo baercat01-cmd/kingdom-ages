@@ -23,7 +23,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | `claude/look-v1-saul` | done (2026-12-19: cold open 5:04, hearing 4:09 against V5's 2:36, `ep01-review-v6/rehearsal-v6/`) |
 
 ## Cast and look
-| Q-107 | Visual review 2026-12-19, training images: Saul 11–15 and 19 show a cloth sash where the cast file says leather belt; Kish 08 and 13 mantle reads as towelling; Kish and servant 10–11 dense parallel terraces (show-look §5.5). Fix in the next regeneration; servant 13 (six fingers) already moved out of the training set | CPU | `claude/look-v1-saul` | claimed |
+| Q-107 | Visual review 2026-12-19, training images: Saul 11–15 and 19 show a cloth sash where the cast file says leather belt; Kish 08 and 13 mantle reads as towelling; Kish and servant 10–11 dense parallel terraces (show-look §5.5). Fix in the next regeneration; servant 13 (six fingers) already moved out of the training set | CPU | `claude/look-v1-saul` | done (2026-12-20: Saul 11–15 and 19 re-edited by Codex to the wrapped leather sash before his training runs; face scores unchanged (0.64–0.90, none closer to Kish or the servant); swapped into `ai-toolkit\datasets\saul-chosen-v2`, originals in `KingsData\codex\saul-chosen\belt-fix\src-*`; `training/saul-chosen/belt-fix-before-after.jpg`. Kish's model is already trained and the servant's is training, so their mantle and terrace fixes wait for their next regeneration) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
@@ -67,9 +67,9 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-408 | Light studies (CPU Cycles) of the Ep 4 and Ep 5–6 sets' hero cameras (`ep04_michmash_pass`, `ep05_ep06_sets`), with the smithy's sea haze as a world haze (Q-406 left it to the light); Eevee later as a GPU item | CPU | `claude/ep04-light` (Ep 3 sets session) | done (2026-12-20, merged: 20 frames, `blender/previews/light/README.md` Episodes 4–6; haze is light only, depth haze left to the AI pass) |
 | Q-409 | Eevee pass of the 20 Ep 4–6 light studies (command in `blender/previews/light/README.md`, Episodes 4–6) | GPU | | open |
 | Q-501 | Ep 5 "The Cliff": beats, continuity and script draft, carrying Ep 4's hook | CPU | `claude/ep05-script` (Ep 1 script review session) | done (2026-12-20, on main: 1 Sam 14:1–15:3a, the outline's Ep 5 and Ep 6 rejoined (14:1–23 alone read 12:31), guide read 22:36, E05-01–14; "To Obey" is now Ep 6) |
-| Q-502 | Ep 5 fact pass and script-doctor pass (`writing.md` §7) on `ep05-script.md` draft 1, then draft 2 | CPU | `claude/ep05-script` (Ep 1 script review session) | claimed |
-| Q-503 | Ep 5 shot list, after Q-502's draft 2 | CPU | `claude/ep05-script` (Ep 1 script review session) | claimed, after Q-502 (Cody 2026-12-20: write the Ep 5 and Ep 6 shot lists) |
-| Q-504 | Ep 5 cameras for the shot list (`ep04_coverage.py` method, bases `ep04_michmash_pass` and `ep05_ep06_sets`) | CPU | Ep 3 sets session | waiting (after Q-503) |
+| Q-502 | Ep 5 fact pass and script-doctor pass (`writing.md` §7) on `ep05-script.md` draft 1, then draft 2 | CPU | `claude/ep05-script` (Ep 1 script review session) | done (2026-12-20: review `ep05-review-d1.md`; draft 2 on main, guide read 22:41, E05-15–26) |
+| Q-503 | Ep 5 shot list, after Q-502's draft 2 | CPU | `claude/ep05-script` (Ep 1 script review session) | done (2026-12-20: 433 shots, 24:08 in the plan, `ep05-shots.csv`, E05-27) |
+| Q-504 | Ep 5 cameras for the shot list (`ep04_coverage.py` method, bases `ep04_michmash_pass` and `ep05_ep06_sets`) | CPU | Ep 3 sets session | done (2026-12-20, merged: 363/363 picture shots, one rule-placed camera each, checked; E05-28; pomegranate crown raised in the Ep 4 set) |
 | Q-601 | Ep 6 "To Obey" (1 Sam 15, season finale; formerly Ep 7): beats, continuity and script draft from `outline.md`, carrying Ep 5's hook (15:1–3a) and the Q-403 sets (`bible/sets/ep05-ep06-sets.md`) | CPU | `claude/ep06-script` (Ep 1 script review session) | claimed |
 | Q-602 | Ep 6 fact pass and script-doctor pass, then draft 2 | CPU | `claude/ep06-script` (Ep 1 script review session) | claimed, after Q-601 |
 | Q-603 | Ep 6 shot list, after Q-602 | CPU | `claude/ep06-script` (Ep 1 script review session) | claimed, after Q-602 (Cody 2026-12-20) |
