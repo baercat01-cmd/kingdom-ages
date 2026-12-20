@@ -75,7 +75,14 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 ## 4. Stills: lead with a face model, carried-over face, crowd with no model
 *In progress (slice Part A, 01-001 / 163 / 164, 2026-12-19). Not yet approved by Cody.*
 
-**Every place is built from its set file (2026-12-20).** Before prompting any place, even a wide or aerial, read its `bible/sets/` file (and `opening-story-v1/eras-v1.md` for the prologue eras) and copy its look line and its avoid list into the prompt; where a Blender plan exists, check the result against it. Cody caught a walled Beersheba written from memory; Ep 1 Beersheba is unwalled (Stratum VIII).
+**The pre-generation checklist (Cody, 2026-12-20). Nothing is generated until its prompt passes all six, in this order.** Write the answers, one or two lines each with sources, in the prompt file (`# CHECK` lines above the prompt) or the shot's notes, then build the prompt from them:
+1. **The set.** It matches the set as built: the Blender plan, terrain and cameras, and the place's `bible/sets/` file (copy its look line and avoid list). If no set exists, the era or kit file (`opening-story-v1/eras-v1.md`, `bible/kit/`).
+2. **The Bible.** What the text actually says, verse by verse, and nothing it doesn't.
+3. **Historians.** The historical reading of the period and place.
+4. **Archaeology.** What the digs show for that period: stratum, house type (`kit/pillared-house`, `kit/hill-village`), tools, dress.
+5. **Context.** Who lived there and how; what else was happening; how old and lived-in the place is (worn paths, repairs, layers of use).
+6. **Real human life.** Natural, not staged: people doing ordinary things for real reasons, placed where they would really be, nothing haphazard or random, nothing posed for the camera.
+The result is checked against the same six (plus the still gate below) before it goes to Cody. Why: Beersheba came out walled (an Iron II town, not Samuel's) and then as isolated box huts (not the pillared courtyard houses of the period), both because the prompt was written from memory instead of from the research and the set.
 
 **Which route makes a final (Cody, 2026-12-20).** A trained character's final shots always use that character's face model. A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character (Samuel, the farmer) are tests, never finals. Tell Cody which route made every still you send him.
 
