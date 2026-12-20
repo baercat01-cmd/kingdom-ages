@@ -1,3 +1,5 @@
+> **PARTLY SUPERSEDED (2026-12-20):** the opening rows 01-001 to 01-004 are replaced by the cold open O1–O16 (REVISIONS §1, E01-13/30/31). See `ep01-CURRENT.md`.
+
 # Episode 1 · Production order and handoff
 
 Draft 7. [Shot book](ep01-shot-book-v1.html) · [Script](ep01-script.md) · [Continuity](ep01-continuity.md) · [Camera and edit rules](../../bible/style/show-look.md)

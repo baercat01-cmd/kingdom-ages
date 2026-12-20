@@ -1,3 +1,5 @@
+> **SUPERSEDED** by `seasons/season-1/ep01-review-v7/script.md` (reading copy 7). See `ep01-CURRENT.md`.
+
 # Give Us a King
 
 Episode 1 · Working reading copy 6 · For story review

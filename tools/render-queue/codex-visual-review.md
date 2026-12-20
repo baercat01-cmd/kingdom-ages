@@ -2,10 +2,7 @@ You are the visual reviewer for "Kings of Israel" (Iron Age I Israel, about 1050
 
 ## What to review
 
-Everything visual made since the newest report in `C:\Users\baerc\KingsData\reviews\` (if there is none, everything from 2026-12-19). Find it by file date and by the git log of these places:
-- **Ep 2 sets**, branch `claude/ep02-sets`, worked in `C:\Users\baerc\OneDrive\Documents\Kings of Israel\.claude\worktrees\ep01-new-sets-d220c5`. That session is still working there, so read only. Look at `blender/previews/*ep02*`, `blender/previews/light/`, the set builders `blender/sets/*.py` and set files `bible/sets/`, and the Ep 2 decision log.
-- **Ep 1 sets and light studies**: `C:\Users\baerc\KingsData\wt-ep01-sets\blender\previews\` (`light\`, and `light_eevee\` once it exists).
-- **Character images**: `C:\Users\baerc\KingsData\codex\saul-chosen\finished\`, `...\codex\kish-elder\`, `...\codex\saul-servant\`, and any `training\*\` folder or test sheet in `C:\Users\baerc\KingsData\wt-render-queue\`.
+Review only the newly delivered Episode 1 batch identified in batch.txt in the review folder. Use original files and skip previously reviewed unchanged images. If the list is missing or ambiguous, report the gap and stop. Episodes 2-6 remain paused.
 
 ## The rules to check against (read these first)
 
@@ -16,7 +13,7 @@ Read them in `C:\Users\baerc\KingsData\wt-render-queue` (latest `main`):
 - `bible/style/continuity-wear.md`.
 - The cast file for every face (`bible/cast/<id>.md`: §3 identity lock, §5 costumes).
 - The set files (`bible/sets/`), `bible/kit/`, `research/era-context.md`.
-- **Lessons already learned in Episode 1** (do not re-raise what these already settled; do check that Ep 2 applies them): `seasons/season-1/ep01-review-v6/DECISIONS.md`, `REVISIONS-claude-v1.md`, `gibeah-review.md`, `blender/previews/light/README.md` ("Changes the studies forced"), and the Ep 2 decision log on `claude/ep02-sets`.
+- **Lessons already learned in Episode 1** (do not re-raise what these already settled): `seasons/season-1/ep01-review-v6/DECISIONS.md`, `REVISIONS-claude-v1.md`, `gibeah-review.md`, `blender/previews/light/README.md` ("Changes the studies forced").
 
 ## How to look
 
