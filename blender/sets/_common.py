@@ -316,8 +316,10 @@ def workbench(sc, res=(960, 540)):
     sc.world.color = (0.62, 0.68, 0.75)
 
 
-def render_previews(sc, cams, outdir, prefix, views=None):
-    """views: {camera: [collections to show]}; every collection named in any view is hidden otherwise."""
+def render_previews(sc, cams, outdir, prefix, views=None, frames=None):
+    """views: {camera: [collections to show]}; every collection named in any view is hidden otherwise.
+    frames: {camera: frame} for animated shots (default: the current frame)."""
+    f0 = sc.frame_current
     os.makedirs(outdir, exist_ok=True)
     views = views or {}
     toggled = {n for names in views.values() for n in names}
@@ -325,15 +327,17 @@ def render_previews(sc, cams, outdir, prefix, views=None):
     for cname in cams:
         for n in toggled:
             bpy.data.collections[n].hide_render = n not in views.get(cname, toggled)
+        sc.frame_set((frames or {}).get(cname, f0))
         sc.camera = bpy.data.objects[cname]
         sc.render.filepath = os.path.join(outdir, f"{prefix}_{cname}.jpg")
         bpy.ops.render.render(write_still=True)
         print("preview:", sc.render.filepath)
     for n, h in saved.items():
         bpy.data.collections[n].hide_render = h
+    sc.frame_set(f0)
 
 
-def finish(sc, script_file, preview_cams, prefix, views=None):
+def finish(sc, script_file, preview_cams, prefix, views=None, frames=None):
     here = os.path.dirname(os.path.abspath(script_file))
     blend = os.path.join(here, os.path.splitext(os.path.basename(script_file))[0] + ".blend")
     workbench(sc)
@@ -341,4 +345,4 @@ def finish(sc, script_file, preview_cams, prefix, views=None):
     bpy.ops.wm.save_as_mainfile(filepath=blend, compress=True)
     print("saved:", blend)
     if "--previews" in sys.argv:
-        render_previews(sc, preview_cams, os.path.join(here, "..", "previews"), prefix, views)
+        render_previews(sc, preview_cams, os.path.join(here, "..", "previews"), prefix, views, frames)

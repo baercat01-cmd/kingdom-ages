@@ -1,0 +1,15 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the hill country of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated.
+BACKGROUND, softly out of focus: rough mud-plastered stone houses with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows or rows of stone terraces.
+Leave out entirely: any scar, cut, wound or mark on the face; text; watermarks.
+
+CHARACTER: a pilgrim on the road up to Bethel to worship, an Israelite villager, about forty. Stocky and broad; a ROUND, full-cheeked face with a short wide jaw; small, warm, deep-set dark brown eyes with heavy lower lids; short, thin, flat brows; a short, broad, fleshy nose; a friendly half-smile with gapped front teeth; light-brown skin, freshly washed; SHORT cropped greying black hair, receding at the temples, with no headband; a short, thick, rounded beard, black streaked with grey. A courteous, generous look.
+COSTUME: a clean, washed knee-length undyed cream wool tunic with a narrow cloth sash; a clean light oatmeal wool mantle over both shoulders, road dust only on the hem; leather sandals.
+POSE: standing on a ridge road holding a cloth bundle against his chest with both arms; one round flat loaf of bread showing at the open top of the bundle.
+BACKGROUND (instead of the village): a dirt ridge road with a great oak far behind, rocky scrub country, out of focus. Late-morning daylight in the oak's shade.
+
+Generate one image and save it in the current directory as extra-bread-man-ref-v1.png.

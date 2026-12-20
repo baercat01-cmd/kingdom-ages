@@ -1,0 +1,15 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the hill country of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated.
+BACKGROUND, softly out of focus: rough mud-plastered stone houses with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows or rows of stone terraces.
+Leave out entirely: any scar, cut, wound or mark on the face; text; watermarks.
+
+CHARACTER: Ahinoam, Saul's wife, an Israelite farmer's wife of a well-off house, about thirty-seven, VISIBLY PREGNANT (about seven months, a round belly clearly showing under the tunic). A long oval, fine-boned face with a high forehead; calm, watchful almond-shaped dark brown eyes; thick dark straight brows that almost meet in the middle; a long, fine, straight nose; a medium, composed mouth, closed; light olive skin; black hair pinned up under the head cloth, with a narrow WHITE STREAK of hair showing at the LEFT temple (the right side of the picture) at the edge of the cloth; a tall, slender body with a long, elegant neck. Very upright and still.
+COSTUME: an ankle-length plain brown wool tunic with one narrow faded red woven band at the neck, falling loosely over the pregnant belly, gathered above the belly by a soft wide cloth sash; a cream wool head cloth covering her hair and falling to the shoulders; sleeves pushed up, a little flour and ash on the forearms; no jewellery.
+POSE: standing in the earthen courtyard of the house, one hand resting under her belly, the other holding a round flat loaf of bread against her side.
+LIGHT: late-afternoon open shade.
+
+Generate one image and save it in the current directory as ahinoam-wife-ref-v1.png.

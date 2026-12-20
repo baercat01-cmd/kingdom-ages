@@ -4,7 +4,7 @@ type: set
 place: place/ramah   # al-Ram (decided 2026-12-18)
 built_from: [kit/pillared-house (three-room variant, no upper room), kit/hill-village, kit/water-and-storage, kit/sanctuary (the high place on the hill outside the town)]
 residents: [person/samuel, his household (unnamed, DRAMA)]
-episodes: [S1E1 (cold open; Act 2; end hook), S1E2 (9:18–10:1: the gate, the roof, the walk out of town), later Samuel scenes at Ramah (19:18–24 Naioth; 25:1 burial)]
+episodes: [S1E1 (Act 2: the night room on Night 1, the yard Days 1–3, the roof; the spring below the town, Night 0 camp and Day 3 girls; end hook), S1E2 (9:18–10:1: the gate, the roof, the walk out of town), later Samuel scenes at Ramah (19:18–24 Naioth; 25:1 burial)]
 scale: "compound about 18 × 13 m; Samuel's house 8.5 × 9 m external; courtyard about 9 × 8 m"
 status: draft (2026-12-18; Codex fact-check applied: research/reviews/2026-12-18-codex-sets-continuity.md)
 ---
@@ -78,7 +78,7 @@ Drawn with the door at the bottom; in the world the door faces east, so the broa
    +========  ======== partition 0.5 m ==================+
    |     CENTRAL SPACE 4.2 wide            |  SIDE AISLE |
    |     back half roofed           pillar o  2.4 wide;  |
-   |     (the cold-open pillar ->)         o  donkey and |
+   |     (the night-room pillar ->)        o  donkey and |
    |     front half open to the sky        o  goats in   |
    |                                       |  winter     |
    +========[ DOOR 0.9 x 1.7 ]=============================+  front (east)
@@ -87,7 +87,7 @@ Drawn with the door at the bottom; in the world the door faces east, so the broa
 ```
 
 - **Door:** 0.9 m wide × 1.7 m clear (kit standard). Samuel (165 cm) walks through upright with 5 cm to spare. Saul (198 cm) is 28 cm too tall for it and bows lower here than at Kish's door (Ep 2, 9:25).
-- **The cold-open spot:** Samuel's mat against the back pillar, under the roofed back half of the central space, **side-on to the door**: he sits against the pillar's south face, facing south-west, the lamp in front of him, the doorway behind his left shoulder. A camera on his face (35 mm from the south-west corner of the central space) then has the moonlit doorway in the background beside him; the room is too small to frame both at 50 mm; a separate angle from behind him looks out through it (§8, R1–R2).
+- **The night-room spot** (Night 1; until reading copy 6 this was the cold open): Samuel's mat against the back pillar, under the roofed back half of the central space, **side-on to the door**: he sits against the pillar's south face, facing south-west, the lamp in front of him, the doorway behind his left shoulder. A camera on his face (35 mm from the south-west corner of the central space) then has the moonlit doorway in the background beside him; the room is too small to frame both at 50 mm; a separate angle from behind him looks out through it (§8, R1–R2).
 
 ## 4. Elevation (east front)
 
@@ -110,14 +110,15 @@ Drawn with the door at the bottom; in the world the door faces east, so the broa
 | Day 1, morning | The yard swept; the household baking. The elders arrive in groups, dust on them; donkeys tethered in the street; staffs leaning on the compound wall; travel bags dropped by the gate. Water jars carried out for their feet (hospitality, `levant-culture` §5) |
 | Night 1 | The yard empty, full of sandal prints in the dust; jars tipped on their sides, empty; a bread basket with crumbs; the gate shut |
 | Day 2 | The yard and the street packed. The courtyard ground churned; the tannur working all day for guests (ash heap doubled); dung from the visitors' donkeys in the street; the cistern cover off, a queue with jars; a fodder heap in the street for the donkeys [DOC: provender for asses, Judg 19:19] |
-| Night 2 (roof) | Lamplight in the kin house; elders asleep elsewhere in the town; the street dark |
+| Night 2 (roof) | Lamplight in the kin house; **elders asleep in the courtyard and down the lane below the roof**, rolled in their mantles (the mantle is the night blanket, Exod 22:26–27), staffs and bags beside them; one turns over as Samuel passes above (E01-28 S5: reading copy 6 needs them below the roof). The rest lodge round the town; the street dark beyond the lane |
 | Day 3, morning | Samuel on the mounting stone at the gate; the crowd in the street; then they go. **The empty courtyard:** prints, dung, scattered straw, a forgotten staff, dust settling in the low sun, the fig tree |
 
 ## 6. Scenes and staging
 
-### 6.1 The cold-open night room (Ep 1 cold open; reprised in Act 2)
+### 6.1 The night room (Ep 1 Act 2, Night 1)
+- **No longer the cold open** (E01-13, E01-28 S6). Ep 1 now opens on the farmer's daughter at the well. The old cold-open shot of Samuel's hand on the standing stone (01-001) is retired: the hand-on-the-stone gesture is anchored instead to the Mizpah memory (01-085, Samuel's hand flat on the new stone, 7:12) and completed on Day 2 at the stone (01-163–166): then he kept his hand there; now he lets go.
 - Night 1. Samuel on a mat, his back against the back pillar of the central space; **one lamp** (`prop/samuel-lamp`) on the floor beside him; his mantle round him (a cold April night at about 770 m). Through the open door: the courtyard in faint moonlight, sandal prints everywhere.
-- **The lamp pinched out:** after it, the room goes black and the doorway stays faintly grey with moonlight. That grey rectangle is the last image before the title.
+- **The lamp pinched out:** after it, the room goes black and the doorway stays faintly grey with moonlight. That grey rectangle is the last image of the scene.
 
 ### 6.2 The courtyard crowded with elders (Ep 1 Act 2, Day 1)
 - **How many:** "all the elders of Israel" [DOC: 8:4] means representatives; we show **about 40 in the courtyard and the doorway**, with more in the street [DRAMA]. The courtyard is about 72 m² gross; less the pen (16 m²), the oven, quern, cistern and tree, about 45–50 m² of standing room: 40 people is tight but workable [DRAMA].
@@ -141,25 +142,31 @@ Drawn with the door at the bottom; in the world the door faces east, so the broa
 - **The town gate** [DOC: 9:18 "in the gate"]: a simple controlled entrance, not a fortified gate: a gap between the back walls of two edge compounds, about 2.5 m wide, with a two-leaf wooden gate on stone sockets and a stone bench outside [DRAMA, bounded by PLAUS: `kit/hill-village` §2, usually no built gate in Iron I villages, and a town the text gives a gate gets one].
 - **The spring below the town** (9:11): on the path up from the valley, as in `kit/water-and-storage` §3. Three girls with jars.
 
+### 6.7 One spring, two uses: the elders' camp and the girls (E01-23)
+- **The spring where the elders camp on Night 0 is this same spring below the town.** Build it once. Reusing it tells the viewer, without a card, that Saul has walked into Samuel's own town [DRAMA; What's Real already says the city of 9:6 is our choice of Ramah].
+- **Night 0 (dusk, then night):** small fires on the flat ground below the spring basin, donkeys hobbled, mantles spread; the town a dark shape above with a few lamps. **Day 3, late morning:** the same basin and path in dappled shade, fire scars on the flat ground, three girls with jars. Keep the basin, the flat stone for jars and the tree in the same places in both.
+- **Below the town, not below the walls.** Al-Ram is unexcavated: don't claim a town wall. A gate is fine (9:18) [PLAUS: `kit/hill-village` §2].
+
 ## 7. Light and time of day
 
 Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8) [PLAUS: solar geometry, approximate]. Moon: about two nights before full (waxing gibbous), high in the south-east to south in the evening [DRAMA: chosen so the courtyard prints read at night].
 
 | Scene | Time | Light |
 |---|---|---|
-| Cold open, night 1 room | About 2–3 hours after dark | One lamp, the face lit from below and the side; the doorway a cool silver-grey rectangle of moonlit courtyard. No blue grade (`show-look` §3.4) |
+| Night 1, the night room | About 2–3 hours after dark | One lamp, the face lit from below and the side; the doorway a cool silver-grey rectangle of moonlit courtyard. No blue grade (`show-look` §3.4) |
 | Day 1: elders arrive and demand | 08:00–09:00 | Sun in the east, 32–45° up, behind the elders as they face Samuel; Samuel lit almost from the front as he comes out of the dark doorway; a 1–2 m band of shadow along the east compound wall [PLAUS: solar geometry] |
 | Day 2: "the manner of the king" and the crowd's answer | 10:30–11:30 | High, hard light, short shadows: the harder look is right for the warning. Not noon flat-top: keep some side angle |
 | Night 2: the roof | Mid-evening | Moonlight from high in the south as the key, cool grey on stone and face; stars dim and grainy; no lamp |
 | Day 3: the gate, "Go ye every man" | About 05:35–06:00 (solar), just after sunrise (about 05:27 on a level horizon; later behind the eastern skyline) | **Ep 1's one golden-hour sequence** (`show-look` §3.2): the sun only a few degrees up in the east, through the dust of the leaving crowd; the empty courtyard in long shadows [PLAUS: solar geometry]. By 06:30 the sun is already about 13° up: that's low morning light, not golden hour |
 | End hook: the street (9:14) | About midday | Bleached street, a thin shadow strip under the walls; Samuel steps from shadow into sun |
 | The spring (9:11) | Late morning | Dappled light under a tree at the spring |
+| The elders' camp at the same spring (Night 0) | Dusk, then night | Last light in the valley, then firelight as key, moon low (`ep01-continuity` Sc 17a) |
 
 ## 8. Camera angles (Ep 1)
 
 | # | Shot | Lens / height |
 |---|---|---|
-| R1 | Cold open: the lamp close; slow pull back to Samuel against the pillar, side-on to the doorway, which sits in the background beside him | 50 mm → 35 mm, low (seated eye level, 1.0 m) |
+| R1 | Night 1 room: the lamp close; slow pull back to Samuel against the pillar, side-on to the doorway, which sits in the background beside him | 50 mm → 35 mm, low (seated eye level, 1.0 m) |
 | R2 | Through the doorway from inside: the moonlit courtyard and the sandal prints | 35 mm from behind Samuel |
 | R3 | Ramah establishing: the town on its hill from the valley, the street line, the high place above | 85–135 mm, distant |
 | R4 | Day 1: from the back of the crowd toward Samuel in the doorway, over heads | 50 mm at elder eye level (1.6 m) |
@@ -190,7 +197,7 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 
 ## 11. Open questions for Cody
 
-1. **Samuel's household:** the text never mentions a wife (he had sons, 8:2). Do we show a woman of the house at the oven (unnamed, never featured), or only a servant and kin? Recommend: an older woman glimpsed at the tannur, never named.
-2. **How many elders:** about 40 in the yard on Day 1, about 100 in the yard and street on Day 2 (our numbers). OK?
-3. **The night before vs the night after:** the script uses the cold-open room on night 1 and the roof on night 2. Confirm the elders stay two nights in Ramah (they lodge around the town).
-4. **The town gate** for 9:18 (Ep 2): a simple gap-and-door gate as above, with the high place outside it (our staging), or no gate at all and "the gate" played as the entrance to Samuel's own compound?
+1. ~~Samuel's household~~ **Decided 2026-12-19: an older woman of the household at the tannur, never named.** Reading copy 6 already shows her ("the woman of Samuel's household who has been baking for the visitors since dawn", and in the 8:13 illustration). The text names no wife, so we give her no title [DOC: silence; DRAMA: her].
+2. ~~How many elders~~ **Decided 2026-12-19: about 40 in the yard on Day 1, about 100 in the yard and street on Day 2.** The Blender check fits 40 at about 0.7 m spacing (§9). "All the elders of Israel" [DOC: 8:4] means representatives, not every elder.
+3. ~~The night before vs the night after~~ Settled by reading copy 6 (E01-28 S5): the night room on Night 1, the roof on Night 2; on Night 2 elders sleep in the courtyard and the lane below the roof, the rest around the town.
+4. ~~The town gate~~ **Decided 2026-12-19: the simple gap-and-door gate** (§6.6), with the high place outside it. Saul meets Samuel "in the gate" [DOC: 9:18], so the town needs one. Al-Ram is unexcavated, so there is no wall (E01-23, §6.7) [PLAUS: `kit/hill-village` §2].

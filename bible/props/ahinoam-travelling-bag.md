@@ -33,6 +33,7 @@ One bag carries two episodes. In Ep 1 it is the bread bag Ahinoam packs with thr
   - a rectangular patch of **dark brown-black goat-hair cloth, about 12 × 9 cm**, on the lower front corner;
   - **whip-stitched round its edge with undyed wool thread** in coarse, visible stitches.
   - Dark on cream reads at a distance, and among hundreds of packs it is the one Jonathan knows.
+- **Planted in Ep 1 (E01-28 H3, 2026-12-19):** at the farewell the servant waits with only his staff and water skin. Ahinoam folds three loaves into a cloth, puts them in **her own bag** (this one, patch visible) and hands it to the servant (01-117). That is why "She knows exactly why she has given them to the servant" reads. On Day 2 Saul takes it off the servant's shoulder and keeps it (01-185; H1). REVISIONS H3 calls the repair "a darned corner"; **this file's patch is the repair** (it reads at a distance and the Ep 2 shots already use it), so the patch wins.
 - **Wear by episode:**
   - Ep 1, Day 1 (Ep 2 Day A): W1, full of loaves.
   - From Day 2 (Day B): dusty, flat and empty, carried by Saul.

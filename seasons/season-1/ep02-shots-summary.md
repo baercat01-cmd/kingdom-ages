@@ -6,6 +6,8 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 - **Shot IDs:** 02-001 to 02-198 are as in the draft 6 list (Acts 1–3 unchanged, apart from the bag), and Act 4 continues from 02-199.
 - **Rows:** 290. That is 289 shots in the YT cut, plus 1 UNCUT alternate: 02-277U, the aftermath at the Gadite village. Even in UNCUT the act itself is never shown (`cast/nahash.md` §11).
 - **Runtime in the plan: 22:28.** That is inside the 22–30 minute range draft 7 aims for. Each spoken shot is at least as long as its line, at about 150 wpm plus the script's pauses, and the table read sets the final timing.
+- **Table read of draft 7 (2026-12-19): 27:16** (26:19 with the spoken lines 10% faster), about 4:50 longer than the plan. By act: cold open 0:52, Act 1 5:41, Act 2 8:02, Act 3 2:42, Act 4 5:55, end hook 1:29, What's Real 2:31. Spoken time is 10:22; the rest is picture, action and pauses. Still inside 22–30, so nothing needs cutting, but the shot durations should be stretched to the read (guide track: `C:\Users\baerc\KingsData\tableread\ep02-d7\`).
+- **Retimed against the read (Q-206, 2026-12-19): 22:34.** Each shot was aligned to its cue in script order. The read's extra 4:48 is the voice reading the stage directions (16:57 of the 27:16 is action, sound and card cues), which says nothing about screen time, so picture shots keep their planned length. The spoken cues total 10:19 against 12:00 of spoken shots, and every line fits its shots once a line that runs on over the next reaction shot counts that shot (Samuel's two long speeches, 02-085/086 and 02-087/088). Six shots were shorter than their line and were lengthened: 02-006 (6 → 7 s), 02-186, 02-204, 02-220, 02-250 (1 → 2 s), 02-210 (2 → 3 s); each row's `notes` says so. The final timing still comes from the edit against real voices.
 - **`lip_sync`:** `Y (NAME)` on **100 shots** (about 7.4 minutes of shot time). The exceptions:
   - **Under GOD's voice at 10:18:** Samuel's lips move throughout (02-224), but his own voice isn't heard.
   - **Not lip-synced:** Samuel's blessing at the altar, the roof talk once it goes out of earshot, the prophets, Saul prophesying (loose mouth movement), and Samuel writing the scroll under the narrator.
@@ -95,6 +97,8 @@ Shot list: `ep02-shots.csv` (UTF-8, one row per shot; the same columns as Ep 1, 
 | Silent recurring extras | | The wall-mender, the shepherd boy, the household boy, the prophet band (costume/crowd-prophet), the three Bethel worshippers. Animals: the grey she-ass and three brown-grey she-asses with dark shoulder crosses, and the three kids |
 
 ### Sets and places not built
+
+**Built 2026-12-19** (branch `claude/ep02-sets`, E02-01 to E02-05 in `ep02-DECISIONS.md`): every place below now has a set file in `bible/sets/` and a Blender file with cameras; `blender_camera` is filled in the CSV. The table is kept as it was for the record.
 
 | Place | Shots | Note |
 |---|---|---|

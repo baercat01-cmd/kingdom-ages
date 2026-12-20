@@ -500,12 +500,17 @@ All of these are modern typefaces; none claims ancient authenticity. They are ou
 
 ### 8.4 Scripture on screen
 
-- **Short:** at most about 15 words on screen at once; break longer verses into two cards.
-- **Translation per episode:** KJV or WEB, never mixed (charter). The divine name follows that translation ("the LORD" or "Yahweh").
+- **Short:** at most about 15 words on screen at once; break longer verses into two cards. Worked example, 1 Sam 8:3 (19 words): card 1 "And his sons walked not in his ways, but turned aside after lucre," card 2 "and took bribes, and perverted judgment." `1 SAMUEL 8:3 · KJV` under the second.
+- **Translation (decided 2026-12-19, C2 / E01-29; replaces "KJV or WEB, never mixed"):**
+  - **On-screen scripture cards are KJV only**, every episode. KJV cards are part of the brand.
+  - **Voiced lines** (dialogue, God's words, narration that quotes the text) may use **our own close rendering** in plain modern English, under the README dialogue rule: every element kept, nothing added, softened or dropped, checked against the Hebrew. The famous lines keep their familiar KJV wording.
+  - **The divine name is "the LORD"** in both, never "Yahweh", so the two never mix names.
+  - The WEB is no longer used on screen. It may be a starting point for a voiced rendering.
+  - A gloss of a Hebrew name ("Ebenezer: Stone of Help") is a label, not a scripture card, and may sit beside a KJV voiced line.
 - EB Garamond Italic, centred in the lower-middle of the frame (the 9:16-safe middle band), reference below in Inter small caps: `1 SAMUEL 3:10 · KJV`.
 - **On-screen time:** about one second per three words, plus one second.
 - Background: a held, darkened shot from the scene, never a black card, except for the single hardest-hitting line of an episode.
-- Cody reads the line at the same time, or the text appears in silence. Never different wording on screen and in the voice.
+- Cody reads the line at the same time, or the text appears in silence. **When a card is on screen, any voice reading that verse reads the card's KJV words.** Different wording for the same verse never plays at the same moment. A voiced own-rendering of one verse and a KJV card of another verse in the same scene is fine (for example, 8:7–9 voiced, the 8:3 card).
 
 ### 8.5 "What's Real" lower-thirds
 
@@ -648,6 +653,35 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 - **Vignette:** barely there.
 - **Export** the 4K master at a high bitrate (well above YouTube's recommended 35–45 Mbps for 2160p SDR H.264) to give the re-encode the best source; it still can't guarantee the grain survives, so keep the private-upload test; 9:16 clips are reframed from the same graded master (2.4).
 
+### 9.7 Look v1: the locked preset for every character still (2026-12-19)
+
+Every character image (training sets, test sheets, scene stills) is made in **Look v1**. Full spec and the reasons behind it: `character-pipeline.md` § Look v1. In short:
+
+- Z-Image Turbo bf16 (weights fp8_e4m3fn), 12 steps, res_multistep / simple, cfg 1, shift 3, 1344×768; the character's face model at strength 0.7.
+- The realism block, the set rules and the costume in full, all in **positive wording only** (9.1): say what is there.
+- Night shots swap in the firelight block (3.4).
+- The film finish after every render (`tools/film_finish.py`).
+- Tools: `tools/look.py` (renders a shot list), `tools/comfy/look_v1_api.json` (the workflow), `tools/film_finish.py`.
+
+A change to the look is a new version (Look v2), approved by Cody, never an edit in place: images made in v1 must stay matchable.
+
+### 9.8 Look v2: sharp and matte (Cody's go, 2026-12-19)
+
+Cody, on the Saul training set in v1: *the images are just grainy; they need to be a clear, sharp photo, without the shiny skin and hair, a little haze and imperfection on the skin, like a frame from a video of a real person.* He approved the side-by-side test (`B-clean-matte`) as **"about perfect"**. Look v2 replaces v1 for every new character still. Everything in 9.7 stays the same except:
+
+- **Finish:** `tools/film_finish.py` (v2 is the default):
+  - no grain and no softening blur, so the image stays sharp;
+  - highlights pulled down (a soft knee above 72 % luminance), which takes the shine off skin and hair;
+  - a faint haze (8 % of a 25 px blur, so fine detail survives);
+  - blacks lifted to 2.5 %.
+  - `--look v1` reproduces the old finish.
+- **Prompt wording** (`tools/look.py`):
+  - *35mm film, slightly soft lens* becomes *sharp clear frame from a film*;
+  - *matte dry skin, dry matte hair* is added;
+  - the night block drops *coarse film grain*.
+- **Training sets** are finished in v2 (or left clean): no grain is ever trained into a face model.
+- **Grade and edit** (colour, contrast, any grain for the cut) are decided later, on assembled sequences, not baked into stills.
+
 ---
 
 ## 10. Decisions and open questions
@@ -671,6 +705,11 @@ Order of the finish: **interpolate and blend to 24 fps (2.10) → upscale → fa
 ### 10.2 Decided by Cody (2026-12-18)
 
 1. **The voice of God.** Decided (Cody, 2026-12-18): a mix. Cody's narration voice carries God's words; the one peak line of a scene is shown on screen as scripture while the sound drops away. Still fixed: never an AI character voice, never a booming reverb, never a face (charter). **Test it on 1 Sam 8:7–9** ("they have not rejected thee, but they have rejected me"), the first line God speaks in our story, not on 1 Sam 3, which is now backstory.
+
+### 10.3 Decided 2026-12-19
+
+1. **Translation (C2 / E01-29).** Cody had Claude choose, and Claude took the recommended option: KJV-only cards, our own close rendering for voiced lines, and "the LORD" throughout (§8.4). Logged in `seasons/season-1/ep01-bible-fixes-v1.md` §5. To change it, edit both places.
+2. **Look v1 locked** (Cody's go, 2026-12-19): the preset in §9.7 and `character-pipeline.md`. Changes become Look v2.
 
 ---
 

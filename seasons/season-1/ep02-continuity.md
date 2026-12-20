@@ -35,7 +35,7 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 | Scene (script order) | Log | What's new |
 |---|---|---|
 | Cold open: the anointing | Sc 01 | Saul speaks one line after Samuel's: "I came looking for my father's donkeys." |
-| Day B: Samuel on a hill road | Sc 02 | Unchanged (`costume/samuel-travel` W2, D2) |
+| Day B: Samuel on the road outside Ramah | Sc 02 | **Superseded (H2, 2026-12-19):** `costume/samuel-mantle` W1–W2, midday, matching Ep 1 |
 | Day C morning: Samuel into town; the townswoman | Sc 05a | Unchanged |
 | Day C: the cook at the high place | Sc 03 | Now **Day C morning** with dialogue ("For whom?" "For a guest."); Samuel already washed, in `costume/samuel-mantle` W1 |
 | The gate meeting; the feast | Sc 04–07 | The servant pats the silver at his belt. A third guest line ("Benjamin. What is left of it.") |
@@ -59,7 +59,7 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 **Season and month:** late April into May [DRAMA; as Ep 1, `gibeah-kish-compound` §8]. Barley being cut on the warm slopes, wheat green to yellowing, grass drying, nights cool. Mizpah a week or two later [DRAMA]; Ep 3's Jabesh about a month after Mizpah (LXX/4QSam-a 11:1) and Gilgal at wheat harvest (12:17).
 
 **Story clock** [DRAMA unless tagged]:
-- **Day B** (Ep 1's second day out), early afternoon: God speaks to Samuel "a day before" (9:15–16), while Samuel is on a road, not yet in the town (the girls say he "came to day to the city", 9:12) [DOC: the day before; DRAMA: the place and hour, set by "to morrow about this time"].
+- **Day B** (Ep 1's second day out), **midday**: God speaks to Samuel "a day before" (9:15–16), while Samuel walks alone on **a road just outside Ramah**, in his mantle, after the warning (Ep 1, 01-202/203). He is **not travelling**: he stays at Ramah from Day 1 to Day 3 (E01-28, H2). Midday matches "to morrow about this time" against the Day C midday meeting [DOC: the day before, 9:15–16; DRAMA: the place and hour]. The girls' "he came to day to the city" (9:12) is covered by Day C's errand: he went out early to the shepherd's fold for the animal and came back in (Ep 1 Day 3 dawn, E01-22).
 - **Day C**, morning: Samuel tells the cook to set the portion aside [DRAMA: timing].
 - **Day C**, midday: the street meeting (9:14–21), Ep 1's end hook from the reverse side. Afternoon: the feast at the high place (9:22–24). Dusk: down into the town (9:25). **Night C:** the roof (9:25–26).
 - **Day D**, dawn ("about the spring of the day", 9:26): down to the edge of the town, the anointing (9:27–10:8). Then all three signs "that day" [DOC: 10:9]: Rachel's tomb mid-morning, the oak late morning, the hill of God afternoon, the uncle and home late afternoon.
@@ -77,8 +77,8 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 | Character | Stage | Costume | Wear | Body | Props | Marks | Notes |
 |---|---|---|---|---|---|---|---|
 | person/samuel | stage/samuel-old | costume/samuel-mantle | W1 | D1 H1 S0 | `prop/samuel-oil-vial`, `prop/samuel-staff` | eyebrow scar | Hem **intact**. Slept little (Night C on the roof). The flask comes out of the mantle's fold |
-| person/saul | stage/saul-chosen | costume/saul-farmer | **W3** (unchanged since Day C) | **D2** (face, hands and feet washed at the feast, Sc 07) on top of D3 at neck, knuckles and clothes; **H2**; S1 | `prop/saul-staff` | scratch L forearm **d2** (dark scab, Ep 1 Day B); crescent scar R cheekbone | **The oil** (Sc 01 and 15): poured on the crown; runs dark through the dusty hair and into the beard; a drop on the collar spreading into a dark patch on the wool. **From here on, H = H2 +oil:** the crown darkened and wet-looking, the hair clumped where the oil ran; collar stain **O1** (see Oil track below) |
-| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | D2 H2 S3 | `prop/saul-bread-bag` (empty, flat), `prop/servant-water-skin` (refilled at Ramah), `prop/servant-staff`, `prop/servant-quarter-shekel` (still in the knotted cloth: the text never says it was paid [DOC: 9:8 is an offer]) | blister R heel **d2** (broken, raw) | Far down the path, walking away, looking back |
+| person/saul | stage/saul-chosen | costume/saul-farmer | **W3** (unchanged since Day C) | **D2** (face, hands and feet washed at the feast, Sc 07) on top of D3 at neck, knuckles and clothes; **H2**; S1 | `prop/saul-staff`, **`prop/ahinoam-travelling-bag`** (empty, flat, on his shoulder: he has carried it since Ep 1 Day B, H1) | scratch L forearm **d2** (dark scab; from the thorn in the dry stream bed, Ep 1 Day B, 01-185, H3); crescent scar R cheekbone | **The oil** (Sc 01 and 15): poured on the crown; runs dark through the dusty hair and into the beard; a drop on the collar spreading into a dark patch on the wool. **From here on, H = H2 +oil:** the crown darkened and wet-looking, the hair clumped where the oil ran; collar stain **O1** (see Oil track below) |
+| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | D2 H2 S3 | `prop/servant-water-skin` (refilled at Ramah), `prop/servant-staff`, `prop/servant-quarter-shekel` (still in the knotted cloth: the text never says it was paid [DOC: 9:8 is an offer]) | blister R heel **d2** (broken, raw) | Far down the path, walking away, looking back |
 
 **Oil track (Saul)** [DRAMA, from `continuity-wear` §4 "The anointing as king"]:
 - **O1** (Day D, morning): crown wet-dark, oil in the beard, a palm-sized dark patch spreading at the back and right of the collar.
@@ -89,12 +89,12 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 
 ## Act 1: The day before (Ramah, Days B–D)
 
-### Sc 02: A hill road, Day B, early afternoon (9:15–16)
-- Set: an empty hill road (land layer) [DRAMA]. Hard early-afternoon light. Samuel walking alone: the season's walking motif.
+### Sc 02: The road just outside Ramah, Day B, midday (9:15–16) (fixed 2026-12-19, H2: matches Ep 1 01-202/203)
+- Set: the road beyond the town below Ramah (land layer) [DRAMA]. **Full midday light, wind in the grass** (Ep 1). Samuel walking alone: the season's walking motif. Same shot as Ep 1 from the same framing.
 
 | Character | Stage | Costume | Wear | Body | Props | Notes |
 |---|---|---|---|---|---|---|
-| person/samuel | stage/samuel-old | **costume/samuel-travel** | W2 (on the road) | D2 H1 | `prop/samuel-staff` | Alone; stops walking at the GOD line. Sound out for GOD. (He washes for the sacrifice before Day C midday: Sc 04 D0 +oil) |
+| person/samuel | stage/samuel-old | **costume/samuel-mantle** (not `samuel-travel`) | W1–W2 (two days in a crowd) | D1 H1, tired eyes | `prop/samuel-staff` | Alone; stops walking at the GOD line. Sound out for GOD. (He washes for the sacrifice before Day C midday: Sc 04 D0 +oil) |
 
 ### Sc 03: The hall door, Day C, morning: the cook
 | Character | Costume | Wear | Body | Props | Notes |
@@ -108,8 +108,8 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 | Character | Stage | Costume | Wear | Body | Props | Notes |
 |---|---|---|---|---|---|---|
 | person/samuel | stage/samuel-old | costume/samuel-mantle | **W1, freshly washed** | **D0 +oil, H0** (as Ep 1 Sc 37) | `prop/samuel-staff` | Must match Ep 1 Sc 37 exactly |
-| person/saul | stage/saul-chosen | costume/saul-farmer | W3 | D3 H2 S1, scratch d1 | staff | Wipes dust off his face with the back of his hand (leaves a cleaner smear across the cheek: carry into Sc 05) |
-| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | D3 H2 S3, blister d1 | bag (empty), skin (low), staff | |
+| person/saul | stage/saul-chosen | costume/saul-farmer | W3 | D3 H2 S1, scratch d1 | staff, **the bag (empty) on his shoulder** (H1) | Wipes dust off his face with the back of his hand (leaves a cleaner smear across the cheek: carry into Sc 05) |
+| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | D3 H2 S3, blister d1 | skin (low), staff (no bag: Saul has it, H1) | |
 
 ### Sc 05–07: The feast hall at the high place, Day C, late afternoon (9:22–24)
 - Set: `kit/sanctuary` §3, §5: the hall (about 10 × 5 m), benches along the walls, hearth, smoke in the door light; warm firelight interior. The **chief place** at the head of the room, away from the door [DRAMA].
@@ -119,7 +119,7 @@ The script is now a drama (README Format row); the scene logs below hold for eve
 |---|---|---|---|---|---|---|
 | person/samuel | stage/samuel-old | costume/samuel-mantle | W1 | D0 +oil, H0 | staff by the door | |
 | person/saul | stage/saul-chosen | costume/saul-farmer | W3 | after the wash (above); H2 | — | Sits with his knees too high on the bench [DRAMA]. Eats with his hands |
-| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | after the wash; H2 S3 | bag under the bench | Seated beside Saul in the chief place [DOC: "Saul and his servant", 9:22] |
+| person/saul-servant | stage/saul-servant-young | costume/saul-servant-travel | W3 | after the wash; H2 S3 | — (the bag is under Saul's end of the bench) | Seated beside Saul in the chief place [DOC: "Saul and his servant", 9:22] |
 | The cook | costume/crowd-cook | W2 | D2 | `prop/feast-portion` | Brings the board |
 | Guests (about 30) | **costume/crowd-guest** (new: `costume/crowd-elder` and `crowd-villager` in their best mantles) | **W1** (they washed for the sacrifice: `continuity-wear` §4 "Sanctifying") | D0–D1, H0–H1 | cups, bread | **The contrast is the shot:** the town's men clean and oiled; the two filthy strangers at the head |
 | Household boy | `costume/crowd-villager` | W2 | D1 | water jar, basin | Sc 05 only |

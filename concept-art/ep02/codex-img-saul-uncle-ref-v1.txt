@@ -1,0 +1,19 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the hill country of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated.
+BACKGROUND, softly out of focus: rough mud-plastered stone houses with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows or rows of stone terraces.
+Leave out entirely: any scar, cut, wound or mark on the face; text; watermarks.
+
+CHARACTER: Saul's uncle, an old Israelite farmer of Benjamin, about sixty-five. A broad, square, blunt, deeply lined face, flat across the cheeks; SMALL, deep-set, heavily HOODED dark grey-brown eyes, narrowed, sharp and suspicious; bushy grey brows slanting DOWN at the outer ends; a broad, thick, flat straight nose; a thin, tight mouth, slightly open as if asking a question, showing a clear gap where the upper-left canine tooth is missing; dark olive-brown leathery skin; a COMPLETELY BALD, sun-spotted, shiny-free matte head with no hair at all; a long, thin, untrimmed straggly grey-white beard reaching mid-chest, no moustache covering the lip; a short, barrel-chested, still-strong body. A nosy, squinting look.
+COSTUME: a knee-length brown wool tunic; a grey wool mantle over the shoulders with a narrow faded red woven border and a natural fringe at each corner tied with a blue cord; a belt of STIFF DARK-BROWN LEATHER: a narrow strap of thick worn hide with a cut edge, wrapped twice and tied with a short leather thong (no cloth sash, no buckle); bare lower legs; worn leather sandals; a plain wooden staff in one hand.
+POSE: standing in a village lane between mud-plastered walls, the free hand on his hip, squinting slightly upward.
+LIGHT: late-afternoon open shade.
+
+Generate one image and save it in the current directory as saul-uncle-ref-v1.png.
+
+--- Second step (edit of the generated image, -i in.png) ---
+The attached image (in.png) is an approved character portrait. Edit it with ONE change only: in his open mouth, remove the upper-left canine tooth (on HIS left, which is the right side of the picture), leaving a clear dark gap where that one tooth is missing, as in a real old man. Keep every other pixel the same: the same face, expression, eyes, beard, bald head, clothes, belt, hands, staff, framing, light and background. No other teeth missing. Keep it a sharp, matte, natural photograph.
+Save the result in the current directory as saul-uncle-ref-v1.png.

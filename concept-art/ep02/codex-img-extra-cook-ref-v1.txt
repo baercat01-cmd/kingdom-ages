@@ -1,0 +1,15 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the hill country of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated.
+BACKGROUND, softly out of focus: rough mud-plastered stone houses with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows or rows of stone terraces.
+Leave out entirely: any scar, cut, wound or mark on the face; text; watermarks.
+
+CHARACTER: the cook at the high place of a hill town, an ordinary Israelite working man, about fifty-five. Heavy-set and thick-bellied; a round, fleshy face with a double chin and heavy jowls; small close-set dark brown eyes; a short, wide nose; full lips, one lower front tooth missing; light-brown skin with ruddy, broken-veined cheeks from the fire; short, thin, curly grey-black hair, receding; a short cropped grizzled beard. A busy, practical, slightly impatient look.
+COSTUME: a short undyed oatmeal wool tunic to the knee, the sleeves tied up at the shoulders; a stained dark LEATHER apron (a single piece of worn hide tied with leather thongs) over the front; sooty forearms and greasy hands; bare feet.
+POSE: standing in the smoky doorway of a hall, holding a wooden board covered with a cloth in both hands at waist height.
+LIGHT: morning daylight from the door, soft, with a little hearth smoke in the air behind him.
+
+Generate one image and save it in the current directory as extra-cook-ref-v1.png.
