@@ -217,7 +217,11 @@ def screen():
     import librosa, numpy as np
     from faster_whisper import WhisperModel
     from chatterbox.models.voice_encoder import VoiceEncoder
-    asr, ve = WhisperModel("small.en", device="cpu", compute_type="int8"), VoiceEncoder().eval()
+    from huggingface_hub import hf_hub_download
+    from safetensors.torch import load_file
+    asr, ve = WhisperModel("small.en", device="cpu", compute_type="int8"), VoiceEncoder()
+    ve.load_state_dict(load_file(hf_hub_download("ResembleAI/chatterbox", "ve.safetensors")))  # untrained without this: every sim = 1.0
+    ve.eval()
     emb = lambda p: ve.embeds_from_wavs([librosa.load(p, sr=16000)[0]], sample_rate=16000)[0]
     refs = {r: emb(ref(r)) for r in {l[2] for l in LINES}}
     text = {l[0]: (l[2], l[3]) for l in LINES}
@@ -227,7 +231,7 @@ def screen():
             continue
         lid = next(l for l in text if f"_{l}_" in f)
         role, want = text[lid]
-        heard = " ".join(s.text for s in asr.transcribe(f"{K}/takes/{f}", language="en")[0])
+        heard = " ".join(s.text for s in asr.transcribe(librosa.load(f"{K}/takes/{f}", sr=16000)[0], language="en")[0])
         sim = float(np.dot(emb(f"{K}/takes/{f}"), refs[role]))
         dur = sf.info(f"{K}/takes/{f}").duration
         ok = norm(heard) == norm(want) and sim >= SIM_MIN
