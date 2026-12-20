@@ -35,6 +35,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 "I am not going to render anything, spend that much money on anything until, uh, like, I know what I'm getting, and that is verified, and, like, it's what I deem correct." No rented card, paid service or big render batch is proposed until Cody has seen and approved a finished sample of exactly that output, made for free on the laptop first where possible. Ask for spend only with that approved sample in hand.
 
 ## Voices
+- **APPROACH (E01-61, 2026-12-20):** human performances changed into each character's voice by voice conversion on the laptop. Cody records the narrator, God and a first Samuel test line; nothing paid until he approves a finished sample. Voice work may resume on this approach only.
 - **REJECTED (E01-54, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.

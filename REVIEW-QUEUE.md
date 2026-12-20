@@ -6,14 +6,14 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Voice approach** (all synthetic voices rejected, E01-54). Answer: pick one of (1) you or someone else performs each line and voice conversion changes the voice, (2) ElevenLabs, (3) hired voice actors. Recommended: try (1) with one Samuel line. Unblocks: every spoken line.
-- 2026-12-20 **Your narration take for the opening.** Read `seasons/season-1/ep01-prologue-read.md` aloud and save it as `prologue-take1.m4a` in the Kings voice drop folder. Unblocks: timing the opening to your voice.
-- 2026-12-20 **Beersheba: the whole village layout (v12).** Look at `blender/previews/beersheba_v12_Plan-village-labelled.jpg` (sent; a grey layout model, not a picture). Answer: is the size, spread, paths and the wells in the wadi right, or which way to change it? Unblocks: every Beersheba picture (the opening's aerial, the establishing shot, the arrival, the hearing backgrounds) is painted over this one model. Meanwhile the aerial is being made from it after Codex's review.
+- 2026-12-20 **Your narration take for the opening.** Read `seasons/season-1/ep01-prologue-read.md` aloud and save it as `prologue-take1.m4a` in the Kings voice drop folder. Unblocks: timing the opening to your voice. Also the Episode 1 narrator lines and one Samuel test line (sent in chat 2026-12-20) as `narrator-ep01-take1`; the Samuel line is the first voice-conversion test (E01-61).
 
 ## Answered and older items
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
+| 2026-12-20 | **Voice approach: decided for Cody** (he handed it over; E01-61): human performance plus voice conversion, free on the laptop | DECISIONS.md | Done. |
+| 2026-12-20 | **Beersheba v12 layout: approved** (handed over; E01-60) | `blender/previews/beersheba_v12_Plan-village-labelled.jpg` | Done. |
 | 2026-12-20 | **Saul's servant at about 28: approved** (Cody, E01-59) | `KingsData\look\model-tests\saul_servant_v2\` | Done. |
 | ~~2026-12-19~~ | ~~Abiah or Abijah (C1)~~ **Done 2026-12-19: "Abiah"** (see `ep01-bible-fixes-v1.md` §5) | `seasons/season-1/ep01-review-v6/REVISIONS-claude-v1.md` §5 | Your 12-18 decision says Abiah; reading copy 6 says Abijah. Reading copy 7 uses Abiah until you say otherwise. |
 | ~~2026-12-19~~ | ~~Translation rule (C2, E01-29)~~ **Done 2026-12-19: KJV cards, own rendering in the voice** (`show-look` §8.4) | same file, §5 | Changing the charter is your call. Recommendation: allow our own close rendering in voiced lines, with KJV only on screen. |
