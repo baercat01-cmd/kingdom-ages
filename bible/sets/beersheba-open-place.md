@@ -61,10 +61,35 @@ Previews: `blender/previews/beersheba_v11_*.jpg` (Workbench, 960 × 540). The pi
 
 ## 6. Open questions for Cody
 
-**Settled 2026-12-19 (E01-33, approved as proposed):** scattered Stratum VIII houses; no v12 scheduled.
+**Settled 2026-12-19 (E01-33, approved as proposed):** scattered Stratum VIII houses. (2026-12-20: v12, the whole village, now built: §7, E01-57.)
 
 1. **Ring of houses (Stratum VII) or scattered houses (VIII)?** We keep VIII (scattered houses and pits). If you'd like a stronger silhouette behind the bench, a curved line of joined house backs is defensible but its date is uncertain.
 2. **Thicker house walls** for close shots: a geometry change for whoever owns the hearing study next (v12), with the sight-line checks re-run.
+
+## 7. The whole village (v12, Cody 2026-12-20): the plan of record
+
+Cody: "we need to have the whole set layout and then where each of the scenes take place in the overall set and village ... when we zoom in on it ... there's stuff happening. It's recognizable." Everything Beersheba in Ep 1 (P12 from above, O15 arrival, the hearing, the four men leaving) is now made from **one** build: `blender/sets/beersheba_village_v12.py` → `beersheba_village_v12.blend`. Labelled plan: `blender/previews/beersheba_v12_Plan-village-labelled.jpg`. The hearing set (v11) inside it is unchanged; both checks pass (nearest new object 10.3 m from the bench; 0 of 15 cameras × 12 heads × 8 frames blocked).
+
+**The numbers (what the evidence supports, gaps filled to its ceiling):**
+- **Size:** about 20 households, roughly 120–200 people [PLAUS: ~200–250 people per built hectare (Broshi and Gophna's coefficient); Iron I remains on part of a ~1 ha rise; Stratum IX had ~20 dwelling pits and ~10 granaries (Herzog 1984); Codex review 2026-12-20: "twenty mixed households is the furthest I'd extrapolate"].
+- **People per house:** 5–8 in a room-house (couple, children, perhaps a widowed parent); families of 2–3 houses around one yard, 10–20 people [PLAUS: Stager, "The Archaeology of the Family in Ancient Israel" (1985); the *bêt ʾāb*].
+- **Spread:** family groups 10–30 m apart with pens, pits, ovens and threshing floors between; the lived-in area ~150–200 m across; barley fields and pasture beyond, out a kilometre and more.
+- **Tracks:** no streets. Beaten earth 2–4 m wide; the road north (to the farmer's village, the Hebron valley) on the west; a track down to the wells in the wadi (south); a track east to the fields; desire lines between doors, ovens, folds and neighbours. **Flock bands** 8–20 m wide, braided, trampled bare, where flocks go out each morning and back each evening — the clearest sign of an old, long-settled place.
+- **Established, not big:** walls patched over generations, old pits filled in beside new ones, rubbish heaps downwind, dung-cake fuel stacks, older pit dwellings still lived in on the windy north-west; visitors' donkeys and petitioners on hearing days (1 Sam 8:1–3); five farmsteads on rises 1–2.5 km out (the valley was settled: Tel Masos, Tel Esdar).
+
+**Layout (grown, not planned):** the old core (pits and silos, the courtyard house of ~13.7 × 7.7 m, the open place with the bench) is highest; families built on down the south-east slope toward the wadi and the fields, adding rooms onto rooms (chains sharing walls), so groups are uneven in size and spacing. 23 rooms in 10 family groups + the courtyard house + the two v11 families (now rooms beside yards, each with a second room) + 3 pit dwellings. Three folds, two threshing floors on the windy western rise, fourteen irregular barley strips on the lower ground south and east.
+
+**Terrain:** the real ground (Copernicus GLO-90 DSM, `tools/terrain/beersheba_dem.py`), compass-true (Blender +Y north; the v11 sun at 158° stays right). Flat under the hearing set, easing to the DEM by 260 m. The bench sits on the tell's south-east slope; the low ground and wadi lie south and west, the Hebron valley road comes down the west side.
+
+**Where each scene happens (cameras in the .blend):**
+- **P12** (prologue, "here at Beersheba"): `P12-aerial-a` (high, from the south-west) descending to `P12-aerial-b` (over the south-west families, the open place at centre).
+- **O15** (the farmer's party arrives dusty): on the road north, west of the open place, camera `O15-arrival` behind them looking down the road to the bench.
+- **Scene 15, the hearing:** the open place, cameras `01-005` … `01-019` (unchanged).
+- **The four men leave** "by the road north, toward home": the same road, reversed.
+- Life on the hearing day, midday, as placed: women on the track to the wells, threshers on the western floors, a builder on a roof, women at ovens, children, shepherds with the flocks out.
+- Wide establishing: `V-wide-from-fields` (from the barley strips to the south-east).
+
+**How images are made from it:** render the shot's camera; Codex reviews the brief (six checks, E01-55); Codex generates over the render keeping its land, layout and camera; check the result against the brief. Same land and layout every time; only the surface changes.
 
 ## Decisions
 
@@ -72,3 +97,4 @@ Previews: `blender/previews/beersheba_v11_*.jpg` (Workbench, 960 × 540). The pi
 - 2026-12-19: v10's geometry is kept unchanged. Corrections are additive (v11 dressing collection) so the hearing's sight-line, bribe-visibility and footstep checks stay valid. Reason: the v10 set has no Iron II features to remove.
 - 2026-12-19: The Tel Beer-sheba well, the gate and the horned altar never appear in Ep 1. Reason: Iron II (REVISIONS §3; Herzog's guide). Abraham's well (O4–O5) is a different, open-steppe place (`opening-story-v1/eras-v1.md`).
 - 2026-12-19: Tamarisks are the trees of the Beersheba set. Reason: Gen 21:33 and the native vegetation of the basin; they also keep the hearing visually distinct from the farmer's village (fig) and from Deborah's palm.
+- 2026-12-20 (Cody): the whole village is built (v12) and every Beersheba shot is made from it. About 20 households in grown family groups on the real terrain, tracks and flock bands, scenes placed. Supersedes the text-only P12 stills v1–v6 and §6.1's "no v12 scheduled".

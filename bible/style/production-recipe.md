@@ -75,6 +75,8 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 ## 4. Stills: lead with a face model, carried-over face, crowd with no model
 *In progress (slice Part A, 01-001 / 163 / 164, 2026-12-19). Not yet approved by Cody.*
 
+**Set first, whole scope (Cody, 2026-12-20, E01-56). Before any picture of a place:** (1) its set file holds the plan of record: the evidence-based numbers (households, people per house, spread, tracks, signs of age) and where every scene there happens; (2) the whole place is built in Blender on the real terrain (DEM, compass-true), not just the patch one camera sees, with cameras for every shot there and life placed where the scene puts it; (3) each image is made over that camera's render (Codex reviews the brief first), so the land and layout never drift. Nothing is worked on alone: a change to a shot, set or still is checked against the whole place, the terrain, the history, the culture and the Bible text, and everything it touches is updated in the same commit. Reference build: `blender/sets/beersheba_village_v12.py`; labelled plans with `tools/label_plan.py`.
+
 **The pre-generation checklist (Cody, 2026-12-20). Nothing is generated until its prompt passes all six, in this order.** Write the answers, one or two lines each with sources, in the prompt file (`# CHECK` lines above the prompt) or the shot's notes, then build the prompt from them:
 1. **The set.** It matches the set as built: the Blender plan, terrain and cameras, and the place's `bible/sets/` file (copy its look line and avoid list). If no set exists, the era or kit file (`opening-story-v1/eras-v1.md`, `bible/kit/`).
 2. **The Bible.** What the text actually says, verse by verse, and nothing it doesn't.
