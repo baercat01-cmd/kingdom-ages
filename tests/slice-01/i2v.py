@@ -5,12 +5,14 @@
 
 wan: 20 steps, cfg 3.5, two experts split 10/10 (ComfyUI template video_wan2_2_14B_i2v without the lightning LoRA);
 --fast adds the lightx2v 4-step LoRAs (cfg 1, 2+2 steps): the acting test found it damps motion, so it is the
-comparison, not the default. Outputs land in ComfyUI/output/kings/. Run on the pod (API on 127.0.0.1:18188).
+comparison, not the default. Outputs land in ComfyUI/output/kings/. Run on the pod (API on 127.0.0.1:18188), or on the laptop with COMFY_API/COMFY_DIR and I2V_W/I2V_H/I2V_LEN set (8 GB card: 832x480).
 ponytail: no retries and no frame interpolation; a failed job prints the node error and exits. Interpolate
 16 -> 24 fps in the edit only if the chosen tool is Wan.
 """
-import sys
+import os, sys
+from pathlib import Path
 sys.path.insert(0, "/workspace/kings")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "acting-test-01"))  # laptop: the repo copy
 from comfy_run import run, inp, NEG_VIDEO  # acting-test-01/comfy_run.py, copied beside this file on the pod
 
 
@@ -25,7 +27,7 @@ def wan(name, image, seed, prompt, fast=False):
         "7": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["4", 0], "text": NEG_VIDEO}},
         "8": {"class_type": "LoadImage", "inputs": {"image": inp(image)}},
         "9": {"class_type": "WanImageToVideo", "inputs": {"positive": ["6", 0], "negative": ["7", 0], "vae": ["5", 0],
-              "width": 1280, "height": 720, "length": 81, "batch_size": 1, "start_image": ["8", 0]}},
+              "width": int(os.environ.get("I2V_W", 1280)), "height": int(os.environ.get("I2V_H", 720)), "length": int(os.environ.get("I2V_LEN", 81)), "batch_size": 1, "start_image": ["8", 0]}},
     }
     hi, lo = ["1", 0], ["2", 0]
     if fast:

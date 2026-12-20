@@ -9,11 +9,11 @@ video_wan2_2_14B_s2v with the lightx2v 4-step LoRA). Inputs are copied into Comf
 ComfyUI/output/kings/. Prints seconds per job.
 ponytail: one script, no retries; a failed job prints the node error and exits.
 """
-import json, math, shutil, sys, time, urllib.request, wave
+import json, math, os, shutil, sys, time, urllib.request, wave
 from pathlib import Path
 
-API = "http://127.0.0.1:18188"
-COMFY = Path("/workspace/runpod-slim/ComfyUI")
+API = os.environ.get("COMFY_API", "http://127.0.0.1:18188")
+COMFY = Path(os.environ.get("COMFY_DIR", "/workspace/runpod-slim/ComfyUI"))
 NEG_STILL = ""
 NEG_VIDEO = ("vivid saturated colours, overexposed, static, frozen, blurry details, subtitles, text, watermark, painting, "
              "illustration, CGI, plastic skin, grey cast, worst quality, low quality, JPEG artifacts, ugly, deformed, "
