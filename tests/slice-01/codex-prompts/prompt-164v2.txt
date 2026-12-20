@@ -1,0 +1,5 @@
+Edit 164-codex-v1.png. Keep the man exactly as he is (his face, hair, beard, expression, mantle, pose), keep his hand, its position, the hollow and where his thumb sits, keep the light, the colours and the ridge behind.
+Change ONLY the standing stone, so it matches the stone seen far off in 163-codex-v1.png: a single rough unworked limestone slab about 1.6 m tall, so its top is level with his eyes or a little below, and only about 55 cm wide and 35 cm thick: a narrow upright slab, not a huge boulder. It stands in a small heap of grassed fieldstones at its foot. Weathered grey with grey-green and orange lichen, the same granular pitted surface. The worn hollow stays at the height of his chest, his hand on it as now.
+With the narrower stone, more of the ridge and the dirt road show behind it on the right, pale blue-grey before sunrise, no direct sun.
+Same STYLE as before: a sharp clear frame from a film, matte dry skin, a faint haze, unretouched, no grain, no glow.
+Save the result in the current directory as 164-codex-v2.png, 16:9.
