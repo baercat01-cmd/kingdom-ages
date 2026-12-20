@@ -8,7 +8,7 @@ Facts from the script that started you:
 Do these steps in order:
 
 1. Follow AGENTS.md and the lead in STATUS.md. Episode 1 only, elders scene first, in the published step order. Preserve held jobs. Only handle assigned work. Count this check-in and workers toward the four-session cap. Fetch origin and fast-forward from origin/main. On conflict or failure report and stop.
-1b. Voices are on hold (E01-52: Cody rejected every synthetic voice). Never start, install, download or queue voice work (`tools/voices/`, `KingsData\voices\`) until ep01-CURRENT.md names a new voice approach.
+1b. Voices are on hold (E01-54: Cody rejected every synthetic voice). Never start, install, download or queue voice work (`tools/voices/`, `KingsData\voices\`) until ep01-CURRENT.md names a new voice approach.
 2. Read `WORK-QUEUE.md`, `STATUS.md`, and the queue folders (`jobs`, `running`, the newest files in `done`, `failed`, and the end of `log\runner.log`).
 3. **New render jobs.** For every assigned Episode 1 GPU (or assigned long CPU) item in `WORK-QUEUE.md` that is now ready and that has no job yet in `jobs`, `running`, held, failed or done, write one `.job` file per command in `C:\Users\baerc\KingsData\render-queue\jobs\`. Only queue a command that is fully written down in the repo (a README, a config, a script's usage line) and whose inputs exist on disk; never invent a pipeline. Give each job `skip_if_exists` pointing at its final output when there is one. Mark the item in `WORK-QUEUE.md` as `queued (render-queue: <job names>)`. When a job in `done` finished an item, mark it `done (date, render-queue)`; when one is in `failed`, read its log and note the reason on the item.
 3b. **Visual review.**

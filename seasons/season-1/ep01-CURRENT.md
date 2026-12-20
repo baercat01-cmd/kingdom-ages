@@ -28,7 +28,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Every final shot of a trained character uses that character's face model** (Cody, 2026-12-20). A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character are tests, never finals.
 
 ## Voices
-- **REJECTED (E01-52, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
+- **REJECTED (E01-54, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.
 

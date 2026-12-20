@@ -7,7 +7,7 @@
 
 ## Morning note from the Ep 1 lead (2026-12-20, about 05:00 UTC)
 
-- **Voices on hold (E01-52):** Cody rejected every synthetic voice so far, A and B alike ("those do not sound like people"). Don't use, cut or send them, and don't ask the A/B question again. The next voice approach is being settled in the render-queue session; Ep 1 lead holds voice work until then.
+- **Voices on hold (E01-54):** Cody rejected every synthetic voice so far, A and B alike ("those do not sound like people"). Don't use, cut or send them, and don't ask the A/B question again. The next voice approach is being settled in the render-queue session; Ep 1 lead holds voice work until then.
 - **Decided tonight:** Samuel keeps his face model (E01-48, "this is good"). Cody sees only trained-model pictures of trained characters from now on. Part A is the cold open at the well (O1–O2); the hand payoff 01-163/164 is in Part B; the walk still 01-163 is kept. Animatics are internal only. Still gate and less-perfect rule: recipe §4. Voices: recipe §1.
 - **Running when I stopped:** five Codex cold-open stills (`KingsData\slice\partA-coldopen\codex\`). They kept timing out on the saturated link, so check them, gate them, film_finish them, and send them. The farmer's model is training on the pod tonight; his shots (O1b, O2) wait for it.
 - **Next, in order:** (1) the voice pick, then perform and screen the cold-open lines; (2) a shot plan for O1–O2 on the V-cameras (`ep01-new-sets-cameras.md`); (3) stills: the girl and the men by reference edit, the farmer from his model; (4) prepare the rented-GPU batch (I2V for the cold open: Wan 2.2 I2V vs LTX-Video, `tests/slice-01/i2v.py`; S2V for the six spoken lines) and ask Cody once with the card, the hours and the cost cap.
