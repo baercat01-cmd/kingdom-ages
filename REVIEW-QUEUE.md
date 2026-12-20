@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **The Samuel test line.** Record the one Samuel line (sent in chat 2026-12-20) in the Kings voice drop folder. Unblocks: the first voice-conversion test (E01-61). (Narrator and God lines done 17:12.)
+- 2026-12-20 **Pick Samuel's voice.** `KingsData\voices\samuel-test\t2\Samuel voice A.mp3`, `B` and `C` (sent in chat), beside your own read. Answer: which one sounds like Samuel, or none. Unblocks: locking Samuel's voice and converting all his Episode 1 lines (E01-70).
 
 ## Answered and older items
 

@@ -41,6 +41,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.
 - **Samuel test 1 (E01-67, 2026-12-20):** Cody's prologue section 10 converted with ChatterboxVC to John Greenman (LibriVox, public domain), `KingsData\voices\samuel-test\Samuel test 1 - converted voice.wav` beside `Samuel test 1 - Cody original.wav`. **Rejected by Cody (E01-68): "does not sound like Samuel at all."** Next targets are older and hoarser, tried on his in-character 8:11 line.
+- **Samuel test 2 (E01-70):** Cody's in-character take (18:14) converted; A (Wales), B (Smalley), C (Nelson) in `KingsData\voices\samuel-test\t2\`, waiting on his pick.
 
 ## How we make it
 - **Rules:** `CLAUDE.md`: deep first, Episode 1 only.
