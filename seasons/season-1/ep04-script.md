@@ -127,7 +127,7 @@ And the sword? [DRAMA]
 **FARMER OF GIBEAH** *(shrugs)*
 On the wall. / Behind him. / Where he could see me looking. [DRAMA]
 
-Jonathan looks past him, north and east, along the ridge. Far off on the next height, nearly five kilometres away, a smudge of smoke over a village on the edge of the plateau: Geba. On its rim, a stone tower that doesn't belong to the village. [DRAMA; PLAUS: Gibeah to Geba, a clear sight line (`land/benjamin-plateau-and-michmash` §3); DOC: 13:3 the Philistine garrison at Geba]
+Jonathan looks past him, north and east, along the ridge. Far off on the next height, nearly five kilometres away, a smudge of smoke over a village on a knoll at the edge of the plateau: Geba. On the knoll's shoulder, a walled enclosure that doesn't belong to the village. [DRAMA; PLAUS: Gibeah to Geba, a clear sight line (`land/benjamin-plateau-and-michmash` §3); DOC: 13:3 the Philistine garrison at Geba]
 
 The armourbearer-to-be, at the next fire, sees him looking. [DRAMA]
 
@@ -135,9 +135,9 @@ The armourbearer-to-be, at the next fire, sees him looking. [DRAMA]
 
 **CARD:** Geba.
 
-Grey light. A small square stone post on the rim of the gorge outside the village of Geba, a wall round a yard, a lookout on the roof. Below it the land drops away into the dark of the gorge; across it, two kilometres off, the far rim where Michmash is. [DOC: 13:3 "the garrison of the Philistines that was in Geba"; PLAUS: the post's form, E04-05; DRAMA: the place]
+Grey light. On the north-east shoulder of Geba's knoll, below the village houses, a small Philistine post: a fieldstone wall round a yard, two huts, a man on the wall. Below it the land drops away into the dark of the gorge; across it, two kilometres off, the far rim where Michmash is. [DOC: 13:3 "the garrison of the Philistines that was in Geba"; PLAUS: the post's form, E04-05 and set decision 4 (`sets/ep04-michmash-pass.md`); DRAMA: the place]
 
-In the yard a Philistine PICKET of eight or ten men sleeping; one awake, the SENTRY, clean-shaven, his round shield against the wall, blowing on a fire. In the doorway a standing stone, waist-high, set up in the yard, with a cloth over its top. [DRAMA: the stone (the *netsiv* readings, E04-05)]
+In the yard a Philistine PICKET of seven men, six sleeping; one awake, the SENTRY, clean-shaven, his round shield against the wall, blowing on a fire. Between the huts, a standing stone, waist-high, set up in the yard, with a cloth over its top. [DRAMA: the stone (the *netsiv* readings, E04-05)]
 
 Over the yard wall: Jonathan's face, then the armourbearer's. [DRAMA]
 

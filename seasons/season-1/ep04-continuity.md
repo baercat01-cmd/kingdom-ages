@@ -51,10 +51,10 @@ About two years after Gilgal (E04-01), early summer (E04-02). The text gives no 
 | Set | State | Notes |
 |---|---|---|
 | Gibeah hilltop, threshing floor, Kish's gate | Built (`gibeah_kish_compound`, `gibeah_hill_of_god`) | Two summers on: wheat gold |
-| Philistine smith's yard | **Not built** | `kit/smithy`; a Philistine town edge, palms, sea haze |
-| Geba post on the gorge rim | **Not built** | Small square stone post, yard wall, roof lookout, standing stone; Geba village behind |
-| The gorge crossing (Wadi Suweinit floor) | Terrain only (`blender/terrain/michmash.blend`) | Stream bed, white stones, fig in a crack; the two crags (Ep 5) |
-| Michmash camp (Saul's, then the Philistines') | Terrain only | Both phases |
+| Philistine smith's yard | Built (station S, `ep04_michmash_pass.blend`) | Against a town wall; add palms and sea haze for A2 |
+| Geba post | Built (`ep04_michmash_pass.blend`, set decision 4) | Walled enclosure, two huts, 7 men, on the knoll's NE shoulder; **add the standing stone** between the huts |
+| The gorge crossing (Wadi Suweinit floor) | Built (`ep04_michmash_pass.blend`, floor 470 m at the pass) | Stream bed, white stones, fig in a crack; the two crags (Ep 5) |
+| Michmash camp (Saul's, then the Philistines') | Built for the Philistine phase (56 tents, 24 chariots) | Saul's phase (A4, G−2 empty) still to dress |
 | Beth-horon road | Terrain (`benjamin.blend`) | From high on the ridge looking west |
 | Gilgal ring and altar | Built (Ep 3) | Reuse; the camp sparser each day |
 | The ford | Built (Ep 3) | Daylight, crossing east |
