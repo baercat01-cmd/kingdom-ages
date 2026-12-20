@@ -1,0 +1,16 @@
+# Test pictures for saul_servant_v2 (E01-53), written to the six-check rule (E01-55, production-recipe.md §4).
+# Read by tools/model_test.sh from KingsData\trained\saul_servant_v2\test-shots.txt. Positive wording only (look.py: cfg 1).
+# CHECK common to all 4:
+#  2 Bible: Kish's na'ar, sent with Saul after the asses, carries a quarter-shekel of silver (1 Sam 9:3, 9:8); nothing on his looks.
+#  3 Historians: na'ar as a household rank (Ziba, 2 Sam 9:9-10); a trusted farm servant in an Iron I Benjamite household (cast file §1).
+#  4 Archaeology: Iron I hill-country dress: undyed wool tunic, cord or rope tie, waterskin, staff, sandals (cast file §5; bible/kit/hill-village.md).
+#  5 Context: c. 1040 BCE; Gibeah (Tell el-Ful) a small farming village under 0.4 ha; Philistine pressure; a lean man of bread, oil and pulses.
+#  6 Real life: a working man mid-chore or mid-journey, dusty, unposed; the cast file's rope belt and silver bundle, never a leather belt.
+# 1 CHECK set: Kish's compound courtyard (bible/sets/gibeah-kish-compound.md): pillared courtyard house, mud plaster, tannur. Life: resting a moment from work, talking to someone off camera.
+1024x1024 | {who}, close-up of the face in the beaten-earth courtyard of a stone pillared farmhouse with mud-plastered walls and a clay bread oven, overcast day, calm, speaking to someone off camera, dust on his skin
+# 2 CHECK set: the same courtyard at morning (compound file: morning sun from the east over the wall). Life: about to set out, staff in hand, water bag filled.
+832x1216 | {who}, full body standing in the beaten-earth courtyard of a stone pillared farmhouse in warm low morning sun, patched undyed wool knee-length tunic tied with a knotted rope belt, a small cloth bundle at the belt, a goatskin water bag on a cord, a plain wooden staff, worn sandals, dusty
+# 3 CHECK set: night inside the house (compound file: lamp in the doorway, show-look §3.4 fire the only key). Life: tired and grieving at the end of a long day, alone by one saucer lamp.
+1024x1024 | {who}, head and shoulders at night inside a stone house, lit only by a small clay saucer oil lamp, grieving, eyes wet, tired and sweaty
+# 4 CHECK set: the road through Benjamin's hills (bible/sets/benjamin-road-stations.md: dirt track, patchy field walls, scrub). Life: the days-long search for the asses (1 Sam 9:4), worried, walking.
+1344x768 | {who}, walking on a dry stony dirt track through scrub hills in low evening sun, patched wool tunic with a rope belt, goatskin water bag, wooden staff, worried, dusty and sweaty
