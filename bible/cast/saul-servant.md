@@ -21,7 +21,7 @@ His suggestion brings Saul to Samuel (though God had already told Samuel a Benja
 
 ## 1. Who he is
 
-> **E01-53 (Cody, 2026-12-20): he is a grown man of about 28, not a boy of 17.** *Na'ar* names a household attendant's rank, not only youth: Ziba is a *na'ar* of Saul's house with fifteen sons (2 Sam 9:9–10). This servant knows the seer's reputation, carries his own silver and talks Saul out of turning back (9:6–8): a trusted, seasoned field hand, about ten years younger than Saul (35–40). Keep the snub nose and cowlick; drop the boyish face and jaw fuzz; give him a short full black beard and a farm worker's build. Model `saul_servant_v1` (17) is retired; a new set and model are needed.
+> **E01-53 (Cody, 2026-12-20): he is a grown man of about 28, not a boy of 17.** *Na'ar* names a household attendant's rank, not only youth: Ziba is a *na'ar* of Saul's house with fifteen sons (2 Sam 9:9–10). This servant knows the seer's reputation, carries his own silver and talks Saul out of turning back (9:6–8): a trusted, seasoned field hand, about ten years younger than Saul (35–40). Keep the snub nose and cowlick; drop the boyish face and jaw fuzz; give him a short full black beard and a farm worker's build (lean and wiry, not gym-built: Cody, 2026-12-20). Model `saul_servant_v1` (17) is retired; a new set and model are needed.
 
 - Kish: "Take now one of the servants with thee, and arise, go seek the asses" [DOC: 1 Sam 9:3]. "Servant" is *na'ar*, a lad or young attendant [PLAUS: Hebrew].
 - They search mount Ephraim, Shalisha, Shalim and Benjamin [DOC: 9:4]. In the land of Zuph Saul wants to turn back [DOC: 9:5].
@@ -49,7 +49,7 @@ All `[DRAMA]` (rebuilt for E01-53, 2026-12-20). Must read instantly as **not Sau
 | Skin | Dark olive, weathered, sun-darkened across the nose and cheeks, a few fine lines |
 | Hair | Black, short-cropped and unruly, **a cowlick standing up at the crown** (anchor) |
 | Beard | Short full black beard, close and natural, untrimmed at the edges |
-| Build | Short, thick-set farm worker: broad shoulders, strong forearms, work-rough hands |
+| Build | Lean, wiry-strong field hand of Iron Age diet (bread, oil, pulses, little meat): ropy forearms, narrow waist, no gym bulk, work-rough hands |
 | Height | About 162 cm: roughly shoulder-height beside Saul |
 | Bearing | Walks a step ahead, looks back to talk; sure of the road, at ease with his master |
 
@@ -84,7 +84,7 @@ All `[DRAMA]` (rebuilt for E01-53, 2026-12-20). Must read instantly as **not Sau
 
 **Reference (E01-53): `concept-art/ep01/servant-ref-v2.png`.** Face model `saul_servant_v2`, trigger `sml_servant`, set `training/saul-servant-v2/`. Retired: `servant-ref-v1.png` and `saul_servant_v1` (the 17-year-old, set `training/saul-servant/`).
 
-> Kish's servant, Iron Age Israelite household field hand about twenty-eight, broad weathered face with wide cheekbones, steady shrewd dark brown eyes with sun creases, thick mobile dark brows, snub upturned nose, wide easy half-smile, dark olive skin sun-darkened across the nose, short unruly black hair with a cowlick at the crown, short full black beard, short thick-set farm worker's build with broad shoulders and strong forearms, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
+> Kish's servant, Iron Age Israelite household field hand about twenty-eight, broad weathered face with wide cheekbones, steady shrewd dark brown eyes with sun creases, thick mobile dark brows, snub upturned nose, wide easy half-smile, dark olive skin sun-darkened across the nose, short unruly black hair with a cowlick at the crown, short full black beard, lean wiry-strong field hand's build with ropy forearms and no bulk, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
 
 ## 12. Open questions
 
