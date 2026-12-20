@@ -5,7 +5,7 @@ names: ["the servant" (unnamed), Hebrew *na'ar*]
 role: Kish's young servant who goes with Saul after the asses and suggests asking the seer
 tribe_or_people: people/israelites-iron-i   # Benjamin, by household
 home: place/gibeah   # Kish's household (town not named in the text)
-lifespan: "[DRAMA] about 17 in 1 Sam 9"
+lifespan: "[DRAMA] about 28 in 1 Sam 9 (E01-53; was 17)"
 first_text: 1 Sam 9:3
 last_text: 1 Sam 10:14 (with Saul before his uncle)
 family: {master: person/kish}
@@ -20,6 +20,8 @@ status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex
 His suggestion brings Saul to Samuel (though God had already told Samuel a Benjamite was coming, 9:15–16). He has more lines in chapter 9 than Saul's father.
 
 ## 1. Who he is
+
+> **E01-53 (Cody, 2026-12-20): he is a grown man of about 28, not a boy of 17.** *Na'ar* names a household attendant's rank, not only youth: Ziba is a *na'ar* of Saul's house with fifteen sons (2 Sam 9:9–10). This servant knows the seer's reputation, carries his own silver and talks Saul out of turning back (9:6–8): a trusted, seasoned field hand, about ten years younger than Saul (35–40). Keep the snub nose and cowlick; drop the boyish face and jaw fuzz; give him a short full black beard and a farm worker's build. Model `saul_servant_v1` (17) is retired; a new set and model are needed.
 
 - Kish: "Take now one of the servants with thee, and arise, go seek the asses" [DOC: 1 Sam 9:3]. "Servant" is *na'ar*, a lad or young attendant [PLAUS: Hebrew].
 - They search mount Ephraim, Shalisha, Shalim and Benjamin [DOC: 9:4]. In the land of Zuph Saul wants to turn back [DOC: 9:5].
@@ -55,7 +57,7 @@ All `[DRAMA]`. Must read instantly as **not Saul's family**: no amber eyes, shor
 
 | Stage ID | Age (est., DRAMA) | Story span |
 |---|---|---|
-| `stage/saul-servant-young` | 16–18 | 1 Sam 9:3–10:16 |
+| `stage/saul-servant-young` | 26–30 (E01-53; was 16–18) | 1 Sam 9:3–10:16 |
 
 ## 5. Costume
 
