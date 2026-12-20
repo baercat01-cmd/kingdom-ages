@@ -8,6 +8,8 @@ The script appends the costume line (--costume), the realism block and the set r
 
 Usage:
   python tools/look.py shots.txt OUTNAME [--lora file.safetensors] [--strength 0.7] [--costume "..."] [--seeds 1] [--seed N]
+  [--init render.jpg --denoise 0.4]  refine a set render instead of starting from noise (E01-66: the render is held;
+                                     low denoise keeps every building, only light and surface realism change)
 Raw renders land in ComfyUI/output/kings/<OUTNAME>/; finished copies in KingsData/look/<OUTNAME>/ (outside the repo).
 """
 import argparse, io, json, os, random, time, urllib.parse, urllib.request
@@ -45,10 +47,26 @@ def call(path, data=None):
     return json.load(urllib.request.urlopen(req, timeout=30))
 
 
-def build(text, w, h, seed, prefix, lora, strength):
+def upload(path):
+    """Put a local image into ComfyUI's input folder (works for a local or tunnelled ComfyUI)."""
+    b = "----kings"; data = Path(path).read_bytes()
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"image\"; filename=\"{Path(path).name}\"\r\n"
+            f"Content-Type: application/octet-stream\r\n\r\n").encode() + data + f"\r\n--{b}--\r\n".encode()
+    req = urllib.request.Request(API + "/upload/image", data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    return json.load(urllib.request.urlopen(req, timeout=60))["name"]
+
+
+def build(text, w, h, seed, prefix, lora, strength, init=None, denoise=1.0):
     wf = json.loads(json.dumps(WF))
+    if init:  # img2img: encode the set render instead of an empty latent
+        wf["50"] = {"class_type": "LoadImage", "inputs": {"image": init}}
+        wf["51"] = {"class_type": "ImageScale", "inputs": {"image": ["50", 0], "upscale_method": "lanczos", "width": w, "height": h, "crop": "center"}}
+        wf["52"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["51", 0], "vae": ["29", 0]}}
+        wf["3"]["inputs"]["latent_image"] = ["52", 0]; wf["3"]["inputs"]["denoise"] = denoise
+        del wf["13"]
     wf["27"]["inputs"]["text"] = text
-    wf["13"]["inputs"].update(width=w, height=h)
+    if "13" in wf:
+        wf["13"]["inputs"].update(width=w, height=h)
     wf["3"]["inputs"]["seed"] = seed
     wf["9"]["inputs"]["filename_prefix"] = prefix
     if lora:
@@ -77,11 +95,14 @@ if __name__ == "__main__":
     ap.add_argument("--lora"); ap.add_argument("--strength", type=float, default=0.7)
     ap.add_argument("--costume", default="")
     ap.add_argument("--seeds", type=int, default=1); ap.add_argument("--seed", type=int)
+    ap.add_argument("--init", help="refine this image (a set render) instead of generating from noise")
+    ap.add_argument("--denoise", type=float, default=0.4)
     ap.add_argument("--raw", action="store_true", help="the shot line is the whole prompt (no realism block or set rules), e.g. a macro insert")
     a = ap.parse_args()
     lines = [l.strip() for l in Path(a.shots).read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
     dst = FINISHED / a.outname
     dst.mkdir(parents=True, exist_ok=True)
+    init = upload(a.init) if a.init else None
     for n, line in enumerate(lines, 1):
         w, h, text = 1344, 768, line
         if "|" in line and "x" in line.split("|", 1)[0]:
@@ -91,7 +112,7 @@ if __name__ == "__main__":
         for _ in range(a.seeds):
             seed = a.seed if a.seed is not None else random.randrange(2**31)
             t0 = time.time()
-            imgs = run(build(prompt, w, h, seed, f"kings/{a.outname}/{n:02d}_{seed}", a.lora, a.strength))
+            imgs = run(build(prompt, w, h, seed, f"kings/{a.outname}/{n:02d}_{seed}", a.lora, a.strength, init, a.denoise))
             for i in imgs:
                 src = COMFY_OUT / i.get("subfolder", "") / i["filename"]
                 if not src.exists():  # remote ComfyUI: fetch the raw render over the API

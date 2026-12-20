@@ -26,6 +26,12 @@ def node_mat(name, base, var=0.12, scale=3.0, bump=0.3, rough=0.95, patch=None, 
     m = bpy.data.materials.get(name) or bpy.data.materials.new(name)
     m.use_nodes = True
     nt = m.node_tree; nt.nodes.clear(); N, L = nt.nodes.new, nt.links.new
+
+    def IN(node, name):
+        return next(x for x in node.inputs if x.name == name and (x.type == "RGBA" or node.bl_idname != "ShaderNodeMix" or name == "Factor"))
+
+    def OUT(node, name):
+        return next(x for x in node.outputs if x.name == name and (x.type == "RGBA" or node.bl_idname != "ShaderNodeMix"))
     outp = N("ShaderNodeOutputMaterial"); bsdf = N("ShaderNodeBsdfPrincipled")
     bsdf.inputs["Roughness"].default_value = rough
     if "Specular IOR Level" in bsdf.inputs:
@@ -40,10 +46,10 @@ def node_mat(name, base, var=0.12, scale=3.0, bump=0.3, rough=0.95, patch=None, 
     nmix = N("ShaderNodeMapRange"); nmix.inputs["To Min"].default_value = 1 - var; nmix.inputs["To Max"].default_value = 1 + var
     L(noise.outputs["Fac"], nmix.inputs["Value"])
     mul1 = N("ShaderNodeMix"); mul1.data_type = "RGBA"; mul1.blend_type = "MULTIPLY"; mul1.inputs["Factor"].default_value = 1
-    L(rgb.outputs[0], mul1.inputs["A"]); L(nmix.outputs[0], mul1.inputs["B"])
+    L(rgb.outputs[0], IN(mul1, "A")); L(nmix.outputs[0], IN(mul1, "B"))
     mul2 = N("ShaderNodeMix"); mul2.data_type = "RGBA"; mul2.blend_type = "MULTIPLY"; mul2.inputs["Factor"].default_value = 1
-    L(mul1.outputs["Result"], mul2.inputs["A"]); L(tone.outputs[0], mul2.inputs["B"])
-    col = mul2.outputs["Result"]
+    L(OUT(mul1, "Result"), IN(mul2, "A")); L(tone.outputs[0], IN(mul2, "B"))
+    col = OUT(mul2, "Result")
     if patch:  # plaster patches of a different age: large-scale voronoi mask, colour stable per object
         vor = N("ShaderNodeTexVoronoi"); vor.inputs["Scale"].default_value = 1.3
         L(tc.outputs["Object"], vor.inputs["Vector"])
@@ -53,8 +59,8 @@ def node_mat(name, base, var=0.12, scale=3.0, bump=0.3, rough=0.95, patch=None, 
         L(vor.outputs["Distance"], ramp.inputs["Fac"])
         pc = N("ShaderNodeRGB"); pc.outputs[0].default_value = (*patch, 1)
         mixp = N("ShaderNodeMix"); mixp.data_type = "RGBA"
-        L(ramp.outputs["Color"], mixp.inputs["Factor"]); L(col, mixp.inputs["A"]); L(pc.outputs[0], mixp.inputs["B"])
-        col = mixp.outputs["Result"]
+        L(ramp.outputs["Color"], IN(mixp, "Factor")); L(col, IN(mixp, "A")); L(pc.outputs[0], IN(mixp, "B"))
+        col = OUT(mixp, "Result")
     if damp:  # darker band at the foot of walls (splash, dirt, rising damp), up to ~0.5 m
         sep = N("ShaderNodeSeparateXYZ"); L(tc.outputs["Object"], sep.inputs[0])
         rng = N("ShaderNodeMapRange"); rng.inputs["From Min"].default_value = 0.0; rng.inputs["From Max"].default_value = 0.6
@@ -62,8 +68,8 @@ def node_mat(name, base, var=0.12, scale=3.0, bump=0.3, rough=0.95, patch=None, 
         geo = N("ShaderNodeNewGeometry"); sepw = N("ShaderNodeSeparateXYZ"); L(geo.outputs["Position"], sepw.inputs[0])
         oz = N("ShaderNodeMath"); oz.operation = "SUBTRACT"; L(sepw.outputs["Z"], oz.inputs[0]); L(oi.outputs["Location"], oz.inputs[1])
         L(oz.outputs[0], rng.inputs["Value"])
-        md = N("ShaderNodeMix"); md.data_type = "RGBA"; md.blend_type = "MULTIPLY"; md.inputs["Factor"].default_value = 1
-        L(col, md.inputs["A"]); L(rng.outputs[0], md.inputs["B"]); col = md.outputs["Result"]
+        md = N("ShaderNodeMix"); md.data_type = "RGBA"; md.blend_type = "MULTIPLY"; IN(md, "Factor").default_value = 1
+        L(col, IN(md, "A")); L(rng.outputs[0], IN(md, "B")); col = OUT(md, "Result")
     L(col, bsdf.inputs["Base Color"])
     bn = N("ShaderNodeBump"); bn.inputs["Strength"].default_value = bump
     n2 = N("ShaderNodeTexNoise"); n2.inputs["Scale"].default_value = scale * 12; n2.inputs["Detail"].default_value = 10
@@ -97,10 +103,12 @@ LOOK = {  # name of the flat material in v11-v13 -> look
     "dog": dict(base=(0.64, 0.52, 0.34), var=0.1, scale=5), "avg": dict(base=(0.62, 0.56, 0.46), var=0.15, scale=4),
     "pottery": dict(base=(0.62, 0.42, 0.28), var=0.1, scale=3), "dung_cake": dict(base=(0.30, 0.24, 0.16), var=0.15, scale=2),
 }
-for prefix in ("", "v11_"):
-    for name, kw in LOOK.items():
-        if bpy.data.materials.get(prefix + name):
-            node_mat(prefix + name, **{k: v for k, v in kw.items()})
+ALIAS = {"v11_pit": "dung", "v11_silo": "fieldstone", "v11_lid": "limestone", "v11_fold": "fieldstone",
+         "v11_trunk": "wood", "v11_leaf": "leaf", "v11_ash": "ash", "earthcoat": "earth"}
+for m in list(bpy.data.materials):  # "mud_plaster.001" etc. are the same surface made again by a later script
+    key = ALIAS.get(m.name, m.name.split(".")[0])
+    if key in LOOK:
+        node_mat(m.name, **LOOK[key])
 for m in bpy.data.materials:  # any v11 flat colour we did not map keeps its colour, made matte
     if not m.use_nodes:
         m.use_nodes = True
@@ -116,13 +124,8 @@ sun.data.energy = 4.5; sun.data.angle = math.radians(0.6)
 az, el = math.radians(158), math.radians(68)
 sun.rotation_euler = (math.pi / 2 - el, 0, math.pi - az)  # light points down from azimuth az (compass, Blender +Y north)
 world = bpy.data.worlds.new("v14 sky"); sc.world = world; world.use_nodes = True
-sky = world.node_tree.nodes.new("ShaderNodeTexSky")
-try:
-    sky.sky_type = "NISHITA"; sky.sun_elevation = el; sky.sun_rotation = math.pi - az; sky.air_density = 1.4; sky.dust_density = 2.5
-except Exception:
-    pass
-bg = world.node_tree.nodes["Background"]; bg.inputs["Strength"].default_value = 0.35
-world.node_tree.links.new(sky.outputs[0], bg.inputs[0])
+bg = world.node_tree.nodes["Background"]  # a plain pale spring sky: the physical sky node blew every surface out to white
+bg.inputs["Color"].default_value = (0.50, 0.62, 0.80, 1); bg.inputs["Strength"].default_value = 0.8
 
 sc.render.engine = "CYCLES"
 gpu = "--gpu" in args
@@ -132,7 +135,7 @@ sc.render.threads_mode = "FIXED"; sc.render.threads = 6
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 1600, 900, 100
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Base Contrast" if "AgX - Base Contrast" in [
     i.identifier for i in sc.view_settings.bl_rna.properties["look"].enum_items] else "None"
-sc.view_settings.exposure = 0.0
+sc.view_settings.exposure = -1.2
 sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 92
 for mk in sc.timeline_markers:
     mk.camera = None
