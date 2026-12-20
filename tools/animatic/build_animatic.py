@@ -1,6 +1,8 @@
 """Ep 1 animatic: rough pictures cut to the guide voices, temp music, burnt-in shot numbers. CPU only.
 
-  python tools/animatic/build_animatic.py [--plan]      (--plan: write the timeline only, no video)
+  python tools/animatic/build_animatic.py [--plan] [--only FIRST LAST NAME]
+  --plan: write the timeline only, no video.  --only 01-122 01-135 ep01-slice-v1: export just that run of shots
+  (same timing, voices and music as in the full cut) as KingsData/animatic/NAME.mp4.
 
 Picture and sound sources (README of Q-009, seasons/season-1/ep01-pacing-notes-v1.md):
 - Opening and hearing: the v6 rehearsal (approved spoken cold open, V6 blocking) played as recorded.
@@ -171,8 +173,9 @@ cB = json.load(open(os.path.join(READ, "cues.json"), encoding="utf-8"))["cues"]
 audB = load_mp3(os.path.join(READ, "ep01-script.mp3"))
 i0 = next(i for i, c in enumerate(cB) if c["act"] == "ACT 1: TWO FIRES")
 cn = [norm(c["text"]) for c in cB]
-rows = [r for r in csv.DictReader(open(os.path.join(REPO, "seasons/season-1/ep01-shots.csv"), encoding="utf-8"))
-        if r["cut"] != "UNCUT" and r["shot_id"] > "01-020"]
+allrows = list(csv.DictReader(open(os.path.join(REPO, "seasons/season-1/ep01-shots.csv"), encoding="utf-8")))
+k20 = next(i for i, r in enumerate(allrows) if r["shot_id"] == "01-020")  # Act 1 starts after the title row
+rows = [r for r in allrows[k20 + 1:] if r["cut"] != "UNCUT"]
 
 
 def keys(beat):
@@ -204,10 +207,10 @@ pics = {r["shot_id"]: picture(r["blender_camera"]) for r in rows}
 
 
 def scene_still(i):
-    """A shot with no camera borrows the nearest still of its own scene (before it first), else its set's wide."""
+    """A shot with no camera borrows the nearest still of its own scene and set (before it first), else its set's wide."""
     r = rows[i]
     for j in list(range(i - 1, -1, -1)) + list(range(i + 1, len(rows))):
-        if rows[j]["scene"] == r["scene"] and pics[rows[j]["shot_id"]]:
+        if rows[j]["scene"] == r["scene"] and rows[j]["set_id"] == r["set_id"] and pics[rows[j]["shot_id"]]:
             return pics[rows[j]["shot_id"]]
         if abs(j - i) > 25:
             continue
@@ -497,18 +500,25 @@ def frame_at(img, s, u, ov):
     return fr
 
 
-cont = av.open(os.path.join(OUT, "ep01-v1.mp4"), "w")
+NAME, T0 = "ep01-v1", 0.0
+if "--only" in sys.argv:
+    k = sys.argv.index("--only")
+    first, last, NAME = sys.argv[k + 1:k + 4]
+    T0 = shot_by_id(first)["start"]
+    TOTAL = shot_by_id(last)["start"] + shot_by_id(last)["dur"]
+    mix = mix[int(T0 * SR):int(TOTAL * SR)]
+cont = av.open(os.path.join(OUT, NAME + ".mp4"), "w")
 vs = cont.add_stream("libx264", rate=FPS)
 vs.width, vs.height, vs.pix_fmt = W, H, "yuv420p"
 vs.options = {"crf": "23", "preset": "veryfast"}
 as_ = cont.add_stream("aac", rate=48000)
 as_.layout = "stereo"
 
-nF = int(TOTAL * FPS)
+nF = int((TOTAL - T0) * FPS)
 si = 0
 cache = {}
 for fi in range(nF):
-    t = fi / FPS
+    t = T0 + fi / FPS
     while si + 1 < len(shots) and shots[si + 1]["start"] <= t:
         si += 1
     s = shots[si]
@@ -539,4 +549,4 @@ for i in range(0, st.shape[1], 1024):
 for pk in as_.encode():
     cont.mux(pk)
 cont.close()
-print("wrote", os.path.join(OUT, "ep01-v1.mp4"))
+print("wrote", os.path.join(OUT, NAME + ".mp4"))
