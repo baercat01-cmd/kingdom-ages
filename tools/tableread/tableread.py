@@ -39,6 +39,8 @@ VOICES = {
     "PHILISTINE SCOUT": [("am_fenrir", 1.05)], "PHILISTINE OFFICER": [("am_santa", 0.95)],
     "STRAGGLER": [("am_puck", 1.0)], "SCOUT": [("am_echo", 1.05)],
     "WATCHMAN": [("am_adam", 0.95)], "PHILISTINE OF THE OUTPOST": [("am_santa", 1.05)],
+    "SECOND PHILISTINE": [("am_fenrir", 1.05)], "AHIAH": [("am_liam", 0.95)],
+    "THE FILE": [("am_adam", 1.0), ("am_eric", 0.97)],
     "CROWD": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)],
     "GIRLS": [("af_bella", 1.08), ("af_sky", 1.05)],
 }

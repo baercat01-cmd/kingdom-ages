@@ -1,6 +1,6 @@
 # S1 Ep 5: "The Cliff": continuity (draft 1)
 
-Script: `ep05-script.md` (draft 1, 2026-12-20). Carry-over from Ep 4: `ep04-continuity.md` "Carry-over to Ep 5". Wear and dirt codes as `bible/style/continuity-wear.md`.
+Script: `ep05-script.md` (draft 2, 2026-12-20; E05-15–26). Carry-over from Ep 4: `ep04-continuity.md` "Carry-over to Ep 5". Wear and dirt codes as `bible/style/continuity-wear.md`.
 
 ## Calendar
 
@@ -17,18 +17,18 @@ Script: `ep05-script.md` (draft 1, 2026-12-20). Carry-over from Ep 4: `ep04-cont
 | Character | Stage | States | Notes |
 |---|---|---|---|
 | Saul | `stage/saul-war-king` | C1: Philistine spear as well as his own from the rout; dust; hands grey from the altar stones | Day A: first grey in the beard |
-| Jonathan | `stage/jonathan-michmash` (~20) | Healing cut on the right hand (Ep 4); C1: scraped knee, grey with dust; a Philistine's long staff from the outpost (the "rod" of 14:27) | Day A montage: fuller beard |
+| Jonathan | `stage/jonathan-michmash` (~20) | Right hand: Ep 4's cut, his own dirty binding (night C0), Saul's clean linen binding torn from Ahiah's hem, loosened with his teeth before dawn; C1: scraped knee, grey with dust; a Philistine's long staff picked up at the outpost (the "rod" of 14:27) | Day A montage: fuller beard |
 | Armourbearer | `jonathan-armourbearer.md` | The round shield, dented at the top of Bozez; club, sling; Jonathan's quiver and bow at the start | |
-| Ahiah | `cast/ahiah.md` (~25) | Ephod: a short linen garment over his tunic, the pouch on a cord at his chest | Two small stones, one light, one dark (never their marks) |
+| Ahiah | `cast/ahiah.md` (~25) | Ephod per §5: strapped, banded linen panel over his tunic, flat pouch at the front; his hem torn for Jonathan's binding | The lots never shown; drawn into a closed hand |
 | Elder of Bezek | Ep 3–4 | The cord | |
 | Farmer of Gibeah | Ep 4 | Nicked mattock; C1 with his nine men | Tells Jonathan of the oath; steps out first at the lot |
-| Philistine of the outpost (new) | | Brow of Bozez | |
-| Watchman (new) | | On the brow 30 m east of the tree | |
+| Two Philistines of the outpost (new) | | Brow of Bozez | The jeer and the invitation |
+| Two lookouts (new) | | Forward on the rim | One runs to the tree |
 | Cave boy and his father (Ep 4's family) | | | |
 | Hebrew porter (new) | | Israelite tunic in the Philistine camp | Turns with a spear |
 | Abner (cast file) | `stage/abner-captain` | Leather corselet, bronze cap | Day A montage only |
 | Ner (Ep 2's uncle) | grey | | Montage, at the gate |
-| Merab (~10), Michal, Ishvi, Malchishua | per cast files | | Montage |
+| Merab (~4), Michal (~2), Malchishua (~17), Abinadab, Ish-bosheth | per cast files and the master timeline | | Montage; Samuel's "Ishvi" has no separate face |
 | Samuel | `stage/samuel-old` | Day A only, on foot | |
 
 ## Props
