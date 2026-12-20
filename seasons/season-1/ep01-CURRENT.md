@@ -40,6 +40,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **REJECTED (E01-54, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.
+- **Samuel test 1 (E01-67, 2026-12-20):** Cody's prologue section 10 converted with ChatterboxVC to John Greenman (LibriVox, public domain), `KingsData\voices\samuel-test\Samuel test 1 - converted voice.wav` beside `Samuel test 1 - Cody original.wav`. Waits on Cody's ear (REVIEW-QUEUE). Not locked.
 
 ## How we make it
 - **Rules:** `CLAUDE.md`: deep first, Episode 1 only.
