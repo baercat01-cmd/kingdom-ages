@@ -1,3 +1,5 @@
+> SUPERSEDED by `opening-story-v1/prologue-plan-v2.md` (2026-12-20, E01-52). The prologue narration is in reading copy 8.
+
 # Before Israel had a king
 
 Episode 1 · Cody’s scratch read · Proposed opening for review

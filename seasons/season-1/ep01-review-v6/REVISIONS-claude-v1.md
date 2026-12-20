@@ -1,3 +1,5 @@
+> SUPERSEDED by `ep01-review-v8/script.md` (2026-12-20, E01-52). §1 only (the opening's era sequence O3–O14): replaced by the history prologue. The well (O1–O2) stays.
+
 # Episode 1 • Proposed revisions to reading copy 6 (Claude review 1)
 
 2026-12-19 • Reviews [script.md](script.md) (reading copy 6) against [the handoff](../../../HANDOFF-ep01-story.md), [DECISIONS.md](DECISIONS.md), the cast and set bible, [story research](../opening-story-v1/story-research-v1.md) and the 1 Samuel text. For Codex to reconcile into reading copy 7, the shot CSV and the timings. **Codex reviewed this file on 2026-12-19, and its fixes are applied (E01-31).** Nothing in `script.md` has been changed. Each item has a decision ID in DECISIONS.md.

@@ -1,6 +1,6 @@
 # Episode 1 opening · the history prologue · plan v2 (PROPOSED)
 
-2026-12-20 · Claude, for Cody and Codex review · Status: **proposal**. Nothing is superseded until Cody approves it (see the last section). Log: E01-52.
+2026-12-20 · Claude, for Cody and Codex review · Status: **APPROVED by Cody, 2026-12-20 (E01-52), with two changes:** the girl at the well stays, right after the prologue; and the book shot is generated first, not filmed. Applied in `ep01-review-v8/script.md`.
 
 ## What Cody asked for
 
@@ -108,10 +108,9 @@ The book is a real-world shot (Cody's phone or camera, a real Bible, a fan). The
 
 Codex called the prologue a stronger series opener but a weaker episode opener: the well gives an injustice in seconds, and a history run risks a "Sunday-school recap" before anyone has a problem. Taken: Abraham's disputed well is now essential, so the history has a stake from the first minute; the book and map are cut to about 25 seconds and the second map is gone; the farmer's dusty arrival is back before the brothers. Text fixes taken: Canaan already inhabited (12:6); the well after Isaac's birth (Gen 21 order); no twelve grown brothers before Joseph's sale (Benjamin is a boy); the narrator reads Genesis 12 word for word; Jacob's opponent stays unseen ("a man", 32:24); "the Passover in haste" (Ex 12:11); no "every family" (Levi had no land, Josh 13:14); Deborah before Gideon; no burning harvest (Midian destroyed the crops, Judg 6:4); Samuel is not called "the last of the judges" (his sons judge too). Timing: Isaac's twins and the boy Samuel are cut and the wilderness and the Jordan merged; clip lengths wait for a timed read.
 
-## What changes if Cody approves
+## What changed on approval (2026-12-20)
 
-- O1–O3 (the girl at the well, the farmer's house, the night walk) leave the opening. The farmer is first seen arriving at Beersheba.
-- **The slice, Part A** was the well cold open. It needs a new Part A. Suggest: the Jabbok, or the brick fields, as the hard prologue test (moving bodies, night or harsh light, no dialogue). Part B (the elders at Samuel's door) stays, so the slice still proves acting and lip sync.
-- **The pitch reel v2** (E01-50) plays only the well cold open. It is stale and would be rebuilt on the prologue once a scratch read exists.
-- E01-01 (no map-led opening) and `eras-v1.md` rule 6 (no maps) are overridden for the two map moments only.
-- All the replaced O1–O16 shot rows are marked superseded in one commit, with ep01-CURRENT, DECISIONS, SUPERSEDED banners on REVISIONS §1 and narration-v1, and the map exception recorded; the farmer-village well set is kept (the hearing still needs it for any flashback) but no longer opens the show.
+- **The girl at the well stays** (Cody: "just to kind of set the stage for the hearing"). The prologue's last line, "here at Beersheba, where Abraham dug his well", cuts hard to her well at first light (O1–O2). Then the road south, music only (O3). Then Beersheba: "Samuel's sons. Joel, his firstborn, and Abiah." (O15–O16). So the slice's Part A and pitch reel v2 still hold.
+- **The book is generated first,** not filmed. Cody may look for reference footage online; any footage used in the show (not just as reference) needs his OK on licence and cost first.
+- Superseded: reading copy 7's opening, REVISIONS-claude-v1 §1's era sequence, `narration-v1.md`, shot rows 01-O04 to 01-O14, O03's narration. Overridden for the one ink-map moment: E01-01 and `eras-v1.md` rule 6.
+- Next, in order: Cody's timed scratch read of the prologue; then the prologue shot rows (scene PR) cut to it; then a generated test of the book and ink-map shot.
