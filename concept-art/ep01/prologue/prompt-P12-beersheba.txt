@@ -1,3 +1,4 @@
+# REJECTED (Cody, 2026-12-20): walled town. Ep 1 Beersheba is unwalled Stratum VIII (bible/sets/beersheba-open-place.md). Replaced by prompt-P12-beersheba-v2.txt.
 Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
 Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
 SHOT (P12, Beersheba from above, 1 Sam 8:2): a high aerial view descending toward Beersheba in the Iron Age, about 1040 BCE, mid-morning: a small walled town of pale mudbrick and fieldstone on a low rise above the meeting of two dry wadis on a vast flat pale loess plain, an open place inside the gate, a few people and donkeys on the tracks coming in, flocks on the plain, thin spring grass. Like a real drone shot, not a painting or a map. Haze, soft light.
