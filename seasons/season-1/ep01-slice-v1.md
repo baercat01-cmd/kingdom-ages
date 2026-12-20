@@ -31,6 +31,15 @@ This is about 64 seconds and 14 shots at Samuel's house in Ramah, in daylight. T
 - **Faces in three tiers.** Samuel has a trained model. The Ephraim elder and the farmer are carried-over faces from the casting. The crowd of elders uses no face models.
 - **Continuity.** Costumes, the farmer's shoulder mend and staff, sun direction and dust have to match across every cut.
 
+**Added from the Codex producer audit** (`reviews/process-audit-2026-12-19-codex.md`, 2026-12-19), worked into the steps below:
+- **Direct by ear.** A human guide read of the lines is compared blind with the generated takes; voices and pauses are chosen by listening, not by score (step 1).
+- **The accusation over Samuel's face.** Try 01-127 with the elder's speech heard over Samuel taking it in, as an alternative cut beside the on-screen version. Samuel's replies stay on screen, so mouth timing still gets solved (steps 3 and 5).
+- **Reuse the acting-test shots where they work** (`KingsData\renders\acting-test-01\`), before making new ones (steps 4 and 5).
+- **One comparison at a time** on the hardest shot, the elder's step forward. If he still won't move, change the staging or how the movement is driven before paying for more takes (step 5).
+- **A spend limit and shutdown plan** agreed with Cody before every rental: card, hours, cost cap, and who terminates it when (all GPU steps).
+- **The audience test.** When the scene is finished, Cody shows it once at normal speed to three people who haven't read the script, and asks what changed for Samuel and where they stopped believing it (Done looks like).
+- **Cost per finished minute.** Claude and Codex usage, the full rental bill, discarded takes and Cody's hours, tracked in the recipe.
+
 Night and firelight are not covered by either part. The fire scene at the spring (17a) is the second slice, once this recipe holds.
 
 ## Order of work
@@ -47,8 +56,8 @@ Each step is finished before the next starts.
 8. **Sound and mix.** Yard ambience, footsteps, crowd murmur, then voices, music and effects balanced together.
 9. **Grade.** Look v2, then the final colour.
 
-At each step, write what worked, what failed, the settings and the cost into `bible/style/production-recipe.md`. Cody approves at the animatic (step 3), the stills (step 4) and the finished scene.
+At each step, write what worked, what failed, the settings and the cost into `bible/style/production-recipe.md`. Cody approves at the animatic (step 3), the stills (step 4) and the finished scene. Each rental is agreed beforehand with a spend limit and a shutdown plan.
 
 ## Done looks like
 
-The finished 64-second scene, at final quality, that Cody is happy to publish. Beside it, a recipe that another session could follow to make the next scene without asking anything.
+The finished 64-second scene, at final quality, that Cody is happy to publish. It has passed the audience test: three people who haven't read the script watch it once at normal speed and say what changed for Samuel and where they stopped believing it. Beside it, a recipe that another session could follow to make the next scene without asking anything.
