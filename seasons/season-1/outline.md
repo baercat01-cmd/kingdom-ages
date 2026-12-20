@@ -116,7 +116,8 @@ Ep 2 was briefly split at the summons; split, it ran about 19 minutes, under the
 - **What's Real:** the Philistine iron monopoly (what's true and what's overclaimed); the pim weight (13:21).
 - **Cast:** Saul 45%, Samuel 15%, Jonathan 20%, Philistines as a force.
 
-### Ep 5: "The Cliff" (1 Sam 14:1–23)
+### Ep 5: "The Cliff" (1 Sam 14:1–52; hook 15:1–3a)
+*Rejoined 2026-12-20 with the old Ep 6 "The Oath" (`ep05-DECISIONS.md` E05-01): 14:1–23 alone read at 12:31, under the 22-minute floor, as the split Ep 2 did. The two plans below are now its first and second halves; the old Ep 7 is Ep 6.*
 - **Cold open:** Jonathan's hand on the rock face of the crag; the Philistines above jeering: "the Hebrews come forth out of the holes" (14:11).
 - **Act 1:**
   - **Saul under a pomegranate tree** at Gibeah, with Ahiah and the ephod; he doesn't know his son is gone.
@@ -129,7 +130,7 @@ Ep 2 was briefly split at the summons; split, it ran about 19 minutes, under the
   - the **1918 bookend:** British troops took Mukhmas on 14 February 1918, "according to Major Vivian Gilbert's later memoir" by following this route (Codex-checked wording).
 - **Cast:** Jonathan 50%, the armour-bearer 15%, Saul 25%.
 
-### Ep 6: "The Oath" (1 Sam 14:24–52)
+#### (Second half of Ep 5, formerly Ep 6 "The Oath", 1 Sam 14:24–52)
 - **Cold open:** honey dripping in the woods; Jonathan dips the tip of his staff; his eyes brighten (14:27).
 - **Act 1:** the fainting army under Saul's curse; Jonathan: "my father hath troubled the land"; the people fall on the spoil and eat with the blood; Saul builds his first altar.
 - **Act 2:** God gives no answer; the lot comes down, Saul and Jonathan on one side against the people; it falls on Jonathan. "Thou shalt surely die, Jonathan."
@@ -138,7 +139,7 @@ Ep 2 was briefly split at the summons; split, it ran about 19 minutes, under the
 - **What's Real:** eating meat with the blood (Lev 17); Saul's family; Abner introduced.
 - **Cast:** Saul 45%, Jonathan 30%, Ahiah, Abner, the army.
 
-### Ep 7: "To Obey" (1 Sam 15) (season finale)
+### Ep 6: "To Obey" (1 Sam 15) (season finale; formerly Ep 7)
 - **Cold open:** Samuel with a sword in the Gilgal dawn. Agag comes "delicately." "Surely the bitterness of death is past" (15:32). Cut to black before the stroke, which is shown in the uncut version only.
 - **Act 1:** the muster at Telaim (210,000); the warning to the Kenites; the war on Amalek from Havilah to Shur; Agag spared, along with the best of the flocks.
 - **Act 2:** God to Samuel in the night: "It repenteth me." Samuel cries all night, then hears that Saul has set up a monument for himself at Carmel. "What meaneth then this bleating of the sheep?"
