@@ -145,6 +145,12 @@ LINES = [
 GRID = [(ex, cfg) for ex in (0.4, 0.7, 1.0) for cfg in (0.3, 0.5)]
 
 
+def ref(role):
+    """The locked voice, or candidate 0 until Cody locks one (ponytail: tests only; finals need a locked voice)."""
+    p = f"{K}/cast/{role}.wav"
+    return p if os.path.exists(p) else f"{K}/cast/{role}_c0.wav"
+
+
 def pick(ids):
     return [l for l in LINES if not ids or l[0] in ids]
 
@@ -156,7 +162,7 @@ def perform():
         for ex, cfg in GRID:
             for s in (7, 8):
                 torch.manual_seed(s)
-                wav = m.generate(text, audio_prompt_path=f"{K}/cast/{role}.wav", exaggeration=ex, cfg_weight=cfg, temperature=0.8)
+                wav = m.generate(text, audio_prompt_path=ref(role), exaggeration=ex, cfg_weight=cfg, temperature=0.8)
                 sf.write(f"{K}/takes/cb_{lid}_ex{ex}_cfg{cfg}_s{s}.wav", wav.squeeze(0).cpu().numpy(), m.sr)
         print("cb", lid, flush=True)
 
@@ -213,7 +219,7 @@ def screen():
     from chatterbox.models.voice_encoder import VoiceEncoder
     asr, ve = WhisperModel("small.en", device="cpu", compute_type="int8"), VoiceEncoder().eval()
     emb = lambda p: ve.embeds_from_wavs([librosa.load(p, sr=16000)[0]], sample_rate=16000)[0]
-    refs = {r: emb(f"{K}/cast/{r}.wav") for r in {l[2] for l in LINES}}
+    refs = {r: emb(ref(r)) for r in {l[2] for l in LINES}}
     text = {l[0]: (l[2], l[3]) for l in LINES}
     rows = []
     for f in sorted(os.listdir(K + "/takes")):
@@ -235,7 +241,7 @@ def convert():
     from chatterbox.vc import ChatterboxVC
     role, src, out = sys.argv[2:5]
     m = ChatterboxVC.from_pretrained(DEV)
-    wav = m.generate(src, target_voice_path=f"{K}/cast/{role}.wav")
+    wav = m.generate(src, target_voice_path=ref(role))
     sf.write(out, wav.squeeze(0).cpu().numpy(), m.sr)
 
 
