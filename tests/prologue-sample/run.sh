@@ -2,7 +2,7 @@
 # Wan 2.2 I2V A14B fp8, full 20 steps (no 4-step LoRA: it damps motion), 832x480, 81 frames @16 fps; then Look v2 per frame.
 set -e
 cd "$(dirname "$0")/../.."
-export COMFY_API=http://127.0.0.1:8188 COMFY_DIR=/c/Users/baerc/ComfyUI/ComfyUI_windows_portable/ComfyUI I2V_W=832 I2V_H=480 I2V_LEN=81
+export COMFY_API=http://127.0.0.1:8188 COMFY_DIR=C:/Users/baerc/ComfyUI/ComfyUI_windows_portable/ComfyUI I2V_W=832 I2V_H=480 I2V_LEN=81
 PY=/c/Users/baerc/ComfyUI/ComfyUI_windows_portable/python_embeded/python.exe
 R=/c/Users/baerc/KingsData/prologue/codex/runs; OUT=/c/Users/baerc/KingsData/prologue/motion; mkdir -p $OUT
 clip(){ n=$1; img=$2; p=$3
