@@ -2,7 +2,7 @@
 id: person/saul-servant
 type: person
 names: ["the servant" (unnamed), Hebrew *na'ar*]
-role: Kish's young servant who goes with Saul after the asses and suggests asking the seer
+role: Kish's grown household servant (field hand, about 28) who goes with Saul after the asses and suggests asking the seer
 tribe_or_people: people/israelites-iron-i   # Benjamin, by household
 home: place/gibeah   # Kish's household (town not named in the text)
 lifespan: "[DRAMA] about 28 in 1 Sam 9 (E01-53; was 17)"
@@ -11,7 +11,7 @@ last_text: 1 Sam 10:14 (with Saul before his uncle)
 family: {master: person/kish}
 age_stages: [stage/saul-servant-young]
 costumes: [costume/saul-servant-travel]
-voice: Young, eager, practical; Southern group
+voice: A grown man's easy, practical voice, warm and unhurried; Southern group
 status: fact-checked 2026-12-17 (Codex review: research/reviews/2026-12-17-codex-cast-season1-supporting.md)
 ---
 
@@ -37,21 +37,21 @@ Nothing, beyond being a *na'ar* carrying silver [DOC: 9:3, 9:8].
 
 ## 3. Identity lock
 
-All `[DRAMA]`. Must read instantly as **not Saul's family**: no amber eyes, short, round-faced. Anchors: **a snub, upturned nose** and **a cowlick that sticks up at the crown**.
+All `[DRAMA]` (rebuilt for E01-53, 2026-12-20). Must read instantly as **not Saul's family**: no amber eyes, short, broad-faced, a working man not a nobleman. Anchors: **a snub, upturned nose** and **a cowlick that sticks up at the crown**.
 
 | Feature | Locked description |
 |---|---|
-| Face shape | Round, boyish, wide cheeks |
-| Eyes | Round, dark brown, bright, curious |
+| Face shape | Broad and square-ish, wide cheekbones, weathered |
+| Eyes | Dark brown, steady, shrewd, crow's-feet from squinting in the sun |
 | Brows | Thick, dark, mobile |
 | Nose | **Snub, upturned** (anchor) |
-| Mouth | Wide, quick grin |
-| Skin | Dark olive, sunburnt across the nose and cheeks |
+| Mouth | Wide, an easy half-smile |
+| Skin | Dark olive, weathered, sun-darkened across the nose and cheeks, a few fine lines |
 | Hair | Black, short-cropped and unruly, **a cowlick standing up at the crown** (anchor) |
-| Beard | First fuzz on the jaw only |
-| Build | Short, wiry, quick |
-| Height | About 158 cm: roughly shoulder-height beside Saul |
-| Bearing | Walks a step ahead, looks back to talk |
+| Beard | Short full black beard, close and natural, untrimmed at the edges |
+| Build | Short, thick-set farm worker: broad shoulders, strong forearms, work-rough hands |
+| Height | About 162 cm: roughly shoulder-height beside Saul |
+| Bearing | Walks a step ahead, looks back to talk; sure of the road, at ease with his master |
 
 ## 4. Age stage
 
@@ -65,7 +65,7 @@ All `[DRAMA]`. Must read instantly as **not Saul's family**: no amber eyes, shor
 
 ## 6–7. Wants, voice
 
-- **Wants:** to get home with the asses (or without being blamed) [DRAMA]. Voice: young, quick, persuasive [DRAMA]; **Southern** group (`levant-culture.md` §21). Line: "Behold, I have here at hand the fourth part of a shekel of silver" [DOC: 9:8].
+- **Wants:** to get home with the asses (or without being blamed) [DRAMA]. Voice: a grown man's, easy, practical and persuasive, never boyish [DRAMA]; **Southern** group (`levant-culture.md` §21). Line: "Behold, I have here at hand the fourth part of a shekel of silver" [DOC: 9:8].
 
 ## 8. Connections
 
@@ -82,9 +82,9 @@ All `[DRAMA]`. Must read instantly as **not Saul's family**: no amber eyes, shor
 
 ## 11. AI prompt block
 
-**Approved reference, Cody 2026-12-18: `concept-art/ep01/servant-ref-v1.png`.** Face model set: `training/saul-servant/`.
+**Reference (E01-53): `concept-art/ep01/servant-ref-v2.png`.** Face model `saul_servant_v2`, trigger `sml_servant`, set `training/saul-servant-v2/`. Retired: `servant-ref-v1.png` and `saul_servant_v1` (the 17-year-old, set `training/saul-servant/`).
 
-> Kish's servant, Iron Age Israelite household lad about seventeen, round boyish face with wide cheeks, bright round dark brown eyes, thick mobile dark brows, snub upturned nose, wide quick grin, dark olive skin sunburnt across the nose, short unruly black hair with a cowlick at the crown, first fuzz on the jaw, short wiry body, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
+> Kish's servant, Iron Age Israelite household field hand about twenty-eight, broad weathered face with wide cheekbones, steady shrewd dark brown eyes with sun creases, thick mobile dark brows, snub upturned nose, wide easy half-smile, dark olive skin sun-darkened across the nose, short unruly black hair with a cowlick at the crown, short full black beard, short thick-set farm worker's build with broad shoulders and strong forearms, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
 
 ## 12. Open questions
 
