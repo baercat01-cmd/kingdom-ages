@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Episode 1 narrator lines and the Samuel test line.** Record them (sent in chat 2026-12-20) as `narrator-ep01-take1` in the Kings voice drop folder. Unblocks: the narrator track for the episode, and the Samuel line is the first voice-conversion test (E01-61). (The opening narration itself is done: recorded 2026-12-20 17:01.)
+- 2026-12-20 **The Samuel test line.** Record the one Samuel line (sent in chat 2026-12-20) in the Kings voice drop folder. Unblocks: the first voice-conversion test (E01-61). (Narrator and God lines done 17:12.)
 
 ## Answered and older items
 
