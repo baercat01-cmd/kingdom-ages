@@ -1,5 +1,8 @@
 # Showrunner status / handoff (2026-12-18, evening)
 
+> **Focus (Cody, 2026-12-19): Episode 1 only, deep first.** Episodes 2–6 are paused. The slice, `seasons/season-1/ep01-slice-v1.md` (the elders come to Samuel, 01-122–135), is made to final quality first, and its recipe is written to `bible/style/production-recipe.md`. Rules: `CLAUDE.md`, "How we build". Ep 1 lead for now: the render-queue session (it coordinates faces, training, the animatic and the slice) until a slice session is started.
+
+
 ## Where things stand
 - **Format (locked):** immersive drama, light narration; dialogue is faithful everyday speech; God's words are a close literal rendering. See README charter, `bible/style/writing.md`.
 - **Scripts:** Ep 1 draft 7 (about 25 min), Ep 2 draft 7 (about 27 min, includes Mizpah). Shot lists: `seasons/season-1/ep01-shots.csv` (258 shots, 99 lip-sync) and `ep02-shots.csv`. Table reads are in `C:\Users\baerc\KingsData\tableread\`. Depth over runtime; the season can grow beyond 7 episodes.

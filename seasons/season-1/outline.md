@@ -190,7 +190,7 @@ Every detail planted in a story episode gets a payoff, either inside the story (
 | Samuel's list: "he'll take your donkeys" (Ep 1) | Saul sent to find donkeys (Ep 1); later kings take it all (Solomon's forced labour, 1 Kgs 5:13; 12:4): Threads |
 | Rachel's tomb as Samuel's first sign (Ep 2, 10:2) | Narration beat: Ben-oni, "son of my sorrow", renamed Benjamin (Gen 35:16–20); Threads: Rachel weeping in Ramah (Jer 31:15; Matt 2:18) and the debate over the tomb's location |
 | Gibeah (Ep 1–2) | Threads: Gibeah's dark history (Judg 19–20) |
-| Jabesh-gilead (Ep 3) | Threads: why Saul ran to Jabesh (Judg 21: Benjamin's wives came from Jabesh); payoff in 1 Sam 31 when Jabesh rescues Saul's body |
+| Jabesh-gilead (Ep 3) | Threads: why Saul ran to Jabesh (Judg 21: Israel struck Jabesh and gave four hundred of its young women to Benjamin; E03-14); payoff in 1 Sam 31 when Jabesh rescues Saul's body |
 | Agag spared (Ep 7) | Threads: Agag, Kish and Esther (Esth 2:5; 3:1; tradition and inference, flagged) |
 | Saul of Benjamin | Threads: the other Saul of Benjamin, Paul (Phil 3:5; Acts 13:21) |
 | "Seven days shalt thou tarry" at Gilgal (10:8; Ep 2, narration: "Remember that one") | The seven days at Gilgal and the sacrifice (13:8–14, Ep 4) |
