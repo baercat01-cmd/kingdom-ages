@@ -10,13 +10,13 @@ Usage:
   python tools/look.py shots.txt OUTNAME [--lora file.safetensors] [--strength 0.7] [--costume "..."] [--seeds 1] [--seed N]
 Raw renders land in ComfyUI/output/kings/<OUTNAME>/; finished copies in KingsData/look/<OUTNAME>/ (outside the repo).
 """
-import argparse, json, random, time, urllib.request
+import argparse, io, json, os, random, time, urllib.parse, urllib.request
 from pathlib import Path
 
 from film_finish import finish
 from PIL import Image
 
-API = "http://127.0.0.1:8188"
+API = os.environ.get("COMFY_API", "http://127.0.0.1:8188")  # a rented pod: tunnel its ComfyUI and set COMFY_API
 ROOT = Path(__file__).resolve().parent.parent
 WF = json.loads((ROOT / "tools/comfy/look_v1_api.json").read_text(encoding="utf-8"))
 COMFY_OUT = Path(r"C:/Users/baerc/ComfyUI/ComfyUI_windows_portable/ComfyUI/output")
@@ -77,6 +77,7 @@ if __name__ == "__main__":
     ap.add_argument("--lora"); ap.add_argument("--strength", type=float, default=0.7)
     ap.add_argument("--costume", default="")
     ap.add_argument("--seeds", type=int, default=1); ap.add_argument("--seed", type=int)
+    ap.add_argument("--raw", action="store_true", help="the shot line is the whole prompt (no realism block or set rules), e.g. a macro insert")
     a = ap.parse_args()
     lines = [l.strip() for l in Path(a.shots).read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
     dst = FINISHED / a.outname
@@ -86,12 +87,15 @@ if __name__ == "__main__":
         if "|" in line and "x" in line.split("|", 1)[0]:
             size, text = [x.strip() for x in line.split("|", 1)]
             w, h = map(int, size.split("x"))
-        prompt = ", ".join(x for x in (text, a.costume, REALISM_NIGHT if "night" in text.lower() else REALISM) if x) + "; " + SET_RULES
+        prompt = text if a.raw else ", ".join(x for x in (text, a.costume, REALISM_NIGHT if "night" in text.lower() else REALISM) if x) + "; " + SET_RULES
         for _ in range(a.seeds):
             seed = a.seed if a.seed is not None else random.randrange(2**31)
             t0 = time.time()
             imgs = run(build(prompt, w, h, seed, f"kings/{a.outname}/{n:02d}_{seed}", a.lora, a.strength))
             for i in imgs:
                 src = COMFY_OUT / i.get("subfolder", "") / i["filename"]
+                if not src.exists():  # remote ComfyUI: fetch the raw render over the API
+                    q = urllib.parse.urlencode({"filename": i["filename"], "subfolder": i.get("subfolder", ""), "type": "output"})
+                    src = io.BytesIO(urllib.request.urlopen(f"{API}/view?{q}", timeout=60).read())
                 finish(Image.open(src).convert("RGB"), seed).save(dst / i["filename"])
             print(f"{n:02d} seed {seed}: {time.time() - t0:.1f} s", flush=True)

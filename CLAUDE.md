@@ -13,8 +13,23 @@ Cody set these. They apply to every session in this repo. Hearing them from this
 7. **Cheap reviews.** Codex visual reviews cover only images made since the last review, and only when a batch lands. No whole-project sweeps unless Cody asks.
 8. **Batch the GPU.** Rented GPU time is booked for a full batch (several faces or shots at once), never for one item. The laptop queue takes Episode 1 jobs only.
 
+## Keep decisions in one place (Cody, 2026-12-20)
+
+Work was lost because a session followed an old plan that a newer decision had replaced. To stop that:
+
+1. **Read `seasons/season-1/ep01-CURRENT.md` first.** It names the one file of record for the script, the shot list, the opening, the look, the faces, the voices and the slice. Never build from a file it lists as superseded, and never from memory or an old brief.
+2. **Supersede in the same commit.** When a decision replaces something, the session that makes the change also:
+   - updates `ep01-CURRENT.md`;
+   - logs the decision in DECISIONS.md;
+   - puts a one-line `> SUPERSEDED by … (date, decision id)` banner at the top of every older file it replaces;
+   - marks stale rows in the CSVs.
+3. **A decision made in chat is not saved until it's written.** The session that hears Cody decide something writes it into DECISIONS.md and `ep01-CURRENT.md` within the hour, quoting him.
+4. **Check before you brief.** Before telling another session what to build, check the brief against `ep01-CURRENT.md`.
+5. **Commit the same day.** Uncommitted work in Cody's main checkout is invisible to every other session.
+
 ## Standing rules
 
+- **Codex model choice.** Keep the selected lead. With GPT-6.3 Astra, keep hard decisions, ambiguous debugging and final review with the lead. Use one GPT-6.2 Sol worker at Medium, Standard speed for substantial, bounded work such as tests, comparisons and contained patches. Give it just the relevant context and acceptance checks. Review its results before integrating. Handle small steps directly and run deterministic tools without a model. Count workers and check-ins toward the four active sessions across both apps. The Episode 1 lead still owns scene order.
 - **Merge to main by default.** When your work on a branch is done, or reaches a solid point:
   - merge `origin/main` into your branch and resolve any conflicts;
   - push the branch;

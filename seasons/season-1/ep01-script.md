@@ -1,3 +1,5 @@
+> **SUPERSEDED** by `seasons/season-1/ep01-review-v7/script.md` (reading copy 7, E01-46). This is draft 7 with the old map-led opening. See `ep01-CURRENT.md`.
+
 # S1 Ep 1: "Give Us a King": script
 
 Text: 1 Samuel 8:1–9:14 (backstory from 1 Sam 3–7 and Judges 8–9, carried by the characters).

@@ -68,7 +68,7 @@ $pending = @($pending | Where-Object {
 
 # 3. GPU idle = none of our GPU jobs running, no trainer or other GPU queue running, and under 15 % busy on 3 samples.
 # ponytail: busy patterns are the trainers and watchers on this laptop today; add a pattern when a new one appears.
-$busyPattern = 'run\.py config/|queue-servant\.sh'
+$busyPattern = 'run\.py config/|queue-servant\.sh|KingsData\\voices\\|tools/voices/'  # ponytail: a running voice job holds the GPU too
 function Gpu-Idle {
     if ($running | Where-Object { $_.gpu }) { return $false }
     if ($procs | Where-Object { $_.CommandLine -match $busyPattern }) { return $false }

@@ -72,7 +72,9 @@ We track the show like a produced series. Each department has a home in the repo
 
 - **Nothing that deletes, terminates, overwrites or spends money happens without Cody's explicit go in that moment.** That covers rented GPUs and their storage, files, accounts and purchases.
 - **Push without asking (Cody, 2026-12-19, standing rule):** sessions push their own committed work to GitHub without asking, with a normal push to their own branches, so Claude and Codex both see the latest state. **Never force-push, and never delete a branch.** Deleting, publishing and spending still need a go first (rule above).
+- **Codex model choice.** Keep the selected lead. With GPT-6.3 Astra, keep hard decisions, ambiguous debugging and final review with the lead. Use one GPT-6.2 Sol worker at Medium, Standard speed for substantial, bounded work such as tests, comparisons and contained patches. Give it just the relevant context and acceptance checks. Review its results before integrating. Handle small steps directly and run deterministic tools without a model. Count workers and check-ins toward the four active sessions across both apps. The Episode 1 lead still owns scene order.
 - **Merge to main by default (Cody, 2026-12-19, standing rule):** when a session's work on its branch is done (or reaches a solid point), it merges the branch into `main` and pushes `main` without asking. First merge `origin/main` into the branch and resolve any conflict, then make a normal fast-forward push to `main`. Never force-push. If a conflict can't be resolved cleanly, leave `main` alone and say so.
+- **Sonnet by default (Cody, 2026-12-20, standing rule):** any work that can be done on Sonnet runs in a Sonnet session. That covers sets, cameras and light studies; queue upkeep, merges and status; running tools (table reads, contact sheets, face screening, test sheets); checking Codex's output against its brief; monitoring training and renders. Opus is kept for writing and rewriting scripts, applying the fact and script-doctor reviews, and calls the bible doesn't settle (God's words, the hard texts, text versus tradition). A session that starts another session for Sonnet-able work starts it on Sonnet.
 - **Decide, don't stop (Cody, 2026-12-19, standing rule):** when a session hits a script, cast, set or bible question, it doesn't stop to ask Cody. It decides against the project's criteria:
   - the Bible text;
   - archaeology and research;
@@ -124,10 +126,10 @@ retry_on: REFUSED:|STOPPED before           # optional: output matching this reg
 
 **Check-in (cheap Claude).** The scheduled task *Kings queue check-in* runs `checkin.ps1` every hour (it was every 3 hours until Cody tightened it on 2026-12-19):
 - It reads `WORK-QUEUE.md`, `STATUS.md` and the queue, writes jobs for GPU items that have become ready, and marks finished or failed items.
-- If no other session is working (no `codex exec` running and no commit on any branch in the last hour), it claims and does one CPU item.
+- It handles only Episode 1 queue work assigned by the scene lead. Routine batch reviews use GPT-6.2 Sol at Medium with the same full-frame and crop checks.
 - If the queue has run dry, it says so in one line in `STATUS.md`.
-- It works in the worktree `C:\Users\baerc\KingsData\wt-render-queue` on `claude/render-queue` and pushes only that branch.
-- It doesn't call Claude at all when nothing has changed and another session is busy.
+- It works in the worktree `C:\Users\baerc\KingsData\wt-render-queue` on `claude/render-queue` and follows the normal merge rule.
+- It skips the model call when queue inputs are unchanged, even when idle. Record off-repo batch handoffs in WORK-QUEUE.md.
 - It also skips while the weekly usage it last saw is at 85 % or more, until the reset. The threshold and the model (Sonnet) are parameters at the top of `checkin.ps1`.
 - Each run's transcript is `log\checkin-<time>.jsonl`.
 
