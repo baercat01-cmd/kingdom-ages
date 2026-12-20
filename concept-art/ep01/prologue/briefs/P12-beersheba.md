@@ -14,3 +14,14 @@ Prologue beat 12, last image under "here at Beersheba, where Abraham dug his wel
 ## v6 change (Cody, 2026-12-20: "is that the entire village? surely there would be way more houses and a little more infrastructure")
 
 v5 shows only the centre of the hearing set. The excavated Stratum VIII remains are few, but the tel was built over heavily in Iron II, so early remains survive poorly and the count of houses is unknown (Codex review); the place file's ceiling is "a few dozen households at most" on a rise under about 1 ha, and Stratum IX before it had about twenty dwelling pits and ten granaries. Proposal: pull back to show the whole rise, the v5 centre in the middle, and around it about 15 to 20 households: a few courtyard houses like the one in v5, smaller mudbrick rooms with yards, some older pit dwellings still in use (roofed with beams and brush), in loose family clusters with open ground between; the hamlet's working kit: a circular stone threshing floor on the windy edge, more silos and storage pits, two or three folds, ovens, dung and fuel heaps, a few small barley plots below; plastered cisterns are NOT attested here (wells, not cisterns). Still no wall, gate, street, public building or altar. Reviewer: is 15 to 20 households over the rise defensible for c. 1040 BCE? If not, give the largest defensible number.
+
+## v7: made over the v12 build (E01-56, E01-57, Cody 2026-12-20)
+
+No more text-only Beersheba. The plan of record is `bible/sets/beersheba-open-place.md` §7 and the build `blender/sets/beersheba_village_v12.blend`. P12 is generated **over the render** `blender/previews/beersheba_v12_P12-aerial-b.jpg` (end of the descent; `-aerial-a` is the start), keeping its land, camera, and every house, yard, fold, pit, track and person where the render puts them. Codex turns the grey block-out into a photograph; it adds surface (mudbrick, plaster, brush-and-clay roofs, worn tracks, dung, fuel stacks, people's clothing and work) and nothing structural.
+
+Checks for v7, on top of 1–6 above:
+1. **Set:** match the render exactly; the hearing bench and its two rooms stay where they are; the 120 m square of the render is not a feature (no square edge in the picture).
+2. **Bible:** Gen 21:25–33 / 26:18–33 (wells) are in the wadi ~300 m south, out of this frame; the narration line lands on the next shot, `Wells-in-the-wadi`, if the cut wants it.
+3–4. **History and archaeology:** about 20 households; grown family groups; no wall, gate, street grid, plaza or public building.
+5. **Context:** late spring, barley harvest: threshing on the western floors, stubble and standing barley in the strips.
+6. **Real life:** midday on a hearing day: women at ovens, a man on a roof, children, threshers, flocks out on the band, the farmer's party on the road north, petitioners at the open place. Not posed, not evenly spread.
