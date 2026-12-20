@@ -75,7 +75,8 @@ VOICE = {k: f"{v[1]} {GROUP[v[0]]}. {BASE}" for k, v in CAST.items()}
 ACCENT_B = ("A light Levantine Middle Eastern accent in clear English: a flavour, never a caricature. "
             "Natural, unpolished, unhurried speech of a real person, not a narrator, announcer or actor on a stage.")
 VOICE.update({k + "_b": f"{v[1]} {ACCENT_B}" for k, v in CAST.items()})
-AB_LINES = {"samuel": ["s1_here_then", "s2_my_sons", "s4_stay"], "ephraim": ["e1_demand"], "southern": ["f0_who_told", "f1_witnesses", "f3_walk_again"]}
+AB_LINES = {"samuel": ["s1_here_then", "s2_my_sons", "s4_stay"], "ephraim": ["e1_demand"], "southern": ["f0_who_told", "f1_witnesses", "f3_walk_again"],
+            "daughter": ["g1_always", "g2_something"], "landowner_man": ["m1_not_without", "m2_not_any_more", "m3_ask_him"]}
 
 
 def design():
