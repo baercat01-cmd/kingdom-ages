@@ -68,7 +68,7 @@ Plan coordinates: x east, y south, metres; z is height above sea level minus 500
 
 ## 6. Blender build note
 
-`blender -b --factory-startup --python blender/sets/ep04_michmash_pass.py -- --previews`: eight checks, all pass. They cover:
+`blender -b --factory-startup --python blender/sets/ep04_michmash_pass.py -- --previews`: eight checks at first (eleven after Q-406, section 8), all pass. The first eight cover:
 - the distance;
 - 14:5: Bozez is north of the gorge and Seneh south;
 - the depth of the gorge;
@@ -92,3 +92,19 @@ Previews: `blender/previews/ep04_*.jpg`. Staging collections are hidden by defau
 | Set decision 2 | **The crags step back as they rise** (blocks of 6–9 m), faces 19 m apart, Bozez the taller and chalk, Seneh grey with thorn. | "Upon his hands and upon his feet" is a scramble, not a rope climb; the names give the look (Bozez "shining" from its south-facing chalk, Seneh "thorny"), both readings marked debated. |
 | Set decision 3 | **The pomegranate on the south rim**, west of the pass, with the 600 behind it. | 14:2 puts Saul at "the uttermost part of Gibeah… in Migron"; Migron's site is disputed, and the outline places the scene at Gibeah. We put the tree where the watchmen can see the camp (14:16), which the build checks. |
 | Set decision 4 | **The Philistine post at Geba** is a small walled enclosure with two huts on the knoll's shoulder, not a fort. | The text gives a *netsiv* (post, or an officer) and nothing more [DOC: 13:3]; a small post is what Jonathan's thousand could strike, and it leaves the word's meaning open for What's Real. |
+
+## 8. Added after the Ep 4 script (Q-406, 2026-12-19)
+
+The script (`seasons/season-1/ep04-script.md`, branch `claude/ep04-script`) moves none of the places above; it adds these, all in the same file:
+
+| Addition | Scenes | Collection | What is there |
+|---|---|---|---|
+| The standing stone at the Geba post | A4 (upright), M1 (fallen) | `M_geba_garrison` / `M_geba_post_taken` | Waist-high (1.0 m) limestone between the two huts, a red cloth over its top (the script's *netsiv*, E04-05); after: the stone lying in the dust, the cloth beside it, 30 stand-ins for the 600 in and round the post. The post's walls and huts now stand in every phase (`M_geba_village`). |
+| Saul's camp at Michmash | A4 | `M_saul_camp_michmash` + `M_saul_camp_rings` | 30 fire rings round the village and down toward the rim, six men at each; Saul on the north rim; the runner kneeling, just up from the gorge path |
+| The same ground empty | G−2 | `M_saul_camp_empty` + `M_saul_camp_rings` | cold ash in the rings, a broken jar, a sandal; the Philistine officer at a ring; twelve Philistines coming over the ridge behind (north). Saul's camp and the Philistine camp are the same ground (centres 212 m apart; 13:5 "pitched in Michmash") |
+| Palms at the smithy | A2 | `S_smithy` | seven date palms round the yard. **The sea haze is not geometry:** it is the light's and the AI pass's job, as with Ep 3's storm |
+| The Beth-horon road (station R, y 12000) | G−3 | `R_bethhoron_column` | the ridge (about 600 m) falling 450 m west over 6 km to the plain; the road on the spur's crest; the column in single file, close near the camera, sampled further out (1,032 men, 58 carts, 60 chariots as stand-ins) |
+
+**Set decision 5:** from the rim at Michmash (about 585 m), Geba's higher plateau hides the post itself; what Saul sees at A4 is the smoke, which shows above the skyline once it is 42 m up. The build checks this (pass mark 60 m). If a still needs the post itself in sight, the camera goes to the rim further east, not the terrain.
+
+New cameras: `A1_saul_at_the_rim_to_geba`, `A2_saul_camp_round_michmash`, `E1_empty_camp_officer`, `M1_stone_in_the_dust`, `S2_smithy_palms_west`, `R1_bethhoron_road_west`. The build now runs eleven checks, all pass.

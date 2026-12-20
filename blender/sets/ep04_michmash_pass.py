@@ -3,7 +3,10 @@
               Philistine post in it (13:3), the pomegranate at the edge of Gibeah with Saul's 600 (14:2), caves in the
               south wall (13:6), the pass with the crags Bozez (north, toward Michmash) and Seneh (south, toward Geba)
               (14:4-5), the Philistine outpost above Bozez (14:1, 11-14), Michmash and the Philistine camp (13:16-23)
-  S (y 6000)  a Philistine smithy at a town's edge, Israelite farmers waiting with their shares (13:19-21)
+              Q-406 (after the Ep 4 script): the standing stone in the post's yard, upright (A4) and pulled over (M1);
+              Saul's two thousand round Michmash (A4) and the same ground empty (G-2)
+  S (y 6000)  a Philistine smithy at a town's edge in the lowlands, palms; Israelite farmers waiting with their shares (13:19-21)
+  R (y 12000) the Beth-horon ridge looking west: the road climbing out of the plain, the Philistine column on it (13:5)
 Run:  blender -b --factory-startup --python blender/sets/ep04_michmash_pass.py -- [--previews]
 Plan coords: x east, y south (page down), metres; z = height above sea level minus 500 (Geba's top 664 m = 164).
 Gilgal is Ep 3's file (ep03_new_sets, station G); Gibeah's town is gibeah_hill_of_god. Cameras for the shot list come later.
@@ -17,7 +20,7 @@ import bpy
 from mathutils import Vector
 
 random.seed(1304)
-C.PALETTE.update(dry=(0.62, 0.55, 0.38), chalk=(0.88, 0.86, 0.80), greyrock=(0.48, 0.45, 0.40), thorn=(0.30, 0.32, 0.20),
+C.PALETTE.update(cloth=(0.70, 0.20, 0.18), palm=(0.25, 0.38, 0.18), dry=(0.62, 0.55, 0.38), chalk=(0.88, 0.86, 0.80), greyrock=(0.48, 0.45, 0.40), thorn=(0.30, 0.32, 0.20),
                  philistine=(0.55, 0.35, 0.65), jonathan=(0.95, 0.55, 0.15), bearer=(0.30, 0.65, 0.35), ahiah=(0.90, 0.90, 0.95),
                  tent=(0.62, 0.56, 0.46), cave=(0.06, 0.05, 0.05), pomegranate=(0.22, 0.38, 0.16), glow=(1.0, 0.45, 0.10),
                  hide=(0.45, 0.33, 0.22), iron=(0.30, 0.30, 0.32))
@@ -33,10 +36,15 @@ outpost = collection("M_outpost", hide=True)
 climb = collection("M_climb", hide=True)
 mich = collection("M_michmash_village")
 camp = collection("M_philistine_camp", hide=True)
+post_taken = collection("M_geba_post_taken", hide=True)
+saul_camp = collection("M_saul_camp_michmash", hide=True)
+camp_rings = collection("M_saul_camp_rings", hide=True)
+camp_empty = collection("M_saul_camp_empty", hide=True)
 smithy = collection("S_smithy", hide=True)
+column = collection("R_bethhoron_column", hide=True)
 cams = collection("CAMERAS")
-STAGING = (garrison, pom, outpost, climb, camp, smithy)
-YS = 6000.0
+STAGING = (garrison, pom, outpost, climb, camp, smithy, post_taken, saul_camp, camp_rings, camp_empty, column)
+YS, YR = 6000.0, 12000.0
 H = {"saul": 1.98, "jonathan": 1.72, "avg": 1.65}
 
 # ---------------------------------------------------------------- the terrain (set decision 1)
@@ -62,6 +70,11 @@ def brow(x, side, back=10):  # a point just back from the rim on one side (+1 so
 
 
 def zg(x, y):
+    if y > YR - 3000:  # R: the Beth-horon ridge (about 600 m) falling west to the plain (about 150 m)
+        ly = y - YR
+        spur = 40 * math.sin(x / 300)                       # the road keeps to the spur's crest
+        z = 100 if x > 0 else max(-350, 100 + x * 0.075)   # 450 m down over 6 km
+        return z - 0.06 * abs(ly - spur) * min(1.0, max(0.0, -x / 800)) + 2 * math.sin(x / 90) * math.cos(ly / 70)
     if y > YS - 500:  # S: a flat town edge
         return 0.0
     d = y - yw(x)
@@ -88,7 +101,8 @@ def at(x, y, dz):
 
 use(ground)
 heightfield("M_ground", -1300, 1500, -1700, 1500, 280, 320, zg, "dry")
-heightfield("S_ground", -40, 40, YS - 40, YS + 40, 16, 16, zg, "earth")
+heightfield("S_ground", -150, 60, YS - 60, YS + 60, 42, 24, zg, "earth")
+heightfield("R_ground", -6500, 400, YR - 1500, YR + 1500, 138, 60, zg, "dry")
 
 # ---------------------------------------------------------------- the crags (set decision 2)
 use(crags)
@@ -130,16 +144,26 @@ for k in range(16):
     z = zg(x, y)
     box(f"M_geba_house{k}", x - w / 2, x + w / 2, y - d / 2, y + d / 2, z - 1, z + 2.6, "mud_plaster")
     box(f"M_geba_roof{k}", x - w / 2 - .2, x + w / 2 + .2, y - d / 2 - .2, y + d / 2 + .2, z + 2.6, z + 2.9, "clay_roof")
-use(garrison)
+use(geba)   # the post's walls and huts stand in every phase
 POST = (GEBA[0] + 105, GEBA[1] - 40)   # on the knoll's north-east shoulder, looking over the wadi road (DRAMA)
 zp = zg(*POST)
 for i, (x0, x1, y0, y1) in enumerate([(-9, 9, -6.5, -6), (-9, 9, 6, 6.5), (-9, -8.5, -6, 6), (8.5, 9, -6, 2.5)]):
     box(f"G_post_wall{i}", POST[0] + x0, POST[0] + x1, POST[1] + y0, POST[1] + y1, zp - 1, zp + 1.3, "fieldstone")
 for i, dx in enumerate((-5, 3)):
     box(f"G_post_hut{i}", POST[0] + dx - 2.5, POST[0] + dx + 2.5, POST[1] - 4, POST[1] - .5, zp - 1, zp + 2.3, "mud_plaster")
+use(garrison)   # A4: the picket and the stone upright between the huts, a cloth over its top (E04-05)
+STONE = (POST[0] - 1.0, POST[1] - 2.2)
+box("G_standing_stone", STONE[0] - .2, STONE[0] + .2, STONE[1] - .14, STONE[1] + .14, zp - .3, zp + 1.0, "limestone")
+box("G_stone_cloth", STONE[0] - .26, STONE[0] + .26, STONE[1] - .2, STONE[1] + .2, zp + .85, zp + 1.06, "cloth")
 for k in range(7):
     man(f"G_philistine{k}", 1.70, POST[0] + random.uniform(-7, 7), POST[1] + random.uniform(0, 5), random.uniform(0, 360), "philistine")
 man("G_jonathan", H["jonathan"], POST[0] + 14, POST[1] + 3, 180, "jonathan")
+use(post_taken)   # M1: the stone lies in the dust where it fell; Saul's six hundred in and round the empty post
+box("T_stone_fallen", STONE[0] - .14, STONE[0] + .14, STONE[1], STONE[1] + 1.3, zp - .02, zp + .26, "limestone")
+box("T_cloth_in_dust", STONE[0] + .3, STONE[0] + .8, STONE[1] + 1.4, STONE[1] + 1.8, zp - .02, zp + .02, "cloth")
+for k in range(30):
+    a, r = random.uniform(0, 2 * math.pi), random.uniform(4, 45)
+    man(f"T_man{k}", random.uniform(1.56, 1.72), POST[0] + r * math.cos(a), POST[1] + r * math.sin(a), random.uniform(0, 360), "avg")
 
 # ---------------------------------------------------------------- the pomegranate at the edge of Gibeah, Saul's 600 (14:2)
 use(pom)
@@ -206,10 +230,47 @@ for k in range(24):   # chariots picketed in rows on the camp's north side (13:5
         cyl(f"K_chariot{k}_wheel", x, y + s * .9, z, 1.0, .5, "wood", rot=(90, 0, 0), segs=12)
     n_c += 1
 
+# ---------------------------------------------------------------- Saul's camp at Michmash (A4), then empty (G-2)
+SAUL_RIM = brow(MICH[0] - 40, -1, 3)   # the north rim nearest the village, looking south across the gorge to Geba
+SCAMP = (MICH[0] - 20, MICH[1] + 330)   # round the village and down toward the rim: the ground the Philistines take after
+use(camp_rings)
+RINGS = []
+for k in range(30):   # town groups round their fires, close enough to read as one camp
+    x, y = SCAMP[0] + random.uniform(-90, 90), SCAMP[1] + random.uniform(-200, 150)
+    RINGS.append((x, y))
+    for j in range(6):
+        a = 2 * math.pi * j / 6
+        sphere(f"F_ring{k}_{j}", x + .7 * math.cos(a), y + .7 * math.sin(a), zg(x, y) + .1, .18, "fieldstone")
+use(saul_camp)
+man("A_saul_at_rim", H["saul"], *SAUL_RIM, face_to(*SAUL_RIM, *POST), "saul")
+RUNNER = brow(MICH[0] - 30, -1, -15)   # just come up the path out of the gorge
+man("A_runner_kneeling", 1.66, *RUNNER, face_to(*RUNNER, *SAUL_RIM), "avg", bow_deg=40)
+for k, (x, y) in enumerate(RINGS):
+    sphere(f"A_fire{k}_flame", x, y, zg(x, y) + .25, .25, "glow")
+    for j in range(6):
+        man(f"A_man{k}_{j}", random.uniform(1.56, 1.72), x + random.uniform(-4, 4), y + random.uniform(-4, 4), random.uniform(0, 360), "avg")
+use(camp_empty)
+for k, (x, y) in enumerate(RINGS[:6]):
+    cyl(f"E_cold_ash{k}", x, y, zg(x, y), .05, .5, "charred")
+x, y = RINGS[0]
+for j in range(3):
+    box(f"E_broken_jar{j}", x + 2 + j * .3, x + 2.25 + j * .3, y + 1, y + 1.3, zg(x, y), zg(x, y) + .2 + j * .05, "pottery")
+box("E_sandal", x - 1.5, x - 1.2, y + .5, y + .6, zg(x, y), zg(x, y) + .03, "hide")
+man("E_officer", 1.74, x + .9, y - .4, 90, "philistine")
+for k in range(12):   # the first of them coming over the ridge behind (north)
+    px, py = MICH[0] - 120 + k * 22, MICH[1] - 120 + random.uniform(-10, 10)
+    man(f"E_philistine{k}", 1.70, px, py, 90, "philistine")
+
 # ---------------------------------------------------------------- S: the smithy (kit/smithy)
 use(smithy)
 SM = (0.0, YS)
 box("S_town_wall", -20, 20, YS - 9, YS - 7.5, -.5, 3.2, "mud_plaster")
+for k, (px, py) in enumerate([(-9, -12), (-14, -5), (7, -13), (-22, 4), (12, 9), (-30, -10), (-45, 6)]):   # the lowlands: date palms
+    hgt = random.uniform(7, 11)
+    cyl(f"S_palm{k}_trunk", px, YS + py, 0, hgt, .2, "wood", r_top=.15)
+    for j in range(7):
+        a = 2 * math.pi * j / 7
+        sphere(f"S_palm{k}_frond{j}", px + 1.4 * math.cos(a), YS + py + 1.4 * math.sin(a), hgt - .3, 1.6, "palm", scale=(1, .35, .15))
 for i, (dx, dy) in enumerate([(-4.5, -3.5), (4.5, -3.5), (-4.5, 3.5), (4.5, 3.5)]):
     cyl(f"S_post{i}", dx, YS + dy, 0, 2.4, .08, "wood")
 box("S_brush_roof", -5, 5, YS - 4, YS + 4, 2.4, 2.6, "brush")
@@ -229,6 +290,33 @@ for k in range(5):   # Israelite farmers outside the roof's edge, each with a sh
     man(f"S_farmer{k}", random.uniform(1.58, 1.72), x, y, -90, "avg")
     box(f"S_share{k}", x + .3, x + .55, y - .1, y + .1, .2, .5, "iron")
 
+# ---------------------------------------------------------------- R: the Beth-horon road and the column (13:5)
+use(column)
+
+
+def road(x):
+    return (x, YR + 40 * math.sin(x / 300))
+
+
+n_col = {"men": 0, "carts": 0, "chariots": 0}
+x = -150.0
+while x > -5200:   # single file where the road allows, the column thinning into the haze
+    rx, ry = road(x)
+    z = zg(rx, ry)
+    kind = random.random()
+    if kind < .12:
+        box(f"R_chariot{n_col['chariots']}", rx - .6, rx + .6, ry - .5, ry + .5, z + .7, z + 1.6, "wood"); n_col["chariots"] += 1
+        for s in (-1, 1):
+            cyl(f"R_chariot{n_col['chariots']}_wheel", rx, ry + s * .9, z, 1.0, .5, "wood", rot=(90, 0, 0), segs=12)
+        x -= 9
+    elif kind < .2:
+        box(f"R_cart{n_col['carts']}", rx - 1.2, rx + 1.2, ry - .8, ry + .8, z + .4, z + 1.3, "wood"); n_col["carts"] += 1
+        x -= 8
+    else:
+        for j in (-1, 1):
+            man(f"R_man{n_col['men']}", 1.70, rx, ry + j * .7, 0, "philistine"); n_col["men"] += 1
+        x -= 3.5 if x > -1500 else 12   # near: close files; far: sampled, the haze does the rest
+
 # ---------------------------------------------------------------- hero cameras (the shot list adds the rest)
 use(cams)
 RIM_S = brow(PASS_X - 70, +1, 2)
@@ -240,6 +328,12 @@ camera("G1_geba_post", at(POST[0] - 40, POST[1] + 10, 1.65), at(*POST, 1.4), 35)
 camera("K1_philistine_camp_ws", at(CAMP[0] + 260, CAMP[1] + 170, 25), at(*CAMP, 0), 35)
 camera("T1_watch_under_the_pomegranate", at(POM[0] + 4.5, POM[1] + 3.5, 1.7), at(*CAMP, 2), 50)
 camera("S1_smithy_farmers_wait", (-6.5, YS + 9.0, 1.6), (0, YS, .8), 28)
+camera("S2_smithy_palms_west", (8.0, YS + 6.0, 1.7), (-40, YS - 6, 3.0), 35)
+camera("A1_saul_at_the_rim_to_geba", at(SAUL_RIM[0] + 5, SAUL_RIM[1] - 2.5, 1.7), at(*POST, 25.0), 50)   # Saul at frame left
+camera("A2_saul_camp_round_michmash", at(SCAMP[0] + 110, SCAMP[1] + 190, 14), at(SCAMP[0], SCAMP[1] - 60, 0), 35)
+camera("E1_empty_camp_officer", at(RINGS[0][0] + 2, RINGS[0][1] + 9, 1.6), at(RINGS[0][0] + 1.5, RINGS[0][1] - 60, 4), 35)
+camera("M1_stone_in_the_dust", at(STONE[0] + 4, STONE[1] + 4, 1.5), at(STONE[0], STONE[1] + .6, .1), 35)
+camera("R1_bethhoron_road_west", at(-60, YR + 25, 8.0), at(*road(-900), 0), 35)
 camera("TOP_pass", (0, -100, 1500), (0, -100, 0), 50, ortho_scale=3000)
 sun("Sun_ep04", 160, 55)
 sc.camera = bpy.data.objects["P1_across_the_gorge_to_michmash"]
@@ -290,11 +384,26 @@ check("14:16: Saul's watchmen at Gibeah see the camp across the gorge", not blk,
 flat = [(OUT[0] + dx, OUT[1] - dy) for dx in range(-30, 31, 3) for dy in range(0, 60, 3)]
 ok_cells = sum(1 for x, y in flat if abs(zg(x + 1.5, y) - zg(x - 1.5, y)) < .5 and abs(zg(x, y + 1.5) - zg(x, y - 1.5)) < .5)
 check("14:14: about half an acre of field above the crag", ok_cells * 9 > 2000, f"{ok_cells * 9 / 10000:.2f} ha under 1-in-6 slope on the plateau above the crag, round the outpost")
+dg = show("M_saul_camp_michmash")
+hid, _ = ray(dg, at(*SAUL_RIM, 1.84), at(*POST, 2.0), ignore=("A_",))
+SMOKE_H = next(h for h in range(2, 200, 2) if not ray(dg, at(*SAUL_RIM, 1.84), at(*POST, h), ignore=("A_",))[0])
+check("A4: from the rim at Michmash Saul sees the smoke going up from Geba", SMOKE_H <= 60,  # a burning post's smoke in still morning air rises well past this
+      f"{math.dist(SAUL_RIM, POST):.0f} m; the post itself {'hidden by Geba side rim' if hid else 'in sight'}; smoke seen from {SMOKE_H} m above it")
+check("A4 and G-2: Saul's camp and the Philistine camp are the same ground (13:5 'pitched in Michmash')",
+      math.dist(SCAMP, CAMP) < 250, f"{math.dist(SCAMP, CAMP):.0f} m between their centres")
+drop = zg(150, YR) - zg(-5000, YR)
+check("R: the road climbs out of the plain", drop > 350, f"{drop:.0f} m from the plain to the ridge; column: {n_col}")
 check("13:5: the camp holds tents and chariots", n_t >= 50 and n_c >= 20, f"{n_t} tents, {n_c} chariots (stand-ins for a host)")
 show()
 finish(sc, __file__, ["P1_across_the_gorge_to_michmash", "P2_between_the_crags", "P3_up_bozez", "P4_come_up_to_us", "G1_geba_post",
-                      "K1_philistine_camp_ws", "T1_watch_under_the_pomegranate", "S1_smithy_farmers_wait", "TOP_pass"], "ep04",
-       views={"P1_across_the_gorge_to_michmash": ["M_philistine_camp"], "P2_between_the_crags": ["M_climb"],
+                      "K1_philistine_camp_ws", "T1_watch_under_the_pomegranate", "S1_smithy_farmers_wait", "TOP_pass",
+                      "S2_smithy_palms_west", "A1_saul_at_the_rim_to_geba", "A2_saul_camp_round_michmash", "E1_empty_camp_officer",
+                      "M1_stone_in_the_dust", "R1_bethhoron_road_west"], "ep04",
+       views={"S2_smithy_palms_west": ["S_smithy"], "A1_saul_at_the_rim_to_geba": ["M_saul_camp_michmash", "M_saul_camp_rings"],
+              "A2_saul_camp_round_michmash": ["M_saul_camp_michmash", "M_saul_camp_rings"],
+              "E1_empty_camp_officer": ["M_saul_camp_empty", "M_saul_camp_rings"], "M1_stone_in_the_dust": ["M_geba_post_taken"],
+              "R1_bethhoron_road_west": ["R_bethhoron_column"],
+              "P1_across_the_gorge_to_michmash": ["M_philistine_camp"], "P2_between_the_crags": ["M_climb"],
               "P3_up_bozez": ["M_climb", "M_outpost"], "P4_come_up_to_us": ["M_climb", "M_outpost"],
               "G1_geba_post": ["M_geba_garrison"], "K1_philistine_camp_ws": ["M_philistine_camp"],
               "T1_watch_under_the_pomegranate": ["M_pomegranate_600", "M_philistine_camp"],
