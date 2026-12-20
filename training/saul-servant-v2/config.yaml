@@ -1,0 +1,66 @@
+---
+job: extension
+config:
+  name: "saul_servant_v2"
+  process:
+    - type: 'sd_trainer'
+      training_folder: "C:/Users/baerc/ai-toolkit/output"
+      device: cuda:0
+      trigger_word: "sml_servant"
+      network:
+        type: "lora"
+        linear: 16
+        linear_alpha: 16
+      save:
+        dtype: float16
+        save_every: 250
+        max_step_saves_to_keep: 6
+      datasets:
+        - folder_path: "C:/Users/baerc/ai-toolkit/datasets/saul-servant-v2"
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05
+          cache_latents_to_disk: true
+          resolution: [ 512, 768 ]
+      train:
+        batch_size: 1
+        steps: 1500
+        gradient_accumulation_steps: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "adamw8bit"
+        lr: 1e-4
+        dtype: bf16
+        cache_text_embeddings: true
+        skip_first_sample: true
+        disable_sampling: true
+      model:
+        arch: "zimage:turbo"
+        name_or_path: "Tongyi-MAI/Z-Image-Turbo"
+        assistant_lora_path: "ostris/zimage_turbo_training_adapter/zimage_turbo_training_adapter_v2.safetensors"
+        quantize: true
+        quantize_te: false
+        low_vram: true
+        layer_offloading: true
+        layer_offloading_transformer_percent: 0.35
+        layer_offloading_text_encoder_percent: 0.0
+        model_kwargs:
+          te_on_cpu: true
+      sample:
+        sampler: "flowmatch"
+        sample_every: 100000
+        width: 768
+        height: 512
+        prompts:
+          - "sml_servant, a lean field hand about twenty-eight with short unruly black hair with a cowlick and a short full black beard, head and shoulders in soft overcast daylight outside a mud-plastered house, photorealistic film still"
+          - "sml_servant, close-up of the face by the light of a small clay oil lamp at night, deep shadow, photorealistic"
+          - "sml_servant, full body, walking on a dirt path through rocky hill country with a wooden staff, low morning sun, wearing a patched wool tunic with a rope belt, photorealistic film still"
+        neg: ""
+        seed: 42
+        walk_seed: true
+        guidance_scale: 1
+        sample_steps: 8
+meta:
+  name: "saul_servant_v2"
+  version: '1.0'

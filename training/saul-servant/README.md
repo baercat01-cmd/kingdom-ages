@@ -1,3 +1,5 @@
+> SUPERSEDED by `training/saul-servant-v2/` and `saul_servant_v2` (2026-12-20, E01-53: the servant is about 28, not 17). Do not train or build from this set.
+
 # saul-servant: face-model training set
 
 - **Candidates:** `contact-sheet-candidates-v1.jpg`, all 20 Codex images as screened and approved (`face-match.csv`; scores on that sheet were printed at full size and differ slightly from the 480 px screening run).

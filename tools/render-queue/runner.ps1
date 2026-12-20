@@ -58,6 +58,14 @@ foreach ($f in Get-ChildItem "$Q\running\*.job") {
     if (-not $alive) { Remove-Item $pidFile -ErrorAction SilentlyContinue; Move-Job $f.FullName 'jobs'; Log "$($f.BaseName) requeued: its runner is gone (reboot?)" }
 }
 
+# 1b. Every newly trained face model gets its test pictures on the laptop GPU (Cody, 2026-12-20: "should just be a standard thing").
+$K = 'C:\Users\baerc\KingsData'
+Get-ChildItem "$K\trained" -Directory | Where-Object { (Test-Path "$($_.FullName)\.complete") -and -not (Test-Path "$K\look\model-tests\$($_.Name)") } | ForEach-Object {
+    $jf = "$Q\jobs\q000-model-test-$($_.Name).job"
+    if (-not (Test-Path $jf) -and -not (Test-Path "$Q\running\q000-model-test-$($_.Name).job")) {
+        Set-Content -Encoding utf8 $jf "# Test pictures for the new face model $($_.Name) (added by runner.ps1 step 1b).`ngpu: yes`npriority: 5`ncwd: $K\wt-render-queue`ncommand: `"C:\Program Files\Git\bin\bash.exe`" tools/model_test.sh $($_.Name)`nskip_if_exists: $K\look\model-tests\$($_.Name)"
+        Log "q000-model-test-$($_.Name) queued" } }
+
 $running = @(Get-ChildItem "$Q\running\*.job" | ForEach-Object { Read-Job $_.FullName })
 $pending = @(Get-ChildItem "$Q\jobs\*.job" | ForEach-Object { $j = Read-Job $_.FullName; $j.path = $_.FullName; $j.name = $_.BaseName; $j } |
     Sort-Object { $_.priority }, { $_.name })

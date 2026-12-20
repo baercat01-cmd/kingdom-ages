@@ -1,3 +1,5 @@
+> PARTLY SUPERSEDED (2026-12-20, E01-52): the beat order is now the prologue in `prologue-plan-v2.md`. The look rules and research here still apply, except rule 6 (no maps) for the one ink-map moment.
+
 # The opening's earlier eras · research and look, v1
 
 2026-12-19 · Claude · For the film-style opening in [REVISIONS-claude-v1 §1](../ep01-review-v6/REVISIONS-claude-v1.md) (E01-13, E01-30, E01-31), beats **O4 to O13**. **Pictures only: no Blender builds** for these eras. Each section gives what the text fixes, what the picture can draw on, the look, the traps, and a still prompt. **Approved by Cody, 2026-12-19, as proposed (E01-38):** the look rules and the decisions below. Each era's images still need his review before they are approved (E01-02).

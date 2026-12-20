@@ -1,3 +1,5 @@
+> SUPERSEDED by `ep01-review-v8/script.md` (2026-12-20, E01-52). Reading copy 8 replaces the opening; the rest is unchanged.
+
 # Give Us a King
 
 Episode 1 · Working reading copy 7 · For story review
