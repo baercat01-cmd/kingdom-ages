@@ -1,6 +1,6 @@
 # S1 Ep 6: "To Obey": continuity (draft 1)
 
-Script: `ep06-script.md` (draft 1, 2026-12-20). Carry-over from Ep 5: `ep05-continuity.md` "Carry-over to Ep 6".
+Script: `ep06-script.md` (draft 2, 2026-12-20; E06-13–22). Carry-over from Ep 5: `ep05-continuity.md` "Carry-over to Ep 6".
 
 ## Calendar
 
@@ -9,13 +9,14 @@ Years after Michmash (Ep 5's montage). Season not in the text [DRAMA: late sprin
 | Day | Where | What |
 |---|---|---|
 | A / night A | Gibeah | 15:2–3; Saul at home |
-| T1 | Telaim | The muster |
-| T3 | Kenite tents | The warning |
-| T4 (dawn → night) | City of Amalek; the flocks; Saul's camp | The ban; the ewes spared; Agag at the fire |
-| R1 night, R2 dawn | Ramah | God to Samuel; the night; the traveller |
-| C1 | Carmel | The stele |
-| G1 | The descent; Gilgal | Samuel comes; the confrontation; the robe |
-| G2 dawn | Gilgal | Agag; the two roads |
+| T1 | Telaim | The muster; evening at the file's fire |
+| T3 | Near Amalek; the Kenite tents | The ambush laid; the warning |
+| T4 dawn | City of Amalek | The ban (heard from the wadi) |
+| T6 | The Negev | The flocks; the ewe and two lambs; Agag's watch that night |
+| C1 (days earlier than R2) | Carmel | The stele raised |
+| R1 night (days later) | Ramah | God to Samuel; the night |
+| R2 | Ramah dawn → the road → Gilgal late afternoon | The messenger; Samuel comes; the confrontation; the robe |
+| G2 dawn | Gilgal | Agag; the fork on the ridge |
 | R3 night / S1 night | Ramah; Gibeah roof | Mourning; the strip of cloth |
 
 ## Characters
@@ -31,7 +32,9 @@ Years after Michmash (Ep 5's montage). Season not in the text [DRAMA: late sprin
 | Elder of Bezek | older | The cord, not used | Among the elders at Gilgal (15:30) |
 | Farmer of Gibeah | a few years older | Spear; his son (16) | Asks for the ewes |
 | Kenite elder, girl (new) | | | |
-| Traveller (new) | | Dusty | Ramah, R2 |
+| Messenger (new) | | Dusty | Ramah, R2 |
+| Soldier (new) | | | "For the offering" |
+| Kenite boys (new) | | | Two, with goats |
 | Scribe (new) | | Reed, potsherds | Telaim |
 
 ## Props
