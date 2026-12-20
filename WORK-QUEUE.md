@@ -23,7 +23,7 @@ The shared list of open work toward production, so the laptop never sits idle. E
 | Q-007 | Ep 1 audio rehearsal: retime after the V6 blocking and the approved cold open | CPU | `claude/look-v1-saul` | done (2026-12-19: cold open 5:04, hearing 4:09 against V5's 2:36, `ep01-review-v6/rehearsal-v6/`) |
 
 ## Cast and look
-| Q-107 | Visual review 2026-12-19, training images: Saul 11–15 and 19 show a cloth sash where the cast file says leather belt; Kish 08 and 13 mantle reads as towelling; Kish and servant 10–11 dense parallel terraces (show-look §5.5). Fix in the next regeneration; servant 13 (six fingers) already moved out of the training set | CPU | `claude/look-v1-saul` | claimed |
+| Q-107 | Visual review 2026-12-19, training images: Saul 11–15 and 19 show a cloth sash where the cast file says leather belt; Kish 08 and 13 mantle reads as towelling; Kish and servant 10–11 dense parallel terraces (show-look §5.5). Fix in the next regeneration; servant 13 (six fingers) already moved out of the training set | CPU | `claude/look-v1-saul` | done (2026-12-20: Saul 11–15 and 19 re-edited by Codex to the wrapped leather sash before his training runs; face scores unchanged (0.64–0.90, none closer to Kish or the servant); swapped into `ai-toolkit\datasets\saul-chosen-v2`, originals in `KingsData\codex\saul-chosen\belt-fix\src-*`; `training/saul-chosen/belt-fix-before-after.jpg`. Kish's model is already trained and the servant's is training, so their mantle and terrace fixes wait for their next regeneration) |
 
 | ID | Task | Needs | Owner | Status |
 |---|---|---|---|---|
