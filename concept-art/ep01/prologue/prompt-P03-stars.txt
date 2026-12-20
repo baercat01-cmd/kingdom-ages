@@ -1,0 +1,6 @@
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again.
+Reference image: style-v2.png shows only the photographic style (a different person and place); do not copy its content.
+SHOT (P03, the stars, Gen 15:5): a wide shot on a 24 mm lens from low behind. An old man stands alone outside a low dark goat-hair tent at night, seen from behind in silhouette, head tilted back, looking up at a sky packed with stars and the Milky Way over a flat open plain. A faint glow of a dying fire near the tent mouth. Real night photography: deep blue-black sky, stars sharp and countless, the land dark. No glow around him, no beams.
+LOOK: a sharp clear frame from a real film, shot on location with real light: matte surfaces, natural unevenness, dust, wear, nothing clean or polished; plain loosely woven undyed wool and linen with visible single threads, never patterned, embossed or towelling; soft real hair with flyaways, never wiry strands; natural irregular stone and earth, never repeating textures. A faint haze of air, muted natural colour, unretouched, no grain, no glow, no HDR, not over-sharpened. Hands: one thumb and four fingers. 16:9 landscape.
+
+Save the result in the current directory as P03-stars.png.
