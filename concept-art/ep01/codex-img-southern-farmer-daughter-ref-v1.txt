@@ -1,0 +1,17 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the land of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated (unless the character says otherwise).
+BACKGROUND, softly out of focus: rough mud-plastered stone houses, low and scattered, with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows, battlements, crenellated or castle walls, towers, or rows of stone terraces.
+Leave out entirely: any fresh cut, wound or blood; any scar on the face; text; watermarks.
+
+CHARACTER: a ten-year-old Israelite girl, a poor farmer's daughter from a hamlet in the dry south near Beersheba. A real child, not a cherub. Thin, long-legged, all elbows. A NARROW face with a child's softness only at the cheeks and a strong nose bridge; steady, serious dark brown eyes; HEAVY, STRAIGHT, LEVEL brows; a straight nose, a little long for her age; a LONG UPPER LIP; a SMALL GAP between her two upper front teeth; sun-browned skin, chapped lips, dust in the creases of her elbows; thick black hair in ONE LONG BRAID down her back tied with undyed cord, wisps loose at the temples, bare-headed; ONE DARK STONE BEAD on a cord at her throat.
+COSTUME: an undyed oatmeal wool tunic to mid-calf with a visibly DARKER BAND where the hem has been let down; a cord belt; barefoot, dusty feet. A small one-handled clay jar held on her hip.
+POSE: standing very straight, holding the jar, looking at something a long time.
+BACKGROUND (instead of the village): a dry, stony southern hamlet with a few low flat-roofed mud-brick houses and a stone-lined well, pale loess ground, out of focus. Early-morning soft light.
+
+ADJUST (overrides the face above where they differ): a long narrow child's face with a high forehead; large, deep-set, serious dark eyes; a long nose with a high bridge, slightly hooked; thin lips with a long upper lip; the tooth gap visible; very dark sun-browned skin.
+
+Generate one image and save it in the current directory as southern-farmer-daughter-ref-v1.png.

@@ -1,0 +1,17 @@
+The attached image (style-v2.png) shows ONLY the photographic STYLE wanted: a sharp, clear, matte frame. It is a DIFFERENT person: do not copy his face, hair, age or clothes.
+Make ONE solo reference portrait of a new character for an Iron Age Bible drama (c. 1040 BCE, the land of Israel). It will be used to train a face model, so the face matters most.
+STYLE: a sharp clear frame from a film, like a still from a video of a real person on a real location: real weathered skin with pores, sun damage, fine lines and slight asymmetry, matte dry skin, dry matte hair, a faint haze of air, ordinary and imperfect, unretouched, muted natural earthy colour, natural light. The face is crisp and in focus. Not glossy, not shiny, not airbrushed, not HDR, not grainy, no film grain.
+FRAMING: portrait 2:3, from the knees up, the face large in frame, evenly lit by soft open-shade daylight with no hard shadow across it, nothing covering the face, looking just past the lens in a gentle three-quarter view. Alone: no other people.
+CLOTHES: coarse hand-woven wool with a matte, visibly loose weave of single threads (never terry towelling, fleece or looped pile), mended and lived-in. No buttons, buckles, metal fittings, zips or trousers.
+HANDS: every visible hand has one thumb and four fingers, relaxed and clearly separated (unless the character says otherwise).
+BACKGROUND, softly out of focus: rough mud-plastered stone houses, low and scattered, with flat roofs of wooden beams and packed clay, or open rocky hill country with scrub oak and a few small patchy fields. Not tiled roofs, arches, glass windows, battlements, crenellated or castle walls, towers, or rows of stone terraces.
+Leave out entirely: any fresh cut, wound or blood; any scar on the face; text; watermarks.
+
+CHARACTER: an Israelite village girl of about seventeen, coming down to a spring to draw water; the practical, sensible one of three friends. A SQUARE-JAWED, broad face with a strong straight brow line; steady, deep-set dark brown eyes; straight, heavy dark brows; a short, broad nose; a firm, full mouth, closed, a slight dry look; light-brown skin, freckled across the nose from the sun; dark brown hair in ONE THICK BRAID over her shoulder, bare-headed; sturdy, broad-shouldered. A real, ordinary village girl, not a model.
+COSTUME: an ankle-length plain BROWN wool tunic with a cord belt; barefoot; no beads; a large clay water jar on her hip under one arm.
+POSE: standing, the other hand on a friend's arm just out of frame, ready to move on.
+BACKGROUND (instead of the village): a path down to a spring in dappled shade below a small hill town, rocks, scrub, a low rough fieldstone wall, out of focus. Late-morning daylight in open shade.
+
+ADJUST (overrides the face above where they differ): a BROAD, flat face with wide cheekbones and a short square chin; small, narrow, slanting dark eyes; a wide flat nose; freckles across the cheeks; wiry, frizzy dark brown hair pulled back in one braid; sturdy and short.
+
+Generate one image and save it in the current directory as spring-girl-2-ref-v1.png.
