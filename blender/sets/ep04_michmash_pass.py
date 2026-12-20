@@ -169,8 +169,8 @@ for k in range(30):
 use(pom)
 POM = brow(-160.0, +1, 25)   # on the south rim, in sight of the camp across the gorge (14:16)
 zt = zg(*POM)
-cyl("P_pomegranate_trunk", *POM, zt, 1.8, .14, "wood")
-sphere("P_pomegranate_crown", POM[0], POM[1], zt + 2.6, 2.4, "pomegranate", scale=(1, 1, .7))
+cyl("P_pomegranate_trunk", *POM, zt, 2.4, .14, "wood")   # Q-504: crown raised so Saul (1.98 m) stands under it, not in it
+sphere("P_pomegranate_crown", POM[0], POM[1], zt + 3.9, 2.4, "pomegranate", scale=(1, 1, .7))
 man("P_saul", H["saul"], POM[0] + .6, POM[1] + .4, face_to(*POM, *MICH), "saul")
 man("P_ahiah_ephod", 1.66, POM[0] - 1.4, POM[1] + .9, face_to(*POM, *MICH), "ahiah")
 WATCH = brow(POM[0] + 30, +1, 2)
