@@ -1,6 +1,6 @@
 # S1 Ep 4: "Seven Days": beats
 
-Script: `ep04-script.md` draft 1. Decisions: `ep04-DECISIONS.md`.
+Script: `ep04-script.md` draft 1 (draft 2 changes the scenes below as E04-15–24 records: the seven days, the cards, the ford, the shield, the scout's 13:17–18). Decisions: `ep04-DECISIONS.md`.
 
 | # | Where / when | Beat | Text | Turn |
 |---|---|---|---|---|
