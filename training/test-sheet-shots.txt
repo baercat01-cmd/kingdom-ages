@@ -1,0 +1,18 @@
+# Standard face-model test sheet (character-pipeline.md step 8): 4 scenes x expressions x grooming states.
+# {WHO} is replaced by the character's trigger and short description (tools/test_sheet.sh).
+832x1216 | {WHO}, standing indoors by the light of a small clay oil lamp at night, calm, clean and groomed, full body
+1024x1024 | {WHO}, close-up of the face by lamplight indoors at night, laughing, clean and groomed
+1024x1024 | {WHO}, head and shoulders indoors by lamplight, grieving, eyes wet with tears, dusty and sweaty
+1344x768 | {WHO}, sitting on a reed mat indoors by lamplight, speaking to someone off camera, dusty
+1024x1024 | {WHO}, close-up of the face in a village courtyard on an overcast day, calm, clean and groomed
+1344x768 | {WHO}, in a village courtyard on an overcast day, angry, shouting, dusty and sweaty
+1024x1024 | {WHO}, head and shoulders in a village courtyard, light rain, wet hair after rain, afraid
+832x1216 | {WHO}, full body in a village courtyard on an overcast day, laughing, clean and groomed
+1344x768 | {WHO}, walking on a path through terraced hills in low evening sun, calm, dusty
+1024x1024 | {WHO}, close-up of the face in low evening sun on terraced hills, speaking, sweaty
+1024x1024 | {WHO}, head and shoulders in exact left profile on terraced hills, low sun, grieving
+832x1216 | {WHO}, full body on terraced hills in low sun, afraid, looking back over his shoulder, dusty
+1344x768 | {WHO}, in open dry country at harsh noon, squinting, sweaty and dusty, grime of a long fight with no blood
+1024x1024 | {WHO}, close-up of the face at harsh noon in open country, angry, grimy, no blood
+1024x1024 | {WHO}, head and shoulders at harsh noon in open country, three-quarter view, calm, clean and groomed
+832x1216 | {WHO}, full body at harsh noon in open country, speaking with one hand raised, dusty
