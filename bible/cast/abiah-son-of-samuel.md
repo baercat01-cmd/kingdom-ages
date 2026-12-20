@@ -38,9 +38,9 @@ All `[DRAMA]`. **Family marker** with Samuel: Samuel's **long, lean, narrow face
 | Feature | Locked description |
 |---|---|
 | Face shape | Samuel's long narrow face, but with a **weak, receding chin** (continuity anchor) |
-| Eyes | Mid-brown, a little bulging, darting |
-| Brows | Thin, raised: a permanent worried look |
-| Nose | Straight, thin, no bump |
+| Eyes | Samuel's and Joel's: deep-set, very dark, heavy upper lids; darting (E01-43) |
+| Brows | Samuel's straight dark brows, lifted a little: a permanent worried look (E01-43) |
+| Nose | Samuel's and Joel's: long, slightly aquiline, small bump on the bridge (E01-43; was straight, no bump) |
 | Mouth | Small, thin lips, often bitten |
 | Neck | **A prominent Adam's apple** on a long thin neck (second anchor) |
 | Skin | Light olive, a few pock marks on the forehead |
@@ -58,7 +58,8 @@ All `[DRAMA]`. **Family marker** with Samuel: Samuel's **long, lean, narrow face
 
 ## 5. Costume
 
-- `costume/abiah-judge`: a fine wool tunic and an **indigo-blue** mantle (Joel has red), a tied cloth belt with a small bronze ornament, nothing like a modern framed buckle [DRAMA].
+- `costume/abiah-judge`: a fine wool tunic and an **indigo-blue** mantle (Joel has red), a broad dark leather belt wrapped and tied, no buckle (E01-43; was a tied cloth belt with a small bronze ornament), a small stone stamp seal on a cord at the neck [DRAMA].
+  - **Judges' dress, shared by both brothers** (E01-43, Cody 2026-12-19: "they should look like judges... dress somewhat similar"): no robe or insignia of office (none is attested for Iron I judges); their standing shows through cloth, seat and setting. The **same cut**: a fine, smooth cream wool tunic to the shin; a long fine wool mantle with the family band; a broad dark leather belt wrapped twice and tied, no buckle; good leather sandals; **a long smooth staff** each [PLAUS: seal, cord and staff as a man's marks of standing, Gen 38:18; `crowd.md` stamp seal on a cord]. They differ only in colour and detail: **Joel red with the gold signet ring and the one cushion; Abiah indigo with a small stone stamp seal on a cord at his neck, no cushion.** Both sit on the stone bench to hear cases.
   - **The family band** (E01-28, C4): the hem carries **the same narrow dark-red woven band as Samuel's mantle** (`samuel.md` §5), with a thread-thin undyed edge either side so it reads against the indigo. Joel's mantle has the identical band. It marks the three men as one family [DRAMA; bands woven into dyed or undyed cloth, PLAUS: Timna banded textiles, `show-look` §4.4].
 
 ## 6–7. Wants, voice

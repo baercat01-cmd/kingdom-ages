@@ -44,7 +44,7 @@ All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose *
 |---|---|
 | Face shape | Long face gone **soft and fleshy**: full cheeks, a double chin |
 | Eyes | Deep-set, very dark brown (Samuel's), but quick and sliding, never steady |
-| Brows | Dark, thick, arched (not Samuel's straight brows; no scar) |
+| Brows | Samuel's: thick, straight, dark (no scar). Shared with Abiah (E01-43) |
 | Nose | Samuel's: long, slightly aquiline, **small bump on the bridge** |
 | Mouth | Full, moist lips; an easy, practised smile |
 | Skin | Olive, smooth, little sun (a man who sits in the gate) |
@@ -64,7 +64,8 @@ All `[DRAMA]`. **Family marker** with Samuel: the long, slightly aquiline nose *
 
 ## 5. Costume
 
-- `costume/joel-judge`: a fine cream wool tunic, a mantle dyed **deep madder red**, a broad belt, gold signet ring, good sandals [DRAMA].
+- `costume/joel-judge`: a fine cream wool tunic, a mantle dyed **deep madder red**, a broad dark leather belt (E01-43), gold signet ring, good sandals [DRAMA].
+  - **Judges' dress, shared by both brothers** (E01-43, Cody 2026-12-19: "they should look like judges... dress somewhat similar"): no robe or insignia of office (none is attested for Iron I judges); their standing shows through cloth, seat and setting. The **same cut**: a fine, smooth cream wool tunic to the shin; a long fine wool mantle with the family band; a broad dark leather belt wrapped twice and tied, no buckle; good leather sandals; **a long smooth staff** each [PLAUS: seal, cord and staff as a man's marks of standing, Gen 38:18; `crowd.md` stamp seal on a cord]. They differ only in colour and detail: **Joel red with the gold signet ring and the one cushion; Abiah indigo with a small stone stamp seal on a cord at his neck, no cushion.** Both sit on the stone bench to hear cases.
   - **The family band** (E01-28, C4; replaces the fringed border): the hem carries **the same narrow dark-red woven band as Samuel's mantle** (`samuel.md` §5), with a thread-thin undyed edge either side so it reads against the red. Abiah's indigo mantle has the identical band [DRAMA; PLAUS: Timna banded textiles].
   - **Where he sits** (E01-28, S1): a plain **stone bench** in the open place of a small, unwalled settlement, shared with Abiah, with **one cushion, under Joel only**: one cushion between two brothers says who is senior [DRAMA; justice at the gate or open place, `levant-culture.md` §8]. **Not** the Iron II gate, four-room-house street grid or horned altar excavated at Tel Beer-sheba: Iron I Beersheba (strata IX–VII) was pits, small houses and at most a ring of joined houses, without a fortification wall [PLAUS: Herzog's excavation reports; E01-28 §3 set note].
   - **The bribe** (`prop/joel-bribe-silver`): a small **leather pouch** of weighed hacksilver, handed over by **the landowner's servant** (`person/southern-landowner-servant`); it slips into the red fold at his belt [DRAMA; silver is weighed, not coined, `israelites-iron-i.md` §7].

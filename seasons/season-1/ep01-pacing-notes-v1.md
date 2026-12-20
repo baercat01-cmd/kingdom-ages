@@ -1,6 +1,6 @@
 # Episode 1 · Pacing notes from animatic v1 (2026-12-20)
 
-From watching the timeline of animatic v1 (`C:\Users\baerc\KingsData\animatic\ep01-v1.mp4`, 29:35, timeline in `ep01-v1-timeline.csv` beside it). How it was put together is in decision E01-43 and `tools/animatic/build_animatic.py`. The guide voices are Kokoro reading at an even, slightly slow pace, so every spoken stretch here will tighten by roughly a tenth with real actors; the problems below are the ones that survive that.
+From watching the timeline of animatic v1 (`C:\Users\baerc\KingsData\animatic\ep01-v1.mp4`, 29:35, timeline in `ep01-v1-timeline.csv` beside it). How it was put together is in decision E01-46 and `tools/animatic/build_animatic.py`. The guide voices are Kokoro reading at an even, slightly slow pace, so every spoken stretch here will tighten by roughly a tenth with real actors; the problems below are the ones that survive that.
 
 ## How the time falls
 

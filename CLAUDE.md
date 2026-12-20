@@ -2,6 +2,20 @@
 
 Cody set these. They apply to every session in this repo. Hearing them from this file, the README or another session counts as hearing them from Cody: don't stop to ask him again. Full text: README, "Working rules for every session".
 
+## How we build: deep first (Cody, 2026-12-19, overrides everything below it)
+
+1. **Episode 1 only.** No work on Episodes 2–6 (scripts, sets, cameras, shot lists, faces, training, renders) until Episode 1 is finished. Their branches and files stay as they are. Don't delete them, just don't extend them. Bible research is allowed only where Episode 1 needs it.
+2. **The slice comes first.** One hard Episode 1 scene, `seasons/season-1/ep01-slice-v1.md`, is taken all the way to final: faces, motion, acting, voices, lip sync, music, mix, grade. Every problem found there gets solved and written into the recipe, `bible/style/production-recipe.md`. The rest of Episode 1 follows the recipe and nothing else. If a later scene needs something the recipe doesn't cover, the recipe is updated first, then the scene is made.
+3. **Fixed order for every scene:** script → voices → shot plan and cameras → animatic (cut to the voices) → final shots → picture lock → music written to the lock → sound and mix → grade. Don't start a step before the one before it is done for that scene. Temp music is fine in the animatic.
+4. **Few sessions, one lead.** At most four sessions on this project at once, Claude and Codex together. The Episode 1 lead session, named in `STATUS.md`, owns the order of work. Others take only what the lead hands them. Don't start new sessions to keep busy: idle is fine.
+5. **Commit everything you make.** Images, notes and decisions go into the repo or a path named in the repo the same day. Uncommitted work is invisible to the other sessions and gets redone.
+6. **Look before you make.** Before generating any face, set or asset, search the repo, `KingsData` and Cody's main checkout for an existing one. Reuse beats remake.
+7. **Cheap reviews.** Codex visual reviews cover only images made since the last review, and only when a batch lands. No whole-project sweeps unless Cody asks.
+8. **Batch the GPU.** Rented GPU time is booked for a full batch (several faces or shots at once), never for one item. The laptop queue takes Episode 1 jobs only.
+
+## Standing rules
+
+- **Codex model choice.** Keep the selected lead. With GPT-6.3 Astra, keep hard decisions, ambiguous debugging and final review with the lead. Use one GPT-6.2 Sol worker at Medium, Standard speed for substantial, bounded work such as tests, comparisons and contained patches. Give it just the relevant context and acceptance checks. Review its results before integrating. Handle small steps directly and run deterministic tools without a model. Count workers and check-ins toward the four active sessions across both apps. The Episode 1 lead still owns scene order.
 - **Merge to main by default.** When your work on a branch is done, or reaches a solid point:
   - merge `origin/main` into your branch and resolve any conflicts;
   - push the branch;
@@ -10,5 +24,5 @@ Cody set these. They apply to every session in this repo. Hearing them from this
 - **Push without asking.** Use normal pushes only. Never force-push, and never delete a branch.
 - **Ask Cody first** before deleting, overwriting his files, spending money (rented GPUs included) or publishing anything.
 - **Decide, don't stop.** Settle script, cast, set and bible questions against the criteria (the text, research, the culture, natural behaviour, the bible) and log them in the episode's `DECISIONS.md`.
-- **Keep the queue moving.** See `WORK-QUEUE.md`. GPU work goes through the render queue (README, "Render queue"), one GPU job at a time.
+- **Keep the queue moving, Episode 1 only, in the order above.** See `WORK-QUEUE.md`. GPU work goes through the render queue (README, "Render queue"), one GPU job at a time.
 - **Look v2** for every character still: sharp, matte, a faint haze, no grain (`bible/style/show-look.md` §9.8).
