@@ -28,6 +28,9 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Every still passes the gate in `production-recipe.md` §4 before Cody sees it** (hair and beard soft, skin matte, plain cloth, natural surfaces, period props, hands, the "less perfect" rule, face_match, film_finish v2). **Less perfect** is a standing rule for every character (Cody, 2026-12-20): wear, dust, sweat and dirt in the prompt, face model at about 0.7, flat light; never a retrain for it.
 - **Every final shot of a trained character uses that character's face model** (Cody, 2026-12-20). A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character are tests, never finals.
 
+## Spending rule (Cody, 2026-12-20)
+"I am not going to render anything, spend that much money on anything until, uh, like, I know what I'm getting, and that is verified, and, like, it's what I deem correct." No rented card, paid service or big render batch is proposed until Cody has seen and approved a finished sample of exactly that output, made for free on the laptop first where possible. Ask for spend only with that approved sample in hand.
+
 ## Voices
 - **REJECTED (E01-54, Cody 2026-12-20):** every voice so far (Qwen3-TTS VoiceDesign, Chatterbox, both A and B accents) "do not sound like people". Do not use, cut or send them. The accent question waits until we have voices that sound human.
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. **No voice is locked.**
