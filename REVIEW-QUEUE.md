@@ -9,6 +9,7 @@ Read this first. Each line says what to look at, what to answer, and what moves 
 - 2026-12-20 **Saul's servant, retrained at about 28.** Look at `KingsData\look\model-tests\saul_servant_v2\` (4 pictures, sent). Answer: does his face and age look right? Unblocks: the servant's shots in the hearing and the road scenes.
 - 2026-12-20 **Voice approach** (all synthetic voices rejected, E01-54). Answer: pick one of (1) you or someone else performs each line and voice conversion changes the voice, (2) ElevenLabs, (3) hired voice actors. Recommended: try (1) with one Samuel line. Unblocks: every spoken line.
 - 2026-12-20 **Your narration take for the opening.** Read `seasons/season-1/ep01-prologue-read.md` aloud and save it as `prologue-take1.m4a` in the Kings voice drop folder. Unblocks: timing the opening to your voice.
+- 2026-12-20 **Beersheba: the whole village layout (v12).** Look at `blender/previews/beersheba_v12_Plan-village-labelled.jpg` (sent; a grey layout model, not a picture). Answer: is the size, spread, paths and the wells in the wadi right, or which way to change it? Unblocks: every Beersheba picture (the opening's aerial, the establishing shot, the arrival, the hearing backgrounds) is painted over this one model. Meanwhile the aerial is being made from it after Codex's review.
 
 ## Answered and older items
 
