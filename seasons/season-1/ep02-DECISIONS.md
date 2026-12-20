@@ -37,7 +37,7 @@ Each fix now has a check printed on build.
 
 - **Decided on the criteria, reversible:** the draft 7 table read (27:16) is not stretched onto the picture. The TTS read spends 16:57 reading stage directions; only the spoken cues (10:19) time anything, and the planned spoken shots (12:00) already hold them, apart from six one-word or short lines lengthened by a second (02-006, 186, 204, 210, 220, 250). The plan goes from 22:28 to 22:34. Runner-up: scale every scene to its read time (27:56), rejected because it squeezed the planned holds (the drum stopping, 02-233; the long reaction shots) to fit the read of their stage directions.
 
-## Faces (Q-105, 2026-12-19; waiting on Cody)
+## Faces (Q-105, 2026-12-19; approved, training queued)
 
 One Codex portrait per character (pipeline step 2), finished in Look v2, in `concept-art/ep02/<id>-ref-v1.png`, with the prompt beside each one. Scores against the five leads are in `face-screen.csv` there. Attempts that were dropped stay outside the repo in `KingsData\codex\ep02-faces\first|second|third\`.
 - **The extras' faces were decided on the criteria** (speaking extras get a fixed face, `ep02-shots-summary.md`; variety is on purpose, `character-pipeline.md` "Crowds and extras"; `israelites-iron-i` §1 range; no extra scores ≥ 0.45 against a lead). Each one is built to differ from the others in age, build and hair:
@@ -51,6 +51,13 @@ One Codex portrait per character (pipeline step 2), finished in Look v2, in `con
 - **Nahash v2 (redo asked for on 2026-12-19): `nahash-ref-v2.png`, 0.275 against Saul, max 0.362 against a lead.** Four variants were tried, all inside the §3 lock (wide heavy face, small pale-brown eyes, hair in a tail, square grizzled beard, huge build); the pear-shaped, mostly grey-bearded one was furthest from Saul. Two others came near Kish (0.48, 0.46). The v1 background had a castle-like walled town; a Codex edit replaced it with a low mud-brick town with no battlements (face unchanged, 0.995 against the unedited image). He scores 0.51 against the cook: kept, because the cook is a Ramah extra who never shares a scene with him. v1 stays in the folder; v2 is the reference.
 - **The uncle's missing upper-left canine** was added by a Codex edit (a 9×10 px retouch) after the generation showed full teeth.
 - Codex's style reference was `servant-ref-v1.png` finished in v2, with an instruction not to copy his face. No local GPU was used.
+
+- **Training sets (Cody approved training on 2026-12-19, nothing held for sign-off).** Codex made 20 images per face from its reference, on the Kish/servant pattern (4 batches of 5: angles, expressions, light, dust, wet hair, night lamp), in Look v2 wording, finished with `film_finish.py --look v2`. Prompts, captions, screens and contact sheets are in `training/<id>/`; the generator is `training/ep02-sets-tools/gen.py`.
+  - **Screened with `face_match.py --others`** against the five leads and the other Ep 2 references (Nahash v1 left out). All 160 matched their own reference (lowest 0.54); none scored closer to another face. Back views (08) give NOFACE and were judged by eye.
+  - **By eye:** five fingers on every open hand; loose-weave wool; flat beam-and-clay roofs; no terraces, battlements or castle walls. The men's belts are leather straps, following the Q-107 belt fix, even where the extras' portraits had a cloth sash or cord. Ahinoam keeps her soft wool sash, as her costume says.
+  - **Excluded:** two of the wall man's frames (02, 06) that pushed his face toward caricature. They are kept in `datasets\_excluded\extra-wall-man\`, so his set has 18 images. Every other set has 20.
+  - **Trigger words:** `sml_ahinoam`, `sml_uncle`, `sml_nahash`, `sml_cook`, `sml_tombman1`, `sml_tombman2`, `sml_breadman`, `sml_wallman`. Configs are copies of `saul-chosen-v2.yaml`.
+  - **Queue order** (priority 13–19, after Saul v2): Ahinoam, uncle, Nahash, tomb speaker, cook, bread man, wall man, second tomb man. Leads come first, then the extras with the most lines.
 
 ## Still open
 
