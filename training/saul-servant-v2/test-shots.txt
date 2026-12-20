@@ -6,10 +6,11 @@
 #  4 Archaeology: Iron I hill-country dress: undyed wool tunic, cord or rope tie, waterskin, staff, sandals (cast file §5; bible/kit/hill-village.md).
 #  5 Context: c. 1040 BCE; Gibeah (Tell el-Ful) a small farming village under 0.4 ha; Philistine pressure; a lean man of bread, oil and pulses.
 #  6 Real life: a working man mid-chore or mid-journey, dusty, unposed; the cast file's rope belt and silver bundle, never a leather belt.
+# AVOID (seen in the first tests, 2026-12-20): buttons, wall lamps, electrical boxes, glass. Positive wording only, so the shots say instead: a seamless pull-over tunic with a plain neck slit, bare mud-plastered walls, daylight or a clay lamp as the only light.
 # 1 CHECK set: Kish's compound courtyard (bible/sets/gibeah-kish-compound.md): pillared courtyard house, mud plaster, tannur. Life: resting a moment from work, talking to someone off camera.
-1024x1024 | {who}, close-up of the face in the beaten-earth courtyard of a stone pillared farmhouse with mud-plastered walls and a clay bread oven, overcast day, calm, speaking to someone off camera, dust on his skin
+1024x1024 | {who}, close-up of the face, seamless pull-over undyed wool tunic with a plain neck slit, in the beaten-earth courtyard of a stone pillared farmhouse with bare mud-plastered walls and a clay bread oven, overcast day, calm, speaking to someone off camera, dust on his skin
 # 2 CHECK set: the same courtyard at morning (compound file: morning sun from the east over the wall). Life: about to set out, staff in hand, water bag filled.
-832x1216 | {who}, full body standing in the beaten-earth courtyard of a stone pillared farmhouse in warm low morning sun, patched undyed wool knee-length tunic tied with a knotted rope belt, a small cloth bundle at the belt, a goatskin water bag on a cord, a plain wooden staff, worn sandals, dusty
+832x1216 | {who}, full body standing in the beaten-earth courtyard of a stone pillared farmhouse with bare mud-plastered walls in warm low morning sun, patched seamless pull-over undyed wool knee-length tunic with a plain neck slit tied with a knotted rope belt, a small cloth bundle at the belt, a goatskin water bag on a cord, a plain wooden staff, worn sandals, dusty
 # 3 CHECK set: night inside the house (compound file: lamp in the doorway, show-look §3.4 fire the only key). Life: tired and grieving at the end of a long day, alone by one saucer lamp.
 1024x1024 | {who}, head and shoulders at night inside a stone house, lit only by a small clay saucer oil lamp, grieving, eyes wet, tired and sweaty
 # 4 CHECK set: the road through Benjamin's hills (bible/sets/benjamin-road-stations.md: dirt track, patchy field walls, scrub). Life: the days-long search for the asses (1 Sam 9:4), worried, walking.

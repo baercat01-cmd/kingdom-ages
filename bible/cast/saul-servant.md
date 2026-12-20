@@ -86,6 +86,8 @@ All `[DRAMA]` (rebuilt for E01-53, 2026-12-20). Must read instantly as **not Sau
 
 > Kish's servant, Iron Age Israelite household field hand about twenty-eight, broad weathered face with wide cheekbones, steady shrewd dark brown eyes with sun creases, thick mobile dark brows, snub upturned nose, wide easy half-smile, dark olive skin sun-darkened across the nose, short unruly black hair with a cowlick at the crown, short full black beard, lean wiry-strong field hand's build with ropy forearms and no bulk, short undyed wool tunic with a rope belt, goatskin water bag, staff, walking a step ahead of a very tall man on a hill-country path and looking back to talk
 
+**Prompt notes (from the `saul_servant_v2` test pictures, 2026-12-20):** the model drifted to buttons down the tunic front, glass wall lamps and a modern electrical box on the wall. Avoid buttons, wall lamps, electrical boxes and glass. Because the prompts take positive wording only, write instead: "seamless pull-over tunic with a plain neck slit", "bare mud-plastered walls", and daylight or a clay saucer lamp as the only light.
+
 ## 12. Open questions
 
 - None.
