@@ -32,6 +32,8 @@ VOICES = {
     "JOEL": [("am_echo", 0.98)], "RICH MAN": [("am_santa", 0.95)], "FARMER": [("am_eric", 0.93)], "HILL FARMER": [("am_adam", 1.05)],
     "EPHRAIM ELDER": [("bm_daniel", 0.95)], "SOUTHERN ELDER": [("am_eric", 0.93)], "BENJAMIN ELDER": [("am_adam", 0.97)],
     "JUDAH ELDER": [("am_fenrir", 0.95)], "MANASSEH ELDER": [("bm_fable", 0.85)],
+    "MESSENGER OF JABESH": [("am_echo", 1.05)], "ELDER OF JABESH": [("bm_daniel", 0.9)], "NAHASH": [("am_santa", 0.9)],
+    "CAPTAIN": [("am_adam", 1.05)], "MAN OF GAD": [("am_fenrir", 0.97)], "MAN OF ISRAEL": [("am_eric", 1.0)],
     "CROWD": [("am_adam", 1.0), ("am_eric", 0.97), ("am_fenrir", 1.03)],
     "GIRLS": [("af_bella", 1.08), ("af_sky", 1.05)],
 }
