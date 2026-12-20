@@ -22,6 +22,8 @@ Last updated 2026-12-20 by the render-queue session.
 - **Trained face models:** `KingsData\trained\`. Samuel `samuel_old_v8_20_v1` (step 1250), Saul `saul_chosen_L24_v1`, Jonathan `jonathan_youth_v7_24_v1`, Kish `ai-toolkit\output\kish_elder_v1`.
   - Training on the rented card tonight: Saul (Look v2), the servant, the eight Episode 2 faces, then the Ephraim, Judah and Manasseh elders and the farmer.
 
+- **Every final shot of a trained character uses that character's face model** (Cody, 2026-12-20). A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character are tests, never finals.
+
 ## Voices
 - **Accents:** `bible/peoples/levant-culture.md` §21. Samuel is Ephraimite. An A/B test (bible plan vs a light Levantine accent) for Samuel, the Ephraim elder and the farmer is waiting on Cody. **No voice is locked until he picks.**
 - **Tools and samples:** `tools/voices/`, `KingsData\voices\`. Cody is the narrator and the voice of God. Guide reads: `seasons/season-1/ep01-guide-reads.md`.
