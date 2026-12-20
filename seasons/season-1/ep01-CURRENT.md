@@ -8,7 +8,7 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 - **Script of record:** `seasons/season-1/ep01-review-v7/script.md` (reading copy 7). It applies every approved revision up to E01-31.
   - Superseded: `seasons/season-1/ep01-script.md` (draft 7) and `ep01-review-v6/script.md` (reading copy 6).
 - **Decisions log:** `seasons/season-1/ep01-review-v6/DECISIONS.md`. Every decision goes here, with a date and who made it.
-- **Opening under review (E01-51, 2026-12-20):** Cody wants a history prologue instead of the girl at the well. Proposal: `opening-story-v1/prologue-plan-v2.md`. Until he approves it, the line below stands, but do not start new work on O1–O3.
+- **Opening under review (E01-52, 2026-12-20):** Cody wants a history prologue instead of the girl at the well. Proposal: `opening-story-v1/prologue-plan-v2.md`. Until he approves it, the line below stands, but do not start new work on O1–O3.
 - **The opening:** the cold open at the farmer's village well (O1–O2), then the night walk south where the narration starts (O3), then the eras from Abraham to Deborah (O4–O13), then Samuel (O14), then Beersheba (O15–O16).
   - Source: `ep01-review-v6/REVISIONS-claude-v1.md` §1 (E01-13, E01-30, E01-31). The eras' look: `seasons/season-1/opening-story-v1/eras-v1.md` (E01-38). Each era's images still need Cody's review.
   - **The hand on the standing stone is NOT the opening.** It is shots 01-163 and 01-164 only.

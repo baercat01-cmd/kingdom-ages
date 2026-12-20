@@ -1,6 +1,6 @@
 # Episode 1 opening · the history prologue · plan v2 (PROPOSED)
 
-2026-12-20 · Claude, for Cody and Codex review · Status: **proposal**. Nothing is superseded until Cody approves it (see the last section). Log: E01-51.
+2026-12-20 · Claude, for Cody and Codex review · Status: **proposal**. Nothing is superseded until Cody approves it (see the last section). Log: E01-52.
 
 ## What Cody asked for
 
