@@ -6,7 +6,6 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Listen to Samuel's test voice.** `KingsData\voices\samuel-test\Samuel test 1 - converted voice.wav`, beside your own read, `Samuel test 1 - Cody original.wav` (both sent in chat). Answer: does it sound like a real old man? Yes, no, or what's off. Unblocks: locking Samuel's voice and converting your 8:11 line the same way (E01-67).
 - 2026-12-20 **The Samuel test line.** Record the one Samuel line (sent in chat 2026-12-20) in the Kings voice drop folder. Unblocks: the first voice-conversion test (E01-61). (Narrator and God lines done 17:12.)
 
 ## Answered and older items
@@ -15,6 +14,7 @@ Read this first. Each line says what to look at, what to answer, and what moves 
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
+| 2026-12-20 | **Samuel test voice 1: rejected** ("does not sound like Samuel at all", E01-68) | `KingsData\voices\samuel-test\` | Done. |
 | 2026-12-20 | **Voice approach: decided for Cody** (he handed it over; E01-61): human performance plus voice conversion, free on the laptop | DECISIONS.md | Done. |
 | 2026-12-20 | **Beersheba v12 layout: approved** (handed over; E01-60) | `blender/previews/beersheba_v12_Plan-village-labelled.jpg` | Done. |
 | 2026-12-20 | **Saul's servant at about 28: approved** (Cody, E01-59) | `KingsData\look\model-tests\saul_servant_v2\` | Done. |
