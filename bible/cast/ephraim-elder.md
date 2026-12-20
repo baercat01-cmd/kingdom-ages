@@ -57,7 +57,9 @@ All `[DRAMA]`. Anchors: **a high, bald, domed crown with the remaining hair worn
 
 ## 5. Costume
 
-- `costume/crowd-elder`, **Ephraim variant**: his best undyed cream wool mantle with **a few narrow dyed bands near the hem** (faded red and blue), corner tassels with blue cord; plain wool tunic; cloth sash; sandals; staff [PLAUS: `tribes-of-israel` §11; `crowd.md`]. W3, D2–D3 on arrival (two days' road).
+> **E01-51 (Cody, 2026-12-20):** at a glance he read as Samuel. Keep him distinct by dress, not a new face: the dark striped mantle below, his beard kept **more black than grey**, and his bald domed crown and earring always in the prompt (the face model alone renders short grey hair).
+
+- `costume/crowd-elder`, **Ephraim variant**: his best **dark brown wool mantle with broad cream stripes** (never plain cream: Samuel is the only pale-wool elder, E01-51) with **a few narrow dyed bands near the hem** (faded red and blue), corner tassels with blue cord; plain wool tunic; cloth sash; sandals; staff [PLAUS: `tribes-of-israel` §11; `crowd.md`]. W3, D2–D3 on arrival (two days' road).
 
 ## 6–7. Wants, voice
 
