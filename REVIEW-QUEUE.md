@@ -20,6 +20,8 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 | 2026-12-19 | Q-105 Ep 2 reference: Man with the bread (Sc 19, oak road) | `concept-art/ep02/extra-bread-man-ref-v1.png` · `concept-art/ep02/faces-contact-sheet.jpg` | Fixed extra face. Clear (max 0.405, Kish). Approved for training (2026-12-19): 20-image set in `training/extra-bread-man/contact-sheet.jpg`, GPU training queued. |
 | 2026-12-19 | Q-105 Ep 2 reference: Man at the wall (10:27) | `concept-art/ep02/extra-wall-man-ref-v1.png` · `concept-art/ep02/faces-contact-sheet.jpg` | Fixed extra face. Clear (max 0.36). Approved for training (2026-12-19): 20-image set in `training/extra-wall-man/contact-sheet.jpg`, GPU training queued. |
 
+- Visual review B (`reviews/visual-2026-12-19-b.md`): nothing new for you; the seven Q-105 face choices above are still waiting.
+
 ## In progress (no action needed yet)
 
 - Kish face model: **done** 2026-12-19 17:19 (`kish_elder_v1.safetensors`). Servant face model: training on the laptop, about 60 s a step (RAM-bound), done about 2026-12-20 evening. Both test sheets then run from the render queue (`q001-*-test-sheet`, `tools/test_sheet.sh`), then the light studies; you see the sheets before §11 is written.
