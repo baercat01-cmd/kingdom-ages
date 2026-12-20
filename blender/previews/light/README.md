@@ -55,3 +55,13 @@ Eevee for Ep 2 (Q-204 in `WORK-QUEUE.md`), when the GPU is free: `for s in mizpa
 - Gilgal storm (278, 283): a flat grey sky only; the dark over Moab is left to the AI pass.
 
 Eevee for Ep 3 (Q-309), when the GPU is free: `for s in gibeah_hill_of_god_ep03 gilead_jabesh_hook_ep03 ep03_new_sets_ep03; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done`
+
+## Episodes 4–6 (branch `claude/ep04-light`, 2026-12-20, Q-408)
+
+20 CPU Cycles frames of the hero cameras in `ep04_michmash_pass` (11) and `ep05_ep06_sets` (9), named `<file>_<camera>.jpg`; sun angles from the scripts' times of day.
+- The pass: in morning sun Bozez's chalk face is bright and Seneh is in shade, as the set file says (P2).
+- Night by the great stone (A2, A3): the fire lights the stone, the blood-dark ground and the faces round it; the altar sits at the edge of the light.
+- **Haze** (`+haze`, new): a pale bright sky and a softer sun, for the smithy's sea haze (S1, S2) and the Beth-horon road (R1). A world volume was tried first and blacked out these kilometre-scale sets, so depth haze, which thickens with distance, is left to the AI pass.
+- Weak: the dusk view toward Aijalon (A4) is a flat grey; the fall of the hills does not read in this light. The still needs a camera set higher, or the valley in the AI pass.
+
+Eevee for these (when the GPU is free): `for s in ep04_michmash_pass ep05_ep06_sets; do "C:/Users/baerc/Blender/blender-5.3.1-windows-x64/blender.exe" -b blender/sets/$s.blend --python blender/sets/_light_studies.py -- eevee; done`
