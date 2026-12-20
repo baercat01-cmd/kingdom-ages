@@ -28,9 +28,10 @@ Started 2026-12-19 (Q-401, branch `claude/ep04-script`). Same rules as Eps 1–3
 | E04-22 | **The last shot follows the set (F8):** torches leave the camp and stop on the brow of the northern crag (the set's outpost atop Bozez), boots at the lip; the armourbearer sets the shield edgewise between two rocks. No explanation of what he understands. | Decided; reversible. |
 | E04-23 | **Narration traded for scenes:** Saul gives the 13:2 deployment as orders; the road voice carries 13:4; a scout gives 13:17–18; 13:22 is a card alone; the smith's villain line, "It was the king", the two-year recap and "You can't miss him" are cut. Not taken from the review: cutting the narrator's 13:6 list (the text's own list over the hiding stays). | Decided; reversible. |
 | E04-24 | **Guide read of draft 2: 20:56** (20:22 with lines 10 % faster; cold open 0:48, Act 1 6:08, Act 2 5:52, Act 3 5:57, What's Real 2:09; spoken 6:18, narration 46 % including What's Real). Spoken time fell and picture rose, so the read is flat against draft 1. Ep 3's shot plan ran ~1 min over its read: likely ~22 on screen. The shot list (Q-404) settles it; if under 22, the room is one more of the seven days, not padding. Guide track `KingsData\tableread\ep04-d2\`. | Decided; reversible. |
+| E04-25 | **Q-404 picture plan for Draft 2.** 387 shots run 22:50 including 2:37 for What’s Real and the end card. Hold 13:8 for ten seconds over the road and 13:22 for twenty across the two belt views. Keep the sling’s return from Saul to Jonathan between G5 and G7 off screen. Use Michal’s lifespan age of two with the family eyes and dark hair, a simple scarlet tunic and no adult jewellery. Use the Q-406 stone and camp phases and the Look v2 finish. | Planned, reversible at picture lock. |
 
 ## Next (in `WORK-QUEUE.md`)
 
 - Fact pass and script-doctor pass: done (Q-405, `ep04-review-d1.md`); draft 2 applies them.
 - Sets: the Philistine smith's yard (`kit/smithy`), the Geba post on the gorge rim, the gorge crossing, Michmash camp (both sides of the gorge, `blender/terrain/michmash.blend`), the Beth-horon road; Gilgal reused (Ep 3).
-- Shot list after the draft settles.
+- Shot list done (Q-404, `ep04-shots.csv` and `ep04-shots-summary.md`). Camera gaps are in the shot notes.
