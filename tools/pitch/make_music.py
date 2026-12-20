@@ -1,7 +1,7 @@
 """Demo music for the composer pitch reel: Stable Audio 3 Small Music (same graph as ComfyUI's SA3 blueprint) through the running ComfyUI (its own queue keeps it to one GPU job).
 
   python tools/pitch/make_music.py [cue ...]
-Writes KingsData/pitch/music/<cue>_<seed>.flac. The cues follow seasons/season-1/ep01-music-spotting-v1.md.
+Writes KingsData/pitch/music/<cue>_<seed>.flac. Cues: see tools/pitch/build_pitch.py.
 ponytail: these are AI sketches to talk over with a composer, not the score; the real cues are written to picture lock.
 """
 import json, os, shutil, sys, time, urllib.request
@@ -13,15 +13,9 @@ MODEL = "stable_audio_3_small_music.safetensors"  # ACE-Step 1.5 was too big for
 BASE = "cinematic film score, instrumental, no vocals, no choir, no drum kit, no synth, ancient Near East, "
 
 # cue: (seconds, bpm, key, tags)
-CUES = {
-    "journey": (36, 96, "D major", BASE + "light plucked oud and lyre walking figure, soft frame drum, warm, forward, hopeful, "
-                "two travellers setting out at dawn, gentle strings underneath"),
-    "lamp": (20, 60, "A minor", BASE + "one high sustained violin note, ethereal, very quiet, night, a lamp flame, minimal, still, "
-             "almost silence"),
-    "golden": (36, 66, "F major", BASE + "warm strings and a soft oud, golden hour, bittersweet, slow, tender but unresolved, "
-               "ends on an open suspended chord"),
-    "stone_theme": (30, 66, "D major", BASE + "solo cello alone, quiet simple hymn-like melody, dawn, memory, tender, "
-                    "nostalgic, unaccompanied"),
+CUES = {  # v2: the new cold open (reading copy 7). v1's cues belonged to the old script and are retired.
+    "night_road": (30, 60, "D minor", BASE + "low sustained strings, a lone ney reed flute melody, slow, quiet, uneasy, "
+                   "night, men walking a long road under stars, grave and patient, sparse"),
 }
 SEEDS = (11, 23)
 

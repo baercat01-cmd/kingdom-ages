@@ -1,58 +1,59 @@
-"""Composer pitch reel: Episode 1 scenes that need music (and one that must stay dry), finished-look stills with slow
-moves cut to the guide voices, demo music underneath, title cards between.
+"""Composer pitch reel, v2: the new Episode 1 cold open (reading copy 7, O1-O2) at the village well, then the
+turn to the night road south where the narration and the score begin.
 
-  python tools/animatic/build_animatic.py --clean --only 01-116 01-121 pitch-farewell   (and the other SCENES segments)
-  python tools/pitch/make_music.py journey lamp golden stone_theme
-  python tools/pitch/build_pitch.py [seed]
-Writes KingsData/pitch/ep01-music-pitch-v1.mp4 (1280x720, 24 fps). Cues follow seasons/season-1/ep01-music-spotting-v1.md.
-ponytail: the animatic's grey-box pictures are swapped for the nearest finished-look stills by hand; not shot-accurate.
+  python tools/pitch/make_music.py night_road
+  python tools/pitch/build_pitch.py [seed] [A|B]     (A = bible-plan accent, B = light Levantine; neither is cast yet)
+Pictures: concept-art/ep01/slice/01-O0*-codex-v1.png. Voices: the A/B test reads in KingsData/voices/ab (tools/voices).
+Writes KingsData/pitch/ep01-coldopen-pitch-v2.mp4 (1280x720, 24 fps).
+v1 (old script and opening) is retired: KingsData/pitch/superseded-old-script (Cody, 2026-12-20).
+ponytail: O01b (the house) and O02 (the farmer at the well) have no stills yet; their lines play over the nearest still.
 """
-import os, sys
+import os, sys, wave
 import numpy as np, av
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 KD = "C:/Users/baerc/KingsData"
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-SEG, MUS, OUT = KD + "/animatic", KD + "/pitch/music", KD + "/pitch"
+SEG, MUS, OUT = KD + "/pitch/build", KD + "/pitch/music", KD + "/pitch"
 W, H, FPS, SR = 1280, 720, 24, 48000
 SEED = sys.argv[1] if len(sys.argv) > 1 else "11"
+VER = sys.argv[2] if len(sys.argv) > 2 else "A"
 F_BIG = ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 54)
 F_SMALL = ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 28)
+CO = REPO + "/concept-art/ep01/slice/01-"
+ROAD_CARD = SEG + "/card-road.png"
+VOICES = SEG + "/coldopen-voices-%s.wav" % VER
 
-SAUL, SERV, KISH = KD + "/codex/saul-chosen/finished-v2/", KD + "/codex/saul-servant/", KD + "/codex/kish-elder/"
-SAM, EPH, STONE = KD + "/look/samuel-v8-1250-scenes-v1/", KD + "/codex/ep01-sets/ephraim-elder/", KD + "/slice/partA/send/"
-ART = REPO + "/concept-art/ep01/"
+# (role, line number in the role's A/B file, at s) -- the lines of 01-O01-1 .. 01-O02-2 in script order
+LINES = [("landowner_man", 0, 6.0), ("daughter", 0, 8.6), ("landowner_man", 1, 11.6),
+         ("daughter", 1, 18.2), ("southern", 0, 22.2), ("landowner_man", 2, 24.8)]
+LENGTH = 49.0
 
-# (title, line, sound: animatic segments or one finished clip, pictures [(file, from s, to s)] or None for the clip's own,
-#  music [(cue, from s, to s, gain)], tail s)
+# (title, line, sound: segments, pictures [(file, from s, to s)], music [(cue, from s, to s, gain)], tail s)
 SCENES = [
-    ("Setting out", "Saul and the servant leave to find the lost donkeys.\nA warm walking theme: it comes back every time these two are on the road.",
-     ["pitch-farewell", "pitch-hills"],
-     [(KISH + "13-medium-speaking.png", 0, 5), (SERV + "13-medium-speaking.png", 5, 9.5), (SAUL + "19-speaking.png", 9.5, 16),
-      (SAUL + "14-medium-doorway.png", 16, 20), (SAUL + "12-full-walking.png", 20, 23.3),
-      (KD + "/renders/maps/ep01_map_05_saul_search.mp4", 23.3, 32), (SERV + "10-full-walking.png", 32, 39), (SAUL + "20-back-34.png", 39, 99)],
-     [("journey", 15.5, 49.0, 0.6)], 3.0),
-    ("The elders at Samuel's door", "No music here. The old man hears that his sons are corrupt.\n\"My sons.\" needs silence around it.",
-     [KD + "/renders/acting-test-01/acting-test-01.mp4"], None, [], 1.5),
-    ("Samuel's night", "One high note, as if it came from the lamp.\nIt is gone before God speaks, and God speaks on silence.",
-     ["pitch-lamp"],
-     [(ART + "codex-samuel-lamp-v2.png", 0, 6), (SAM + "02.png", 6, 12), (ART + "gemini-samuel-lamp-v2.png", 12, 20),
-      (SAM + "04.png", 20, 32), (SAM + "01.png", 32, 99)],
-     [("lamp", 0.0, 16.7, 0.5)], 2.0),
-    ("Go home", "The episode's one golden hour. Samuel sends the elders away with no answer.\nWarm, but it doesn't resolve.",
-     ["pitch-gate"],
-     [(SAM + "09.png", 0, 5), (SAM + "10.png", 5, 12), (EPH + "05-closeup-worried.png", 12, 17), (SAM + "11.png", 17, 21),
-      (EPH + "08-back-34.png", 21, 25), (SAM + "12.png", 25, 99)],
-     [("golden", 0.0, 33.0, 0.55)], 3.0),
-    ("The stone, years later", "The Mizpah stone: \"Hitherto hath the LORD helped us.\"\nThe episode's theme comes back, alone, on one instrument.",
-     ["pitch-stone"],
-     [(STONE + "01-163_walk_to_the_stone_codex.jpg", 0, 9), (STONE + "01-164_payoff_hand_and_face_codex.jpg", 9, 16),
-      (STONE + "01-001_opening_hand_codex.jpg", 16, 99)],
-     [("stone_theme", 0.0, 27.0, 0.55)], 4.0),
+    ("The well", "A farming village a day north of Beersheba. First light.\nNo music here: the cold open plays dry.\nThe score comes in when the road south begins.",
+     [VOICES],
+     [(CO + "O01-codex-v1.png", 0, 5.5), (CO + "O01-1-codex-v1.png", 5.5, 8.2), (CO + "O01-2-codex-v1.png", 8.2, 11.0),
+      (CO + "O01-1-codex-v1.png", 11.0, 13.6), (CO + "O01-4-codex-v1.png", 13.6, 21.2), (CO + "O02-3-codex-v1.png", 21.2, 33.0),
+      (ROAD_CARD, 33.0, 99)],
+     [("night_road", 26.0, LENGTH, 0.6)], 1.0),
 ]
-OPEN = [("Kings of Israel", "Episode 1 · scenes that need music\nearly pictures, demo music", 5),
-        ("", "Music is rare in this show.\nWhen it comes, it should mean something.", 5)]
-CLOSE = [("", "The pictures are early stills and tests.\nThe music is an AI sketch, made to talk over.\nThe themes aren't written yet.", 7)]
+OPEN = [("Give Us a King", "Episode 1 · the cold open\nearly stills, test voices, demo music", 5)]
+CLOSE = [("", "The pictures are early stills. The voices are tests, not cast.\nThe music is an AI sketch, made to talk over.\nNothing is written yet.", 7)]
+
+
+def ab_lines(role):
+    """The role's A/B test file split at its 0.8 s gaps -> [float32 line at SR]."""
+    with wave.open(KD + "/voices/ab/%s_%s.wav" % (role, VER)) as w:
+        sr, y = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    on = np.convolve(np.abs(y) / np.abs(y).max(), np.ones(sr // 50) / (sr // 50), "same") > 0.02
+    idx = np.flatnonzero(on)
+    cuts = np.flatnonzero(np.diff(idx) > 0.45 * sr)
+    out = []
+    for s, e in zip(np.r_[idx[0], idx[cuts + 1]], np.r_[idx[cuts], idx[-1]]):
+        seg = y[max(0, s - sr // 20):e + sr // 10]
+        out.append(np.interp(np.arange(0, len(seg), sr / SR), np.arange(len(seg)), seg).astype(np.float32))
+    return out
 
 
 def card(title, line):
@@ -119,6 +120,17 @@ def seg_path(s):
     return s if ":" in s else os.path.join(SEG, s + ".mp4")
 
 
+# the cold open's voice track and the road card
+os.makedirs(SEG, exist_ok=True)
+vt = np.zeros(int(LENGTH * SR), np.float32)
+for role, k, at in LINES:
+    ln = ab_lines(role)[k]
+    vt[int(at * SR):int(at * SR) + len(ln)] += ln
+with wave.open(VOICES, "w") as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((vt * 32767).astype(np.int16).tobytes())
+card("Before Israel had a king", "Night. The farmer and three old men set out on the road south.\n\n"
+     "\"About three thousand years ago, in the days of Samuel,\nIsrael had no king.\"").save(ROAD_CARD)
+
 # pass 1: sound, so both streams exist before the first packet is written
 plan, audio = [], []
 for t, l, s in OPEN:
@@ -152,7 +164,7 @@ mix = (mix / (np.abs(mix).max() + 1e-6) * 0.95).astype(np.float32)
 
 # pass 2: picture
 os.makedirs(OUT, exist_ok=True)
-dst = os.path.join(OUT, "ep01-music-pitch-v1.mp4")
+dst = os.path.join(OUT, "ep01-coldopen-pitch-v2.mp4")
 cont = av.open(dst, "w")
 vs = cont.add_stream("libx264", rate=FPS)
 vs.width, vs.height, vs.pix_fmt, vs.options = W, H, "yuv420p", {"crf": "19", "preset": "medium"}
