@@ -9,7 +9,7 @@ python "$R/tools/film_finish.py" $K/[0-2][0-9]-*.png --out $K/fin --look v2 >/de
 O=(); for f in "$R"/concept-art/ep01/{saul-ref-v6,kish-ref-v1,servant-ref-v1,samuel-ref-v8,jonathan-ref-v7}.png; do O+=("$f"); done
 for f in "$R"/concept-art/ep01/*-ref-v1.png; do case $(basename "$f") in david-*|jonathan-*|kish-*|saul-ref*|servant-*) continue;; esac; [[ $f == "$REF" ]] || O+=("$f"); done
 python "$R/tools/face_match.py" "$REF" $K/fin/*.png --others "${O[@]}" --csv $K/screen.csv 2>&1 | grep -v WARN
-tail -n +2 $K/screen.csv | while IFS=, read f s v; do n=${f%.png}
+tail -n +2 $K/screen.csv | while IFS=, read f s v; do v=${v%$'\r'}; n=${f%.png}
   keep=1; case $v in CLOSER*) keep=0;; FAIL) case $n in 04-*|07-*|08-*) ;; *) keep=0;; esac;; esac
   if [ $keep = 1 ]; then cp $K/fin/$f $DS/$f; awk -F"\t" -v n="$n" '$1==n{printf "%s",$2}' $K/captions.tsv > $DS/$n.txt
   else cp $K/fin/$f $EX/$f; echo "excluded $f $s $v"; fi; done
