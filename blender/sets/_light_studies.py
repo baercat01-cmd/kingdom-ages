@@ -115,6 +115,14 @@ SPECS = {
         ("J1_279_through_the_gate_by_torchlight", ["J_night_arrival"], "fires", 1),
         ("J2_280_jabesh_at_night_ews", ["J_night_arrival"], "fires", 1),
         ("J3_281_from_the_wall_at_dawn", ["J_dawn_army"], "day@75/3", 1)]),
+    # ---- Ep 3
+    "ep03_new_sets": (["B_bezek_muster", "B_brow_answer", "F_ford_chain", "G_gilgal_farewell", "T_threshing_floor"], [
+        ("B2_counting_by_tens", ["B_bezek_muster"], "day@180/70", 1),
+        ("B4_brow_answer_toward_gilead", ["B_brow_answer"], "day@75/15", 1),
+        ("F1_chain_across_the_ford", ["F_ford_chain"], "moon@250/25", 1),
+        ("G1_gilgal_ring_ws", ["G_gilgal_farewell"], "day@250/40", 1),
+        ("G2_samuel_from_the_people", ["G_gilgal_farewell"], "overcast@90/30", 1),
+        ("T1_threshing_floor_faces", ["T_threshing_floor"], "day@110/50", 1)]),
 }
 assert stem in SPECS, f"no light-study spec for {stem}"
 toggles, shots = SPECS[stem]
