@@ -5,7 +5,21 @@ This is filled in by the slice (`seasons/season-1/ep01-slice-v1.md`). Every scen
 Each step records the tool and model, the exact settings, what failed and why, the time and cost per shot, and how it was checked.
 
 ## 1. Voices
-*(not yet proven)*
+*In progress (2026-12-20). The accent A/B is with Cody; no voice is locked until he picks.*
+
+**The plan (levant-culture.md §21, Cody 2026-12-17):** one locked voice per speaking character, made once and reused for every line. Accents are a light flavour of the character's group (Southern, Ephraimite...), never an imitation. Narrator and GOD (V.O.) are Cody himself. Tool: `tools/voices/voices.py` (cast briefs, sample texts, line directions, all commands).
+
+**Steps, per character:** `design` makes 3 candidates from the cast brief (Qwen3-TTS VoiceDesign, about 15 s of in-character text) → Cody picks by ear → `lock` cuts it to the locked voice (10-20 s, `cast/<id>.wav`) → `perform` speaks each line from it (Chatterbox clone; exaggeration 0.4/0.7/1.0 × cfg 0.3/0.5, 2 seeds = 12 takes a line) and `direct` adds VoiceDesign takes with the line's direction → `screen` keeps takes whose words Whisper hears exactly and whose voice matches the locked one (cosine 0.80) → Cody picks by ear. **The human-guided route:** Cody (or someone he picks) acts the line on his phone (`seasons/season-1/ep01-guide-reads.md`, drop folder `OneDrive\Kings voice drop`), and `convert` turns it into the character's voice (ChatterboxVC), keeping the timing and feeling. Compare blind with the AI takes.
+
+**Accent A/B (Cody asked, 2026-12-19):** A = §21's English group texture, B = a light Levantine flavour, same lines, `abtest` (5 characters: Samuel, the Ephraim elder, the farmer, the girl at the well, the landowner's man). Every clip had exactly the right words (Whisper). Files: `tests/slice-01/voices-ab/`; candidates `tests/slice-01/voices-cast-candidates/` (c0 of each). The acting-test voices (Dec 18) used a Levantine accent wording that §21 rules out; they are superseded whichever way Cody picks.
+
+**Where it runs, and what failed:**
+- **The laptop (RTX 5060, 8 GB)** runs both tools on the GPU. Torch: the cu128 wheel download crawled (one 2 GB wheel at 0.6 MB/s), so copy torch 2.13.0+cu130 and torchaudio 2.11 from `ai-toolkit\venv` into each venv's site-packages (works on the 5060; Python 3.12), then pip the rest. Two venvs under `KingsData\voices\`: `tts-qwen` (transformers 4.57.3) and `tts-cb` (transformers 5.2.0, chatterbox-tts 0.1.7 `--no-deps`).
+- **The laptop's internet is the bottleneck.** About 0.75 MB/s alone, about 0.1 MB/s while another session uploads to a pod. The models are about 8 GB (Qwen 4.3 GB, Chatterbox's English files about 3 GB, Whisper small 0.5 GB). Download them once and keep `~/.cache/huggingface`; never start them while uploads run.
+- **On a pod it takes minutes:** venvs with `--system-site-packages` reuse the image's torch; downloads about 1 min; 30 design candidates plus 10 A/B clips in about 15 min on a 5090 (under 10 GB of VRAM, so it can share a training card between jobs). Cost: nothing extra on a card already paid for.
+- **Chatterbox needs `setuptools<81`:** its watermarker (resemble-perth) imports `pkg_resources`; without it `PerthImplicitWatermarker` is None and every generate fails.
+- **`hf download ResembleAI/chatterbox` pulls 13 GB** (multilingual models). Keep only `ve.*`, `t3_cfg.*`, `s3gen.safetensors`/`.pt`, `tokenizer.json`, `conds.pt`; on a shared pod it filled the disk to 96 % until pruned.
+- **Claude can't listen.** Takes are screened by Whisper words, duration and speaker similarity only; Cody picks every voice and take by ear.
 
 ## 2. Cameras and blocking
 *(not yet proven)*
