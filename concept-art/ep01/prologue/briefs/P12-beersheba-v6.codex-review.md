@@ -1,0 +1,17 @@
+# P12 v6 · Beersheba around 1040 BCE
+
+**Set — FIX.** Pull back to reveal the slope. Keep v5’s courtyard house and v11’s hearing ground, including the freestanding bench. The 30 m clearing, two 3.8 × 3 m rooms, pit and silo counts, fold and trees are staging choices (bible/sets/beersheba-open-place.md, E01-33). The cut goes to another village a day north at dawn (script v8, “The well”).
+
+**Bible — PASS.** Genesis 21:25–33 supports Abraham’s claim to have dug the well and his planting a tamarisk. Isaac’s servants report water in Genesis 26:25, 32–33. Neither identifies a surviving shaft. First Samuel 8:1–3 gives the judges and corruption but no venue or population. Keep the patriarchal steppe separate (opening-story-v1/eras-v1.md, O4–O5).
+
+**Historians — FIX.** Call this a southern settlement. Joshua 15:28 and 19:1–2 give tribal allotments, leaving contemporary control uncertain. Amos 5:5 describes later pilgrimage. Stratum VIII fits 1040 under [Herzog’s dating](https://deadseaquake.info/pdfs/Archeology%20incl%20Archeoseismicity/Encyclopedias/EAEHLS1.pdf#page=189) (NEAEHL, “Beersheba,” p. 169). Lehmann (Oxford Encyclopedia of the Bible and Archaeology, 2013, “Beersheba”) dates VIII later, so pits and huts alone remain possible.
+
+**Archaeology — FIX.** Fifteen to twenty households are plausible as conjecture only. No defensible maximum survives. For art direction, twenty mixed households is the furthest I’d extrapolate from [Herzog’s earlier estimate](https://cojs.org/beer-sheba-of-the-patriarchs/) for IX of twenty dwelling pits and ten granaries over roughly 2,500 m². His later account (p. 169) reports parts of seven pits and estimates twenty pits total, including storage. Some continued into VIII. Neither VIII’s extent nor spacing is known. Show scattered occupation across tens of metres on the southeast slope. Drop the hectare claim. The place file §2 offers only a household guess.
+
+One VIII foundation near the well permits reconstruction at 13.7 × 7.7 m including a large front court and one transverse rear room about 2.7 m deep. Show mudbrick on rough stone, with plausible mud plaster and flat beam, brush and earth roofing (Herzog above, bible/kit/pillared-house.md). Larger Tel Masos II had [pillared four-room houses](https://vilnay.kinneret.ac.il/wp-content/uploads/2022/01/Excavations-at-Tel-Masos-.pdf#page=6), including one 8.9 × 13.4 m. Avoid Beersheba VII’s later joined ring.
+
+**Context — FIX.** Remove the wadi wells. The excavated shaft lies on the eastern slope above the channel. Its original date is uncertain, possibly Iron I (Herzog above). Keep it offscreen. Omit cisterns without ruling them out. Radiating tracks and day-long journeys are guesses.
+
+**Real human life — FIX.** Replace the stone circle with bare beaten ground. Threshing is plausible (Ruth 3:2), paving unverified. Pit roofs, extra folds, fuel heaps and barley plots are conjecture. An oven beside a pit has a local IX precedent (p. 169).
+
+**Corrected prompt.** Descend for four seconds over pale spring steppe above two dry channels. Frame the whole low rise. Scatter three mudbrick courtyard homes with flat earthen rear roofs among huts and reused hollows on the southeast slope. Keep v11’s bench, rooms, silos, ash, fold and three tamarisks. A woman tends an oven while a herder leads goats past stacked fuel. No visible well, cistern, wall, gate, paving or altar. Look v2, sharp, matte, faint haze, no grain.
