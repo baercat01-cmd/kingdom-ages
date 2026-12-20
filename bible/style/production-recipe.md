@@ -5,7 +5,21 @@ This is filled in by the slice (`seasons/season-1/ep01-slice-v1.md`). Every scen
 Each step records the tool and model, the exact settings, what failed and why, the time and cost per shot, and how it was checked.
 
 ## 1. Voices
-*(not yet proven)*
+*In progress (2026-12-20). The accent A/B is with Cody; no voice is locked until he picks.*
+
+**The plan (levant-culture.md §21, Cody 2026-12-17):** one locked voice per speaking character, made once and reused for every line. Accents are a light flavour of the character's group (Southern, Ephraimite...), never an imitation. Narrator and GOD (V.O.) are Cody himself. Tool: `tools/voices/voices.py` (cast briefs, sample texts, line directions, all commands).
+
+**Steps, per character:** `design` makes 3 candidates from the cast brief (Qwen3-TTS VoiceDesign, about 15 s of in-character text) → Cody picks by ear → `lock` cuts it to the locked voice (10-20 s, `cast/<id>.wav`) → `perform` speaks each line from it (Chatterbox clone; exaggeration 0.4/0.7/1.0 × cfg 0.3/0.5, 2 seeds = 12 takes a line) and `direct` adds VoiceDesign takes with the line's direction → `screen` keeps takes whose words Whisper hears exactly and whose voice matches the locked one (cosine 0.80) → Cody picks by ear. **The human-guided route:** Cody (or someone he picks) acts the line on his phone (`seasons/season-1/ep01-guide-reads.md`, drop folder `OneDrive\Kings voice drop`), and `convert` turns it into the character's voice (ChatterboxVC), keeping the timing and feeling. Compare blind with the AI takes.
+
+**Accent A/B (Cody asked, 2026-12-19):** A = §21's English group texture, B = a light Levantine flavour, same lines, `abtest` (5 characters: Samuel, the Ephraim elder, the farmer, the girl at the well, the landowner's man). Every clip had exactly the right words (Whisper). Files: `tests/slice-01/voices-ab/`; candidates `tests/slice-01/voices-cast-candidates/` (c0 of each). The acting-test voices (Dec 18) used a Levantine accent wording that §21 rules out; they are superseded whichever way Cody picks.
+
+**Where it runs, and what failed:**
+- **The laptop (RTX 5060, 8 GB)** runs both tools on the GPU. Torch: the cu128 wheel download crawled (one 2 GB wheel at 0.6 MB/s), so copy torch 2.13.0+cu130 and torchaudio 2.11 from `ai-toolkit\venv` into each venv's site-packages (works on the 5060; Python 3.12), then pip the rest. Two venvs under `KingsData\voices\`: `tts-qwen` (transformers 4.57.3) and `tts-cb` (transformers 5.2.0, chatterbox-tts 0.1.7 `--no-deps`).
+- **The laptop's internet is the bottleneck.** About 0.75 MB/s alone, about 0.1 MB/s while another session uploads to a pod. The models are about 8 GB (Qwen 4.3 GB, Chatterbox's English files about 3 GB, Whisper small 0.5 GB). Download them once and keep `~/.cache/huggingface`; never start them while uploads run.
+- **On a pod it takes minutes:** venvs with `--system-site-packages` reuse the image's torch; downloads about 1 min; 30 design candidates plus 10 A/B clips in about 15 min on a 5090 (under 10 GB of VRAM, so it can share a training card between jobs). Cost: nothing extra on a card already paid for.
+- **Chatterbox needs `setuptools<81`:** its watermarker (resemble-perth) imports `pkg_resources`; without it `PerthImplicitWatermarker` is None and every generate fails.
+- **`hf download ResembleAI/chatterbox` pulls 13 GB** (multilingual models). Keep only `ve.*`, `t3_cfg.*`, `s3gen.safetensors`/`.pt`, `tokenizer.json`, `conds.pt`; on a shared pod it filled the disk to 96 % until pruned.
+- **Claude can't listen.** Takes are screened by Whisper words, duration and speaker similarity only; Cody picks every voice and take by ear.
 
 ## 2. Cameras and blocking
 *(not yet proven)*
@@ -59,7 +73,31 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 **Lesson for the next scene.** An animatic is only as useful as its cameras. In v1 the slice (01-122 to 01-135) shows just two real angles, because only `R4_back_of_crowd` and `R5_samuel_face` exist for it, plus the gate camera for 01-122. Finish step 2 (cameras and blocking) for a scene before cutting its animatic for approval, then re-run `--only` for that scene.
 
 ## 4. Stills: lead with a face model, carried-over face, crowd with no model
-*(not yet proven)*
+*In progress (slice Part A, 01-001 / 163 / 164, 2026-12-19). Not yet approved by Cody.*
+
+**Which route makes a final (Cody, 2026-12-20).** A trained character's final shots always use that character's face model. A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character (Samuel, the farmer) are tests, never finals. Tell Cody which route made every still you send him.
+
+**The gate: every still passes all of these before it goes to Cody.** Check at full size, side by side with the approved Look v2 references (`KingsData\codex\saul-chosen\finished-v2\`) and the character's reference portrait. One fail means regenerate.
+1. **Hair and beard:** soft, real hair with flyaways, thinning where the character is old (Samuel: thinning hair, a sparse beard). Fail: crisp, wiry, over-defined strands, a crunchy or too-thick beard. (Cody on 01-164: "the hair in his beard and hair on top of his head and just his skin... not the way it was done when we made the critiques to Saul".)
+2. **Skin:** matte and dry, natural unevenness, a faint haze, like a frame of video of a real actor. Fail: crispy or over-sharpened texture, a rash of dark spots, shine, or a render-like level of detail.
+3. **Cloth:** plain, loosely woven, undyed wool or linen with visible single threads. Fail: embossed, jacquard or patterned weave, terry towelling, fleece.
+4. **Surfaces:** stone, plaster and lichen irregular and natural. Fail: repeating scales, "popcorn", sequins, ringed or spiral hollows.
+5. **Props and set:** small open saucer clay lamps only, belts tied or knotted leather, wooden shutters on small square openings, flat clay roofs. Fail: a glass or metal lantern, a metal buckle, bars or glass in a window, tiled roofs, arches.
+6. **Hands:** one thumb and four fingers, and the character's hand marks where there is a hand sheet.
+7. **Less perfect (the standing rule, Cody 2026-12-20 on Saul v2: "a little too perfect... dirt, sweat, whatever, without retraining"):** the shot's wear from `continuity-wear.md`, plus visible pores, uneven sun-darkened skin, chapped lips, dust in the beard and neck creases, sweat-damp hair with frizz and broken strands, dirt under the nails, sweat-stained and dusty cloth; nothing clean or polished. Face model at about 0.7, flat and unflattering light, off-centre framing. Do not retrain for it.
+8. **Identity:** `tools/face_match.py` against the character's reference passes (0.45 or more), and no one else in the frame shares the face.
+9. **Finish:** `tools/film_finish.py` (v2) on every still before it is sent or animated. `tools/look.py` does it automatically; Codex stills get it by hand: `python tools/film_finish.py in.png --out DIR` (same file name in DIR; without --out it writes `<name>_film.png` beside the input).
+
+**Route 1: Codex image generation (no GPU, no rental).** `codex exec -m gpt-6.3-astra` with the images attached by `-i`, one run per folder, prompts in `tests/slice-01/codex-prompts/`. About 1 to 2 minutes per image; four run in parallel. Cost: Codex plan usage only (about 20 k tokens per image), no rental.
+- **What to attach:** the Look v2 style still (`style-v2.png`, style only), the character's locked reference (`concept-art/ep01/samuel-ref-v8.png`) and the Blender camera preview (`blender/previews/light/<set>_<camera>.jpg`) as a layout guide. Say in words what each image is for. The grey blockout steers the angle and placement well enough; it does not have to look like anything.
+- **Face:** Codex holds Samuel from the v8 reference without a LoRA: face_match 0.65 to 0.71 against v8 on four 01-164 stills (pass is 0.45).
+- **Start every prompt with:** "Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again." Without it, asked to change one thing in an image, Codex patched pixels in PowerShell and left a seam and a pasted block of sky (164 v2, rejected).
+- **To change one thing, regenerate the whole frame** with the old frame attached as the reference and a list of what to keep. That worked (164 v3: the stone made 1.6 m and narrow, the face kept).
+- **Scale:** say the size of props against the actor ("its top level with his eyes, no wider than his shoulders"). Left alone, Codex made the 1.6 m standing stone a 2.5 m menhir.
+- **Hands (Cody, 2026-12-19: "the hand almost looks too uniform and perfect"):** AI hands come out like a hand model's, even and clean. Give each lead a **hand sheet** of fixed marks (Samuel's: `tests/slice-01/samuel-hand-sheet.txt`: arthritic knuckles, a crooked little finger, a split thumbnail, earth under the nails, an old scar, a raised vein) and paste it into every prompt that shows the hand. Make the macro first and attach it to the wider shots, so the marks carry over. Written as a list of marks, it can overshoot into a deformity (001 v2a); ask for "a real old farmer's hand, not a medical deformity".
+- **Texture faults to check at full size:** repeating scales or "popcorn" on stone and lichen, and ringed or spiral hollows. Name the fault in the prompt ("no repeating texture, no scales") when regenerating.
+- **Which hand:** "the back of the right hand to camera puts the thumb on the left". State the hand and the side of the thumb, and keep it the same in every shot of the match.
+
 
 ## 5. Motion and lip sync
 *(not yet proven)*
