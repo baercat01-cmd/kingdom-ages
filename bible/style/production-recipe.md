@@ -75,6 +75,8 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 ## 4. Stills: lead with a face model, carried-over face, crowd with no model
 *In progress (slice Part A, 01-001 / 163 / 164, 2026-12-19). Not yet approved by Cody.*
 
+**Every place is built from its set file (2026-12-20).** Before prompting any place, even a wide or aerial, read its `bible/sets/` file (and `opening-story-v1/eras-v1.md` for the prologue eras) and copy its look line and its avoid list into the prompt; where a Blender plan exists, check the result against it. Cody caught a walled Beersheba written from memory; Ep 1 Beersheba is unwalled (Stratum VIII).
+
 **Which route makes a final (Cody, 2026-12-20).** A trained character's final shots always use that character's face model. A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character (Samuel, the farmer) are tests, never finals. Tell Cody which route made every still you send him.
 
 **The gate: every still passes all of these before it goes to Cody.** Check at full size, side by side with the approved Look v2 references (`KingsData\codex\saul-chosen\finished-v2\`) and the character's reference portrait. One fail means regenerate.
