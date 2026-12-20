@@ -181,6 +181,12 @@ for k, (x, n) in enumerate([(100, -55), (70, -40), (120, -62)]):
     beast("donkey", x, n, 160, f"Donkey with sheaves {k}"); sheaves(f"Load on donkey {k}", x - .3, n + .4, 2)
     person(f"Man leading donkey {k}", x - 1.5, n + .5, 160)
 
+# O15 establishing, re-framed (v12's was too far: the village a strip behind an empty field): a crane-height wide from
+# the south-west, the threshing floors and the road north in the left third, the village filling the middle
+est = bpy.data.objects["O15-establishing"]
+e, t = Vector((-105, -115, 34)), Vector((-8, 2, 0))
+est.location = e; est.rotation_euler = (t - e).to_track_quat("-Z", "Y").to_euler(); est.data.lens = 30
+
 # ------------------------------------------------------------------ checks (same two as v11/v12)
 bpy.context.view_layer.update()
 
