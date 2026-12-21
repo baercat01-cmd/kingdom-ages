@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Pick Samuel's voice.** `KingsData\voices\samuel-test\t2\Samuel voice A.mp3`, `B` and `C` (sent in chat), beside your own read. Answer: which one sounds like Samuel, or none. Unblocks: locking Samuel's voice and converting all his Episode 1 lines (E01-70).
+- 2026-12-20 **Samuel: who could perform him?** Is there an older man (60s or 70s) near you who could read Samuel's lines into a phone? Answer: a yes and who, or no. Unblocks: Samuel with a real old man's delivery, the free route most likely to sound human (E01-73).
 
 ## Answered and older items
 
@@ -14,6 +14,7 @@ Read this first. Each line says what to look at, what to answer, and what moves 
 
 | Added | Item | Where | Why it needs you |
 |---|---|---|---|
+| 2026-12-20 | **Samuel test 2 voices A, B, C: rejected** ("I do not like any one of those", E01-73) | `KingsData\voices\samuel-test\t2\` | Done. |
 | 2026-12-20 | **Samuel test voice 1: rejected** ("does not sound like Samuel at all", E01-68) | `KingsData\voices\samuel-test\` | Done. |
 | 2026-12-20 | **Voice approach: decided for Cody** (he handed it over; E01-61): human performance plus voice conversion, free on the laptop | DECISIONS.md | Done. |
 | 2026-12-20 | **Beersheba v12 layout: approved** (handed over; E01-60) | `blender/previews/beersheba_v12_Plan-village-labelled.jpg` | Done. |

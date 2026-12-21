@@ -9,7 +9,7 @@ src=$1; out=$2; shift 2
 cd $V/seed-vc
 for t in "$@"; do
   n=$(basename "$t" .wav)
-  ../vc-seed/Scripts/python.exe inference.py --source "$src" --target "$t" --output "$out/$n" \
+  ../vc-seed/Scripts/python.exe "$(dirname "$0")/seedvc_run.py" --source "$src" --target "$t" --output "$out/$n" \
       --diffusion-steps 40 --inference-cfg-rate 0.7 || echo "FAILED $n"
 done
 ls -R "$out"
