@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Samuel: who could perform him?** Is there an older man (60s or 70s) near you who could read Samuel's lines into a phone? Answer: a yes and who, or no. Unblocks: Samuel with a real old man's delivery, the free route most likely to sound human (E01-73).
+- 2026-12-20 **Samuel test 3 (coming).** Aged and old-man versions of the ways-of-the-king speech, made free on the laptop (E01-74); they'll be sent in chat as MP3s. Answer: which, if any, sounds like Samuel. Unblocks: locking Samuel's voice. No older reader needed.
 
 ## Answered and older items
 
