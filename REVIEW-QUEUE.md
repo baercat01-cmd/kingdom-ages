@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-20 **Samuel test 3 (coming).** Aged and old-man versions of the ways-of-the-king speech, made free on the laptop (E01-74); they'll be sent in chat as MP3s. Answer: which, if any, sounds like Samuel. Unblocks: locking Samuel's voice. No older reader needed.
+- 2026-12-20 **Pick Samuel's voice (test 3).** `KingsData\voices\samuel-test\t3\Samuel 1` to `Samuel 4` (MP3s, sent in chat): 1 and 2 are your read aged and converted, 3 and 4 are computer readings in real old men's voices. Answer: which sounds like Samuel, or none. Unblocks: locking Samuel's voice and making all his Episode 1 lines (E01-74).
 
 ## Answered and older items
 
