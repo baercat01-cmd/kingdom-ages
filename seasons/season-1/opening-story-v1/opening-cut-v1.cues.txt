@@ -1,0 +1,26 @@
+# Opening cut v1: seconds in prologue-take1-clean.wav (raw take minus 4.0 s), then the picture.
+# Cue times are the word starts from take1-words.json (faster_whisper small.en) less 4.0 s, a beat early.
+   0.00  concept-art/ep01/prologue/P01-book-codex-v2.png
+   5.00  concept-art/ep01/prologue/P01-page-codex-v2.png
+  15.40  concept-art/ep01/prologue/P02-land-codex-v2.png
+  19.50  concept-art/ep01/prologue/P03-abraham-walk-codex-v1.png
+  23.00  concept-art/ep01/prologue/P03-stars-codex-v1.png
+  39.00  concept-art/ep01/prologue/P04-ishmael-codex-v2.png
+  46.00  concept-art/ep01/prologue/P04-isaac-codex-v1.png
+  50.70  concept-art/ep01/prologue/P04-lambs-codex-v2.png
+  67.30  concept-art/ep01/prologue/P05-jabbok-codex-v1.png
+  87.70  concept-art/ep01/prologue/P05-camp-codex-v2.png
+  93.50  concept-art/ep01/prologue/P06-pit-codex-v2.png
+ 100.20  concept-art/ep01/prologue/P06-embrace-codex-v6.png
+ 110.80  concept-art/ep01/prologue/P07-bricks-codex-v1.png
+ 123.80  concept-art/ep01/prologue/P08-passover-codex-v2.png
+ 128.60  concept-art/ep01/prologue/P08-sea-codex-v2.png
+ 132.50  concept-art/ep01/prologue/P09-sinai-codex-v2.png
+ 136.00  concept-art/ep01/prologue/P09-manna-codex-v2.png
+ 139.00  concept-art/ep01/prologue/P09-jordan-codex-v5.png
+ 145.50  concept-art/ep01/prologue/P09-stone-codex-v1.png
+ 153.70  concept-art/ep01/prologue/P10-midian-codex-v2.png
+ 160.60  concept-art/ep01/prologue/P10-deborah-codex-v1.png
+ 166.20  concept-art/ep01/prologue/P10-gideon-codex-v3.png
+ 173.60  CARD:Samuel|(from his face model; being made)
+ 178.40  blender/previews/look_v14/beersheba_v14_P12-aerial-b.jpg
