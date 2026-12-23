@@ -6,6 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
+- 2026-12-22 **OK two free downloads for smooth 720p motion?** (1) Wan 2.2 TI2V-5B (`wan2.2_ti2v_5B_fp16.safetensors`, about 10 GB) and its VAE (`wan2.2_vae.safetensors`, about 1.4 GB) from Comfy-Org on Hugging Face; (2) the ComfyUI-Frame-Interpolation node from GitHub (Fannovel16) with its RIFE weights (tens of MB). Free; 65 GB free on C:. Answer: yes or no. Unblocks: remaking P03 and P05 to your bar (E01-75: 720p, no grain, 24 fps, moving camera, natural physics). Without them, the fallback is the 14B model already installed, much slower and harder to get to 720p.
 - 2026-12-20 **Pick Samuel's voice (test 3).** `KingsData\voices\samuel-test\t3\Samuel 1` to `Samuel 4` (MP3s, sent in chat): 1 and 2 are your read aged and converted, 3 and 4 are computer readings in real old men's voices. Answer: which sounds like Samuel, or none. Unblocks: locking Samuel's voice and making all his Episode 1 lines (E01-74).
 
 ## Answered and older items

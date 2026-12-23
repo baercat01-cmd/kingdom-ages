@@ -103,7 +103,7 @@ $nextGpu = $pending | Where-Object { $_.gpu } | Select-Object -First 1
 $nextCpu = $pending | Where-Object { -not $_.gpu } | Select-Object -First 1
 # Picture and clip jobs talk to ComfyUI on 127.0.0.1:8188; start it (detached) when one is next and it is down, and wait for the next tick.
 # ponytail: pattern names today's ComfyUI callers; add one when a new script uses ComfyUI.
-$comfyPattern = 'look\.py|model_test\.sh|prologue-sample'
+$comfyPattern = 'look\.py|model_test\.sh|prologue-sample|beersheba-look|prologue-motion'
 $comfyUp = { try { $c = New-Object Net.Sockets.TcpClient; $c.Connect('127.0.0.1', 8188); $c.Close(); $true } catch { $false } }
 if ($nextGpu -and $nextGpu.command -match $comfyPattern -and -not (& $comfyUp)) {
     $cp = 'C:\Users\baerc\ComfyUI\ComfyUI_windows_portable'
