@@ -80,6 +80,12 @@ def reserve(s, take):
     write(event="reserve", shot=s["id"], version=s["version"], take=take, cents=cost)
 
 
+def sent_takes(s):
+    """Takes not to send again. A take Meta turned away (4xx: no job was made) may be sent again, but it is reserved, and counted, again."""
+    last = {e["take"]: e for e in ledger() if e.get("shot") == s["id"] and e.get("version") == s["version"]}
+    return {t for t, e in last.items() if not (e["event"] == "refused" and 400 <= e["status"] < 500)}
+
+
 class Lock:
     """One maker at a time, so two can't both spend the last dollar."""
     def __enter__(self):
@@ -289,7 +295,7 @@ def make(shot_id):
         if said.exists() and said.read_text(encoding="utf-8") != prompt(s):
             sys.exit("The shot file changed after this version was sent. Raise `version` to make new takes.")
         said.write_text(prompt(s), encoding="utf-8")
-        have = {e["take"] for e in ledger() if e["event"] == "reserve" and e["shot"] == s["id"] and e["version"] == s["version"]}
+        have = sent_takes(s)
         for take in range(1, s["takes"] + 1):
             if take not in have:
                 submit(s, take)
@@ -355,7 +361,11 @@ def selftest():
     R.ok, R.status_code = False, 400      # a refused take still counts
     try: submit(s, 3)
     except SystemExit: pass
-    assert spent() == 192
+    assert spent() == 192 and sent_takes(s) == {1, 2}      # ...and may be sent again
+    R.status_code = 500                   # a server error may still have made a job: never send it again
+    try: submit(s, 3)
+    except SystemExit: pass
+    assert spent() == 256 and sent_takes(s) == {1, 2, 3}
     with Lock():
         try:
             with Lock(): raise AssertionError("two makers at once")
