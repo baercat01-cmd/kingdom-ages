@@ -165,6 +165,12 @@ Average shot length (ASL) targets by scene type:
 
 ### 2.10 Not too sharp: a filmic image
 
+**Motion review for every episode.** Preserve the original rendered frames. Compare the source, the frame-rate conversion and the final encoded cut at normal speed and frame by frame around contact, occlusion and head turns. Check hair against sky, noses against walls, finger gaps, moving cloth and background walkers. Watch for regular ripples in hair, doubled silhouettes, blocks and repeated poses. Reject broken anatomy or unstable detail before softening. A defect visible in the source calls for a different take, shorter edit or rerender. A defect introduced during conversion calls for changing that pass. Check shots separately so filtering never crosses a cut.
+
+The Beersheba test caught a split hand during withdrawal and a ragged profile after interpolation. A native-rate review is useful to isolate that failure. For fast inserts, cut into movement and out on release when the story allows. For delivery, prefer genuine frames at the timeline rate where available. Compare the conversion below against the original. Avoid adding blur twice.
+
+[Directional finish](../../tools/motion_finish.py) is an optional test for over-sharp native footage. **Test only:** Look v2 (9.8) keeps final images sharp, with no softening blur. It uses only the current frame’s colors, limits blur at uncertain edges and adds gentle optical softness. Use one call per shot. [Motion review](../../tools/motion_review.py) checks timing, flags near repeats and makes inspection strips. It cannot certify fingers, skin, lips or acting. Save a passing comparison with the take, frame rate, cut boundaries, finish settings and remaining issues before adopting defaults.
+
 The AI look is too crisp: every hair, stone and pore at the same razor sharpness, then made worse by upscaler "crunch". Film is softer, and that softness reads as real and expensive.
 
 - **In prompts:** "soft natural lens rendering, gentle focus falloff, 35mm film". **Never** write "ultra sharp", "8k", "hyperdetailed", "highly detailed", "sharp focus" or "masterpiece".
