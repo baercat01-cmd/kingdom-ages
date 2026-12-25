@@ -42,7 +42,10 @@ if ($Run) {
     Add-Content $out "===== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  exit $code"
     Remove-Item "$Q\running\$name.pid" -ErrorAction SilentlyContinue
     $tail = Get-Content $out -Tail 200 | Out-String
-    if ($j.retry_on -and $tail -match $j.retry_on) { Move-Job $Run 'jobs'; Log "$name back in the queue (output matched '$($j.retry_on)')" }
+    # A job that keeps sending itself back blocks everything behind it (one did for six days, 1,400 tries): 12 tries, then it's out.
+    $tries = @(Select-String -Path $out -Pattern '^===== .* start:').Count
+    if ($j.retry_on -and $tail -match $j.retry_on -and $tries -ge 12) { Move-Job $Run 'failed'; Log "$name GAVE UP after $tries tries (output matched '$($j.retry_on)'; see log\$name.log)" }
+    elseif ($j.retry_on -and $tail -match $j.retry_on) { Move-Job $Run 'jobs'; Log "$name back in the queue (output matched '$($j.retry_on)')" }
     elseif ($code -eq 0) { Move-Job $Run 'done'; Log "$name done" }
     else { Move-Job $Run 'failed'; Log "$name FAILED, exit $code (see log\$name.log)" }
     exit

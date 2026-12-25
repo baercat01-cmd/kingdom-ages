@@ -2,7 +2,7 @@
 
 Every Claude and Codex session reads this file before doing any Episode 1 work. It names the one file of record for each thing. Anything not listed here, or listed as superseded, is history. Don't build from it. When a decision changes something here, update this file **in the same commit** (rules: `CLAUDE.md`, "Keep decisions in one place").
 
-Last updated 2026-12-20 by the Ep 1 slice lead.
+Last updated 2026-12-25 (E01-76, the shot system).
 
 ## Story
 - **Script of record:** `seasons/season-1/ep01-review-v8/script.md` (reading copy 8). Reading copy 7 plus the new opening (E01-52).
@@ -33,6 +33,12 @@ Last updated 2026-12-20 by the Ep 1 slice lead.
 
 - **Every still passes the gate in `production-recipe.md` §4 before Cody sees it** (hair and beard soft, skin matte, plain cloth, natural surfaces, period props, hands, the "less perfect" rule, face_match, film_finish v2). **Less perfect** is a standing rule for every character (Cody, 2026-12-20): wear, dust, sweat and dirt in the prompt, face model at about 0.7, flat light; never a retrain for it.
 - **Every final shot of a trained character uses that character's face model** (Cody, 2026-12-20). A reference-only character is made from their fixed portrait by reference edit. Codex-only stills of a trained character are tests, never finals.
+
+## Motion (E01-76, Cody, 2026-12-25)
+- **Method of record:** `tools/shots/shot.py` with the shot files in `seasons/season-1/shots/`; `production-recipe.md` §5. A paid online model makes the clips, not the laptop.
+- **Now:** the two-shot test, `P03-abraham-walk` and `P05-jabbok`, capped at $5. It waits for Cody's Meta key. Nothing else is paid for until he has judged those two clips.
+- Superseded: remaking P03 and P05 on the laptop (E01-75's last line) and the Wan TI2V-5B and frame-interpolation downloads. The quality bar in E01-75 stands.
+- **On hold until the test is judged:** the Samuel voice pick (test 3). The same model takes voice samples, so his voice may be tried there next.
 
 ## Spending rule (Cody, 2026-12-20)
 "I am not going to render anything, spend that much money on anything until, uh, like, I know what I'm getting, and that is verified, and, like, it's what I deem correct." No rented card, paid service or big render batch is proposed until Cody has seen and approved a finished sample of exactly that output, made for free on the laptop first where possible. Ask for spend only with that approved sample in hand.

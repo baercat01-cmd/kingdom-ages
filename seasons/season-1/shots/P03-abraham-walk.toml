@@ -1,0 +1,39 @@
+# Prologue beat 3, Genesis 12:4-6. Brief: concept-art/ep01/prologue/briefs/P03-abraham-walk.md. Still approved by Cody (E01-67, 2026-12-20).
+id = "P03-abraham-walk"
+version = 1
+seconds = 8
+takes = 3
+never = "The old man's face turned to the camera; camels; anything modern; a walker or animal melting into another; everyone walking in step."
+physics = "Real weight and an unhurried walking pace of about 1.2 metres a second. Every foot plants on the ground and pushes off it. People and animals each keep their own rhythm. Wool swings a moment behind the body. Dust rises from the hooves and drifts slowly left."
+look = "A clear, clean frame from a real film shot on location at dawn: low pale-gold sun, long shadows, matte skin and cloth, plain undyed wool, a faint haze of dust in the air, muted natural colour, crisp detail."
+sound = "Hooves and sandals on dry earth, sheep and goats calling, a light wind, the creak of loaded donkeys. No speech. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P03-abraham-walk-codex-v1.png"
+role = "the opening frame. The clip opens directly on it, and its people, animals, clothes, land and light stay the same."
+
+[camera]
+lens_mm = 35
+height_m = 1.5
+move = "The camera travels smoothly to the right beside the household at walking pace, about 8 metres in 8 seconds, and rises steadily to 2.5 metres, so the grass close to the lens slides past quickly and the far hills slowly. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The old man with the white beard walks away ahead of his household, seen from behind, planting his staff on every second step. The woman behind him carries the small child on her hip, and the little boy walks beside her."
+[[beats]]
+from = 3
+to = 6
+action = "The sheep and goats jostle and trot to keep up. The loaded donkeys plod with their heads nodding. The boy among the goats glances down at them and walks on."
+[[beats]]
+from = 6
+to = 8
+action = "A light wind lifts the old man's mantle. As the camera rises, more of the long line of people and flocks shows behind them in the dust, and the small walled town stays far off on its hill."
+
+[checks]
+set = "Open steppe at dawn, no Blender set; the approved still fixes the place."
+bible = "Gen 12:4-6: Abram leaves with Sarai, Lot, their goods and their people. Gen 13:2: rich in flocks."
+historians = "A herding household moving between steppe and hill country; no date claimed."
+archaeology = "Beni Hasan painting (about 1890 BCE): donkeys with loads and children, sandals, no camels. A small walled Bronze Age town far off."
+context = "One day's stage on a long move, not a march; early light, dry ground."
+human_life = "They are one household and know each other. They watch the ground and the animals; nobody looks at the camera; children tire and drift."

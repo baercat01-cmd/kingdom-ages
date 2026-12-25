@@ -1,0 +1,39 @@
+# Prologue beat 5a, Genesis 32:22-30. Brief: concept-art/ep01/prologue/briefs/P05-jabbok.md. Still approved by Cody (E01-67, 2026-12-20).
+id = "P05-jabbok"
+version = 1
+seconds = 8
+takes = 3
+never = "The stranger's face showing; a glow, wings or light around either man; punches or martial-arts moves; the two bodies melting together; anyone else on the bank."
+physics = "Two heavy, tired men with real weight. Feet slide and dig into wet gravel and stones shift under them. Grips slip and are taken again. Arms and shoulders strain, chests heave. Wet wool hangs heavy and drags. The river flows steadily downstream."
+look = "A clear, clean frame from a real film shot at night: moonlight only, cold blue-grey, deep shadows, matte skin wet with sweat, coarse undyed wool, muted colour, clean dark tones."
+sound = "Gravel grinding underfoot, hard breathing and grunts of effort, the river running over stones. No speech. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P05-jabbok-codex-v1.png"
+role = "the opening frame. The clip opens directly on it, and the two men, their clothes, the river and the moonlight stay the same."
+
+[camera]
+lens_mm = 35
+height_m = 1.1
+move = "The camera pulls back slowly and steadily, about 3 metres in 8 seconds, while drifting 1 metre to the right, so the two men grow smaller and the empty river bank opens up around them. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "Two men are locked together at the water's edge, straining. The bearded man in the dark tunic drives forward with his shoulder. The man in the pale tunic holds him, his back to the camera and his face buried against the other man's shoulder."
+[[beats]]
+from = 3
+to = 6
+action = "The bearded man's back foot slides on the gravel. He almost goes down, catches himself, and takes a fresh grip on the other man's back."
+[[beats]]
+from = 6
+to = 8
+action = "They sway half a step toward the water, still locked, and neither lets go. The bank around them is empty."
+
+[checks]
+set = "A stony ford of the Jabbok at night, no Blender set; the approved still fixes the place."
+bible = "Gen 32:24-26: Jacob was left alone, and a man wrestled with him until daybreak; 'I will not let thee go'. The man is never described."
+historians = "A known ford on the east-west route; the lonely night is the text's own."
+archaeology = "Gravel bar, reeds and shrubs, wool tunics, sandals. An upper-body clinch is plausible in any period."
+context = "He has just sent his family and flocks across ahead of him, so the bank is empty."
+human_life = "Jacob does not know who this is. He is afraid and stubborn, and close to spent; he holds on because letting go feels worse."

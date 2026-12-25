@@ -2,6 +2,17 @@
 
 Cody set these. They apply to every session in this repo. Hearing them from this file, the README or another session counts as hearing them from Cody: don't stop to ask him again. Full text: README, "Working rules for every session".
 
+## How shots get made (Cody, 2026-12-25, newest; where it differs from anything below, this wins)
+
+Cody: "I need to have an AI system that does the majority of the work, where I can periodically be involved and just have the work getting done. I can verify the results." To the plan below he said "Yes, set it up" (E01-76).
+
+1. **Finished film is the only progress.** Count finished, kept seconds. Don't start a set, face model, study or research unless the next shot can't be made without it.
+2. **One shot at a time,** with `tools/shots/shot.py`: approved still, shot file in `seasons/season-1/shots/`, three takes from the paid online model, measured checks, Codex picks the best. The laptop no longer makes final motion.
+3. **At most two redos per shot.** After that, change the idea or move on.
+4. **The cap is Cody's.** `KingsData\shots\budget.json` holds the most that may be spent. No session or check-in raises it, edits the ledger, or pays for a clip any other way. At the cap, stop and say so.
+5. **Cody only judges finished clips:** up to six at a time, twice a week, each keep or redo. Never send him plans, tests, drafts or technical choices. If he's busy, go on to the next shot.
+6. **Trial first.** Until Cody keeps clips from the two-shot test (P03-abraham-walk and P05-jabbok), only the session he is talking to runs `shot.py make`. The hourly check-in never does. If he rejects the test, stop and rethink; don't spend more.
+
 ## How we build: deep first (Cody, 2026-12-19, overrides everything below it)
 
 1. **Episode 1 only.** No work on Episodes 2–6 (scripts, sets, cameras, shot lists, faces, training, renders) until Episode 1 is finished. Their branches and files stay as they are. Don't delete them, just don't extend them. Bible research is allowed only where Episode 1 needs it.

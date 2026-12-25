@@ -187,12 +187,12 @@ toggles = toggles or sorted({c for _, show, _, _ in shots for c in show})
 sc = bpy.context.scene
 
 
-def gpu_idle():
+def gpu_idle(rendering=False):  # once we render, the load is our own: only the memory says whether someone else moved in
     try:
         q = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used,memory.total",
                             "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=10).stdout
         util, used, total = (float(v) for v in q.split(",")[:3])
-        return util < 15 and total - used > 3000, f"GPU {util:.0f} % busy, {total - used:.0f} MB free"
+        return (rendering or util < 15) and total - used > 3000, f"GPU {util:.0f} % busy, {total - used:.0f} MB free"
     except Exception as e:  # no nvidia-smi: assume busy, stay on the safe side
         return False, f"GPU state unknown ({e})"
 
@@ -322,7 +322,7 @@ for cam, show, mode, frame in shots:
         print(f"DRY {stem} {cam}: show {show or 'all'}, light {mode}, frame {frame} -> {path}")
         continue
     if ENGINE == "eevee":
-        ok, why = gpu_idle()
+        ok, why = gpu_idle(rendering=True)
         if not ok:
             print(f"STOPPED before {cam}: {why}")
             break

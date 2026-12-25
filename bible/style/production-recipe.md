@@ -117,7 +117,21 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 
 
 ## 5. Motion and lip sync
-*(not yet proven)*
+*On trial (2026-12-25, E01-76). Proven only when Cody keeps the clips from the two-shot test. Lip sync is not tested yet.*
+
+**Tool:** `tools/shots/shot.py` (its header lists the commands). **Model:** Meta Muse Video 2, $0.08 a second with sound, 4 to 30 seconds, 1280x720 at 24 fps ([price](https://dev.meta.ai/docs/pricing-rate-limits), [guide](https://dev.meta.ai/docs/muse-video), [prompting](https://dev.meta.ai/docs/skills/muse-video-2-guide.md), read 2026-12-25).
+
+**How a shot file is written** (`seasons/season-1/shots/<id>.toml`):
+- The approved still is `@Image1` and the clip opens directly on it.
+- The camera is in numbers: lens, height, how far it travels and in how many seconds. It always moves (E01-75).
+- The action is in timed beats that fill the clip. About 8 to 10 seconds a clip works best.
+- Say what should be seen, not what shouldn't: naming an unwanted thing can make it appear. What must never happen goes in `never`, which only the judge reads.
+- All six pre-generation checks (§4) are answered in the file, or the tool refuses to run.
+- Never send a rough 3D draft as the look. Take the camera numbers from Blender and write them in the shot file.
+
+**Checks, in order.** Measured: 720p, 24 fps, no stutter, no heavy grain or shake, a camera that moves. Then Codex compares eight frames of each take with the approved still. Only its best passing take goes to `KingsData\shots\for-cody\`. Eight still frames can't show everything about movement, so the session also watches for what the measurements say.
+
+**Why the laptop stopped:** Wan 2.2 on 8 GB took about half an hour a clip and gave 832x480 at 16 fps. Cody rejected both clips (E01-75), and both fail the measured checks.
 
 ## 6. Picture lock
 *(not yet proven)*

@@ -68,6 +68,7 @@ We track the show like a produced series. Each department has a home in the repo
 
 ## Working rules for every session (Cody, 2026-12-18)
 
+- **How shots get made (Cody, 2026-12-25, newest):** finished clips first, one shot at a time with `tools/shots/shot.py`, under a cap only Cody raises. Full text: `CLAUDE.md`.
 - **Deep first (Cody, 2026-12-19, overrides the rules below):** Episode 1 only; one hard scene taken to final first (`seasons/season-1/ep01-slice-v1.md`); a fixed order per scene; at most four sessions; commit everything; reuse before remaking; reviews only of new images; GPU rentals in batches. Full text: `CLAUDE.md`, "How we build".
 
 - **Nothing that deletes, terminates, overwrites or spends money happens without Cody's explicit go in that moment.** That covers rented GPUs and their storage, files, accounts and purchases.
@@ -116,7 +117,7 @@ priority: 20             # lower runs first (default 50); trainings 10, renders 
 cwd: C:\Users\baerc\KingsData\wt-ep02-sets
 command: "C:\Users\baerc\Blender\blender-5.3.1-windows-x64\blender.exe" -b blender\sets\feast_hall.blend --python blender\sets\_light_studies.py -- eevee
 skip_if_exists: C:\path\to\final\output     # optional: counts as done without running
-retry_on: REFUSED:|STOPPED before           # optional: output matching this regex sends the job back to the queue
+retry_on: REFUSED:|STOPPED before           # optional: output matching this regex sends the job back to the queue (12 tries, then failed\)
 ```
 
 - `command` runs as one line of a `.cmd` file, so write it the way you would in cmd, with `%%` for a literal `%`.
