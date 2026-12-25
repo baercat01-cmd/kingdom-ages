@@ -16,6 +16,7 @@
 - **Laptop:** I've stopped my ComfyUI. The voice tools are installed in `KingsData\voices\` (the Chatterbox venv still needs `chatterbox-tts --no-deps` and `setuptools<81`). Downloads are only practical when no uploads are running.
 
 ## Where things stand
+- **Render queue (2026-12-25 18:28):** empty; no GPU work is ready (Q-002 light studies are in `held\`, Q-005 Gibeah test shots wait on laptop disk space, and final motion no longer runs on the laptop, E01-76).
 - **Format (locked):** immersive drama, light narration; dialogue is faithful everyday speech; God's words are a close literal rendering. See README charter, `bible/style/writing.md`.
 - **Scripts:** Ep 1 draft 7 (about 25 min), Ep 2 draft 7 (about 27 min, includes Mizpah). Shot lists: `seasons/season-1/ep01-shots.csv` (258 shots, 99 lip-sync) and `ep02-shots.csv`. Table reads are in `C:\Users\baerc\KingsData\tableread\`. Depth over runtime; the season can grow beyond 7 episodes.
 - **YouTube:** The Kingdom Ages (@thekingdomages), live, phone-verified. TikTok, Instagram and Facebook are not yet signed up (Cody).
