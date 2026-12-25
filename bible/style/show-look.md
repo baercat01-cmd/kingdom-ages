@@ -226,6 +226,8 @@ Cody's direction: smooth transitions between scenes. **A transition is planned i
 
 | Reference | Take |
 |---|---|
+| ***The Revenant* (2015): the main look target (E01-78)** | Natural light only, the camera moving with people at their height, weather, breath and dirt. Not its gore |
+| ***The Nativity Story* (2006): the daily-life target (E01-78)** | Work, food, animals and family filling the frame. Not its first-century dress or buildings |
 | *Lawrence of Arabia* (1962) | Scale: lone figures in vast land, patience, and one of cinema's most famous match cuts (the match blown out → desert sunrise) |
 | *Dune* (2021) and *Dune: Part Two* (2024) | A soft, filmic finish on a digital image; scale; silence before big moments; sound design carrying the story |
 | *The Assassination of Jesse James by the Coward Robert Ford* (2007) | Soft edges, lamp-lit interiors, melancholy holds, landscape passing behind people |

@@ -36,7 +36,7 @@ Last updated 2026-12-25 (E01-76, the shot system).
 
 ## Motion (E01-76, Cody, 2026-12-25)
 - **Method of record:** `tools/shots/shot.py` with the shot files in `seasons/season-1/shots/`; `production-recipe.md` §5. A paid online model makes the clips, not the laptop.
-- **Now:** the two-shot test, `P03-abraham-walk` and `P05-jabbok`, capped at $5. It waits for Cody's Meta key. Nothing else is paid for until he has judged those two clips.
+- **Now:** the two-shot test, `P03-abraham-walk` and `P05-jabbok`, capped at $5. The key and billing are set up; it waits for his yes to the two new stills (`P03-abraham-walk-codex-v3.png`, `P05-jabbok-codex-v3.png`). Look targets: *The Revenant* and *The Nativity Story* (E01-78). Nothing else is paid for until he has judged those two clips.
 - **Before an episode is paid for (E01-77, Cody, 2026-12-25):** he has seen the finished quality, talking faces included, and the episode has a believable way to pay for itself: "I will need it to pay off".
 - Superseded: remaking P03 and P05 on the laptop (E01-75's last line) and the Wan TI2V-5B and frame-interpolation downloads. The quality bar in E01-75 stands.
 - **On hold until the test is judged:** the Samuel voice pick (test 3). The same model takes voice samples, so his voice may be tried there next.

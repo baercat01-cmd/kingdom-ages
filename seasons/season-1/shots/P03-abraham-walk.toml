@@ -1,34 +1,35 @@
-# Prologue beat 3, Genesis 12:4-6. Brief: concept-art/ep01/prologue/briefs/P03-abraham-walk.md. Still approved by Cody (E01-67, 2026-12-20).
+# Prologue beat 3, Genesis 12:4-6. Brief: concept-art/ep01/prologue/briefs/P03-abraham-walk.md. New still, v3 (E01-78): WAITS FOR CODY'S YES.
+# version 2: version 1 was refused by Meta for missing billing, so no clip was ever made from it.
 id = "P03-abraham-walk"
-version = 1
+version = 2
 seconds = 8
 takes = 3
 never = "The old man's face turned to the camera; camels; anything modern; a walker or animal melting into another; everyone walking in step."
-physics = "Real weight and an unhurried walking pace of about 1.2 metres a second. Every foot plants on the ground and pushes off it. People and animals each keep their own rhythm. Wool swings a moment behind the body. Dust rises from the hooves and drifts slowly left."
-look = "A clear, clean frame from a real film shot on location at dawn: low pale-gold sun, long shadows, matte skin and cloth, plain undyed wool, a faint haze of dust in the air, muted natural colour, crisp detail."
-sound = "Hooves and sandals on dry earth, sheep and goats calling, a light wind, the creak of loaded donkeys. No speech. No music."
+physics = "Real weight and an unhurried walk. Every foot plants on the ground and pushes off it. People and animals each keep their own rhythm and get in each other's way. Wool swings a moment behind the body. Backlit dust rises from the hooves and drifts slowly."
+look = "A real live-action film shot on location just after sunrise with only natural light: low sun behind the people, most of them in soft shadow with a thin bright edge, deep focus falling off softly, quiet natural colour, real skin, hair and worn wool."
+sound = "Close, natural sound: hooves and sandals on stony ground, sheep and goats calling, a donkey snorting, creaking straps, a light wind. No speech. No music."
 
 [[references]]
-file = "concept-art/ep01/prologue/P03-abraham-walk-codex-v1.png"
+file = "concept-art/ep01/prologue/P03-abraham-walk-codex-v3.png"
 role = "the opening frame. The clip opens directly on it, and its people, animals, clothes, land and light stay the same."
 
 [camera]
-lens_mm = 35
-height_m = 1.5
-move = "The camera travels smoothly to the right beside the household at walking pace, about 8 metres in 8 seconds, and rises steadily to 2.5 metres, so the grass close to the lens slides past quickly and the far hills slowly. It never stops moving."
+lens_mm = 85
+height_m = 1.2
+move = "One smooth, continuous crane move. It starts low behind the backs of the sheep, glides forward and to the right with the walkers, about 5 metres in 8 seconds, and rises steadily to 3 metres, so the near animals slide past and drop out of the bottom of the frame and the open land ahead of the old man is revealed. It never stops moving."
 
 [[beats]]
 from = 0
 to = 3
-action = "The old man with the white beard walks away ahead of his household, seen from behind, planting his staff on every second step. The woman behind him carries the small child on her hip, and the little boy walks beside her."
+action = "The household walks away. The man in the pale tunic leans back on the halter until the stubborn donkey gives in and steps forward. The boy trots after the dark goat with his arm out."
 [[beats]]
 from = 3
 to = 6
-action = "The sheep and goats jostle and trot to keep up. The loaded donkeys plod with their heads nodding. The boy among the goats glances down at them and walks on."
+action = "The mother in the rust-red dress shifts the sleeping child higher on her shoulder without breaking step. Sheep push past each other's flanks. The old man ahead plants his staff and keeps his slow, stiff pace."
 [[beats]]
 from = 6
 to = 8
-action = "A light wind lifts the old man's mantle. As the camera rises, more of the long line of people and flocks shows behind them in the dust, and the small walled town stays far off on its hill."
+action = "The camera has risen above the flock. The old man walks on ahead of them all toward the empty land, and the small walled town stays far off on its hill."
 
 [checks]
 set = "Open steppe at dawn, no Blender set; the approved still fixes the place."

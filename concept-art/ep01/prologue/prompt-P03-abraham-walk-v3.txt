@@ -1,0 +1,18 @@
+# CHECK 1 set: open steppe at dawn, no Blender set. 2 Bible: Gen 12:4-6, 13:2, a rich household on the move with flocks and servants. 3 historians: herding household between steppe and hill country, undated. 4 archaeology: Beni Hasan, about 1890 BCE: loaded donkeys, wool, sandals, no camels; thin-coated hairy sheep and goats; small walled mudbrick town. 5 context: one ordinary day of a long move. 6 human life: one household that knows each other; they watch the ground and the animals, the old man leads, children tire, nobody looks at the camera.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: Abram leads his household across dry steppe in the first minutes after sunrise. Shot from far away on a 135 mm lens, camera at chest height, so distance is squeezed together. The old man, about 75, white-bearded, strong but stiff, walks away from us and to the right with a plain staff, in the middle distance and in sharp focus, his face turned away. Close behind him in loose overlapping clumps: a woman with a sleepy child on her hip, a servant hauling the halter of a stubborn loaded donkey, a boy trotting after a goat that has wandered off. Large soft out-of-focus backs of sheep and one goat pass close to the camera along the bottom of the frame. The low sun is behind them and to the left, so people are mostly in shadow with a thin bright edge, and the dust they raise is lit from behind. Pale plain sky, bare hills, and very small and hazy on a far rise, a low walled mudbrick town. About twelve people and thirty animals. Sheep are lean, hairy, long-eared, fat-tailed and dirty.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

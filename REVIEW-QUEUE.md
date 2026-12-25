@@ -6,7 +6,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-25 **Create a Meta developer account, add billing, and save its key on the laptop.** Unblocks: the two-shot test (Abraham walking, the Jabbok), capped at $5. Nothing to judge until those two clips are ready.
+- 2026-12-25 **Do these two look like a real film?** `concept-art/ep01/prologue/P03-abraham-walk-codex-v3.png` and `P05-jabbok-codex-v3.png`. Answer yes, or say what looks fake. A yes starts the paid test (about $4, inside the $5 cap).
 
 ## Answered and older items
 
