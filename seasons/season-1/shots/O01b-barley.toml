@@ -1,0 +1,42 @@
+# The well scene (E01-30; E01-91).
+id = "O01b-barley"
+version = 1
+seconds = 4
+takes = 1
+uses = ["farmer_yard", "early_sun"]
+never = "A face, coins, silver. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Natural sound only, no voices, no music: dry grain pouring onto cloth, a hand brushing the jar's rim."
+
+[[references]]
+file = "concept-art/ep01/slice/O01b-barley-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 0.9
+move = "One very slow, perfectly smooth push straight in at one constant speed, about 15 centimetres in all. No shake."
+
+[[beats]]
+from = 0
+to = 4
+action = "The two weathered hands lift a double handful of barley grain out of the jar and let it pour into the cloth lying open on the floor beside it. Some grains slip between the fingers. The hands stop for a moment, then draw the corners of the cloth together."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "he stops for a moment because this is food, and he is about to pay it for his own water."
+
+[story]
+line = "(no words)"
+before = "\"They want something for the water.\""
+shows = "He takes barley from the family's own store."
+after = "He hands it over at the well."
+
+[still]
+like = ["blender/previews/light/farmer_village_well_V9_O1b_barley_jar.jpg"]
+shot = "The plain grey 3D view gives the layout only: a dark room, one hard shaft of low sun through the door falling on the storage jar. 65 mm lens, close and low, no face in frame. Inside the dark house one shaft of low warm sun falls on the wide mouth of a big rough clay storage jar set in the earth floor and on a square of undyed wool cloth lying open beside it. Two big-knuckled, cracked, sun-dark working man's hands, forearms bare, oatmeal wool sleeve ends at the elbow, are cupped just above the jar's mouth full of pale brown barley grain; a small heap already lies on the cloth. Dust hangs in the light. Exactly two hands, five fingers each."

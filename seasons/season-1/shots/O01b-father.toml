@@ -1,0 +1,43 @@
+# The well scene (E01-30; E01-91).
+id = "O01b-father"
+version = 2
+seconds = 5
+takes = 1
+uses = ["well_farmer", "farmer_yard", "early_sun"]
+never = "Anyone else entering the picture, a jar, a second person's hand or clothing. Speaking, his mouth opening, his face changing, looking into the camera. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Natural sound only, no voices, no music: a rope creaking in dry hands, then stillness, faint air, a far goat."
+
+[[references]]
+file = "concept-art/ep01/slice/O01b-father-model-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 1.1
+move = "One very slow, perfectly smooth push straight in at one constant speed, about 25 centimetres in all. His whole head stays inside the frame. No shake."
+
+[[beats]]
+from = 0
+to = 2
+action = "The farmer, alone, works at the rope in his hands, eyes down."
+
+[[beats]]
+from = 2
+to = 5
+action = "He looks up to the left of the camera and keeps looking there. His hands stop. His brow tightens a little: something is wrong. His mouth stays closed. He is the only person seen from the first frame to the last."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "he hears from her step that she is back too soon."
+
+[story]
+line = "(no words)"
+before = "She walks home with the jar empty."
+shows = "Her father looks up and sees that something is wrong."
+after = "\"They want something for the water.\""

@@ -1,0 +1,52 @@
+# The well scene (E01-30; E01-91).
+id = "O01b-girl"
+version = 1
+seconds = 5
+takes = 1
+uses = ["well_girl", "farmer_yard", "early_sun"]
+never = "Anyone else talking. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air. Lips, jaw and throat move exactly with the words and are still when silent."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Clear, close voice recorded on set, plain natural English, no strong accent, nobody acting big. The girl has a real ten-year-old's clear, quiet voice, puzzled, not cute. Faint morning air, one far goat. No music. The only words spoken are the line given."
+
+[[references]]
+file = "concept-art/ep01/slice/O01b-girl-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 1.0
+move = "One very slow, perfectly smooth push straight in at one constant speed, about 25 centimetres in all. Her whole head stays inside the frame. No shake."
+
+[[beats]]
+from = 0
+to = 1.5
+action = "She stands with both arms round the empty jar, looking down and to the right at her father, who is out of frame. Her mouth is closed. She breathes in."
+
+[[beats]]
+from = 1.5
+to = 4
+action = "She says quietly, puzzled: \"They want something for the water.\""
+
+[[beats]]
+from = 4
+to = 5
+action = "Her mouth closes. She keeps looking at him, waiting for him to explain it."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "she thinks he will know what it means, because he always has."
+
+[story]
+line = "They want something for the water."
+before = "Her father looks up and sees that something is wrong."
+shows = "She tells him."
+after = "He puts barley in a cloth."
+
+[still]
+like = ["concept-art/ep01/slice/O01-well-talk-codex-v1.png", "blender/previews/light/farmer_village_well_V10_O1b_courtyard.jpg", "concept-art/ep01/slice/01-O01-2-codex-v1.png"]
+shot = "The attached pictures are finished frames of this scene. 65 mm lens at the girl's own eye level, one person only. The same girl as in the attached picture, same face, same age, same braid, tunic and stone bead: seen from the waist up, three-quarter view turned to the right, both arms round her small clay jar, mouth closed, looking slightly down past the right side of the camera. Her face about a quarter of the frame's height, clear space above her head. Behind her, softly out of focus: the beaten-earth yard, a clay oven with thin smoke, the edge of the house wall of pale fieldstone and cracked mud plaster, the open valley far below in haze. Low soft warm sunrise light on one side of her face. Exactly one person."

@@ -40,7 +40,8 @@ Last updated 2026-12-25 (E01-88, the Nolan-style opening is in use).
 ## Motion (E01-76, Cody, 2026-12-25)
 - **Method of record:** `tools/shots/shot.py` with the shot files in `seasons/season-1/shots/`; `production-recipe.md` §5. A paid online model makes the clips, not the laptop.
 - **Now:** the two-shot test is done and both clips are kept (E01-79), in `KingsData\shots\picks\`. Look targets: *The Revenant* and *The Nativity Story* (E01-78). The opening was made on fal under a $20 cap (E01-80) and is settled at 66 seconds (E01-85); narration v2 is dropped.
-- **Talking (E01-89):** the first test, `O01-well-talk` v1, is kept (E01-90). Voices come with the clip; keeping one voice the same across clips is the next thing to prove.
+- **Talking (E01-89):** the first test, `O01-well-talk` v1, is kept (E01-90). Voices come with the clip; voices are matched to a person's first kept clip with ChatterboxVC on the laptop when they drift (E01-91).
+- **The well scene (O1–O2, E01-91):** cut by `tools/scene_well.py` → `KingsData\shots\cut\well-scene-v3.mp4` (42 s). Shot files `O01-well-*`, `O01b-*`, `O02-*` in `seasons/season-1/shots/`. Waits for Cody's keep or redo.
 - **Before an episode is paid for (E01-77, Cody, 2026-12-25):** he has seen the finished quality, talking faces included, and the episode has a believable way to pay for itself: "I will need it to pay off".
 - Superseded: remaking P03 and P05 on the laptop (E01-75's last line) and the Wan TI2V-5B and frame-interpolation downloads. The quality bar in E01-75 stands.
 - **On hold until the test is judged:** the Samuel voice pick (test 3). The same model takes voice samples, so his voice may be tried there next.

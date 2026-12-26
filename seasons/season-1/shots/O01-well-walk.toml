@@ -1,0 +1,47 @@
+# The well scene (E01-30; E01-91).
+id = "O01-well-walk"
+version = 1
+seconds = 7
+takes = 1
+uses = ["well_girl", "well_man", "village_well", "first_light"]
+never = "Houses in the distance, running. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Natural sound only, no voices, no music: bare feet on a dusty path, one far goat, a dove, faint air."
+
+[[references]]
+file = "concept-art/ep01/slice/O01-well-walk-codex-v2.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.4
+move = "One slow, smooth, level move forward, following the girl down the path at her own walking speed, from the first frame to the last. No tilt, no shake."
+
+[[beats]]
+from = 0
+to = 4
+action = "The girl walks away from us down the path toward the well at an ordinary walking pace, the empty jar on her hip, her braid swinging a little."
+
+[[beats]]
+from = 4
+to = 7
+action = "She sees the stone lying over the well and the two men. Her steps slow, but she keeps walking toward them. The man in dark brown turns his head and watches her come."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "she does this every morning without thinking; the stone on the well is the first strange thing."
+
+[story]
+line = "(no words)"
+before = "Beersheba, where Samuel's sons are judges."
+shows = "A girl on her daily walk finds two men and a stone on her family's well."
+after = "The man holds out his hand."
+
+[still]
+like = ["concept-art/ep01/slice/O01-well-talk-codex-v1.png", "blender/previews/light/farmer_village_well_V7_from_farmers_roof.jpg", "concept-art/ep01/slice/01-O01-codex-v1.png"]
+shot = "The attached pictures are finished frames of this scene. The plain grey 3D view gives the layout only: path, single fig tree, line of old boundary stones, the well below with a tree and the men beside it, open valley behind; never copy its plain grey look. 50 mm lens just behind the girl, a little above her head height. She walks away from us down a worn chalky footpath, seen from behind from head to bare feet, in mid-step, small jar on her hip, about a third of the frame's height, left of centre. Ahead of her, about twenty metres on and clearly readable, the low stone ring of the well closed by its flat slab, the man in dark brown and the older grey-bearded man both sitting on the ring. The small stunted tamarisk beside it. Pale dry open valley and low hills behind. Boundary stones and cut barley stubble beside the path. Dry ground, no lush green. No houses in this direction. Exactly three people."

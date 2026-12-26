@@ -1,0 +1,47 @@
+# The well scene (E01-30; E01-91).
+id = "O02-draw"
+version = 2
+seconds = 5
+takes = 1
+uses = ["well_girl", "village_well", "early_sun"]
+never = "Water pouring, streaming or gushing from the jar, a shiny or glazed jar. The slab over the well. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Natural sound only, no voices, no music: wet rope over stone, a few single drops falling into a deep well, faint air."
+
+[[references]]
+file = "concept-art/ep01/slice/O02-draw-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.0
+move = "One very slow, perfectly smooth push straight in and slightly down toward the water jar at one constant speed, about 40 centimetres in all. No shake."
+
+[[beats]]
+from = 0
+to = 3.5
+action = "The girl pulls the wet rope up hand over hand, slowly, leaning back with the weight. The heavy clay jar, already full to the top, comes up out of the well. Only a few drops fall from it."
+
+[[beats]]
+from = 3.5
+to = 5
+action = "She takes hold of the jar's neck with one hand and sets it on the stone rim."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "the work is the same as every morning; only now it has been paid for."
+
+[story]
+line = "(no words)"
+before = "\"Ask him.\""
+shows = "She gets water, and it cost her family food."
+after = "That night the farmer sets out to find a judge."
+
+[still]
+like = ["concept-art/ep01/slice/O01-well-talk-codex-v1.png", "concept-art/ep01/slice/01-O02-3-codex-v1.png"]
+shot = "The attached pictures are finished frames of this scene. 50 mm lens, low, across the open well toward the girl. The same girl as in the first attached picture, same face, clearly nine or ten years old and small, same braid, tunic and stone bead. She stands braced with one bare foot on the well's stone ring, pulling a wet rope with both hands, eyes on the dark well mouth in the near foreground; the neck of her small clay jar, tied to the rope, is just coming into view inside the well. The heavy flat round slab now leans on its edge against the ring at the left. Low warm early sun from the right on the wet rope and her arms. Behind her, softly out of focus, the pale slope with the houses higher up. Exactly one person."

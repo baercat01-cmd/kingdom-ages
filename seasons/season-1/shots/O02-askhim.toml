@@ -1,0 +1,52 @@
+# The well scene (E01-30; E01-91).
+id = "O02-askhim"
+version = 1
+seconds = 4
+takes = 1
+uses = ["well_man", "village_well", "early_sun"]
+never = "Anyone else talking. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air. Lips, jaw and throat move exactly with the words and are still when silent."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
+sound = "Clear, close voice recorded on set, plain natural English, no strong accent, nobody acting big. The man's voice is low, flat and a little bored. Faint morning air. No music. The only words spoken are the line given."
+
+[[references]]
+file = "concept-art/ep01/slice/O02-askhim-codex-v2.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 75
+height_m = 1.2
+move = "One very slow, perfectly smooth push straight in at one constant speed, about 20 centimetres in all. His whole head stays inside the frame. No shake."
+
+[[beats]]
+from = 0
+to = 1.5
+action = "The man weighs the small tied bundle in his hand, eyes on it, mouth closed."
+
+[[beats]]
+from = 1.5
+to = 3
+action = "He lifts his eyes past the left side of the camera, up the slope, tips his head that way and says: \"Ask him.\""
+
+[[beats]]
+from = 3
+to = 4
+action = "His mouth closes. He keeps looking up the slope."
+
+[checks]
+set = "farmer-village-well.md layout and the kept clip O01-well-talk."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins."
+context = "mid-April, barley harvest, early morning."
+human_life = "he is glad it is not his to answer for."
+
+[story]
+line = "Ask him."
+before = "\"Who told you to do this?\""
+shows = "The hired man points up the hill to the landowner."
+after = "The stone is rolled back and she draws water."
+
+[still]
+like = ["concept-art/ep01/slice/O01-well-talk-codex-v1.png"]
+shot = "The attached pictures are finished frames of this scene. 75 mm lens at his eye level, one person only. The same man as in the attached picture, same face, curly hair, short beard and dark brown tunic: he sits on the well's stone ring, seen from the chest up, three-quarter view turned to the left, mouth closed, looking down at a small bundle of undyed cloth tied with cord, about the size of an apple, that he holds in one hand at chest height. His face about a quarter of the frame's height, clear space above his head. Low soft warm early sun on one side of his face. Behind him, far out of focus: pale slope and the small tamarisk. Exactly one person."

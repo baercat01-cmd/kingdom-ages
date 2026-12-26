@@ -11,6 +11,7 @@ Nothing is waiting.
 
 ## Answered and older items
 
+- **2026-12-25 The well scene:** watch `KingsData\shots\cut\well-scene-v3.mp4` (42 s, sound on). Keep it, or name the moment that breaks it? Once kept, the next scene is the night walk south (O03).
 - ~~2026-12-25 Do these talking faces look and sound real?~~ **Kept, 2026-12-25 (E01-90):** "Yes, keep it".
 - ~~2026-12-25 Which opening?~~ **The new one for now, 2026-12-25 (E01-88):** "good enough for now".
 - ~~2026-12-25 Short opening or long one?~~ **Short, 2026-12-25 (E01-85):** "Use the short one". The new narration (v2) is dropped, so nothing needs recording.
