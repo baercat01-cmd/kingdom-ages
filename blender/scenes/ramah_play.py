@@ -14,8 +14,8 @@ P.SPEC["woman"] = dict(P.SPEC["woman"], cloth=(.165, .10, .075), veil=(.40, .32,
 _sky = ((.72, .77, .90), (.24, .37, .78)); S.LIGHT.update(ramah1=(*_sky, 1.35, 4.2, 34, 100, (1, .90, .76), .45), ramah2=(*_sky, 1.45, 4.6, 58, 140, (1, .95, .86), .3))      # brighter shade than the shared lights: the elders have the sun behind them and their faces must read
 S.LIGHT["ramahfirst"] = ((.68, .69, .78), (.36, .42, .62), 1.2, 0, 3, 100, (1, .8, .6), .55)      # first light: blue-grey, no sun yet
 S.LOOK["trodden"] = dict(a=(.29, .235, .16), b=(.41, .34, .24), scale=1.4, bump=.7)      # the path: the same earth, worn bare
-S.LIGHT["ramahmoon"] = ((.036, .050, .095), (.010, .017, .042), .95, .85, 44, 165, (.62, .74, 1), 1.9)      # a high full moon: the sleepers and his face must read
-LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("ramahmoon", 165, 1.55), "firstlight": ("ramahfirst", None, .55)}
+S.LIGHT["night"] = ((.022, .031, .062), (.006, .010, .026), .95, .85, 44, 165, (.62, .74, 1), 1.9)      # a high full moon: the sleepers and his face must read (named "night" so stage.py puts the stars out)
+LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("night", 165, 1.55), "firstlight": ("ramahfirst", None, .55)}
 STONE = (-4.0, -1200.0)
 where = "ramah"
 
