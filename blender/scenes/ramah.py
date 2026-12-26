@@ -156,8 +156,8 @@ S("01-165", "\"Hitherto.\" Barely aloud.", FL, ((-.02, -1.12, 1.52), (.60, .09, 
 S("01-166", "He waits. Wind. This time he takes his hand away.", FL, ((.80, -.62, 1.30), (.18, .06, 1.20), 70),
   [who("samuel", (.66, .10), (0, .02), "no answer comes", R=[(0, ("stone", 0, 0)), (2.7, ("stone", .05, -.02)), (3.2, (.17, .22, .92, .15))], L=[(0, STAFF)], look=[(0, (-8, 2, 1.0)), (2.4, (.17, .05, 1.2))], nod=[(0, 0), (2.4, 8)])], dur=4.8, hold=True, sound="wind")
 SCENE, PLACE = "standing stone, first light", "ramah"
-S("01-167", "CUT TO: his hand on his own doorpost at Ramah.", D2 + "early", ((9.85, 5.15, 1.40), (9.05, 6.22, 1.24), 60),
-  [who("samuel", (9.62, 6.0), (8.6, 6.05), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.0, 6.27, 1.24, .05))], L=[(0, STAFF)], look=[(0, (9.0, 6.2, 1.2))], nod=8)], script="his hand on his own doorpost at Ramah", dur=2.4, match="the hand on the stone: same size, same place in the frame")
+S("01-167", "CUT TO: his hand on his own doorpost at Ramah.", D2 + "early", ((10.2, 5.6, 1.42), (9.02, 6.2, 1.24), 55),
+  [who("samuel", (9.52, 6.52), (8.6, 6.45), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.0, 6.27, 1.24, .05))], L=[(0, STAFF)], look=[(0, (9.0, 6.2, 1.2))], nod=8)], script="his hand on his own doorpost at Ramah", dur=2.4, match="the hand on the stone: same size, same place in the frame")
 
 # ====================================================================== 5. The courtyard and lane, Day 2: the ways of the king, and the answer
 SCENE = "courtyard, Day 2"

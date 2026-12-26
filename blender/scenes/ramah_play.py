@@ -13,8 +13,9 @@ for _i in range(1, 9): P.SPEC[f"elder{_i}"] = dict(P.spec(f"{'elder' if _i % 2 e
 P.SPEC["woman"] = dict(P.SPEC["woman"], cloth=(.165, .10, .075), veil=(.40, .32, .22))
 _sky = ((.72, .77, .90), (.24, .37, .78)); S.LIGHT.update(ramah1=(*_sky, 1.35, 4.2, 34, 100, (1, .90, .76), .45), ramah2=(*_sky, 1.45, 4.6, 58, 140, (1, .95, .86), .3))      # brighter shade than the shared lights: the elders have the sun behind them and their faces must read
 S.LIGHT["ramahfirst"] = ((.68, .69, .78), (.36, .42, .62), 1.2, 0, 3, 100, (1, .8, .6), .55)      # first light: blue-grey, no sun yet
-S.LIGHT["ramahmoon"] = ((.036, .050, .095), (.010, .017, .042), .95, 1.25, 44, 165, (.66, .77, 1), 1.9)      # a high full moon: the sleepers and his face must read
-LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("ramahmoon", 165, 1.95), "firstlight": ("ramahfirst", None, .55)}
+S.LOOK["trodden"] = dict(a=(.29, .235, .16), b=(.41, .34, .24), scale=1.4, bump=.7)      # the path: the same earth, worn bare
+S.LIGHT["night"] = ((.022, .031, .062), (.006, .010, .026), .95, .85, 44, 165, (.62, .74, 1), 1.9)      # a high full moon: the sleepers and his face must read (named "night" so stage.py puts the stars out)
+LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("ramah2", 110, .3), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("night", 165, 1.55), "firstlight": ("ramahfirst", None, .55)}
 STONE = (-4.0, -1200.0)
 where = "ramah"
 
@@ -93,7 +94,8 @@ def hand(s, a, v, side):
     if v == "staff": tip = staff_tip(s, a, side); return S.local(n, side * .27, .17 + .35 * (tip - .30), 1.02 * H, s), .92, (B @ A(-side * .15, 1, .05), B @ A(-side, -.1, 0))
     if v == "staff2": return S.local(n, side * .035 - side * .02, .22, (1.10 if side > 0 else 1.01) * H, s), .92, (B @ A(-side * .75, .65, .05), B @ A(-side * .5, -.8, 0))
     if v[0] == "on":
-        if v[5] > .7: w = S.local(v[1], *v[2:5], s); b = A(*s.at[n][:2], 0) - w; b[2] = 0; b = P.unit(b); return w + b * .085 + A(0, 0, .02), v[5], (-b + A(0, 0, -.1), P.unit(S.local(v[1], 0, 0, v[4], s) - w))          # a hand closed round a wrist
+        if v[5] > .7:          # a hand closed round a wrist: from its outer side, fingers running across it away from the holder
+            w = S.local(v[1], *v[2:5], s); b = A(*s.at[n][:2], 0) - w; b[2] = 0; b = P.unit(b); c = P.unit(S.local(v[1], -.95, .3, 0, s) - S.local(v[1], 0, 0, 0, s)); return w + c * .075 + b * .06 + A(0, 0, .02), v[5], (-b, -c)
         return S.local(v[1], *v[2:5], s), v[5], (P.unit(s.at[v[1]][:3] - S.local(n, 0, 0, 0, s)) * A(1, 1, 0) + A(0, 0, .15), P.unit(S.local(v[1], 0, 0, v[4], s) - S.local(v[1], *v[2:5], s)))
     if v[0] == "world": w = W(v[1:3]); p = A(w[0], w[1], v[3]); u = P.unit((p - A(*s.at[n][:2], p[2])) * A(1, 1, 0)); flat = a.get("z", 0) > 2; low = v[3] < 1; return p - u * (.03 if flat else .10), v[4], (u + A(0, 0, -.1 if flat else -.4 if low else 1.1), A(0, 0, -1) if flat or low else u)
     if v[0] == "stone": p = A(STONE[0] + .172 + v[1], -(STONE[1] + .05), S.z(STONE[0] + .6, -STONE[1]) + D_HOLLOW - .075 + v[2]); return p + A(.030, .0, -.035), .06, (A(-.12, -.10, 1), A(-1, 0, 0))
@@ -123,7 +125,7 @@ def props(m, s, a):
         if q[-1] == "staff" or (q[-1] == "staff2" and side > 0):
             two = q[-1] == "staff2"; tip = staff_tip(s, a, side) if not two else .30; h = S.local(n, 0 if two else side * .245, .29 if two else .255 + .35 * (tip - .30), 1.06 * H, s); d = a["_d"]; lift = 0 if d is None else S.steps(d, .60, .06)[0 if side > 0 else 1][2]
             w = S.local(n, .01 if two else side * .27, .31 if two else tip, 0, s); foot = A(w[0], w[1], (S.z(w[0], w[1]) if "z" not in a else a["z"]) + max(0, lift)); u = P.unit(h - foot); P.rod(m, foot, foot + u * (1.19 if two else 1.62 if n != "farmer" else 1.42), .0145)
-    if n == "woman": h = [arm(s, a, q)[0] for q in (-1, 1)]; P.loaf(m, (h[0] + h[1]) / 2 + Rz(-a["_h"]) @ A(0, .07, -.03), .09)
+    if n == "woman": h = [arm(s, a, q)[0] for q in (-1, 1)]; m.ball((h[0] + h[1]) / 2 + Rz(-a["_h"]) @ A(0, .07, -.02), A(.095, .095, .04), (.60, .50, .36), 1)          # raw dough, pale
     if a.get("leads"):
         w = S.local(n, .55, -.35, 0, s); g = S.z(w[0], w[1]); kid(m, (w[0], w[1]), a["_h"], g, a["_d"]); h = arm(s, a, 1)[0]; neck = A(w[0], w[1], g) + Rz(-a["_h"]) @ A(0, .30, .52); P.rope(m, [h, (h + neck) / 2 - A(0, 0, .05), neck], .007)
 
