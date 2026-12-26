@@ -94,7 +94,7 @@ def play(shot, t, D, f):
         gh = head_to(YG, YF); girl(m, YG, gh, shot, t, f, jar="arms", yaw=0, nod=6, brow=.8)
         return (m, (-31.05 + .1 * u, 107.0 + .3 * u, 1.35), (-30.85, 110.4, .82), 38, "early", 1) if not s else (m, (-29.75 - .15 * u, 111.15 - .2 * u, 1.42), (-31.5, 108.7, .98), 40, "early", 1)
     if shot == "barley":
-        hd = 172; k = ez(t, .1, .9) * (1 - ez(t, 1.1, 1.9)); tie = ez(t, 2.2, 3.0); j = A(-36.2, 109.5, S.z(-36.2, 109.5)); lap = at(SEAT, hd, .02, .42, .50); up = mix(lap + A(0, 0, .07), j + A(.10, .08, 1.13), k); Rw = lap + A(.05, .0, .06 + .03 * tie)
+        hd = 172; k = ez(t, .1, .9) * (1 - ez(t, 1.1, 1.9)); tie = ez(t, 2.2, 3.0); j = A(-36.2, 109.5, S.z(-36.2, 109.5)); lap = at(SEAT, hd, .02, .40, .80); up = mix(lap + A(0, 0, .07), j + A(.10, .08, 1.13), k); Rw = lap + A(.05, .0, .06 + .03 * tie)
         P.person(m, "father", SEAT, hd, S.z(*SEAT), sit=.34, lean=15 + 8 * k, yaw=38 * k, nod=22 - 16 * k, hands=[(Rw, .5, (Rz(-hd) @ A(.7, .6, -.2), A(0, 0, 1))), (up + A(0, 0, .02) if tie == 0 else mix(up, lap + A(-.05, 0, .085), tie), .5, (Rz(-hd) @ A(-.2, .9, -.4), A(0, 0, -1 if k > .5 else 1)))], blink=blink(t, 1))
         bundle(m, lap, .6 + .5 * ez(t, 1.6, 2.4)); m.ball(at(SEAT, hd, 0, -.05, .15), (.25, .23, .2), (.34, .29, .22), 1)
         if k > .3 and t > 1: [m.ball(up + A(.02 * math.sin(i * 9), .02 * math.cos(i * 7), -.03 - .03 * i), (.006, .004, .004), (.62, .47, .22), 1, n=4) for i in range(6)]
