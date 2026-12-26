@@ -7,10 +7,11 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- 2026-12-25 **Which opening?** New: `KingsData\prologue\cut\opening-nolan-v1.mp4` (67 s, Nolan-like style, better motion, temporary music). Before: `opening-short-v2.mp4` in the same folder. Answer: new or old, and anything that still moves wrong. On an answer: licensed music for that one, then the girl at the well.
+Nothing is waiting.
 
 ## Answered and older items
 
+- ~~2026-12-25 Which opening?~~ **The new one for now, 2026-12-25 (E01-88):** "good enough for now".
 - ~~2026-12-25 Short opening or long one?~~ **Short, 2026-12-25 (E01-85):** "Use the short one". The new narration (v2) is dropped, so nothing needs recording.
 - ~~2026-12-25 Go on with the opening on fal~~ **Yes, 2026-12-25 (E01-80):** "Yes, $20 cap".
 - ~~2026-12-25 The first two finished clips~~ **Kept, 2026-12-25 (E01-79):** "id say they look good".

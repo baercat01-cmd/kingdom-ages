@@ -1,3 +1,4 @@
+# SUPERSEDED by tools/opening_nolan.py (2026-12-25, E01-88)
 """The official 66-second opening (E01-85): picture list P, voice list below. python tools/opening_short.py OUT.mp4"""
 import sys,warnings; warnings.simplefilter("ignore")
 import av,numpy as np
