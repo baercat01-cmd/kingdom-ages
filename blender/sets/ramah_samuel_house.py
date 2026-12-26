@@ -9,6 +9,8 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import *  # noqa: F401,F403
 import _common as C
+import bpy
+from mathutils import Vector, noise
 
 sc = reset("Ramah_SamuelHouse")
 set_root("RAMAH_root", -10)  # door faces +X (90°); -10° puts it at 100°
@@ -60,10 +62,10 @@ pillar_row("Sam_row", 3.35, [4.3, 5.8, 7.3], along="x", y_span=(3.7, 8.3))
 joists("Sam_aisle", 3.7, 8.3, 0.7, 3.35, "y")
 joists("Sam_broad", 0.7, 3.2, 0.7, 7.8, "x")
 joists("Sam_central_back", 3.7, 6.0, 3.35, 7.8, "y")
-roof_slab("Sam_roof_W", 0.0, 6.0, 0.0, 8.5)
-roof_slab("Sam_roof_N", 6.0, 9.0, 0.0, 3.47)
-roof_slab("Sam_roof_E", 8.3, 9.0, 3.47, 8.5)
-roof_slab("Sam_roof_S", 6.0, 8.3, 7.8, 8.5)
+roof_slab("Sam_roof_W", -0.05, 6.0, -0.05, 8.55)
+roof_slab("Sam_roof_N", 6.0, 9.05, -0.05, 3.47)
+roof_slab("Sam_roof_E", 8.3, 9.05, 3.47, 8.55)
+roof_slab("Sam_roof_S", 6.0, 8.3, 7.8, 8.55)
 # parapet 0.55 m, eroded at the NE corner, gap at the head of the outside stair (south side, x 2-3)
 parapet("Sam", [(0.0, 7.6, 0.0, 0.35), (0.0, 0.35, 0.0, 8.5), (8.65, 9.0, 1.4, 8.5),
                 (0.0, 2.0, 8.15, 8.5), (3.0, 9.0, 8.15, 8.5)], h=0.55)
@@ -88,7 +90,7 @@ cyl("Sam_lamp", 6.05, 4.55, 0, 0.05, 0.07, "pottery")
 C.ROOF, C.BEAM_UNDER = 2.3, 1.8
 house_walls("Kin", 11.0, 17.0, 0.0, 5.0, 0.6, 2.3, door=(15.0, 0.85, 1.65))
 wall("Kin_partition", 0.6, 4.4, 13.4, 13.8, 0, 2.3, "y", "mud_plaster", [(2.0, 2.8, 0, 1.6)])
-roof_slab("Kin_roof", 11.0, 17.0, 0.0, 5.0, top=2.3)
+roof_slab("Kin_roof", 10.95, 17.05, -0.05, 5.05, top=2.3)
 parapet("Kin", [(11.0, 17.0, 0.0, 0.3), (11.0, 17.0, 4.7, 5.0), (11.0, 11.3, 0.0, 5.0), (16.7, 17.0, 0.0, 5.0)],
         z0=2.3, h=0.5)
 C.ROOF, C.BEAM_UNDER = 2.5, 1.95
@@ -109,19 +111,59 @@ box("Mounting_stone", 18.1, 18.8, 8.7, 9.4, -0.1, MOUNT_H, "limestone")
 
 # ================================================================ GROUND, STREET, TOWN GATE, HIGH PLACE
 use(ground)
-heightfield("Ground", -60, 260, -80, 90, 64, 34, lambda x, y: street_z(x) - 0.02, "earth")
+heightfield("Ground", -60, 260, -80, 90, 160, 85, lambda x, y: street_z(x) - 0.02, "earth")  # 2 m cells, so the breaks at the two gates are true
+
+
+def far_land(x, y):
+    """The hills of Benjamin round the town: level with the set's ground at its edge, then valleys and further ridges."""
+    d = math.hypot(max(-60 - x, 0, x - 260), max(-80 - y, 0, y - 90)); n = lambda s, k: noise.noise((x / s, y / s, k))
+    if d == 0:
+        return street_z(x) - 1.6
+    u = min(1.0, d / 230); u = u * u * (3 - 2 * u)
+    hills = -46 + 34 * n(330, 1.0) + 13 * n(120, 4.0) + 4 * n(45, 7.0) + 40 * min(1.0, max(0.0, d - 500) / 1100)
+    return (street_z(min(x, 260)) - 0.5) * (1 - u) + hills * u
+
+
+heightfield("Far_land", -1900, 2100, -1900, 1900, 200, 190, far_land, "earth")
 box("Courtyard", 9.0, 18.0, 0.0, 13.0, -0.02, 0.005, "earth")
-for i in range(10):  # street steps: earth and bedrock, 2.5 m wide, a drain gully down the middle
+def lane_z(x, y):
+    """The lane: worn bedrock and earth on the 10 % slope, a shallow drain gully down the middle. No built steps: donkeys use it."""
+    edge = min(1.0, max(0.0, min(x - 18.0, 58.0 - x)))
+    return street_z(x) + 0.02 + edge * (0.035 * noise.noise((x / 1.3, y / 1.1, 2.0)) - 0.06 * math.exp(-((y - 7.8) / 0.16) ** 2))
+
+
+heightfield("Street_lane", 18.0, 58.0, 6.45, 9.15, 200, 18, lane_z, "bedrock")
+
+
+def town_house(tag, x0, x1, y0, y1, h, door):
+    """A neighbour's house: fieldstone foot, plaster above, flat roof with its parapet, one dark doorway ("N" or "S", None = blank)."""
+    z0 = min(street_z(x0), street_z(x1)); z1 = max(street_z(x0), street_z(x1)); xc = x0 + (x1 - x0) * 0.4
+    ops = [(xc - 0.45, xc + 0.45, z0 - 1.0, z1 + 1.75)]
+    for lo, hi, m, o in ((z0 - 1.0, z1 + 1.0, "fieldstone", 0.0), (z1 + 1.0, z1 + h, "mud_plaster", 0.03)):
+        wall(f"{tag}_N_{m}", x0 + o, x1 - o, y0 + o, y0 + 0.5, lo, hi, "x", m, ops if door == "N" else ())
+        wall(f"{tag}_S_{m}", x0 + o, x1 - o, y1 - 0.5, y1 - o, lo, hi, "x", m, ops if door == "S" else ())
+        wall(f"{tag}_W_{m}", y0 + 0.5, y1 - 0.5, x0 + o, x0 + 0.5, lo, hi, "y", m)
+        wall(f"{tag}_E_{m}", y0 + 0.5, y1 - 0.5, x1 - 0.5, x1 - o, lo, hi, "y", m)
+    box(f"{tag}_floor", x0 + 0.5, x1 - 0.5, y0 + 0.5, y1 - 0.5, z0 - 1.0, z1 + 0.05, "earth")
+    box(f"{tag}_roof", x0 - 0.05, x1 + 0.05, y0 - 0.05, y1 + 0.05, z1 + h - 0.25, z1 + h, "clay_roof")
+    parapet(tag, [(x0, x1, y0, y0 + 0.28), (x0, x1, y1 - 0.28, y1), (x0, x0 + 0.28, y0, y1), (x1 - 0.28, x1, y0, y1)], z0=z1 + h, h=0.45)
+
+
+for i in range(10):
     x0 = 18.0 + i * 4.0
     zt = street_z(x0 + 2.0)
-    box(f"Street_seg{i}", x0, x0 + 4.0, 6.55, 9.05, zt - 1.0, zt + 0.02, "bedrock")
-    box(f"Street_gully{i}", x0, x0 + 4.0, 7.7, 7.9, zt + 0.02, zt + 0.03, "charred")
     for side, (a, b) in (("N", (6.05, 6.55)), ("S", (9.05, 9.55))):
         h = 1.2 + (i % 3) * 0.35
         box(f"Street_wall{side}{i}", x0, x0 + 4.0, a, b, zt - 1.0, zt + h, "fieldstone")
     for side, (a, b) in (("N", (0.5, 6.05)), ("S", (9.55, 15.0))):  # the houses behind the street walls
         if (i + (side == "S")) % 2 == 0:
-            box(f"Street_house{side}{i}", x0 + 0.3, x0 + 3.9, a, b, zt - 1.0, zt + 2.4, "mud_plaster")
+            town_house(f"Street_house{side}{i}", x0 + 0.3, x0 + 3.9, a, b, 2.4, None)
+# the rest of the town round the compound: a hill village of thirty-odd houses, close but never in ranks
+_r = random.Random(23)
+TOWN = [(x + _r.uniform(-1.2, 1.2), y + _r.uniform(-1.4, 1.4)) for y in (-31, -20, -9, 23, 34, 45) for x in range(-20, 54, 11)] + [(-16, 2), (-17, 13), (-28, 7)]
+for i, (x, y) in enumerate(TOWN):
+    w, d = _r.uniform(6.0, 8.2), _r.uniform(5.5, 7.5)
+    town_house(f"Town{i:02d}", x - w / 2, x + w / 2, y - d / 2, y + d / 2, _r.uniform(2.2, 2.7), "S" if y < 7 else "N")
 # town gate: a 2.5 m gap between the back walls of two edge compounds, two wooden leaves open inward
 zg = street_z(58.0)
 box("TownGate_wall_N", 58.0, 59.0, -10.0, 6.55, zg - 1.0, zg + 2.6, "fieldstone")
@@ -148,8 +190,38 @@ cyl("Cistern_hole", 11.0, 10.0, 0, 0.26, 0.3, "water")
 box("Cistern_cover", 11.6, 12.2, 10.2, 10.8, 0, 0.12, "limestone")
 box("Bench", 9.0, 9.45, 1.0, 3.5, 0, 0.45, "limestone")
 FIG = (16.5, 6.4)
-cyl("Fig_trunk", *FIG, 0, 3.0, 0.18, "wood")
-sphere("Fig_canopy", FIG[0], FIG[1], 3.6, 1.0, "leaf", scale=(2.2, 2.2, 1.1))  # underside ~2.5 m
+
+
+def fig_tree(x, y, seed=5):
+    """A real fig: a short leaning trunk that divides low, broad leaves; about 4.6 m high, its underside clear of men's heads."""
+    r, wood, tips = random.Random(seed), [], []
+
+    def limb(p, d, l, rad, k):
+        q = p + d * l; wood.append((p, q, rad, rad * 0.72))
+        if k <= 2:
+            tips.append((q, d))
+        if k:
+            for _ in range(3):
+                limb(q, (d + Vector((r.gauss(0, 0.62), r.gauss(0, 0.62), r.gauss(0.06, 0.32)))).normalized(), l * r.uniform(0.62, 0.86), rad * 0.62, k - 1)
+    limb(Vector((0, 0, -0.1)), Vector((-0.10, 0.06, 1)).normalized(), 1.85, 0.17, 5)
+    V, F = [], []
+    for p, q, r1, r2 in wood:
+        u = (q - p).normalized(); s = u.orthogonal().normalized(); t = u.cross(s); n = len(V)
+        V += [c + (s * math.cos(k * 1.0472) + t * math.sin(k * 1.0472)) * rr for c, rr in ((p, r1), (q, r2)) for k in range(6)]
+        F += [(n + k, n + (k + 1) % 6, n + 6 + (k + 1) % 6, n + 6 + k) for k in range(6)]
+    L, G = [], []
+    for q, d in tips:
+        for _ in range(7):
+            e = (d * 0.5 + Vector((r.gauss(0, 0.8), r.gauss(0, 0.8), r.gauss(0.05, 0.45)))).normalized(); o = q + e * r.uniform(-0.1, 0.22); s = e.orthogonal().normalized(); a = r.uniform(0.13, 0.25); n = len(L)
+            if o.z < 1.95:
+                continue
+            L += [o, o + e * a * 0.5 + s * a * 0.5, o + e * a, o + e * a * 0.5 - s * a * 0.5]; G.append((n, n + 1, n + 2, n + 3))
+    for name, v, f, m in (("Fig_trunk", V, F, "wood"), ("Fig_canopy", L, G, "leaf")):
+        me = bpy.data.meshes.new(name); me.from_pydata([tuple(c) for c in v], [], f); me.materials.append(C.mat(m))
+        C._link(bpy.data.objects.new(name, me)).location = (x, -y, 0)
+
+
+fig_tree(*FIG)
 cyl("Water_jar_door", 9.4, 4.7, 0, 0.7, 0.24, "pottery", r_top=0.12)
 cyl("Gift_oil_skin", 9.4, 6.7, 0, 0.35, 0.2, "wattle")
 cyl("Gift_bread_basket", 9.9, 6.9, 0, 0.15, 0.25, "straw")

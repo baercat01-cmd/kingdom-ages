@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import *  # noqa: F401,F403
 import _common as C
 import bpy
-from mathutils import Vector
+from mathutils import Vector, noise
 
 random.seed(7)
 C.PALETTE.update(phil=(0.55, 0.50, 0.42), grass=(0.45, 0.47, 0.30), sackcloth=(0.40, 0.34, 0.26),
@@ -54,10 +54,18 @@ ZS = zs(*STONE)
 use(ground)
 heightfield("Mizpah_hill", -700, 250, -300, 300, 95, 60, zm, "grass")
 box("Summit_bedrock", -40, 40, -38, 38, -.05, .01, "bedrock")
-heightfield("Stone_ridge", -80, 80, -1280, -1120, 32, 32, zs, "grass")
-for i in range(8):  # the ridge road at the stone
-    y = -1280 + i * 20
-    box(f"RidgeRoad_{i}", -1.3, 1.3, y, y + 20, ZS - .05, -12 + .03, "bedrock")
+
+
+def ridge_z(x, y):
+    """zs() with the small relief of a grazed limestone ridge: level at the stone and on the road, ledges and hollows off it."""
+    d = min(abs(x), math.hypot(x - STONE[0], y - STONE[1])); u = min(1.0, max(0.0, (d - 1.2) / 7)); far = max(0.0, math.hypot(x, y - STONE[1]) - 60)
+    n = lambda s, k: noise.noise((x / s, y / s, k))
+    return zs(x, y) + u * (0.45 * n(11, 1) + 0.12 * n(2.6, 2)) + min(1.0, far / 260) * (-16 + 26 * n(300, 3) + 9 * n(95, 5))
+
+
+heightfield("Stone_ridge", -28, 28, -1230, -1170, 140, 150, ridge_z, "grass")
+heightfield("Stone_land", -900, 900, -2100, -300, 150, 150, lambda x, y: ridge_z(x, y) - (0.7 if abs(x) < 26 and abs(y - STONE[1]) < 28 else 0.05 if abs(x) < 34 and abs(y - STONE[1]) < 36 else 0.0), "grass")
+heightfield("RidgeRoad", -1.5, 1.5, -1300, -1100, 10, 600, lambda x, y: ridge_z(x, y) + 0.05 - 0.09 * (abs(x) / 1.5) ** 3 - 0.03 * math.exp(-((abs(x) - 0.55) / 0.2) ** 2) + 0.02 * noise.noise((x * 1.7, y * 1.7, 9)), "bedrock")
 
 # ---------------------------------------------------------------- Mizpah village (no wall)
 use(village)
@@ -103,7 +111,27 @@ for i in range(40):
 # ---------------------------------------------------------------- the stone (one object, two states)
 use(stone_c)
 SX, SY = STONE
-box("The_stone", SX - .175, SX + .175, SY - .275, SY + .275, ZS - .3, ZS + STONE_H, "limestone")
+
+
+def standing_stone():
+    """One rough unworked limestone, 0.55 wide, 0.35 thick, 1.6 m above ground; a natural hollow for a thumb on the east face at 1.20 m."""
+    V, F, NX, NZ = [], [], 40, 64
+    for k in range(NZ + 1):
+        u = k / NZ; h = -0.3 + (STONE_H + 0.3) * u; taper = (1.06 - 0.20 * max(0.0, u - 0.25)) * (1 - 0.35 * max(0.0, (u - 0.9) / 0.1) ** 2)
+        for j in range(NX):
+            a = j / NX * 2 * math.pi; c, t = math.cos(a), math.sin(a); q = (abs(c) ** 5 + abs(t) ** 5) ** (-1 / 5)   # a squared-off slab, not a post
+            p = Vector((c * q * 0.175, t * q * 0.275, h)); r = 1 + 0.10 * noise.noise(p * 3.1 + Vector((4, 0, 0))) + 0.035 * noise.noise(p * 11)
+            x, y = p.x * taper * r, p.y * taper * r + 0.03 * math.sin(u * 3)
+            east = max(0.0, c); d2 = ((-y - 0.05) ** 2 + (h - HOLLOW_H) ** 2)      # sheet y is -Blender y
+            if east > 0.3: x += (0.175 - x) * math.exp(-d2 / 0.02) - 0.022 * math.exp(-d2 / 0.0009)
+            V.append((x, y, h - 0.05 * max(0.0, (u - 0.93) / 0.07) * (1 + noise.noise((a, 0, 0)))))
+    F = [(k * NX + j, k * NX + (j + 1) % NX, (k + 1) * NX + (j + 1) % NX, (k + 1) * NX + j) for k in range(NZ) for j in range(NX)] + [tuple(NZ * NX + j for j in range(NX))]
+    me = bpy.data.meshes.new("The_stone"); me.from_pydata(V, [], F); me.materials.append(C.mat("limestone")); me.materials.append(C.mat("lichen")); me.shade_smooth()
+    C._link(bpy.data.objects.new("The_stone", me)).location = (SX, -SY, ZS)
+    return me
+
+
+STONE_ME = standing_stone()
 HOLLOW = (SX + .175, SY + .05, ZS + HOLLOW_H)  # east face, toward the road
 sphere("The_stone_hollow_marker", HOLLOW[0], HOLLOW[1], HOLLOW[2], .03, "marker")
 use(s1056)
@@ -113,7 +141,25 @@ for i, (dx, dy, f) in enumerate([(-.9, .7, 0), (-.9, -.8, 10), (.6, 1.0, 230), (
     mannequin(f"Raiser{i}", 1.66, SX + dx, SY + dy, f, "avg", z=ZS)
 use(s1038)
 cyl("Socket_grassed", SX, SY, ZS - .02, .1, .6, "grass")
-box("Lichen_north_face", SX - .18, SX + .18, SY - .29, SY - .27, ZS + .2, ZS + STONE_H - .1, "lichen")
+from mathutils.bvhtree import BVHTree
+import random
+
+
+def lichen():
+    """Patches of lichen on the damp north face only, a hair proud of the stone (1038 only: this object is hidden in 1056)."""
+    tree = BVHTree.FromPolygons([v.co for v in STONE_ME.vertices], [tuple(p.vertices) for p in STONE_ME.polygons]); q = random.Random(3)
+    keep = [p for p in STONE_ME.polygons if p.normal.y > 0.35 and p.center.z > 0.12 and noise.noise(p.center * 5) > -0.1]; V, F = [], []
+    for p in q.sample(keep, min(150, len(keep))):  # small crusts with ragged round edges, a few grown together
+        r0, n, up = min(.055, .010 * q.paretovariate(1.5)), len(V), p.normal.normalized(); s = up.cross(Vector((0, 0, 1))).normalized(); w = s.cross(up); R = 18
+        for ring in (0, .55, 1):
+            for j in range(R if ring else 1):
+                th = j / R * 2 * math.pi; r = r0 * ring * (1 + .45 * noise.noise((math.cos(th) * 1.6 + n, math.sin(th) * 1.6, 1))); loc, nn, *_ = tree.find_nearest(p.center + s * r * math.cos(th) + w * r * math.sin(th)); V.append(loc + nn * (.0035 if ring < 1 else .0004))
+        F += [(n, n + 1 + j, n + 1 + (j + 1) % R) for j in range(R)] + [(n + 1 + j, n + 1 + R + j, n + 1 + R + (j + 1) % R, n + 1 + (j + 1) % R) for j in range(R)]
+    me = bpy.data.meshes.new("Lichen_north_face"); me.from_pydata([tuple(v) for v in V], [], F); me.materials.append(C.mat("lichen")); me.shade_smooth()
+    C._link(bpy.data.objects.new("Lichen_north_face", me)).location = (SX, -SY, ZS)
+
+
+lichen()
 mannequin("Samuel_day2", H_SAM, SX + .62, SY + .05, 180, "samuel", z=ZS, bow_deg=8)
 walk163 = collection("DAY2_163_walk", hide=True)
 use(walk163)
