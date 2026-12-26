@@ -277,3 +277,9 @@ S("01-220", "The elders go. At the fork below the town they turn toward their ow
   [who("samuel", [(130.2, 30.1), (139, 18.0)], (150, -6), "doesn't look back at them", go=-1, v=.95, R=[(0, STAFF)], look=[(0, (150, -6, 1))], nod=5), who("helper", [(129.6, 31.6), (138.6, 19.2)], (150, -6), "coaxing the animal along", go=-1, v=.95, R=[(0, (.16, .30, .92, .7))], look=[(0, (135, 24, .5))], leads="kid")] +
   [who(n, [(x, y), (x + 4.2, y + 10.7)], (150, 90), "", go=-1, v=.95, R=[(0, STAFF)], nod=6) for n, x, y in (("ephraim", 131.3, 42.2), ("judah", 129.6, 38.8), ("farmer", 130.5, 40.0), ("manasseh", 128.0, 35.2), ("elder1", 133.0, 45.4), ("elder3", 134.2, 48.6), ("elder5", 135.9, 52.0))] +
   [who("benjamin", [(121.5, 32.0), (128, 34.0)], (128, 34), "", go=-1, v=.95, R=[(0, STAFF)])], donkeys="fork", dur=6.5, sound="hooves going away on two roads; wind")
+
+if __name__ == "__main__":                 # blender -b --factory-startup --python blender/scenes/ramah.py -- check | list | film (see stage.py)
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ramah_play
+    ramah_play.main()
