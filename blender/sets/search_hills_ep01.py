@@ -40,7 +40,8 @@ use(things)
 for o_, R_ in [(bpy.data.objects[f"Ground_{i}"], 24) for i in range(6)] + [(bpy.data.objects[f"Ground_mid{i}"], 120) for i in range(6)]:      # each finer piece of ground tucks its edge under the next, so no gap shows
     c = ST[int(o_.name[-1])]
     for v in o_.data.vertices:
-        if max(abs(v.co.x - c), abs(v.co.y)) > R_ - .01: v.co.z -= .9
+        d = max(abs(v.co.x - c), abs(v.co.y))
+        if d > R_ - .01 or (R_ == 120 and 21.9 < d < 22.1): v.co.z -= .9      # and the coarse ground's inner edge dives under the fine piece, or a steep bank leaves a hole
 clear = {EPH: lambda x, y: abs(x - pathx(y)) < 4 or (y < 0 and -9 < x < 30 - y * .2) or (3 < x < 16 and 0 < y < 16), HOL: lambda x, y: math.hypot(x, y) < 6, BED: lambda x, y: abs(x - bedx(y)) < 4.5, SHA: lambda x, y: math.hypot(x, y) < 9 or (y > 0 and abs(x) < 12), HIL: lambda x, y: math.hypot(x, y) < 9 or (y > 0 and abs(x) < 16), BEN: lambda x, y: math.hypot(x, y) < 10}
 oliv = T.tree("Olive", 3000, 900); oak = T.tree("Oak", 3010, 900, trunk=(.05, .1, 1), l=1.05, r=.2, leaf="leaf", size=.075, spread=.8, wide=.3); sh = [T.shrub("Shrub", 180, h) for h in (.5, .75)]; [setattr(o, "location", (3020, -900, land(3020, 900))) for o in sh]
 rk = [T.rock(f"Rock_seed{i}", 3030 + i * 6, 900, 1., i + 3) for i in range(5)]
