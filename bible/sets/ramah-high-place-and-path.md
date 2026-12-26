@@ -106,6 +106,8 @@ In `EP02_CAMERAS`. Shot table: `blender/sets/ep02-sets-cameras.md`.
 
 `blender/sets/ramah_high_place_and_path.py` opens `ramah_samuel_house.blend` through `_derive.py` (hiding the Ep 1 elders and cameras) and writes `ramah_high_place_and_path.blend`. Collections: `EP02_site` (always on), `EP02_hall_morning`, `EP02_hall_wash`, `EP02_altar_blessing`, `EP02_hall_meal`, `EP02_fold_dayC`, `EP02_anointing_dawn`, `EP02_fork_dayD`. Checks: seats, the chief place, the stoop at the door, the altar from the door, the servant in sight at dawn, the bow for the oil, the gate from the fold. Previews `blender/previews/ramah_ep02_*.jpg`; CPU light studies in `blender/previews/light/`.
 
+**Path rebuilt for Episode 1 (2026-12-25, E01-93):** the path from the gate to the fork, and its two branches, are now smooth trodden strips lying on the ground (objects `Path`, `Path_to_high_place`, `Path_south`); they were a row of flat discs that read as steps. Same course, same width, same fork. On Day 3 Samuel takes the north-east branch with the servant and the kid, and the elders take the south one.
+
 ## 9. AI prompt block (stills)
 
 > Interior of a small Iron Age I feasting hall on a hilltop high place, c. 1038 BCE: a low rectangular room of rough fieldstone and mud-plastered mudbrick, smoke-blackened wooden beams and a smoke hole, a low hearth in the middle, stone benches along three walls crowded with about thirty bearded village elders in clean undyed and brown wool mantles, washed and oiled for the sacrifice; at the far end, in the place of honour, a very tall dusty young farmer in a filthy tunic and his small travel-stained servant; daylight from one low doorway. {GLOBAL SUFFIX}
