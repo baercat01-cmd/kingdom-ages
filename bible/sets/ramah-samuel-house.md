@@ -193,7 +193,7 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 
 - **Samuel on the roof: (8.30, 2.75)**, hands on the east parapet. The old mark further south hung over the part of the house that is open to the sky.
 - **The night lamp** stands on a low stone 40 cm high at his left hand, not on the floor: from the floor his own knees hid it and his face was black.
-- **Day 1:** Ephraim elder (11.95, 6.3), Samuel (11.2, 5.86) an arm's length from him, farmer behind the elder (12.75, 7.1). **Day 2:** Samuel on his step (9.12, 5.7), Ephraim elder (12.0, 6.55), Judah elder (13.0, 8.35), farmer (13.75, 7.15). **Day 3:** Samuel on the mounting stone (18.45, 8.86), Ephraim elder below him in the lane (20.35, 8.05).
+- **Day 1:** Ephraim elder (11.95, 6.3), Samuel (11.3, 5.9) an arm's length from him, farmer behind the elder (12.75, 7.1). **Day 2:** Samuel on his step (9.12, 5.7), Ephraim elder (12.0, 6.55), Judah elder (13.0, 8.35), farmer (13.75, 7.15). **Day 3:** Samuel on the mounting stone (18.45, 8.86), Ephraim elder below him in the lane (20.35, 8.05).
 - The oven stays clear: the woman of the house bakes at it on both days, sitting at (10.02, 6.32).
 
 ## 10. AI prompt block (stills)
