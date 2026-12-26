@@ -2,10 +2,10 @@
 
 Every Claude and Codex session reads this file before doing any Episode 1 work. It names the one file of record for each thing. Anything not listed here, or listed as superseded, is history. Don't build from it. When a decision changes something here, update this file **in the same commit** (rules: `CLAUDE.md`, "Keep decisions in one place").
 
-Last updated 2026-12-26 (E01-100 to E01-102).
+Last updated 2026-12-26 (E01-100 to E01-103).
 
 **NEWEST, wins over anything below (2026-12-26):**
-- **Opening and well (E01-100):** nobody talks at the well. It is 10 silent seconds inside the opening, `tools/opening_well.py` → `KingsData\prologue\cut\opening-well-v1.mp4` (73.5 s), then straight to the hearing. The yard, barley, payment and night road are cut. Waiting for Cody's word on the cut.
+- **Opening and well (E01-100):** nobody talks at the well. It is 10 silent seconds inside the opening, `tools/opening_well.py` → `KingsData\prologue\cut\opening-well-v1.mp4` (73.5 s), then straight to the hearing. The yard, barley, payment and night road are cut. **Recommended instead (E01-103):** the same with the kept clip's three short lines, `opening-well-talk-v1.mp4` (78.5 s). Waiting for Cody to pick.
 - **How shots are directed (E01-101):** low hard light, something close in front, cameras low and inside the group. The hearing is late in the day. Finished frame of the bribe: `concept-art/ep01/hearing/bribe-codex-v1.png`. Only the brothers' first wide shot and the bribe have new cameras so far.
 - **Voices (E01-102):** Bill, Brian and Adam rejected. No more voices on their own: a person's voice comes from their first kept talking clip.
 

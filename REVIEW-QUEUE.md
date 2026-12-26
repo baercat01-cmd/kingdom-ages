@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- **2026-12-26 The opening with the silent well:** watch `KingsData\prologue\cut\opening-well-v1.mp4` (73 s; the new part starts at 0:48). Answer: keep the well like this, with no talking? Then the story starts straight after it, at the hearing. (E01-100)
+- **2026-12-26 The opening, with three short lines at the well:** watch `KingsData\prologue\cut\opening-well-talk-v1.mp4` (78 s; the well starts at 0:49) and compare `opening-well-v1.mp4` (no talking). Answer: with the lines, or silent? Recommended: with. (E01-100, E01-103)
 
 ## Answered and older items
 

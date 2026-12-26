@@ -3,7 +3,7 @@ Run:  python blender/scenes/episode.py          (add "pages" to also draw page-1
 Lines before the elders reach the fire and after the end of the last scene are filmed or narrated elsewhere: the opening and the well scene have their own files."""
 import re, json, glob, os, sys
 D = "C:/Users/baerc/KingsData/scenes/"; SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../seasons/season-1/ep01-review-v8/script.md")
-ELSE = ("THE WELL – FIRST LIGHT", "THE FARMER’S HOUSE – FIRST LIGHT", "THE WELL – MORNING", "What’s real")      # filmed already (the well scene), or only the narrator
+ELSE = ("Prologue", "THE WELL – FIRST LIGHT", "THE FARMER’S HOUSE – FIRST LIGHT", "THE WELL – MORNING", "What’s real")      # filmed already (the well scene), or only the narrator
 norm = lambda q: re.sub(r"[^a-z0-9 ]", "", re.sub(r"[/\s—–-]+", " ", q.lower().replace("’", "").replace("'", "")))
 norm = (lambda f: lambda q: re.sub(" +", " ", f(q)).strip())(norm); clean = lambda q: re.sub(r"\[[^\]]*\]|\*\([^)]*\)\*", " ", q)
 

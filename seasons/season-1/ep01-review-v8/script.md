@@ -29,15 +29,26 @@ Here at Beersheba, / a king's servants seized a well that Abraham had dug. / Abr
 
 > Black. A card: *A thousand years later.*
 
-> Hard cut, close and low, first light: a stone rolled over the mouth of a well. A man's open hand held out over it. A small jar against a girl's side. Nobody speaks.
-
 In those days there was no king in Israel. / [Judg 21:25]
 
-> Her face. She looks at the hand, then down at the jar, and holds it tighter. The music stops dead.
+> Hard cut, close and low, first light: a stone rolled over the mouth of a well. A man's open hand held out over it. A small jar against a girl's side. (E01-103: three short lines, or none, E01-100; Cody picks)
 
-Every man did what was right in his own eyes. // [Judg 21:25]
+**MAN** *(only his hand in the picture)*  
+Not without something for it.
+
+> Her face.
+
+**GIRL**  
+We’ve always drawn here.
+
+**MAN** *(off)*  
+Not any more.
+
+> The music stops dead. She looks at the hand, then down at the jar, and holds it tighter.
 
 > Past the man's shoulder she walks home alone with the jar empty. Wind, her bare feet.
+
+Every man did what was right in his own eyes. // [Judg 21:25]
 
 > Old Samuel, listening to a woman. Then an old well at Beersheba, the village behind it.
 
