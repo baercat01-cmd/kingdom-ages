@@ -240,7 +240,7 @@ def slot():
             f = bpy.app.driver_namespace[f"slot{i}"] = os.fdopen(os.open(OUT + f"blender-{i}.lock", os.O_RDWR | os.O_CREAT), "r+")
             try: msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1); print("drawing place", i, "after", round(time.time() - t0), "s", flush=True); return
             except OSError: f.close()
-        time.sleep(3)
+        time.sleep(max(.2, 3 - (time.time() - t0 + float(os.environ.get("STAGE_WAITED", 0))) / 60))      # the longer it has waited, the oftener it asks, so nobody waits for ever
 
 
 def frame(q, t, path, prev={}):
