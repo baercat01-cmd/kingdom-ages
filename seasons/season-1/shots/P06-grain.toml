@@ -3,6 +3,7 @@ id = "P06-grain"
 version = 1
 seconds = 8
 takes = 1
+uses = ["joseph_governor", "brothers", "hard_day"]
 never = "The kneeling men standing up, their number changing, the scribe touching him, gold everywhere, a crown."
 physics = "Grief held down by force. The men behind stay on their knees, dusty and tired, one easing his neck. Grain dust floats in the light."
 look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
@@ -40,3 +41,6 @@ line = "They went to Egypt for grain. The governor who sold it to them was the b
 before = "Joseph is sold to traders by his brothers."
 shows = "The brothers bow to a governor and do not know him; he knows them and hides his tears."
 after = "The family settles in Egypt and becomes a people, then slaves."
+
+[still]
+shot = "the shaded edge of a mudbrick granary courtyard in Egypt, hard sun beyond. Medium shot, 65 mm lens at eye height. In the near right, in sharp focus, a clearly male, broad-shouldered man of about forty with a heavy jaw, strong nose, lined eyes, grey stubble shadow and a close-cropped head of short dark hair, no wig, no eye paint, fine white pleated linen and one narrow beaded collar, has turned away toward us and the wall with the back of his wrist pressed against his mouth, eyes wet, holding himself still. Behind him and soft, out in the bright dusty court, ten bearded travel-worn men in heavy wool of different colours are down on their knees with foreheads to the ground among grain sacks. A shaven-headed scribe in a linen kilt between them has looked up from his palette, puzzled. A great heap of barley and a wooden measure. Light only from the open court."

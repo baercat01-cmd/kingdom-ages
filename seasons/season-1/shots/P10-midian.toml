@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P10-midian"
+version = 1
+seconds = 7
+takes = 1
+uses = ["farmer", "wheat_field", "late_day"]
+never = "The strangers noticing the two in front, the girl making a sound, looks into the camera."
+physics = "Stalks bend, snap and spring back. Big animals push slowly through the grain. The two in front barely breathe."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Dry wheat crushed underfoot, cattle tearing grain, camel groans, strangers' voices far off with no clear words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P10-midian-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 85
+height_m = 0.3
+move = "One slow, continuous low glide to the right through the wheat stalks, about one metre, while easing slightly forward past the father's shoulder. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The father and the girl lie flat and still, watching. A raider passes close beyond the wheat without looking down."
+
+[[beats]]
+from = 3
+to = 7
+action = "A cow tears up a mouthful of standing grain and tramples on. The father lowers his forehead slowly onto his fist. The girl looks at him."
+
+[checks]
+set = "a Jezreel valley wheat field, no Blender set."
+bible = "Judg 6:3-6: when Israel had sown, Midian came up with cattle, tents and camels and destroyed the increase of the earth."
+historians = "seasonal raiding from the east."
+archaeology = "camels and tents by the text, spears, flint-toothed sickle, wheat ready to cut."
+context = "harvest week."
+human_life = "a year's bread is being eaten in front of him and he can do nothing; he is holding his daughter's mouth shut."
+
+[story]
+line = "And they forgot. They served other gods, and enemies came at harvest. They cried out,"
+before = "The people reach the promised land."
+shows = "A farmer and his child hide while raiders' herds eat the harvest."
+after = "Gideon, hiding in the winepress."
+
+[still]
+shot = "hot dusty late afternoon at the edge of a ripe wheat field. 85 mm lens at ground level, looking through soft out-of-focus wheat stalks. In sharp focus, lying flat in the wheat at the near left, a farmer of about thirty, sweat and chaff on his neck, one arm laid protectively across the back of his small daughter, who lies close beside him with her chin on her own folded hands, both watching in silence; we see them from behind and the side. Beyond, soft and large through heat haze and dust, loaded camels and cattle wade through the standing grain, men with spears walk beside them unhurried, and dark tents are already going up. Low sun behind the raiders, dust lit from the back."

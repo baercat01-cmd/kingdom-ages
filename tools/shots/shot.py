@@ -1,7 +1,7 @@
 """Shot maker: approved still + shot file -> paid clips -> checks -> one clip for Cody.
 
   python tools/shots/shot.py plan   P03-abraham-walk      the prompt and the cost; sends nothing, spends nothing
-  python tools/shots/shot.py make   P03-abraham-walk      make the takes (spends money, up to the cap), then check and judge them
+  python tools/shots/shot.py make   P03-abraham-walk ...  make the takes of one or more shots (spends money, up to the cap), then check and judge them
   python tools/shots/shot.py check  clip.mp4 ...          the measured checks on any clip (free)
   python tools/shots/shot.py status                       money used, money left, every take
   python tools/shots/shot.py selftest                     the money and prompt rules, offline (free)
@@ -22,7 +22,7 @@ SHOTS = REPO / "seasons/season-1/shots"
 OUT = Path(os.environ.get("KINGS_SHOTS", "C:/Users/baerc/KingsData/shots"))
 API = "https://queue.fal.run/"
 MODEL = "meta/muse-video-2/image-to-video"
-# List price. fal's offer is 0.04 until 2027-01-01 midnight Pacific (https://fal.ai/muse-video-2); count the full price until a real charge proves it.
+# The most it has ever cost. `make` asks fal for today's price first (0.04 until 2027-01-01, midnight Pacific: https://fal.ai/muse-video-2).
 USD_PER_S = 0.08
 MAX_VERSION = 3           # the first try and two redos; after that the shot needs a new idea, not more money
 
@@ -123,6 +123,19 @@ def call(method, url, **kw):
     assert url.startswith(API), "the key only ever goes to fal's queue"
     # No-Retry: fal would otherwise run a failed job again by itself.
     return requests.request(method, url, headers={"Authorization": f"Key {key()}", "X-Fal-No-Retry": "1"}, timeout=300, allow_redirects=False, **kw)
+
+
+def todays_price():
+    """fal's own price for this account, or the full price if it can't be read."""
+    import requests
+    try:
+        r = requests.get("https://api.fal.ai/v1/models/pricing", params={"endpoint_id": MODEL}, headers={"Authorization": f"Key {key()}"},
+                         timeout=30, allow_redirects=False)
+        p = r.json()["prices"][0]
+        assert (p["endpoint_id"], p["unit"], p["currency"]) == (MODEL, "seconds", "USD") and p["unit_price"] > 0
+        return p["unit_price"]
+    except Exception:
+        return USD_PER_S
 
 
 def fetch(url):
@@ -287,9 +300,10 @@ def judge(s, takes, folder, notes):
             f"Picture 1 is the still Cody approved. Then, for each take, its frames in time order, closest together at the start:\n" + "\n".join(listing) +
             f"\n\nWhat was asked for:\n{prompt(s)}\n\nThe six checks:\n" + "\n".join(f"- {k}: {v}" for k, v in s["checks"].items()) +
             f"\n\nIts place in the story:\n" + "\n".join(f"- {k}: {v}" for k, v in s["story"].items()) +
-            f"\n\nMust never happen: {s['never']}\n\nFor each take say PASS or FIX. FIX if: a person, animal or hand is malformed, merges, "
+            f"\n\nMust never happen: {s['never']}\n\nFor each take say PASS or FIX. FIX only for what an ordinary viewer would notice or be confused by: a person, animal or hand is malformed, merges, "
             f"appears or vanishes; feet slide; faces or clothes change between frames; anything modern shows; the place, light or people "
-            f"no longer match picture 1; it would look fake to an ordinary viewer; or someone new to the story, hearing that line over it, would not understand what they are seeing. Be strict but fair. Name problems with the picture "
+            f"no longer match picture 1; it would look fake to an ordinary viewer; or someone new to the story, hearing that line over it, would not understand what they are seeing. An action or camera move that differs from what was asked is "
+            f"a note, not a FIX, if the clip still tells its part of the story. Be strict but fair. Name problems with the picture "
             f"number. best = the strongest PASS take, or none.")
     ans = folder / "verdict.json"
     ans.unlink(missing_ok=True)
@@ -304,40 +318,59 @@ def judge(s, takes, folder, notes):
 
 
 # ---------- commands ----------
-def make(shot_id):
-    s = load(shot_id)
+def make(ids):
+    global USD_PER_S
+    from concurrent.futures import ThreadPoolExecutor
+    shots = [load(i) for i in ids]
     key()
+    USD_PER_S = todays_price()
+    print(f"fal's price today: ${USD_PER_S} a second", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
-    folder = OUT / s["id"] / f"v{s['version']}"
-    folder.mkdir(parents=True, exist_ok=True)
     with Lock():
-        said = folder / "prompt.txt"
-        if said.exists() and said.read_text(encoding="utf-8") != prompt(s):
-            sys.exit("The shot file changed after this version was sent. Raise `version` to make new takes.")
-        said.write_text(prompt(s), encoding="utf-8")
-        have = sent_takes(s)
-        for take in range(1, s["takes"] + 1):
-            if take not in have:
-                submit(s, take)
-        collect(s, folder)
-        good, notes, report = [], {}, [f"# {s['id']} v{s['version']}", ""]
-        for t in sorted(folder.glob("t*.mp4")):
-            r, bad, notes[t.stem] = measure(t)
-            report.append(f"- {t.stem} measured: {verdict(bad, notes[t.stem])} {r}")
-            if not bad:
-                good.append(t)
-        best = "none"
-        if good:
+        for s in shots:     # send everything first; fal works on them side by side
+            folder = OUT / s["id"] / f"v{s['version']}"
+            folder.mkdir(parents=True, exist_ok=True)
+            said = folder / "prompt.txt"
+            if said.exists() and said.read_text(encoding="utf-8") != prompt(s):
+                sys.exit(f"{s['id']}: the shot file changed after this version was sent. Raise `version` to make new takes.")
+            said.write_text(prompt(s), encoding="utf-8")
+            have = sent_takes(s)
+            for take in range(1, s["takes"] + 1):
+                if take not in have:
+                    print(s["id"], end=" ")
+                    submit(s, take)
+        for s in shots:
+            collect(s, OUT / s["id"] / f"v{s['version']}")
+        with ThreadPoolExecutor(4) as ex:
+            for report in ex.map(finish, shots):
+                print(report, flush=True)
+    print(f"Money used so far: ${spent()/100:.2f} of ${cap()/100:.2f}")
+
+
+def finish(s):
+    """Measure and judge a shot's takes; the best goes to for-cody."""
+    folder = OUT / s["id"] / f"v{s['version']}"
+    good, notes, report = [], {}, [f"# {s['id']} v{s['version']}", ""]
+    for t in sorted(folder.glob("t?.mp4")):
+        r, bad, notes[t.stem] = measure(t)
+        report.append(f"- {t.stem} measured: {verdict(bad, notes[t.stem])} {r}")
+        if not bad:
+            good.append(t)
+    best = "none"
+    if good:
+        try:
             v = judge(s, good, folder, notes)
-            report += [f"- {x['take']} judged: {x['verdict']}. {x['problems']}" for x in v["takes"]]
-            passed = {x["take"] for x in v["takes"] if x["verdict"] == "PASS"}
-            best = v["best"] if v["best"] in passed & {t.stem for t in good} else "none"
-        report += ["", f"Best: {best}", f"Money used so far: ${spent()/100:.2f} of ${cap()/100:.2f}"]
-        (folder / "report.md").write_text("\n".join(report), encoding="utf-8")
-        if best != "none":
-            (OUT / "for-cody").mkdir(exist_ok=True)
-            shutil.copy2(folder / f"{best}.mp4", OUT / "for-cody" / f"{s['id']}-v{s['version']}.mp4")
-        print("\n".join(report))
+        except SystemExit as e:     # one silent judge must not lose the other shots' reports
+            v = {"takes": [{"take": "judge", "verdict": "none", "problems": str(e)}], "best": "none"}
+        report += [f"- {x['take']} judged: {x['verdict']}. {x['problems']}" for x in v["takes"]]
+        passed = {x["take"] for x in v["takes"] if x["verdict"] == "PASS"}
+        best = v["best"] if v["best"] in passed & {t.stem for t in good} else "none"
+    report += ["", f"Best: {best}"]
+    (folder / "report.md").write_text("\n".join(report), encoding="utf-8")
+    if best != "none":
+        (OUT / "for-cody").mkdir(exist_ok=True)
+        shutil.copy2(folder / f"{best}.mp4", OUT / "for-cody" / f"{s['id']}-v{s['version']}.mp4")
+    return "\n".join(report)
 
 
 def plan(shot_id):
@@ -409,8 +442,10 @@ if __name__ == "__main__":
         for f in rest:
             r, bad, look = measure(Path(f))
             print(Path(f).name, r, verdict(bad, look))
-    elif cmd in ("plan", "make") and len(rest) == 1:
-        {"plan": plan, "make": make}[cmd](rest[0])
+    elif cmd == "make" and rest:
+        make(rest)
+    elif cmd == "plan" and len(rest) == 1:
+        plan(rest[0])
     elif cmd in ("status", "selftest") and not rest:
         {"status": status, "selftest": selftest}[cmd]()
     else:

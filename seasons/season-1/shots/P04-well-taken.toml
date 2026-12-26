@@ -1,10 +1,10 @@
 # Opening v2 (E01-80, 81).
 id = "P04-well-taken"
-version = 1
+version = 2
 seconds = 6
 takes = 1
-never = "A sword, blood, a punch, anyone falling into the well, people appearing or vanishing."
-physics = "Real bodies with weight, sandals sliding in dust, the rope burning through a hand, sheep shoved aside."
+never = "Swords, people appearing or vanishing, anyone smiling."
+physics = "Real bodies with weight, sandals sliding in dust, the rope sliding away, sheep pushing out of the way."
 look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
 sound = "Close, natural sound: A grunt, scuffing feet, rope on wood, bleating sheep, a bucket knocking. No words. No music."
 
@@ -20,12 +20,12 @@ move = "One continuous handheld move, tense but not shaky, sliding to the right 
 [[beats]]
 from = 0
 to = 3
-action = "The man in rust red drives the staff into the young herdsman's chest and forces him back a step. The bucket rope snaps tight and is torn out of his fist."
+action = "The man in rust red leans his weight on the staff and the young herdsman has to step back from the well. The bucket rope slides out of his hand."
 
 [[beats]]
 from = 3
 to = 6
-action = "The older herdsman hauls the young one away by the shoulder. The man in red plants his staff at the well's edge. The one on the beam keeps drinking and does not turn round."
+action = "The older herdsman draws the young one away by the shoulder. The man in red plants his staff at the well's edge. The one on the beam keeps drinking and does not turn round."
 
 [checks]
 set = "flat loess plain near Beersheba, raw new shaft well, no Blender set."

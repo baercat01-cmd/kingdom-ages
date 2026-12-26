@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P06-pit"
+version = 1
+seconds = 7
+takes = 1
+uses = ["joseph_boy", "brothers", "joseph_coat", "hard_day"]
+never = "The boy slipping back in, coins with faces on them, people appearing or vanishing."
+physics = "His weight is real; the rope cuts and slips; sandals skid on stone; dust falls into the hole."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Rope creaking on stone, hard breathing, scraping, silver clinking in a pan, donkeys. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P06-pit-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 0.5
+move = "One continuous handheld move at ground level, sliding to the right along the rim about one metre and tilting up, so the scales come into view past the boy. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The brothers lean back on the rope and the young man climbs up over the stone edge. He grips the rock, gets one knee out and looks up at them, breathless, asking."
+
+[[beats]]
+from = 4
+to = 7
+action = "Neither brother answers him. One looks away. Behind them the trader steadies his scales and the other brother drops one more piece of silver out of the pan and nods."
+
+[checks]
+set = "a dry cistern in rocky pasture near Dothan, no Blender set."
+bible = "Gen 37:23-28: stripped of his coat, thrown in an empty pit; the brothers sat down to eat; drawn up and sold to traders for twenty pieces of silver."
+historians = "caravan route by Dothan."
+archaeology = "rock-cut bottle cistern, rope, weighed hacksilver on a small hand balance, no coins; loaded donkeys and camels allowed by the text (37:25)."
+context = "noon heat, a caravan waiting."
+human_life = "he still thinks it might be a cruel joke; one brother can't look; another is only watching the scales."
+
+[story]
+line = "and his brothers sold him into Egypt."
+before = "Joseph in his father's coat while the brothers watch."
+shows = "The same boy, without the coat, is pulled from a pit while silver is weighed."
+after = "Years later the brothers bow to him in Egypt."
+
+[still]
+shot = "hard noon sun on a bare rocky hillside. Low angle, 35 mm lens just above ground at the rim of a dark rock-cut cistern. Two grown brothers, braced and leaning back, sweat on their necks, are dragging a slim, beardless, curly-haired boy of seventeen up over the stone edge by a rope under his arms; he is in a thin dusty undertunic, scraped, one hand clawing at the rock, his face turned up toward the brother pulling him, frightened and asking. Behind them, soft, a trader in dark striped wool holds up a small hand balance and another brother bends close to it. Farther off, two brothers sit eating with their backs turned. A fine long coat, cream-white wool with only a few narrow bands of madder red and blue, lies crumpled in the dirt at the bottom edge, slightly soft. Everyone caught mid-effort."

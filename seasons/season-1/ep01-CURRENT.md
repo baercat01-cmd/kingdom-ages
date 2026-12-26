@@ -8,6 +8,7 @@ Last updated 2026-12-25 (E01-76, the shot system).
 - **Script of record:** `seasons/season-1/ep01-review-v8/script.md` (reading copy 8). Reading copy 7 plus the new opening (E01-52).
   - Superseded: `ep01-review-v7/script.md` (reading copy 7), `seasons/season-1/ep01-script.md` (draft 7) and `ep01-review-v6/script.md` (reading copy 6).
 - **Decisions log:** `seasons/season-1/ep01-review-v6/DECISIONS.md`. Every decision goes here, with a date and who made it.
+- **Opening pictures and clips (E01-82, 83):** looks, props, places and light are locked in `opening-sheet.toml`; pictures come only from `tools/shots/still.py`, clips only from `tools/shots/shot.py`.
 - **The opening (E01-52, Cody, 2026-12-20):** a history prologue of about 3 to 3½ minutes (a Bible on a table, the ink of Genesis 12 drawing the road into Canaan, then moving snapshots from Abraham to Samuel, ending "here at Beersheba, where Abraham dug his well"), then a hard cut to the girl at the well (O1–O2), then the road south with music only (O3), then Beersheba (O15–O16).
   - Source: `opening-story-v1/prologue-plan-v2.md` (beats, narration, Codex review). The book shot is generated first, not filmed. The eras' look: `opening-story-v1/eras-v1.md` (E01-38), except its rule 6 (no maps) for the one ink-map moment.
   - **Set first, whole scope (E01-56):** every place is one locked plan and Blender build on the real terrain with its scenes placed; images are made over its renders (`production-recipe.md` §4).

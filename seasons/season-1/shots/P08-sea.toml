@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P08-sea"
+version = 1
+seconds = 8
+takes = 1
+uses = ["first_light"]
+never = "The far water moving toward them, wet ground, splashing, fish, anyone smiling at the view."
+physics = "A hard wind drags at cloth and hair in one direction. Feet land on cracked dry ground and raise dust. The water stands far off, huge, heavy and slow; it never falls or rushes at them."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Roaring wind, hundreds of feet, frightened animals, a baby crying, a deep far rumble of water. No clear words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P08-sea-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 1.2
+move = "One continuous handheld move walking backward in front of the mother at her pace, drifting left and slowly tilting up, so the walls of water rise into view behind the crowd. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The mother stumbles forward in the wind, holding the baby tight, looking up at the wall of water. The old man urges her on by the elbow."
+
+[[beats]]
+from = 4
+to = 8
+action = "She drags her eyes down and hurries on. The boy hauls the goat past her. People and donkeys keep streaming by on both sides, and far behind them the dark water hangs, shedding spray."
+
+[checks]
+set = "the bed of the sea before dawn, no Blender set."
+bible = "Ex 14:21-22: a strong east wind all night, the waters divided and stood as a wall on right and left, they went on dry ground."
+historians = "place uncertain."
+archaeology = "loaded donkeys, flocks, bundles, dough troughs on shoulders."
+context = "the last hours of the night, the army behind them."
+human_life = "nobody is admiring it; they are hurrying, carrying children, afraid to look up and unable not to."
+
+[story]
+line = "And the sea opened, and they walked through on dry ground."
+before = "A family ready to leave in the night."
+shows = "Terrified people hurry across dry sea floor between far walls of water."
+after = "The people stand below the smoking mountain."
+
+[still]
+shot = "grey light before dawn, a roaring dry wind. Wide shot, 35 mm lens at waist height, inside a moving crowd on hard cracked dry sea floor. In sharp focus a young mother carrying a wrapped baby has slowed and is looking up sideways with her mouth a little open, wind dragging her cloak and hair; an old man behind her pushes her gently on by the elbow; a boy drags a frightened goat. People and loaded donkeys pass close to the lens, soft and dark, cutting across the frame. Beyond them on both sides, a long way off and enormous, two standing walls of dark grey-green water rise into blowing spray and mist, heavy, matte and dim, no curl, no breaking crest, no bright turquoise. The path between them vanishes in haze."

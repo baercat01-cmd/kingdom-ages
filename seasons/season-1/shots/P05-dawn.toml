@@ -1,6 +1,6 @@
 # Opening v2 (E01-80, 81).
 id = "P05-dawn"
-version = 1
+version = 2
 seconds = 8
 takes = 1
 never = "Anyone else in the scene, a halo or beam on him, a normal easy walk, a smile to the camera."
@@ -15,7 +15,7 @@ role = "the opening frame"
 [camera]
 lens_mm = 50
 height_m = 0.6
-move = "One slow, continuous handheld arc to the right around him, about two metres, ending with the sun just behind his shoulder. It never stops moving."
+move = "One slow, continuous push in of about one metre toward him, staying on the same side of him the whole time. The sun stays behind the hill at the right of the frame from first to last. It never stops moving."
 
 [[beats]]
 from = 0

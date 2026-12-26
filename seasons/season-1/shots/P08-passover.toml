@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P08-passover"
+version = 1
+seconds = 7
+takes = 1
+uses = ["night"]
+never = "The door opening, a ghost, a glow under the door, blood, anyone sitting down."
+physics = "The flame moves the shadows a little. The boy presses closer to his father. Hands are quick, then freeze."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Chewing, cloth pulled tight, a lamp's small flutter, then nothing at all, and one far-off cry. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P08-passover-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 40
+height_m = 1.0
+move = "One slow, continuous handheld push in of about 70 centimetres toward the father, drifting slightly to the right. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The father chews and swallows, then stops with the bread near his mouth, listening toward the closed door. The mother pulls the knot tight."
+
+[[beats]]
+from = 3
+to = 7
+action = "Everyone has gone still. The lamp flame leans over and stands up again. The father puts one hand on the boy's head and tightens the other round his staff."
+
+[checks]
+set = "a slave household's one-room mudbrick house at night, no Blender set."
+bible = "Ex 12:7-11, 22, 34: roast lamb, unleavened bread, bitter herbs, eaten in haste, sandals on, staff in hand; kneading troughs bound in clothes; nobody leaves the house till morning."
+historians = "simple workmen's houses."
+archaeology = "mudbrick, one oil lamp, flat bread, bowls, wool cloaks, baskets."
+context = "near midnight, something terrible is passing outside."
+human_life = "they eat because they were told to, listening; the mother packs to keep her hands busy; the smallest one is asleep on his feet."
+
+[story]
+line = "They ate the Passover in haste, ready to leave."
+before = "Moses walks in among the slaves."
+shows = "A family eats on its feet, dressed for a journey, afraid of the night outside."
+after = "The sea stands open and they are walking through."
+
+[still]
+shot = "night inside a small mudbrick room, lit warmly by two clay oil lamps, one on a shelf at the left and one low at the right, bright enough that every face and the whole room can be read, walls warm brown, not black. Medium-wide shot, 35 mm lens at chest height. A family of four eats standing up in a loose group, all of them on their feet: a father of about thirty-five with a travelling cloak tied on and a staff in the crook of his arm has stopped with torn flat bread halfway to his mouth, listening toward the closed plank door behind him; a grey-haired grandmother stands beside him, a bundle on her back, chewing; the mother, standing in the near foreground at the left, ties a cloth round a wooden dough trough on a waist-high ledge; a boy of six in sandals too big for him stands awake against his father's leg, holding his father's cloak and a piece of roast meat, looking up at him. Tied bundles by the door, which stays shut."

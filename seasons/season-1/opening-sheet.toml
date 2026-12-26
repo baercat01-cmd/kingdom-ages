@@ -1,0 +1,48 @@
+# The opening's locked sheet (E01-83). One description for every person, prop, place and light, taken from the pictures and clips kept.
+# tools/shots/still.py writes these words into every picture prompt and rejects a picture that doesn't match them.
+# Change a line here only together with every shot that uses it.
+
+[always]
+readable = "Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black."
+clear = "Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat."
+people = "Clothes cover children properly. Hands have five fingers. Only the number of people asked for."
+period = "Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids."
+
+[people]
+abraham = "Abraham: an old man, white hair and full white beard, strong but stiff, in a plain dark brown wool robe, with a plain wooden staff when walking."
+sarah = "Sarah: a woman of about 65, plain strong weathered face, grey hair under a loose grey-brown cloth, dark blue wool dress."
+herd_boy = "Abraham's herd boy: about twelve, thin, tousled dark curly hair, dull grey-blue tunic."
+town_king = "The town king: about fifty, heavy, tired, short grey-black beard, deep red wool mantle with a plain narrow woven border, no crown."
+kings_men = "The king's men: one thickset in a rust-red tunic, one in dull dark blue; staffs or spears, never swords."
+isaac_old = "Isaac in old age: blind, eyes closed, long white hair and full white beard, dark rust-red wool blanket or robe, propped on a low bed."
+jacob_young = "Jacob as a young man: about 25, short dark beard, dark curly hair, grey-brown tunic, strips of brown and white goatskin tied on his forearms."
+jacob = "Jacob, older: stocky, late middle age, curly dark hair and full beard going grey, dark brown wool tunic to the knee, bare feet at the river, plain staff."
+israel_old = "Jacob as the old father Israel: the same stocky man, hair and beard now mostly grey, cream and rust striped wool wrap."
+joseph_boy = "Joseph as a boy: seventeen, slim, no beard, thick dark curly hair, open handsome face."
+joseph_governor = "Joseph as governor: clearly a man of about forty, broad shoulders, heavy jaw, shaven chin with stubble shadow, short cropped dark hair, no wig and no eye paint, white pleated linen, one narrow beaded collar."
+brothers = "Joseph's brothers: ten grown bearded men of different ages and builds, each in a different dull colour: rust, grey, brown, dark blue, ochre."
+moses = "Moses: about eighty, seen from behind, thick loose white hair, broad stooped back, coarse dark brown wool mantle grey with dust, long worn staff."
+farmer = "The hiding farmer: about thirty, short dark beard, brown wool; his daughter about six, brown wavy hair, rust-brown wool tunic."
+gideon = "Gideon: about thirty, strong, short dark beard, dark curly hair with chaff in it, dark blue tunic dark with sweat."
+samuel = "Samuel: the face and hair locked in bible/cast/samuel.md section 3: long narrow face, long strong nose with a small bump, deep-set dark eyes, long combed grey-white hair tied at the nape, full beard, slight wiry build, cream-to-oatmeal wool mantle with one narrow dark-red band at the hem."
+
+[props]
+joseph_coat = "Joseph's coat: a long fine cream-white wool coat with long sleeves and only a few narrow woven bands of madder red and dark blue. Never a bright rainbow or a yellow stripe."
+ark = "The ark: a low chest wholly hidden under one plain deep blue cloth with a slightly raised ridge along the middle, on two long wooden poles carried on four men's shoulders."
+lambs = "Seven ewe lambs exactly, cream, dusty, long-eared."
+
+[places]
+raw_well = "Abraham's well: a raw hand-dug hole in flat ground, one worn log beam lying across it, a heap of pale chalky earth behind. No stone wall, curb or masonry."
+plain = "A flat pale dusty plain near Beersheba with very low hills far off."
+tent_camp = "Low black goat-hair tents on wooden poles with ropes and stones, thin dry grass, goats and sheep, small smoke."
+ford = "The Jabbok ford: a wide shallow river, pale rounded stones, tall dark reeds on the right bank, low dark hills behind."
+brickfield = "A huge Egyptian brickfield: long rows of wet mud bricks, mud pits, chopped straw, wooden moulds, haze. No pyramids."
+wheat_field = "Ripe golden wheat on a broad valley floor, low hills in haze."
+winepress = "A shallow winepress cut into pale limestone, a square treading floor and a deeper round vat, under a big oak."
+
+[light]
+night = "Night, exposed so it reads on a phone: a deep clear blue-grey sky, never pure black; the ground and faces visible in soft cold starlight; small warm firelight only where a fire is."
+first_light = "Weak cold blue-grey light just before dawn, soft and nearly colourless."
+sunrise = "Low warm sun just clear of the horizon, long shadows, blue shade."
+hard_day = "High hard sun, pale sky, bright dust, deep open shade."
+late_day = "Low warm late sun from one side, dust lit from behind."

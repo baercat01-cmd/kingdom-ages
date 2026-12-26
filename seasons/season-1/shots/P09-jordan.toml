@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P09-jordan"
+version = 1
+seconds = 8
+takes = 1
+uses = ["ark", "hard_day"]
+never = "The chest being uncovered, gold showing, the men walking or putting it down, water arriving, light from the cloth."
+physics = "The weight is real: poles press into shoulders, forearms tremble, cloth stirs in light wind. The blue cloth stays tied down over the chest."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Light wind, river stones ticking, strained breathing, a huge crowd and flocks far away. No clear words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P09-jordan-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 85
+height_m = 1.4
+move = "One slow, continuous glide to the right past the four bearers, about two metres, with the far line of families sliding past behind them. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The four men stand planted under the weight and do not move their feet. The grey-bearded one shifts his grip on the pole and breathes out hard through his nose."
+
+[[beats]]
+from = 4
+to = 8
+action = "Far behind them the endless line of families keeps climbing out of the riverbed. A younger bearer glances sideways at them, then sets his jaw and faces front again."
+
+[checks]
+set = "the Jordan crossing below Adam, no Blender set."
+bible = "Josh 3:3-4, 15-17: priests stood firm on dry ground in the middle of the Jordan with the ark while all Israel crossed, kept about two thousand cubits away. Num 4:5-6: the ark covered, a blue cloth over it."
+historians = "Jordan at harvest flood, stopped upstream."
+archaeology = "covered chest on two poles, four bearers, plain linen."
+context = "the end of forty years."
+human_life = "the bearers' shoulders are burning and they will not shift; an old woman crossing was born in the wilderness and is seeing the other bank."
+
+[story]
+line = "and at last they crossed the Jordan into the land."
+before = "The people stand below the smoking mountain."
+shows = "Priests hold the covered ark in the dry riverbed while a whole people crosses."
+after = "Raiders' herds eat the harvest in that same land."
+
+[still]
+shot = "clear early morning in a wide stony empty riverbed between banks of reeds and tamarisk. 85 mm lens at chest height, close enough that the men are nearly the full height of the frame. In sharp focus, left of centre, four barefoot men of different ages in plain undyed linen stand planted on dry river stones with two long poles on their shoulders, holding up a low covered chest under a plain deep blue cloth with a slightly raised ridge along the middle, all facing right, heads down with strain, one swallowing. The nearest bearer, grey-bearded, sweat on his temple, is closest to us in three-quarter view. Nobody else is near them. Very far behind them, small and soft in the heat shimmer, an endless loose line of families, donkeys and flocks climbs out of the riverbed on the right. Soft dark reeds cross the near bottom edge of the frame."

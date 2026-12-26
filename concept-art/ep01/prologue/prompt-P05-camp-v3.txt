@@ -1,0 +1,18 @@
+# CHECK 1 set: Jacob's camp in the hill country, no Blender set. 2 Bible: Gen 35:22-26; 37:2-4: twelve sons, Benjamin small; he loved Joseph best and gave him a special coat; his brothers hated him. 3 historians: a large herding household. 4 archaeology: goat-hair tents, clay pots, wool; a finer long coat with woven colour bands, not a rainbow. 5 context: evening, men back from the flocks. 6 human life: the father can't see what he is doing to the others; the boy half enjoys it; the brothers have stopped talking.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: evening in a hill-country camp of black goat-hair tents. Medium shot, 65 mm lens at seated eye height, looking past the big soft out-of-focus shoulder and jaw of a grown bearded man who has stopped eating, his fist closed round a piece of flatbread. In sharp focus beyond him, an old man, stocky, grey-bearded, a staff lying by him, sits by a low fire and tugs straight the shoulder of a long finely woven coat, cream with narrow bands of madder red and blue, on a boy of about seventeen who looks down at the sleeves, pleased and embarrassed. Around the fire five or six more grown brothers of different ages, soft, sit with food in their hands, all watching the two of them. A small boy leans asleep against the old man. Low fire from below left and a dull blue dusk sky.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

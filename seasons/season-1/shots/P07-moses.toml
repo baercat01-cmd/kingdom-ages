@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P07-moses"
+version = 1
+seconds = 7
+takes = 1
+uses = ["moses", "brickfield", "late_day"]
+never = "His face turning to us, magic, a snake, light from the staff, the crowd cheering."
+physics = "He is old, tired and heavy on the staff. Straw dust drifts through low sun. People notice him one after another, not all at once."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: A staff on packed earth, slow sandals, the work noise around him thinning out into quiet. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P07-moses-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.6
+move = "One slow, continuous move following close behind the old shepherd as he walks forward, drifting to the left so the workers open up in front of him. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The old shepherd walks three slow steps forward between the rows of bricks, his staff touching the ground, and stops."
+
+[[beats]]
+from = 4
+to = 7
+action = "The kneeling man, the woman and the boy stare up at him. The man lets go of the brick mould and slowly gets to his feet. Behind them more workers begin to straighten and look round."
+
+[checks]
+set = "the same brickfield, day's end."
+bible = "Ex 3:1, 10; 4:20, 29-31; 5:1: a shepherd of eighty sent back to Egypt with a staff to bring the people out."
+historians = "undatable; plain treatment."
+archaeology = "Midianite shepherd's wool, staff, sandals against Egyptian linen and mudbrick."
+context = "nobody is expecting him."
+human_life = "he did not want to come; he is seeing again what he ran from forty years ago; the workers see only a stranger."
+
+[story]
+line = "He sent Moses."
+before = "Slaves cry out in the brickfield."
+shows = "An old shepherd with a staff walks in, and the slaves look up."
+after = "A family eats with staff in hand, ready to leave."
+
+[still]
+shot = "late sun and drifting straw dust over the same huge brickfield. Medium-wide, 50 mm lens at shoulder height from close behind an old shepherd who has just walked in: broad stooped back, thick white hair, coarse dark wool mantle grey with road dust, a long worn staff in his right hand, seen only from behind and in sharp focus on the right third. Before him, softer, the rows of bricks and bent mud-covered workers go on into the haze; the nearest three have stopped and are looking up at him, a man, a woman with a water jar, a boy. One overseer far off has turned his head. Dust hangs lit from the left."

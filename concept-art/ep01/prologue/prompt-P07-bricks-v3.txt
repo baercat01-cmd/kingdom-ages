@@ -1,0 +1,18 @@
+# CHECK 1 set: a Delta brickfield, no Blender set. 2 Bible: Ex 1:13-14: made their lives bitter with hard bondage, in mortar and brick. 3 historians: tomb of Rekhmire brickmakers, Asiatic workers. 4 archaeology: mud pits, chopped straw, wooden single-brick moulds, rows drying, shoulder yokes, linen kilts, overseer with a stick. 5 context: mid-morning heat, a quota. 6 human life: he has done this since he was a boy; he counts bricks, not days; the child next to him has already learned the work.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: hot white hazy sun over a huge brickfield. Medium shot, 85 mm lens at crouching height, the distance squeezed. In sharp focus a lean worn man of about fifty, mud to the elbows and thighs, a rough stained linen loincloth, straightens slowly from a wooden brick mould with one hand on the small of his back, eyes shut, while a boy of about nine beside him presses mud into the next mould without looking up. In front of them soft wet bricks in rows lead toward the camera, out of focus. Behind them men with loaded shoulder yokes cross both ways through dust and heat haze, and one overseer in a clean white kilt, stick under his arm, is walking toward them, soft.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

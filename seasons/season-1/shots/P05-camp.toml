@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P05-camp"
+version = 1
+seconds = 8
+takes = 1
+uses = ["israel_old", "joseph_boy", "brothers", "joseph_coat", "tent_camp"]
+never = "The brothers standing up or shouting, the coat changing pattern, the small child waking."
+physics = "Firelight moves gently on faces. The sleeping child breathes. The brothers are heavy and still."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: A low fire, a dog far off, sheep settling, cloth being smoothed; then a silence. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P05-camp-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 0.9
+move = "One slow, continuous handheld drift to the right behind the soft shoulder of the brother in front, about one metre, easing in slightly on the old man and the boy. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The old man tugs the coat straight on the boy's shoulder and pats it flat, pleased. The boy looks down at the sleeve and grins."
+
+[[beats]]
+from = 4
+to = 8
+action = "The boy looks up, sees his brothers watching, and his grin fades. The brother in front lowers his bread and closes his fist on it. Nobody speaks."
+
+[checks]
+set = "Jacob's camp in the hill country, no Blender set."
+bible = "Gen 35:22-26; 37:2-4: twelve sons, Benjamin small; he loved Joseph best and gave him a special coat; his brothers hated him."
+historians = "a large herding household."
+archaeology = "goat-hair tents, clay pots, wool; a finer long coat with woven colour bands, not a rainbow."
+context = "evening, men back from the flocks."
+human_life = "the father can't see what he is doing to the others; the boy half enjoys it; the brothers have stopped talking."
+
+[story]
+line = "Israel had twelve sons. From them came the twelve tribes. He loved Joseph best,"
+before = "Jacob limps away from the river with a new name, Israel."
+shows = "One son in a fine coat, and brothers who have stopped eating."
+after = "The brothers haul him out of a pit and sell him."
+
+[still]
+shot = "evening in a hill-country camp of black goat-hair tents. Medium shot, 65 mm lens at seated eye height, looking past the big soft out-of-focus shoulder and jaw of a grown bearded man who has stopped eating, his fist closed round a piece of flatbread. In sharp focus beyond him, an old man, stocky, grey-bearded, a staff lying by him, sits by a low fire and tugs straight the shoulder of a long finely woven coat, cream with narrow bands of madder red and blue, on a boy of about seventeen who looks down at the sleeves, pleased and embarrassed. Around the fire five or six more grown brothers of different ages, soft, sit with food in their hands, all watching the two of them. A small boy leans asleep against the old man. Low fire from below left and a dull blue dusk sky."

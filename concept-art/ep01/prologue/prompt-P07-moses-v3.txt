@@ -1,0 +1,18 @@
+# CHECK 1 set: the same brickfield, day's end. 2 Bible: Ex 3:1, 10; 4:20, 29-31; 5:1: a shepherd of eighty sent back to Egypt with a staff to bring the people out. 3 historians: undatable; plain treatment. 4 archaeology: Midianite shepherd's wool, staff, sandals against Egyptian linen and mudbrick. 5 context: nobody is expecting him. 6 human life: he did not want to come; he is seeing again what he ran from forty years ago; the workers see only a stranger.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: late sun and drifting straw dust over the same huge brickfield. Medium-wide, 50 mm lens at shoulder height from close behind an old shepherd who has just walked in: broad stooped back, thick white hair, coarse dark wool mantle grey with road dust, a long worn staff in his right hand, seen only from behind and in sharp focus on the right third. Before him, softer, the rows of bricks and bent mud-covered workers go on into the haze; the nearest three have stopped and are looking up at him, a man, a woman with a water jar, a boy. One overseer far off has turned his head. Dust hangs lit from the left.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

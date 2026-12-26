@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 - 2026-12-25 **Is this the story you want to tell?** `seasons/season-1/ep01-prologue-read-v2.md`. On a yes: Cody records it, and the pictures for each scene are made.
-- 2026-12-25 **fal balance is empty:** the key works, but fal refuses clips until $20 is added at fal.ai/dashboard/billing (Cody). The half price ends 2027-01-01, midnight Pacific.
+- 2026-12-25 **Six new opening clips:** in `KingsData\shots\for-cody\`: `P02-couple-v1`, `P03-stars-v1`, `P04-isaac-v1`, `P04-lambs-v1`, `P05-run-v1`, `P05-alone-v1`. Answer keep or redo for each. The kept ones go into the opening under the new narration.
 
 ## Answered and older items
 

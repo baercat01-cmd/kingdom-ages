@@ -1,0 +1,18 @@
+# CHECK 1 set: a stony ford of the Jabbok, the same place as the kept wrestling clip. 2 Bible: Gen 32:7, 22-24: greatly afraid, he sends his family over the ford at night and is left alone. 3 historians: a known ford. 4 archaeology: gravel bar, reeds, wool dress, staff (32:10). 5 context: his brother comes tomorrow with four hundred men. 6 human life: he has sent away everyone he loves and is listening to the dark behind him.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: late night at a stony river ford, a weak cold blue-grey sky light, quiet, but exposed so an audience can read it on a phone: the sky is a clear deep blue-grey, the river reflects it brightly, the pale gravel shows, and the man is a strong readable shape with soft cold light on his hair, cheek, shoulder and hand. Medium-wide, 50 mm lens at waist height. On the near gravel bank stands one man, stocky, late middle age, dark beard going grey, in a dark brown wool tunic wet to the knees, a plain staff in one hand. His body faces the river away from us but his head is turned sharply back over his shoulder toward the black reeds at the right, listening, his face half in shadow. Across the slow dark water, tiny and far off, two or three small camp fires and the dim shapes of tents and animals. Low black hills. Smooth blue-grey shapes, little fine texture, nothing bright green. One man only, a lot of empty dark around him.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

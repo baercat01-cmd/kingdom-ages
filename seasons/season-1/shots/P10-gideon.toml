@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P10-gideon"
+version = 1
+seconds = 7
+takes = 1
+uses = ["gideon", "winepress", "hard_day"]
+never = "An angel, a glow, another person coming into the frame, a sword, a heroic pose."
+physics = "Short careful strokes with real weight. Chaff jumps and floats in the patches of sun. Sweat runs."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: His breath, a dull stick on straw, chaff hissing, leaves, one far cattle call. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P10-gideon-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 0.8
+move = "One slow, continuous handheld move, pulling back half a metre and drifting to the left past the cut branch, so more of the hidden pit shows. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "He holds still with the stick raised, listening, only his eyes moving. A few leaves stir."
+
+[[beats]]
+from = 3
+to = 7
+action = "He lets out his breath, wipes his forehead with his wrist and beats the wheat again, short quiet strokes. Then he stops, and looks up fast, as if someone has just spoken to him."
+
+[checks]
+set = "a rock-cut winepress hidden under a tree, no Blender set."
+bible = "Judg 6:11: Gideon threshed wheat by the winepress, to hide it from the Midianites."
+historians = "small rock-cut presses in the hill country."
+archaeology = "shallow treading floor and vat cut in limestone, a wooden beating stick, a handful of sheaves."
+context = "the raiders are still in the valley."
+human_life = "a grown man beating out bread like a thief on his own land, stopping every few strokes to listen."
+
+[story]
+line = "and God raised up a judge to save them."
+before = "Raiders eat the harvest while a farmer hides."
+shows = "The next one who saves them starts as a frightened man threshing in secret."
+after = "The same winepress, years on, empty and overgrown."
+
+[still]
+shot = "hot broken shade under a big oak. Medium shot, 50 mm lens low, at the rim of a shallow pit cut in pale rock. A strong young man of about thirty kneels down inside it so only his upper half shows above the rock edge, sweat-dark dull blue tunic, chaff in his hair and beard; he has stopped with the beating stick half lifted over a small heap of wheat and has turned his head sharply to listen, eyes toward something off to the right and slightly above us. Leaves and a rough branch he has dragged over for cover cross the near edge, out of focus. Patches of hard sun, deep shade behind. One man only."

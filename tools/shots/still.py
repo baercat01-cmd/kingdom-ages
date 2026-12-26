@@ -1,0 +1,106 @@
+"""Make a shot's opening picture from the locked sheet, and keep it only if it matches. Free: Codex plan usage, no money.
+
+  python tools/shots/still.py make  P11-samuel ...     write, make and check; one automatic second try
+  python tools/shots/still.py check P05-camp ...       check a picture that already exists against the sheet
+  python tools/shots/still.py selftest
+
+The shot file (seasons/season-1/shots/<id>.toml) needs:
+  uses = ["samuel", "plain", "hard_day"]     names from seasons/season-1/opening-sheet.toml
+  [still]
+  shot = "lens, framing, who is doing what"  leave out what the sheet already says
+A picture that fails isn't saved to the project, and shot.py won't pay for a clip that has no picture.
+"""
+import json, shutil, subprocess, sys, tomllib
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import shot
+from shot import REPO, SHOTS
+
+SHEET = tomllib.loads((REPO / "seasons/season-1/opening-sheet.toml").read_text(encoding="utf-8"))
+LOCKED = {k: v for part in ("people", "props", "places", "light") for k, v in SHEET[part].items()}
+STYLE = (REPO / "concept-art/ep01/prologue/prompt-P03-abraham-walk-v3.txt").read_text(encoding="utf-8")   # the look Cody kept (E01-78, 79)
+TRIES = shot.OUT / "stills"
+
+
+def read(shot_id):
+    s = tomllib.loads((SHOTS / f"{shot_id}.toml").read_text(encoding="utf-8"))
+    bad = [u for u in s.get("uses", []) if u not in LOCKED]
+    assert s.get("uses") and not bad, f"{shot_id}: `uses` must name entries of opening-sheet.toml; unknown: {bad}"
+    assert len(s["checks"]) == 6 and all(s["checks"].values()), f"{shot_id}: answer all six checks first"
+    return s
+
+
+def rules(s):
+    return "\n".join(f"- {x}" for x in [*(LOCKED[u] for u in s["uses"]), *SHEET["always"].values()])
+
+
+def prompt(s):
+    checks = " ".join(f"{k}: {v}" for k, v in s["checks"].items())
+    return (f"# CHECKED {checks}\n{STYLE[STYLE.index('Use ONLY'):STYLE.index('SHOT:')]}SHOT: {s['still']['shot']}\n\n"
+            f"LOCKED: these must be exactly so, they match the rest of the film\n{rules(s)}\n\n{STYLE[STYLE.index('WHAT MAKES IT REAL'):]}")
+
+
+def codex(args, text, folder, timeout):
+    return subprocess.run([shutil.which("codex"), "exec", "--skip-git-repo-check", "-C", str(folder), *args, "-"],
+                          input=text, text=True, encoding="utf-8", capture_output=True, timeout=timeout)
+
+
+def check(s, picture, folder):
+    ans = folder / "check.txt"
+    ans.unlink(missing_ok=True)
+    codex(["-m", "gpt-6.2-sol", "-s", "read-only", "-i", str(picture), "-o", str(ans)],
+          f"Look at the attached film frame; change no files. It must show this part of a story: {json.dumps(s['story'], ensure_ascii=False)}\n"
+          f"It must match every line that applies to something visible in it:\n{rules(s)}\n"
+          "This is only the FIRST frame of a moving shot: an action that comes later is not missing, and unnamed people in the background are fine. "
+          "First line of your answer: PASS or FIX, nothing else. FIX only for a plain mismatch a viewer would notice, a malformed body, or a picture that would "
+          "confuse someone new to the story; something out of frame is not a mismatch. Then at most 50 words: each problem and how the picture should look.", folder, 300)
+    t = ans.read_text(encoding="utf-8").strip() if ans.exists() else "FIX\nthe checker didn't answer"
+    return t.split()[0].strip("*.:") == "PASS", t
+
+
+def make(shot_id):
+    s = read(shot_id)
+    target = REPO / s["references"][0]["file"]
+    if target.exists():
+        return f"{shot_id}: already has a picture, left alone"
+    fix = ""
+    for n in (1, 2):
+        folder = TRIES / shot_id / str(len(list((TRIES / shot_id).glob("*"))) + 1)
+        folder.mkdir(parents=True)
+        (folder / "prompt.txt").write_text(prompt(s) + fix, encoding="utf-8")
+        codex(["-m", "gpt-6.3-astra", "-s", "workspace-write"], prompt(s) + fix, folder, 560)
+        if not (folder / "out.png").exists():
+            continue
+        ok, said = check(s, folder / "out.png", folder)
+        if ok:
+            shutil.copy2(folder / "out.png", target)
+            shutil.copy2(folder / "prompt.txt", target.parent / f"prompt-{target.stem}.txt")
+            return f"{shot_id}: matches the sheet, saved ({folder})"
+        fix = f"\n\nA first try was rejected. Make a new picture from nothing and avoid this: {said}"
+    return f"{shot_id}: NOT saved after two tries ({folder})"
+
+
+def selftest():
+    s = {"uses": ["joseph_coat", "raw_well"], "checks": {str(i): "x" for i in range(6)}, "still": {"shot": "A test."}}
+    p = prompt(s)
+    assert "Never a bright rainbow" in p and "No stone wall" in p and "SHOT: A test." in p and "Hands have one thumb" in p
+    assert "Abram leads his household" not in p, "the old shot's own words must not leak into new pictures"
+    print("selftest ok:", len(LOCKED), "locked entries")
+
+
+if __name__ == "__main__":
+    cmd, *ids = sys.argv[1:] or ["help"]
+    if cmd == "selftest":
+        selftest()
+    elif cmd == "make" and ids:
+        with ThreadPoolExecutor(6) as ex:
+            print(*ex.map(make, ids), sep="\n")
+    elif cmd == "check" and ids:
+        def one(i):
+            s, f = read(i), TRIES / i / "check"
+            f.mkdir(parents=True, exist_ok=True)
+            return f"{i}: {check(s, REPO / s['references'][0]['file'], f)[1]}\n"
+        with ThreadPoolExecutor(6) as ex:
+            print(*ex.map(one, ids), sep="\n")
+    else:
+        print(__doc__)

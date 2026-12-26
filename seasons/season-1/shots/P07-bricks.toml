@@ -1,0 +1,46 @@
+# Opening v2 (E01-80, 81).
+id = "P07-bricks"
+version = 1
+seconds = 7
+takes = 1
+uses = ["brickfield", "hard_day"]
+never = "Bricks appearing by themselves, pyramids, people appearing or vanishing."
+physics = "Mud is heavy, wet and slow and pulls at hands and feet. The brick slumps a little when the mould comes off. Heat haze shakes the distance."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Wet mud slapped into wood, feet in mud, yokes creaking, many people working, flies. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P07-bricks-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 85
+height_m = 0.8
+move = "One slow, continuous glide to the left along the front row of wet bricks, about 1.5 metres. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The old worker straightens with a hand on his back, eyes shut. The boy next to him keeps pressing mud into the mould."
+
+[[beats]]
+from = 3
+to = 7
+action = "The overseer's feet come nearer behind. The man opens his eyes, bends again without a word, lifts the mould off and leaves one wet brick on the ground. The boy lifts his at the same moment."
+
+[checks]
+set = "a Delta brickfield, no Blender set."
+bible = "Ex 1:13-14: made their lives bitter with hard bondage, in mortar and brick."
+historians = "tomb of Rekhmire brickmakers, Asiatic workers."
+archaeology = "mud pits, chopped straw, wooden single-brick moulds, rows drying, shoulder yokes, linen kilts, overseer with a stick."
+context = "mid-morning heat, a quota."
+human_life = "he has done this since he was a boy; he counts bricks, not days; the child next to him has already learned the work."
+
+[story]
+line = "There they grew into a people. And a new king made them slaves. They cried out, and God heard them."
+before = "Joseph's family is saved by coming to Egypt."
+shows = "Generations later their descendants make bricks, old men and children together."
+after = "A shepherd with a staff walks into the yard."
+
+[still]
+shot = "hot white hazy sun over a huge brickfield. Medium shot, 85 mm lens at crouching height, the distance squeezed. In sharp focus a lean worn man of about fifty, mud to the elbows and thighs, a rough stained linen loincloth, straightens slowly from a wooden brick mould with one hand on the small of his back, eyes shut, while a boy of about nine beside him presses mud into the next mould without looking up. In front of them soft wet bricks in rows lead toward the camera, out of focus. Behind them men with loaded shoulder yokes cross both ways through dust and heat haze, and one overseer in a clean white kilt, stick under his arm, is walking toward them, soft."
