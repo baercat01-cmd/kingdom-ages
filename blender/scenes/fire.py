@@ -38,6 +38,8 @@ def push(e, l, mm, d=.12): return lambda s: (tuple(S.mix(e, S.mix(e, l, d), s.u)
 
 W = dict(dusk=dict(light="dusk"), night={})
 EPH, JUD, MAN, BEN, FAR_ = ((.35, -1.35, 1.12), (-1.52, .43, 1.03), 50), ((-.40, -1.30, 1.12), (1.48, .35, 1.03), 50), ((.25, -1.25, 1.10), (0, 1.62, 1.02), 58), ((.35, -1.10, 1.12), (-1.05, 1.42, 1.02), 58), ((-.45, -.95, 1.12), (1.72, 1.72, 1.03), 62)
+near = lambda c, k: (tuple(S.mix(c[0], c[1], k)), (*c[1][:2], c[1][2] + .22 * k), c[2])      # the same angle, closer: the talk tightens toward "I will ask him"
+OVER_J, OVER_E = ((2.05, -.35, 1.38), (-1.52, .43, .95), 42), ((-2.10, -.35, 1.38), (1.48, .35, .95), 42)      # past Judah's shoulder to Ephraim, and back
 WIDE = ((-.9, -4.6, 1.55), (.35, 1.0, .85), 35)
 SHOTS = [
     shot("F01-camp", lambda s: ((1.5 - .8 * s.u, -13 + .6 * s.u, 2.7), (.2, 2.4, 1.6), 28), light="dusk", secs=6, at="The last light in a valley"),
@@ -53,23 +55,23 @@ SHOTS = [
     shot("N03-dagon", push(*JUD), [("judah", "And the Philistines put the Ark in their god's house, / in Ashdod. / Right beside Dagon. // In the morning, / Dagon was lying on his face before it.", .6)], look=dict(judah="manasseh")),
     shot("N04-farmer-not-laughing", push(*FAR_), secs=4, look=dict(father="fire"), at="Laughter round the fire"),
     shot("N05-smile", MAN, secs=3, look=dict(manasseh=lambda s: S.mix((*SEAT["judah"], 1.2), (0, .1, .35), s.ease(1.6, 2.4)))),
-    shot("N06-i-saw", EPH, [("ephraim", "I saw Samuel at Mizpah.", .5)]),
-    shot("N07-so-did-i", JUD, [("judah", "So did I.", .6)]),
+    shot("N06-i-saw", OVER_J, [("ephraim", "I saw Samuel at Mizpah.", .5)]),
+    shot("N07-so-did-i", OVER_E, [("judah", "So did I.", .6)]),
     shot("N08-remember", push(*EPH), [("ephraim", "Then you remember what we asked him to do.", 1.0)]),
     shot("N09-how-long", JUD, [("judah", "And how long shall we give him / to put his house in order?", .5)]),
-    shot("N10-as-long", EPH, [("ephraim", "As long as he needs.", .5)]),
-    shot("N11-nahash", push(*JUD), [("judah", "Will the Philistines give him as long? / Will Nahash the Ammonite?", 1.0)]),
+    shot("N10-as-long", near(EPH, .12), [("ephraim", "As long as he needs.", .5)]),
+    shot("N11-nahash", push(*near(JUD, .15)), [("judah", "Will the Philistines give him as long? / Will Nahash the Ammonite?", 1.0)]),
     shot("N12-benjamin", push(*BEN), [("benjamin", "You can see the road from my roof. / When men come up it, / I have time to shut the gate. // Once.", 1.5)]),
     shot("N13-gideon", push(*MAN), [("manasseh", "What did Gideon say, / when our fathers asked him, / his son and his grandson / to rule over them, / because he had saved them from Midian?", 1.0)], look=dict(manasseh="fire")),
     shot("N14-they-know", WIDE, secs=3, look={w: "fire" for w in SEAT}),
-    shot("N15-gideon-said", MAN, [("manasseh", "I will not rule over you. / Neither will my son. / The LORD shall rule over you.", 1.0)], look=dict(manasseh="fire")),
+    shot("N15-gideon-said", near(MAN, .3), [("manasseh", "I will not rule over you. / Neither will my son. / The LORD shall rule over you.", 1.0)], look=dict(manasseh="fire")),
     shot("N16-abimelech", push((.75, -1.05, 1.10), (0, 1.62, 1.02), 58), [("manasseh", "Gideon's son Abimelech killed seventy of his brothers / on one stone. / The youngest, Jotham, hid and escaped. // Then all the men of Shechem / and all the house of Millo / gathered, / and made Abimelech king.", 1.5)], look=dict(manasseh="judah")),
     shot("N17-three-men", ((-1.3, -3.6, 1.4), (1.0, 1.0, .9), 42), [("father", "I took three men to Beersheba.", 1.2)], wait=2.2, look=dict(father="fire")),
     shot("N18-heard-none", push(*FAR_), [("father", "They walked two days, / there and back, / to speak for me. / His sons heard none of them.", 1.0)], look=dict(father="ephraim")),
-    shot("N19-his-place", JUD, [("judah", "Who will take his place?", 1.2)]),
-    shot("N20-the-men-he-chose", FAR_, [("father", "I have stood before the men he chose.", 1.2)], wait=1.5, look=dict(father="ephraim")),
-    shot("N21-who-calls", push(*JUD), [("judah", "When the Philistines come, / who calls our men together?", 2.4), ("judah", "Then ask him for a king.", 1.0)]),
-    shot("N22-you-ask", EPH, [("ephraim", "You ask him.", .6)]),
-    shot("N23-from-you", JUD, [("judah", "He will hear it from you.", .8)]),
-    shot("N24-i-will", push((.35, -1.35, 1.12), (-1.52, .43, 1.06), 50, .28), [("ephraim", "I will ask him.", 1.8)], wait=4.0, look=dict(ephraim="fire"))]
+    shot("N19-his-place", near(JUD, .25), [("judah", "Who will take his place?", 1.2)]),
+    shot("N20-the-men-he-chose", near(FAR_, .3), [("father", "I have stood before the men he chose.", 1.2)], wait=1.5, look=dict(father="ephraim")),
+    shot("N21-who-calls", push(*near(JUD, .3)), [("judah", "When the Philistines come, / who calls our men together?", 2.4), ("judah", "Then ask him for a king.", 1.0)]),
+    shot("N22-you-ask", near(EPH, .3), [("ephraim", "You ask him.", .6)]),
+    shot("N23-from-you", near(JUD, .42), [("judah", "He will hear it from you.", .8)]),
+    shot("N24-i-will", push(*near(EPH, .35), .2), [("ephraim", "I will ask him.", 1.8)], wait=4.0, look=dict(ephraim="fire"))]
 S.run("fire", SHOTS)
