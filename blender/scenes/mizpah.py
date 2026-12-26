@@ -55,13 +55,13 @@ def stone(m, s, close=False):
     if not close: [S.act(m, s, f"{KN[i % 7]}#{140 + i}", (ST[0] - 4.2 + .95 * i, ST[1] - 3.6 - .8 * (i % 3)), face=(ST[0], ST[1]), look=(ST[0], ST[1], 1.2)) for i in range(11)]
 
 
-SHOTS = [dict(id="M1-figurines", light="grey", cam=((3.2, -70.6, 1.35), (.7, -73.9, .75), 38), play=figurines, secs=4),
+SHOTS = [dict(id="M1-figurines", light="grey", cam=((.2, -76.6, 1.15), (.9, -73.5, .85), 38), play=figurines, secs=4),
          dict(id="M2-fasting", light="grey", cam=lambda s: ((-32.4, -1.7 + .3 * s.u, 1.5), (-27.0, .8, .75), 32), play=fast, secs=4.5),
          dict(id="M3-do-not-stop", light="grey", cam=lambda s: ((-41.2, -1.35, 1.62), (-38.0, .35, 1.38), 32 + 5 * s.u), play=pressing, say=[("ephraim_prime", "Do not stop crying out / to the LORD our God for us, / that he may save us from the hand of the Philistines!", .5)]),
-         dict(id="M4-the-line", light="grey", cam=((-60, 0, 2.2), (-500, 0, 1.0), 400), play=line, secs=3.5),
-         dict(id="M5-offering", light="grey", cam=lambda s: ((-36.6 - .5 * s.u, -1.6, 1.35), (-42, .25, 1.55), 35), play=offering, secs=4.5),
+         dict(id="M4-the-line", light="grey", cam=((-60, 0, 2.2), (-500, 0, 1.0), 900), play=line, secs=3.5),
+         dict(id="M5-offering", light="grey", cam=lambda s: ((-38.2 - .2 * s.u, 1.1, 1.7), (-41.3, .15, 1.5), 28), play=offering, secs=4.5),
          dict(id="M6-thunder", light="grey", cam=((-41.0, 2.6, .9), (-37.6, -.4, 1.65), 28), play=thunder, secs=4),
-         dict(id="M7-line-breaks", light="grey", cam=((-60, 0, 2.2), (-468, 0, 1.0), 330), play=breaks, secs=4),
+         dict(id="M7-line-breaks", light="grey", cam=((-60, 0, 2.2), (-468, 0, 1.0), 800), play=breaks, secs=4),
          dict(id="M8-stone", light="late", cam=lambda s: ((ST[0] + 5.6, ST[1] + 3.8 - .5 * s.u, 1.7), (ST[0] - .2, ST[1] - .3, .95), 35), play=stone, secs=3.5),
          dict(id="M9-hitherto", light="late", cam=lambda s: ((ST[0] - .55, ST[1] + 2.0, 1.42), (ST[0] + .52, ST[1] + .02, 1.32), 46), play=lambda m, s: stone(m, s, True), say=[("samuel_prime", "Hitherto hath the LORD helped us.", 1.8)])]
 S.run("mizpah", SHOTS)
