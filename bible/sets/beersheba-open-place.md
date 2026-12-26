@@ -111,6 +111,7 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 - The three witnesses stand **behind the farmer** (script), not across the front. That leaves the servant's way to Joel open.
 - The woman with the jar and her neighbour stand at the south-west edge, behind the landowner's servant. From there the servant's back hides Joel's belt, which is why nobody on the farmer's side sees the pouch. The neighbour's half step sideways is to see the old man's face; it does not clear the view.
 - The farmer and the landowner start about 2 m farther back and walk up, so the offer ("Drop this, and your daughter draws free") is made on the way to the bench.
+- The road home bends **round the east side of the west family's yard** (from (−30, −14) by (−33, −6) and (−36, 2) to (−44, 6)). v12's line for the road ran straight through that yard's walls.
 - The staff lies along the farmer's right, on the old man's line to the step, so that his sandal catches it.
 - Everyone else keeps the v10 marks: brothers at ±0.52 m, farmer (1.45, −3.1), landowner (−1.5, −3.1), next man on the east side.
 
