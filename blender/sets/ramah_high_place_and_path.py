@@ -19,7 +19,7 @@ from bpy_extras.object_utils import world_to_camera_view
 
 sc = open_base("ramah_samuel_house.blend", "RAMAH_root", hide=["EP01_day1_elders", "CAMERAS"])
 random.seed(9)
-C.PALETTE.update(cook=(0.55, 0.42, 0.30), guest=(0.80, 0.78, 0.70), boy=(0.60, 0.70, 0.40), flame=(1.0, 0.55, 0.20),
+C.PALETTE.update(trodden=(0.37, 0.30, 0.205), cook=(0.55, 0.42, 0.30), guest=(0.80, 0.78, 0.70), boy=(0.60, 0.70, 0.40), flame=(1.0, 0.55, 0.20),
                  bag=(0.86, 0.82, 0.70), grass=(0.45, 0.47, 0.30), animal=(0.85, 0.82, 0.75))
 site = collection("EP02_site")
 morn = collection("EP02_hall_morning", hide=True)
@@ -134,7 +134,7 @@ def ribbon(name, pts, w=1.25):
             u = abs(j / 5 - 1)
             V.append((x, -y, (loc.z if hit else zr(x, y)) + .05 - .10 * u ** 4 - .02 * math.exp(-((u - .4) / .16) ** 2) + .012 * noise.noise((x * 1.4, y * 1.4, 7))))
     me = bpy.data.meshes.new(name); me.from_pydata(V, [], [(i * 11 + j, i * 11 + j + 1, i * 11 + j + 12, i * 11 + j + 11) for i in range(len(S) - 1) for j in range(10)])
-    me.materials.append(C.mat("bedrock")); me.shade_smooth(); me.update()
+    me.materials.append(C.mat("trodden")); me.shade_smooth(); me.update()
     if me.polygons[0].normal.z < 0: me.flip_normals()
     return C._link(bpy.data.objects.new(name, me))
 

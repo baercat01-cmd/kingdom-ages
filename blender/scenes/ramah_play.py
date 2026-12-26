@@ -13,8 +13,8 @@ for _i in range(1, 9): P.SPEC[f"elder{_i}"] = dict(P.spec(f"{'elder' if _i % 2 e
 P.SPEC["woman"] = dict(P.SPEC["woman"], cloth=(.165, .10, .075), veil=(.40, .32, .22))
 _sky = ((.72, .77, .90), (.24, .37, .78)); S.LIGHT.update(ramah1=(*_sky, 1.35, 4.2, 34, 100, (1, .90, .76), .45), ramah2=(*_sky, 1.45, 4.6, 58, 140, (1, .95, .86), .3))      # brighter shade than the shared lights: the elders have the sun behind them and their faces must read
 S.LIGHT["ramahfirst"] = ((.68, .69, .78), (.36, .42, .62), 1.2, 0, 3, 100, (1, .8, .6), .55)      # first light: blue-grey, no sun yet
-S.LIGHT["ramahmoon"] = ((.045, .060, .105), (.014, .022, .050), 1.25, .55, 44, 165, (.66, .77, 1), 1.9)      # a high full moon: the sleepers and his face must read
-LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("ramahmoon", 165, 1.9), "firstlight": ("ramahfirst", None, .55)}
+S.LIGHT["ramahmoon"] = ((.036, .050, .095), (.010, .017, .042), .95, 1.25, 44, 165, (.66, .77, 1), 1.9)      # a high full moon: the sleepers and his face must read
+LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("ramahmoon", 165, 1.95), "firstlight": ("ramahfirst", None, .55)}
 STONE = (-4.0, -1200.0)
 where = "ramah"
 
@@ -202,7 +202,7 @@ def template(i, mood):
         P.person(m, n, (0, 0), 0, 0, hands=[L, R_], **k)
     o = P.show(m, f"crowd {i} {mood}"); o.hide_render = o.hide_viewport = True
     if mood == "sleep":                              # his mantle over him, shoulders to shins, and his bag under his head
-        m = P.Mesh(); ck = A(*(P.spec(n).get("cloak") or (.24, .18, .12))); fold_ = lambda th, u: 1 + .05 * np.sin(5 * th + 6 * u + i) + .03 * np.sin(11 * th + 9 * u); m.loft([A(0, .02, 1.40 * f), A(0, .03, 1.32 * f), A(0, .03, .95 * f), A(0, .03, .5 * f), A(0, .03, .14 * f), A(0, .02, .08 * f)], [(.17, .06), (.30, .155), (.29, .175), (.25, .15), (.21, .13), (.12, .06)], ck, 1, (1, 0, 0), 30, 7, fold_)
+        m = P.Mesh(); ck = A(*(P.spec(n).get("cloak") or (.24, .18, .12))); fold_ = lambda th, u: 1 + .05 * np.sin(5 * th + 6 * u + i) + .03 * np.sin(11 * th + 9 * u); m.loft([A(0, .02, 1.40 * f), A(0, .03, 1.32 * f), A(0, .03, .95 * f), A(0, .03, .5 * f), A(0, .03, .14 * f), A(0, .02, .08 * f)], [(.17, .06), (.32, .185), (.31, .21), (.27, .18), (.22, .15), (.12, .06)], ck, 1, (1, 0, 0), 30, 7, fold_)
         m.ball(A(0, -.055, 1.60 * f), A(.17, .055, .11), ck * .7, 1); c = P.show(m, f"mantle {i}"); c.hide_render = c.hide_viewport = True; TPL[i, "mantle"] = c
     TPL[i, mood] = o; return o
 
