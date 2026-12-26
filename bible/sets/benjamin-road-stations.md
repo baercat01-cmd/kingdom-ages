@@ -96,6 +96,23 @@ All in `CAMERAS`. Shot table: `blender/sets/ep02-sets-cameras.md`.
 
 `blender/sets/benjamin_road_stations.py` builds `benjamin_road_stations.blend` from scratch. Collections: `SET_ground` (always on), `R_rachel_day`, `G_birth`, `G_grave`, `O_oak_meeting`, `W_wall_bread`, `M_road_home` (with the walk rig `M_walk_rig`, keyed 1–1440). Checks: the pillar taller than a man; the servant in the oak's shade; the wall within earshot. Previews `blender/previews/roads_ep02_*.jpg`; CPU light studies in `blender/previews/light/`.
 
+## 8b. Episode 1 search (2026-12-25, E01-96): its own set, the same method
+
+1 Sam 9:4-5 names the lands Saul crossed and no spots in them, so these are generic places like the Ep 2 stations above [DOC: the four lands and their order; DRAMA: every spot]. `blender/sets/search_hills_ep01.py` builds `search_hills_ep01.blend`; the Ep 2 file is untouched. Six places stand 500 m apart along x in one landscape. Shots: `blender/scenes/search.py`. Sheet metres are x east, y **south**, from each place's own middle.
+
+| x | Place | What is there | Shots | Light |
+|---|---|---|---|---|
+| 0 | Hills of Ephraim | ridge path; an olive with rocks to sit on; a terrace wall and farmer; the fork: the near track goes down north-east, the far one climbs a ridge 650 m off and 32 m higher | 34-01 to 34-07 | morning, noon, late |
+| 500 | The hollow (Shalisha, Night 1) | floor ringed by leaning rock, open to the south; nine-stone hearth | 35-01 to 35-10 | their fire |
+| 1000 | Stream bed (under Samuel's speech) | dry gravel bed 1.25 m below its banks, a last damp patch with hoofprints, a thorn bush leaning over | 36-01 to 36-03 | morning |
+| 1500 | Shalim | bare high ground, a table of rock, one oak | 37-01, 37-02 | noon |
+| 2000 | Hillside (Night 2) | a rock at their backs; the ground falls 50 m in 100 m toward home | 38-01, 38-02 | moon |
+| 2500 | Benjamin, first light | an empty stone fold 9 m across, its gate dragged open, old prints | 41-01, 41-02 | dawn |
+
+**What carries over:** the servant has the bag until the stream bed, Saul after it; three loaves (the first noon, that night, the last at Shalim); the servant's right sandal parts in Ephraim and his heel is raw by morning.
+
+**The land of Zuph** (42) and **the spring below the town** (43) play on `ramah_spring_v1.blend`, the elders' spring, in daylight: `blender/scenes/zuph.py`. The rise is 35 m down the slope south-west of the pool, with the town above it. In daylight the solid tree crowns are drawn as leaves of the same outline. **The town gate** (44) plays on `ramah_high_place_and_path.blend`: `blender/scenes/ramah_gate.py`, the same street and the same road outside the town as `ramah.py`.
+
 ## 9. AI prompt blocks (stills)
 
 **Rachel's pillar**

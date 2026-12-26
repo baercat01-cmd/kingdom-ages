@@ -7,7 +7,8 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- **2026-12-25 The well scene rehearsal:** watch `KingsData\sets\farmer-valley\well-rehearsal-v1.mp4` (42 s, animated characters on the real set). Does the scene play right? Then the four shots are pictured on the set and filmed, about $1.08, on his yes. (E01-93, E01-94)
+- **2026-12-26 Voices:** listen to the short readings in `KingsData\voices\design\`: Samuel (`samuel-b`: Bill, George, Daniel), the farmer (Brian, Eric, Callum), the hired man (Adam, Roger). Answer: do any of these sound like real people, and which one for each? Suggested: Bill, Brian, Adam. Then the rest of the lines are read with the chosen voices, after a price is agreed. (E01-97)
+- **2026-12-25 The well scene rehearsal:** watch `KingsData\sets\farmer-valley\well-rehearsal-v1.mp4` (42 s, animated characters on the real set). One known fault: the barley bundle is in the wrong place in one shot. Does the scene play right? Then the four shots are pictured on the set and filmed, about $1.08, on his yes. (E01-93, E01-94)
 
 ## Answered and older items
 
