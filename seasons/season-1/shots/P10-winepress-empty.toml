@@ -1,0 +1,41 @@
+# Opening v2 (E01-80, 81, 83).
+id = "P10-winepress-empty"
+version = 1
+seconds = 6
+takes = 1
+uses = ["winepress", "late_day"]
+never = "People, animals coming in, grapes, wine, leaves moving by themselves against the wind."
+physics = "Light wind, dry leaves with almost no weight, weeds swaying unevenly, patches of sun moving on stone."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Wind in an oak, dry leaves scraping on stone, one crow far away. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P10-winepress-empty-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 40
+height_m = 0.7
+move = "One slow, continuous push in of about 80 centimetres, low over the stone floor toward the dark vat. It never stops moving."
+
+[[beats]]
+from = 0
+to = 6
+action = "Nothing happens. Dry leaves scrape slowly across the treading floor and drop into the vat. Tall dry weeds in the cracks bend in the wind."
+
+[checks]
+set = "the same rock-cut winepress as the Gideon shot, no Blender set."
+bible = "Judg 8:33-34: when Gideon was dead the children of Israel turned again and remembered not the LORD."
+historians = "the cycle of Judges."
+archaeology = "rock-cut treading floor and vat, silted and weedy."
+context = "a generation later, autumn."
+human_life = "nobody is left who remembers what happened here."
+
+[story]
+line = "And they forgot again."
+before = "Gideon threshes here in secret, and is called to save them."
+shows = "The same winepress, years on, empty and overgrown."
+after = "Black, then Samuel."
+
+[still]
+shot = "late afternoon, nobody in sight. 40 mm lens low over the stone at knee height. The shallow square treading floor cut in pale limestone fills the lower half of the frame, drifted with dry brown oak leaves and windblown soil, tall dry weeds and thistles growing out of the cracks, the rim chipped; behind it the round vat, half filled with dirt and leaves, in deep shade. A broken threshing stick, grey with age, lies half buried in the leaves. The huge oak trunk stands behind, soft, with low warm sun coming through the branches in patches. It feels forgotten."

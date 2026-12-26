@@ -1,22 +1,22 @@
 # Opening v2 (E01-80, 81).
 id = "P09-jordan"
-version = 1
+version = 2
 seconds = 8
 takes = 1
 uses = ["ark", "hard_day"]
-never = "The chest being uncovered, gold showing, the men walking or putting it down, water arriving, light from the cloth."
-physics = "The weight is real: poles press into shoulders, forearms tremble, cloth stirs in light wind. The blue cloth stays tied down over the chest."
+never = "Any wood or metal showing under the blue cloth, the cloth lifting or sliding, the bearers smiling, talking or walking, water arriving."
+physics = "The weight is real: poles press into shoulders, forearms tremble, cloth stirs in light wind. The heavy blue cloth is tied down all round and hangs below the bottom of the load on every side."
 look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
 sound = "Close, natural sound: Light wind, river stones ticking, strained breathing, a huge crowd and flocks far away. No clear words. No music."
 
 [[references]]
-file = "concept-art/ep01/prologue/P09-jordan-codex-v3.png"
+file = "concept-art/ep01/prologue/P09-jordan-codex-v6.png"
 role = "the opening frame"
 
 [camera]
 lens_mm = 85
 height_m = 1.4
-move = "One slow, continuous glide to the right past the four bearers, about two metres, with the far line of families sliding past behind them. It never stops moving."
+move = "One slow, continuous pull straight back of about two metres, level, so all four bearers and the covered load stay whole in the frame and the long far line of families opens up behind them. It never stops moving and never goes closer."
 
 [[beats]]
 from = 0
@@ -26,7 +26,7 @@ action = "The four men stand planted under the weight and do not move their feet
 [[beats]]
 from = 4
 to = 8
-action = "Far behind them the endless line of families keeps climbing out of the riverbed. A younger bearer glances sideways at them, then sets his jaw and faces front again."
+action = "Far behind them the endless line of families keeps climbing out of the riverbed. A younger bearer shuts his eyes for a moment under the weight and opens them again. All four stay grave and silent."
 
 [checks]
 set = "the Jordan crossing below Adam, no Blender set."

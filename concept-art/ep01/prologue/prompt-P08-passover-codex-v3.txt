@@ -1,0 +1,25 @@
+# CHECKED set: a slave household's one-room mudbrick house at night, no Blender set. bible: Ex 12:7-11, 22, 34: roast lamb, unleavened bread, bitter herbs, eaten in haste, sandals on, staff in hand; kneading troughs bound in clothes; nobody leaves the house till morning. historians: simple workmen's houses. archaeology: mudbrick, one oil lamp, flat bread, bowls, wool cloaks, baskets. context: near midnight, something terrible is passing outside. human_life: they eat because they were told to, listening; the mother packs to keep her hands busy; the smallest one is asleep on his feet.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: night inside a small mudbrick room, lit warmly by two clay oil lamps, one on a shelf at the left and one low at the right, bright enough that every face and the whole room can be read, walls warm brown, not black. Medium-wide shot, 35 mm lens at chest height. A family of four eats standing up in a loose group, all of them on their feet: a father of about thirty-five with a travelling cloak tied on and a staff in the crook of his arm has stopped with torn flat bread halfway to his mouth, listening toward the closed plank door behind him; a grey-haired grandmother stands beside him, a bundle on her back, chewing; the mother, standing in the near foreground at the left, ties a cloth round a wooden dough trough on a waist-high ledge; a boy of six in sandals too big for him stands awake against his father's leg, holding his father's cloak and a piece of roast meat, looking up at him. Tied bundles by the door, which stays shut.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- Night, exposed so it reads on a phone: a deep clear blue-grey sky, never pure black; the ground and faces visible in soft cold starlight; small warm firelight only where a fire is.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

@@ -39,9 +39,12 @@ ford = "The Jabbok ford: a wide shallow river, pale rounded stones, tall dark re
 brickfield = "A huge Egyptian brickfield: long rows of wet mud bricks, mud pits, chopped straw, wooden moulds, haze. No pyramids."
 wheat_field = "Ripe golden wheat on a broad valley floor, low hills in haze."
 winepress = "A shallow winepress cut into pale limestone, a square treading floor and a deeper round vat, under a big oak."
+beersheba = "Beersheba in Samuel's day: about ten small low flat-roofed mudbrick houses on rough stone footings, loosely spaced on a very slight rise, low stone yard walls, no town wall, gate or tower, pale loess ground, a few tamarisks. The wells are dug in the dry gravel stream bed about 300 metres south of it."
+old_well = "Abraham's well about a thousand years on: the same hole, now with a low, rough, sunken rim of worn field stones, deep rope grooves cut in them, a hollowed stone trough beside it."
 
 [light]
 night = "Night, exposed so it reads on a phone: a deep clear blue-grey sky, never pure black; the ground and faces visible in soft cold starlight; small warm firelight only where a fire is."
+lamplight = "Indoors at night: warm light from small clay oil lamps, bright enough that every face and the room read on a phone, brown walls, no blue fill."
 first_light = "Weak cold blue-grey light just before dawn, soft and nearly colourless."
 sunrise = "Low warm sun just clear of the horizon, long shadows, blue shade."
 hard_day = "High hard sun, pale sky, bright dust, deep open shade."

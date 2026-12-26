@@ -1,0 +1,43 @@
+# Opening v2 (E01-80, 81, 83).
+id = "P09-sinai"
+version = 1
+seconds = 8
+takes = 1
+uses = ["tent_camp"]
+never = "A figure or face in the cloud, lightning striking the ground, anyone crossing the stone line, people appearing or vanishing."
+physics = "The cloud is huge and slow. Dust blows across the empty ground. Cloth and tent ropes pull in the wind. Sheep bunch together."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Deep far thunder, wind, tent cloth snapping, frightened sheep, a crowd murmuring. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P09-sinai-codex-v2.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 2.2
+move = "One very slow, continuous rise of about one metre with a slight push forward over the camp toward the mountain. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The crowd behind the low stone line shrinks back and presses together. Smoke rolls down the mountain and the cloud flickers from inside."
+
+[[beats]]
+from = 4
+to = 8
+action = "The standing woman pulls the child against her. People near her sink to their knees one after another, not all at once."
+
+[checks]
+set = "the plain before Sinai, no Blender set."
+bible = "Exod 19:12-18: bounds set round the mount; smoke, thunder, a thick cloud; all the people trembled."
+historians = "the place of Sinai is unknown; no named peak is shown."
+archaeology = "goat-hair tents, sheep, a low line of stones."
+context = "the third month after leaving Egypt."
+human_life = "a mother holds her child still; no one wants to be nearest the line."
+
+[story]
+line = "God gave them his law:"
+before = "They walk through the sea on dry ground."
+shows = "A whole people stands afraid at the foot of a smoking mountain."
+after = "They cross the Jordan into the land."

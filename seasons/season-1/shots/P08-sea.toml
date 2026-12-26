@@ -1,11 +1,11 @@
 # Opening v2 (E01-80, 81).
 id = "P08-sea"
-version = 1
+version = 2
 seconds = 8
 takes = 1
 uses = ["first_light"]
-never = "The far water moving toward them, wet ground, splashing, fish, anyone smiling at the view."
-physics = "A hard wind drags at cloth and hair in one direction. Feet land on cracked dry ground and raise dust. The water stands far off, huge, heavy and slow; it never falls or rushes at them."
+never = "Surf, breakers, curling crests, foam, spray falling on people, the far water moving or getting nearer, wet ground, anyone smiling at the view."
+physics = "A hard wind drags at cloth and hair in one direction. Feet land on cracked dry ground and raise dust. The water far behind is held still: two smooth, dark, upright walls like cliffs of glass, the same height and distance from first to last."
 look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
 sound = "Close, natural sound: Roaring wind, hundreds of feet, frightened animals, a baby crying, a deep far rumble of water. No clear words. No music."
 
@@ -16,7 +16,7 @@ role = "the opening frame"
 [camera]
 lens_mm = 35
 height_m = 1.2
-move = "One continuous handheld move walking backward in front of the mother at her pace, drifting left and slowly tilting up, so the walls of water rise into view behind the crowd. It never stops moving."
+move = "One continuous handheld move walking backward in front of the mother at her pace, level, at a steady distance. The far walls of water stay small, still and distant in the background. It never stops moving."
 
 [[beats]]
 from = 0
@@ -26,7 +26,7 @@ action = "The mother stumbles forward in the wind, holding the baby tight, looki
 [[beats]]
 from = 4
 to = 8
-action = "She drags her eyes down and hurries on. The boy hauls the goat past her. People and donkeys keep streaming by on both sides, and far behind them the dark water hangs, shedding spray."
+action = "She drags her eyes down and hurries on. The boy hauls the goat past her. People and donkeys keep streaming by on both sides, and far behind them the dark upright water stands still."
 
 [checks]
 set = "the bed of the sea before dawn, no Blender set."

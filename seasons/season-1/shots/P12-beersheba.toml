@@ -1,0 +1,41 @@
+# Opening v2 (E01-80, 81, 83).
+id = "P12-beersheba"
+version = 1
+seconds = 8
+takes = 1
+uses = ["beersheba", "old_well", "late_day"]
+never = "Fast movement, buildings bending, modern roads, cars, anything appearing or vanishing."
+physics = "Everything is calm and slow. Tamarisk branches stir. Smoke over the village leans in a light wind. Shadows stay where they are."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Light wind, a leather bucket dripping, far goats, a dog far away. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P12-beersheba-codex-v9.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 0.6
+move = "One slow, continuous rise from just above the old well's rim to standing height, easing slightly forward over it, so the village on its rise comes clear behind. It never stops moving."
+
+[[beats]]
+from = 0
+to = 8
+action = "Water drips from the bucket on the rim. Far behind, a few small figures walk between the houses and smoke drifts up. Nobody is at the well."
+
+[checks]
+set = "Beersheba open place set: wells in the wadi gravel about 300 m south of the village."
+bible = "Gen 21:25-33 the well Abraham dug, and the tree; 1 Sam 8:1-2 his sons judges in Beersheba."
+historians = "a small open village in the south at this date."
+archaeology = "low worn stone rim with rope grooves, trough, leather bucket, unwalled mudbrick houses."
+context = "late in the day, after the watering."
+human_life = "people draw from it every day and hardly think about who dug it."
+
+[story]
+line = "And he made his sons judges, at Beersheba, where Abraham dug his well."
+before = "Samuel, old, listening to a poor woman."
+shows = "Abraham's ancient well, and behind it the small village where the sons now judge."
+after = "The story proper begins."
+
+[still]
+shot = "late afternoon, nobody close by. 35 mm lens just above the ground. In the near foreground, large and sharp, the low worn stone rim of a very old well in a dry gravel stream bed, its stones polished and cut with deep rope grooves, the dark opening clearly visible, a wet leather bucket and coiled goat-hair rope resting on it, a hollowed stone trough beside it with a little water. An old twisted tamarisk stands to the right. Beyond, across pale open ground and up a very slight rise, the whole small village can be read: low flat-roofed mudbrick houses, two threads of cooking smoke, a few tiny people and goats, in warm haze under a big plain sky."

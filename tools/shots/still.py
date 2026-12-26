@@ -53,7 +53,7 @@ def check(s, picture, folder):
           f"It must match every line that applies to something visible in it:\n{rules(s)}\n"
           "This is only the FIRST frame of a moving shot: an action that comes later is not missing, and unnamed people in the background are fine. "
           "First line of your answer: PASS or FIX, nothing else. FIX only for a plain mismatch a viewer would notice, a malformed body, or a picture that would "
-          "confuse someone new to the story; something out of frame is not a mismatch. Then at most 50 words: each problem and how the picture should look.", folder, 300)
+          "confuse someone new to the story; something out of frame, hidden or turned away is not a mismatch. Then at most 50 words: each problem and how the picture should look.", folder, 300)
     t = ans.read_text(encoding="utf-8").strip() if ans.exists() else "FIX\nthe checker didn't answer"
     return t.split()[0].strip("*.:") == "PASS", t
 
