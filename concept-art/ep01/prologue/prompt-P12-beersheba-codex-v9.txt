@@ -1,0 +1,32 @@
+# CHECKED set: Beersheba open place set: wells in the wadi gravel about 300 m south of the village. bible: Gen 21:25-33 the well Abraham dug, and the tree; 1 Sam 8:1-2 his sons judges in Beersheba. historians: a small open village in the south at this date. archaeology: low worn stone rim with rope grooves, trough, leather bucket, unwalled mudbrick houses. context: late in the day, after the watering. human_life: people draw from it every day and hardly think about who dug it.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: late afternoon, nobody close by. 35 mm lens just above the ground. In the near foreground, large and sharp, the low worn stone rim of a very old well in a dry gravel stream bed, its stones polished and cut with deep rope grooves, the dark opening clearly visible, a wet leather bucket and coiled goat-hair rope resting on it, a hollowed stone trough beside it with a little water. An old twisted tamarisk stands to the right. Beyond, across pale open ground and up a very slight rise, the whole small village can be read: low flat-roofed mudbrick houses, two threads of cooking smoke, a few tiny people and goats, in warm haze under a big plain sky.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- Beersheba in Samuel's day: about ten small low flat-roofed mudbrick houses on rough stone footings, loosely spaced on a very slight rise, low stone yard walls, no town wall, gate or tower, pale loess ground, a few tamarisks. The wells are dug in the dry gravel stream bed about 300 metres south of it.
+- Abraham's well about a thousand years on: the same hole, now with a low, rough, sunken rim of worn field stones, deep rope grooves cut in them, a hollowed stone trough beside it.
+- Low warm late sun from one side, dust lit from behind.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.
+
+
+A first try was rejected. Make a new picture from nothing and avoid this: FIX
+
+The village looks just across the gravel flat. Set it farther back on the slight rise, with about 300 metres between the houses and the well. Sink the bulky rim closer to ground level while keeping the worn rope grooves visible.

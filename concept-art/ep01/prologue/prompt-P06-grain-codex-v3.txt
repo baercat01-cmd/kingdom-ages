@@ -1,0 +1,32 @@
+# CHECKED set: an Egyptian granary court, no Blender set. bible: Gen 42:6, 24: Joseph sold to all the people; his brothers bowed with faces to the ground; he turned away from them and wept. historians: Egyptian grain administration. archaeology: Middle Kingdom mudbrick granary court, linen kilts, scribes with palettes, grain heaps, wooden measures, baskets. context: a famine year, buyers waiting. human_life: he has known them since they walked in and they have no idea; he must not let the scribe see his face.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: the shaded edge of a mudbrick granary courtyard in Egypt, hard sun beyond. Medium shot, 65 mm lens at eye height. In the near right, in sharp focus, a clearly male, broad-shouldered man of about forty with a heavy jaw, strong nose, lined eyes, grey stubble shadow and a close-cropped head of short dark hair, no wig, no eye paint, fine white pleated linen and one narrow beaded collar, has turned away toward us and the wall with the back of his wrist pressed against his mouth, eyes wet, holding himself still. Behind him and soft, out in the bright dusty court, ten bearded travel-worn men in heavy wool of different colours are down on their knees with foreheads to the ground among grain sacks. A shaven-headed scribe in a linen kilt between them has looked up from his palette, puzzled. A great heap of barley and a wooden measure. Light only from the open court.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- Joseph as governor: clearly a man of about forty, broad shoulders, heavy jaw, shaven chin with stubble shadow, short cropped dark hair, no wig and no eye paint, white pleated linen, one narrow beaded collar.
+- Joseph's brothers: ten grown bearded men of different ages and builds, each in a different dull colour: rust, grey, brown, dark blue, ochre.
+- High hard sun, pale sky, bright dust, deep open shade.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.
+
+
+A first try was rejected. Make a new picture from nothing and avoid this: FIX
+
+The brothers bow so low that their faces and beards are mostly hidden. Keep all ten bowing, but vary their angles and depth so viewers can see bearded profiles and read the differences in age and build.
