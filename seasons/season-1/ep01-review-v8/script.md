@@ -621,7 +621,7 @@ One clay lamp. Samuel on a mat, his back against the pillar. He looks at the fla
 
 MATCH CUT: another flame, in a lamp bowl on a stand, in the dark of a sanctuary.
 
-**CARD:** Shiloh. When Samuel was a boy.
+**CARD:** Shiloh. The night God first called Samuel.
 
 A boy lying on a mat beside the lamp of God .
 
@@ -936,7 +936,9 @@ Saul moves a little further aside.
 
 Samuel is still looking at him.
 
-Cut to black.
+Two seconds of the day before: the empty midday road outside Ramah, Samuel stopped on it, no sound at all. [9:15–16]
+
+Back to Samuel's eyes on Saul. Cut to black.
 
 ## What’s real
 
