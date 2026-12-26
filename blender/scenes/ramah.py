@@ -46,7 +46,7 @@ def file(start, v=.95, first=0):              # the men strung out behind on the
 S("01-122a", "The elders climbing toward the hill town, strung out along the path, the houses above them.", D1, (((93.5, 26.5, 2.6), (67, 12.2, 1.9), 35), ((92.4, 26.0, 2.6), (66, 11.8, 1.9), 35)),
   [who("ephraim", "trail", None, "carrying the words he has to say; he walks ahead because he can't talk yet", trail=([(58, 7.8), (68, 15.5), (90, 22), (109, 28)], 15.0, 0, .95), R=[(0, STAFF)]),
    who("farmer", "trail", None, "footsore after five days; keeps his eyes on the ground", trail=([(58, 7.8), (68, 15.5), (90, 22), (109, 28)], 18.6, .5, .95), R=[(0, STAFF)], nod=8)] + file(17.5, first=0),
-  dur=5, card="Ramah.", sound="sandals and staffs on stone, a donkey, a dog up in the town")
+  script="The elders climbing toward the hill town", dur=5, card="Ramah.", sound="sandals and staffs on stone, a donkey, a dog up in the town")
 S("01-122b", "The Ephraim elder, ahead, hears the farmer behind him. He slows until the farmer catches up.", D1, (((60.6, 10.6, 1.55), (66.5, 14.6, 1.25), 50), ((60.3, 10.2, 1.55), (65.6, 13.9, 1.25), 50)),
   [who("ephraim", "trail", None, "he won't go in without the man whose case it is", trail=([(58, 7.8), (68, 15.5), (90, 22)], 11.0, -.35, [(0, .95), (1.4, .25), (3.4, .85)]), look=[(1.3, "farmer"), (3.6, (58, 7.8, 1.4))], R=[(0, STAFF)]),
    who("farmer", "trail", None, "surprised to be waited for; straightens", trail=([(58, 7.8), (68, 15.5), (90, 22)], 14.1, .45, [(0, 1.05), (3.2, .85)]), look=[(0, (64, 12.5, .2)), (2.0, "ephraim"), (3.8, (58, 7.8, 1.4))], R=[(0, STAFF)], nod=5)] + file(14.4),
@@ -124,7 +124,7 @@ def sat(feel, **k): return who("samuel", MAT, (5.72, 6.0), feel, **{**dict(sit=.
 
 
 S("01-143", "One clay lamp. Samuel on a mat, his back against the pillar. He looks at the flame a long time.", N1, (((4.0, 6.8, 1.0), (6.5, 4.4, .72), 35), ((4.25, 6.45, .98), (6.35, 4.35, .72), 35)),
-  [sat("emptied out; he is listening for a voice and hearing his own")], dur=6, card="Ramah. Night.", sound="insects, a dog a long way off, the small sound of the flame")
+  [sat("emptied out; he is listening for a voice and hearing his own")], script="One clay lamp. Samuel on a mat", dur=6, card="Ramah. Night.", sound="insects, a dog a long way off, the small sound of the flame")
 S("01-144", "The flame.", N1, ((5.80, 5.22, .50), (*LAMP, LAMP_Z + .05), 100), [sat("")], dur=3, match="Shiloh lamp bowl: flame in the middle of the frame, the same height")
 gap("01-145", "MATCH CUT. Shiloh, when Samuel was a boy: the lamp of God, the boy on his mat, GOD (V.O.) \"Samuel, / Samuel.\" [3:10], the boy's eyes open (01-145 to 01-147)")
 S("01-148", "The old man's eyes, in the same place in the frame. Ordinary night sounds come back.", N1, ((5.92, 4.86, .80), (5.84, 4.02, .80), 100),
@@ -147,7 +147,7 @@ S("01-153", "He reaches out and pinches out the lamp. Black.", N1, ((5.55, 5.60,
 SCENE, PLACE, FL = "standing stone, first light", "stone", "firstlight"
 S("01-163", "Samuel walking alone, his mantle pulled round him. The stone ahead of him, off the road.", FL, (((6.1, 16.6, 1.6), (2.6, 2.2, 1.1), 35), ((5.2, 12.8, 1.6), (2.0, .6, 1.05), 35)),
   [who("samuel", [(4.3, 10.6), (3.7, 7.2), (3.1, 5.4)], (.6, 0), "cold, no sleep, walking because lying there was worse", go=-1, v=1.0, look=[(0, (0, 0, 1.1))], R=[(0, STAFF)], L=[(0, (.06, .20, 1.18, .8))], lean=5)],
-  dur=4.6, card="Between Mizpah and Shen. First light.", sound="wind in dry grass, one lark, his staff on the stones")
+  script="Samuel walking alone, his mantle pulled round him", dur=4.6, card="Between Mizpah and Shen. First light.", sound="wind in dry grass, one lark, his staff on the stones")
 S("01-164", "He puts his hand on it; his thumb finds the hollow. Now we see his face.", FL, ((1.72, -1.42, 1.50), (.42, .02, 1.27), 40),
   [who("samuel", (.66, .10), (0, .02), "he has not been here for years and his hand still knows the place", R=[(0, (.12, .30, 1.0, .2)), (.5, ("stone", .03, .06)), (1.4, ("stone", -.01, -.03)), (2.1, ("stone", 0, 0))], L=[(0, STAFF)], look=[(0, (.17, .05, 1.2)), (2.8, (-3, .4, 1.4))], nod=[(0, 8), (2.8, 0)], brow=[(0, 0), (2.6, .4)])], dur=4.4)
 S("01-165", "\"Hitherto.\" Barely aloud.", FL, ((-.95, -.98, 1.53), (.66, .10, 1.50), 85),
@@ -157,7 +157,7 @@ S("01-166", "He waits. Wind. This time he takes his hand away.", FL, ((.80, -.62
   [who("samuel", (.66, .10), (0, .02), "no answer comes", R=[(0, ("stone", 0, 0)), (2.7, ("stone", .05, -.02)), (3.2, (.17, .22, .92, .15))], L=[(0, STAFF)], look=[(0, (-8, 2, 1.0)), (2.4, (.17, .05, 1.2))], nod=[(0, 0), (2.4, 8)])], dur=4.8, hold=True, sound="wind")
 SCENE, PLACE = "standing stone, first light", "ramah"
 S("01-167", "CUT TO: his hand on his own doorpost at Ramah.", D2 + "early", ((9.85, 5.15, 1.40), (9.05, 6.22, 1.24), 60),
-  [who("samuel", (9.62, 6.0), (8.6, 6.05), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.0, 6.27, 1.24, .05))], L=[(0, STAFF)], look=[(0, (9.0, 6.2, 1.2))], nod=8)], dur=2.4, match="the hand on the stone: same size, same place in the frame")
+  [who("samuel", (9.62, 6.0), (8.6, 6.05), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.0, 6.27, 1.24, .05))], L=[(0, STAFF)], look=[(0, (9.0, 6.2, 1.2))], nod=8)], script="his hand on his own doorpost at Ramah", dur=2.4, match="the hand on the stone: same size, same place in the frame")
 
 # ====================================================================== 5. The courtyard and lane, Day 2: the ways of the king, and the answer
 SCENE = "courtyard, Day 2"
@@ -235,7 +235,7 @@ S("01-201", "The Manasseh elder stands in it. Then he opens his mouth and joins 
 # ====================================================================== 6. A road outside Ramah, midday (Day 2)
 SCENE, NOON = "road outside Ramah", "noon"
 S("01-202", "The crowd's noise fading behind him, Samuel walks alone out along a road beyond the town, staff in hand. Wind in the grass.", NOON, (((92.5, 23.6, 1.55), (74, 15.4, 1.5), 45), ((93.2, 23.8, 1.55), (77, 16.4, 1.45), 45)),
-  [who("samuel", [(76, 17.86), (90, 22.0)], (90, 22), "he walks to get the sound out of his ears", go=-1, v=1.05, R=[(0, STAFF)], look=[(0, (92, 22.6, .3))], nod=9, lean=4)], dur=6, sound="the roar far off behind, thinning into wind")
+  [who("samuel", [(76, 17.86), (90, 22.0)], (90, 22), "he walks to get the sound out of his ears", go=-1, v=1.05, R=[(0, STAFF)], look=[(0, (92, 22.6, .3))], nod=9, lean=4)], script="The crowd's noise fading behind him", dur=6, sound="the roar far off behind, thinning into wind")
 S("01-203", "Everything drops out. Samuel stops.", NOON, ((89.6, 23.0, 1.55), (86.0, 20.8, 1.36), 55),
   [who("samuel", [(84.6, 20.4), (86.1, 20.85)], (90, 22), "between one step and the next: he is being spoken to", go=0, v=1.05, R=[(0, STAFF)], look=[(0, (92, 22.6, .3)), (1.6, (95, 23, 1.9))], nod=[(0, 9), (1.6, -2)], brow=[(0, 0), (1.8, .5)])], dur=3.6, hold=True, sound="SILENCE from the first frame; then he stops. No voice: Episode 2 plays the words of 9:15-16")
 
@@ -246,7 +246,7 @@ SCENE, MOON, RS = "Samuel's roof, Night 2", "moon", (8.30, 2.75)
 def roof(feel, **k): return who("samuel", RS, (20, 5.5), feel, **{**dict(z=2.5, look=[(0, (14, 8, 0))], R=[(0, ("world", 8.80, 2.98, 3.08, .3))], L=[(0, ("world", 8.80, 2.46, 3.08, .3))], lean=9), **k})
 
 
-S("01-208", "Samuel alone at the parapet in the moonlight. Below, men asleep in the courtyard and the lane.", MOON, (((5.6, .95, 4.75), (14.2, 7.4, .9), 30), ((5.75, 1.05, 4.7), (14.2, 7.4, .9), 30)), [roof("he can't come down until he has said it")], sleepers=True, dur=5, sound="sleep: breath, a cough, a donkey shifting")
+S("01-208", "Samuel alone at the parapet in the moonlight. Below, men asleep in the courtyard and the lane.", MOON, (((5.6, .95, 4.75), (14.2, 7.4, .9), 30), ((5.75, 1.05, 4.7), (14.2, 7.4, .9), 30)), [roof("he can't come down until he has said it")], sleepers=True, script="Samuel alone at the parapet in the moonlight", dur=5, sound="sleep: breath, a cough, a donkey shifting")
 S("01-209", "Low; giving back their words, in the rhythms of the men who said them.", MOON, ((10.75, 3.95, 4.12), (8.42, 2.78, 3.98), 85),
   [roof("careful, like a witness: he will not make it better or worse than it was", look=[(0, (14, 8, 0)), (1.6, (20, 2, 6)), (5.5, (12, 7, 0)), (9.0, (20, 2, 6))], nod=[(0, 8), (1.6, -6), (5.5, 6), (9.0, -4)], lean=4)], sleepers=True,
   say=[("samuel", "They said, / \"No. / But we will have a king over us. // Then we too will be like all the nations. // Our king will judge us…\"", .8)], slow=1.15)
@@ -268,7 +268,7 @@ def lane3(**over):
 def stone(feel, **k): return who("samuel", MS, (24, 7.9), feel, **{**dict(z=.35, look=[(0, "ephraim")], R=[(0, HANG)]), **k})
 
 
-S("01-213", "Samuel on the mounting stone by his gate. The elders below, their donkeys loaded.", D3, (((27.2, 7.35, 1.75), (18.6, 8.5, 1.55), 45), ((26.7, 7.4, 1.75), (18.6, 8.5, 1.55), 45)), lane3(benjamin=None, manasseh=None, judah=dict(R=[(0, (.30, .34, 1.02, .8)), (.4, (.34, .20, 1.10, .8)), (1.4, (.30, .36, .98, .8)), (2.4, (.34, .20, 1.10, .8))], look=[(0, (23.6, 8.3, 1.0)), (3.4, "samuel")])) + [stone("he has not slept for two nights", look=[(0, (26, 7.8, .8))])], crowd="day3", donkeys=True, dur=5, card="Ramah. The third morning.", sound="pack ropes, donkeys, low talk that dies away")
+S("01-213", "Samuel on the mounting stone by his gate. The elders below, their donkeys loaded.", D3, (((27.2, 7.35, 1.75), (18.6, 8.5, 1.55), 45), ((26.7, 7.4, 1.75), (18.6, 8.5, 1.55), 45)), lane3(benjamin=None, manasseh=None, judah=dict(R=[(0, (.30, .34, 1.02, .8)), (.4, (.34, .20, 1.10, .8)), (1.4, (.30, .36, .98, .8)), (2.4, (.34, .20, 1.10, .8))], look=[(0, (23.6, 8.3, 1.0)), (3.4, "samuel")])) + [stone("he has not slept for two nights", look=[(0, (26, 7.8, .8))])], crowd="day3", donkeys=True, script="Samuel on the mounting stone by his gate", dur=5, card="Ramah. The third morning.", sound="pack ropes, donkeys, low talk that dies away")
 S("01-214", "\"Go home.\"", D3, ((21.35, 7.35, 1.75), (18.45, 8.86, 1.78), 65), lane3(ephraim=None) + [stone("he says less than he knows", look=[(0, (24, 7.9, 1.0)), (1.8, (21, 8, 1.2))])], crowd="day3", donkeys=True, say=[("samuel", "Go home. / Every man, to his own town.", 1.2)], lead_in=.5, slow=1.15, ref="8:22")
 S("01-215", "They wait for more. There isn't any.", D3, ((17.55, 9.35, 2.35), (24.0, 7.7, 1.1), 40), lane3() + [stone("lets them look")], crowd="day3", donkeys=True, dur=3.2, hold=True)
 S("01-216", "\"And the king?\"", D3, ((19.1, 8.35, 1.8), (20.35, 8.05, 1.52), 45), lane3(ephraim=dict(feel="he asks it for them, and he is afraid of the answer", brow=.4, lean=3)) + [stone("")], crowd="day3", donkeys=True, say=[("ephraim", "And the king?", .8)], lead_in=.4)

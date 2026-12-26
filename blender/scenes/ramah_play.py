@@ -146,12 +146,8 @@ def play_one(m, s, a, shot):
     elif shot.get("whisper"): k["mouth"] = .12 * s.on(n)
     if "blink" in a and key(a["blink"], t, .35) > .5: k["brow"] = -1.
     q = look_at(s, a)
-    P_blink = P.person
-    if "blink" in a or a.get("blinkless"):           # eyes shut under his hand, or held open
-        b = key(a["blink"], t, .35) if "blink" in a else 0.
-        P.person = lambda *x, **y: P_blink(*x, **{**y, "blink": b})
-    try: S.act(m, s, n, W(a["_p"]), face=a["_h"], look=q, sit=a.get("sit"), level=a.get("z"), hands=[arm(s, a, -1), arm(s, a, 1)], still=.35 if a["_d"] is None else .1, **k)
-    finally: P.person = P_blink
+    if "blink" in a or a.get("blinkless"): k["blink"] = key(a["blink"], t, .35) if "blink" in a else 0.          # eyes shut under his hand, or held open
+    S.act(m, s, n, W(a["_p"]), face=a["_h"], look=q, sit=a.get("sit"), level=a.get("z"), hands=[arm(s, a, -1), arm(s, a, 1)], still=.35 if a["_d"] is None else .1, **k)
     props(m, s, a)
 
 
@@ -254,7 +250,7 @@ def build(q):
             for x, y, load, coat in ((132.6, 40.6, "bags", "brown"), (135.6, 47.4, "bags", "grey")): d = .95 * (s.t + 1); v = P.unit(A(150 - 128, 90 - 34)); w = W((x + v[0] * d, y + v[1] * d)); animals.donkey(m, w, bearing(v), S.z(*w), walk=d, load=load, coat=coat)
     say = [(w, x, p + (q.get("slow", 1) - 1) * len(x.split()) / 2.35) for w, x, p in q.get("say", ())]; L = LIGHTS[q["light"]]
     (ax, ay), (bx, by) = W(c0[0])[:2], W(c0[1])[:2]; into = math.cos(math.radians(S.toward((ax, ay), (bx, by)) - (L[1] or 0))) if q["light"].startswith("day") else 0      # looking into the sun, the camera opens up for the faces
-    return dict(id=q["shot"][3:], light=L[0], cam=cam, play=play, secs=q.get("dur", 0), say=say, wait=q.get("lead_in", .6), exposure=L[2] + (.42 if q["light"] == "day2" else .7) * max(0, into), **({"sun": L[1]} if L[1] else {}))
+    return dict(id=q["shot"][3:], light=L[0], cam=cam, play=play, secs=q.get("dur", 0), say=say, wait=q.get("lead_in", .6), exposure=L[2] + (.42 if q["light"] == "day2" else .7) * max(0, into), **({"sun": L[1]} if L[1] else {}), **({"at": q["script"]} if "script" in q else {}))
 
 
 def door(s, q):
@@ -293,4 +289,4 @@ def main():
             load("ramah_high_place_and_path.blend", hide=("EP01_day", "EP01_night", "EP01_endhook", "EP01_d7", "EP02_hall", "EP02_altar", "EP02_fold", "EP02_anoint", "EP02_fork", "EP02_roof", "Donkey_standin", "Goat_standin", "Fold_thorn", "Sam_lamp"), ground=("Ground", "Courtyard", "Street_lane") + paths, scatter=((*W((80, 20)), 30), (*W((125, 32)), 32), (*W((38, 7.8)), 21)))
             furnish()
         else: load("mizpah_and_the_stone.blend", hide=("MIZPAH_1056", "STONE_1056", "DAY2_163", "Samuel_day2", "The_stone_hollow"), keep=("STONE_1038_day2",), ground=("Stone_ridge", "RidgeRoad"), scatter=((-4, 1200, 26),))
-        S.run("ramah" if place == "ramah" else "ramah/stone", todo)
+        S.run("ramah" if place == "ramah" else "ramah-stone", todo)
