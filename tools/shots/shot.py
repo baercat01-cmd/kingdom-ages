@@ -36,6 +36,7 @@ def load(shot_id):
     assert 1 <= s["takes"] <= 4, "takes must be 1 to 4"
     assert len(s["references"]) == 1 and (REPO / s["references"][0]["file"]).is_file(), "needs one opening picture that exists"
     assert len(s["checks"]) == 6 and all(s["checks"].values()), "all six pre-generation checks must be answered"
+    assert all(s.get("story", {}).get(k) for k in ("line", "before", "shows", "after")), "say where this shot sits in the story: [story] line, before, shows, after"
     assert abs(s["beats"][-1]["to"] - s["seconds"]) < .01 and s["beats"][0]["from"] == 0, "beats must fill the clip"
     return s
 
@@ -285,9 +286,10 @@ def judge(s, takes, folder, notes):
     text = (f"You judge finished film clips for an Iron Age Bible drama. Only look at the attached pictures; change no files.\n"
             f"Picture 1 is the still Cody approved. Then, for each take, its frames in time order, closest together at the start:\n" + "\n".join(listing) +
             f"\n\nWhat was asked for:\n{prompt(s)}\n\nThe six checks:\n" + "\n".join(f"- {k}: {v}" for k, v in s["checks"].items()) +
+            f"\n\nIts place in the story:\n" + "\n".join(f"- {k}: {v}" for k, v in s["story"].items()) +
             f"\n\nMust never happen: {s['never']}\n\nFor each take say PASS or FIX. FIX if: a person, animal or hand is malformed, merges, "
             f"appears or vanishes; feet slide; faces or clothes change between frames; anything modern shows; the place, light or people "
-            f"no longer match picture 1; or it would look fake to an ordinary viewer. Be strict but fair. Name problems with the picture "
+            f"no longer match picture 1; it would look fake to an ordinary viewer; or someone new to the story, hearing that line over it, would not understand what they are seeing. Be strict but fair. Name problems with the picture "
             f"number. best = the strongest PASS take, or none.")
     ans = folder / "verdict.json"
     ans.unlink(missing_ok=True)

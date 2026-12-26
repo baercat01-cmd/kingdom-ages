@@ -1,0 +1,18 @@
+# CHECK 1 set: the same ford at sunrise. 2 Bible: Gen 32:30-31: he said he had seen God face to face and lived; the sun rose on him as he passed over, limping on his thigh. 3 historians: none needed. 4 archaeology: as before. 5 context: the other man is gone. 6 human life: worn out, hurt, astonished to be alive; nobody to tell.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: the first minute of sunrise at the same stony river ford. Medium-wide, 50 mm lens at knee height near the water. One man, stocky, late middle age, dark beard going grey, soaked dark brown wool tunic torn open at one shoulder seam, stands bent in the ankle-deep shallows with one hand pressed to his hip and the other pushing down on his staff, his weight all on one leg, breathing hard, his face lifted a little into the first low sun, eyes nearly shut. The sun has just cleared low hills on the right and touches only his face, shoulder and the tops of the ripples; the bank and reeds behind are still blue shadow. Mist lies thin on the water. Nobody else anywhere.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

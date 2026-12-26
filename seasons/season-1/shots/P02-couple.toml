@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P02-couple"
+version = 1
+seconds = 7
+takes = 1
+never = "The old woman smiling happily; anyone looking into the camera; the child changing size; a second child."
+physics = "The child has real, limp, sleepy weight. The mother's feet press into the dust. Goats shift, smoke drifts."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Goat bells, a murmur of camp, cloth, the child's sleepy sigh. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P02-couple-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.1
+move = "One slow, continuous handheld glide to the left past the tent rope, about 1.5 metres, easing in half a metre, so the old man behind her comes clear. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The young mother settles the sleeping toddler higher on her hip and tucks its tunic round it. The old woman's hands stay held out."
+
+[[beats]]
+from = 3
+to = 7
+action = "The mother walks off toward the tents. The old woman's hands stay open and empty in her lap for a moment, then close. Behind her the old man lowers his mending and looks at her."
+
+[checks]
+set = "a tent camp in open steppe, no Blender set."
+bible = "Gen 11:30, 12:4-5: Sarai had no child; Abram was 75; a household with servants."
+historians = "herding household, undated."
+archaeology = "black goat-hair tents, wool dress as at Beni Hasan, no camels."
+context = "late afternoon in camp before the journey."
+human_life = "she is used to other women's babies; she gives this one back and says nothing, and he sees it."
+
+[story]
+line = "Abram was seventy-five years old, and his wife, Sarai, could not have children."
+before = "God has just promised a great nation to one man."
+shows = "An old wife hands another woman's baby back, and her arms are empty."
+after = "He leaves home anyway."

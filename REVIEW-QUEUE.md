@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 - 2026-12-25 **Is this the story you want to tell?** `seasons/season-1/ep01-prologue-read-v2.md`. On a yes: Cody records it, and the pictures for each scene are made.
-- 2026-12-25 **fal account:** $20 added and the key saved as FAL_KEY on this laptop (Cody does both). The half price ends 2027-01-01, midnight Pacific.
+- 2026-12-25 **fal balance is empty:** the key works, but fal refuses clips until $20 is added at fal.ai/dashboard/billing (Cody). The half price ends 2027-01-01, midnight Pacific.
 
 ## Answered and older items
 

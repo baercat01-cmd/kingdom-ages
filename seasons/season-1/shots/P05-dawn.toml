@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P05-dawn"
+version = 1
+seconds = 8
+takes = 1
+never = "Anyone else in the scene, a halo or beam on him, a normal easy walk, a smile to the camera."
+physics = "The bad leg drags and will not take weight. Water runs off his clothes. Every step is worked out before he takes it."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: The river, ragged breathing that slows, water dripping, the staff on stones, first birds. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P05-dawn-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 0.6
+move = "One slow, continuous handheld arc to the right around him, about two metres, ending with the sun just behind his shoulder. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "He stays bent, a hand pressed to his hip, getting his breath back, and lifts his face into the sun."
+
+[[beats]]
+from = 3
+to = 8
+action = "He tries his weight on the bad leg, winces, leans on the staff and limps slowly out of the shallows toward the far bank, one heavy uneven step after another."
+
+[checks]
+set = "the same ford at sunrise."
+bible = "Gen 32:30-31: he said he had seen God face to face and lived; the sun rose on him as he passed over, limping on his thigh."
+historians = "none needed."
+archaeology = "as before."
+context = "the other man is gone."
+human_life = "worn out, hurt, astonished to be alive; nobody to tell."
+
+[story]
+line = "Your name shall no longer be Jacob, he said, but Israel. And Jacob said, I have seen God face to face, and I am still alive."
+before = "The long struggle in the water before dawn."
+shows = "The other man is gone; he is hurt, blessed and alive."
+after = "Israel's camp: twelve sons, and one he loves best."

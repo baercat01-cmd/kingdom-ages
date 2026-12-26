@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P04-lambs"
+version = 1
+seconds = 8
+takes = 1
+never = "Lambs multiplying or vanishing, a crown, a sword, anyone smiling for the camera, the old man's face turning to us."
+physics = "Lambs kick and push with quick small weight. The king moves slowly, like a tired man making up his mind."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Lambs bleating, small hooves, wind on the plain, the boy's effort. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P04-lambs-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 1.0
+move = "One slow, continuous move from behind the old man's shoulder, sliding left and easing forward one metre, so the king's face is revealed over the lambs. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The boy struggles to hold the lamb while another tries to slip past his legs. The old man lifts one open hand, first toward the lambs, then toward the well."
+
+[[beats]]
+from = 4
+to = 8
+action = "The king looks from the lambs to the well, then up at the old man. He lets out a breath and gives one slow, heavy nod."
+
+[checks]
+set = "the same raw well on the same plain, no Blender set."
+bible = "Gen 21:28-31: seven ewe lambs set by themselves as a witness that Abraham dug the well; they both swore."
+historians = "a treaty between a town ruler and a herdsman."
+archaeology = "hand-dug shaft, wool dress, spears, no swords with cross-guards."
+context = "early morning, both parties' men standing about."
+human_life = "the king did not know about the theft (21:26); he is looking at the lambs and working out what this old man is telling him; the boy is only worried the lambs will bolt."
+
+[story]
+line = "So he set seven lambs before the king, as witness that he had dug it. The king heard him, and they swore an oath."
+before = "The king's men drove Abraham's herdsmen off the well."
+shows = "A wronged man brings his witness and a king listens."
+after = "Two generations on, Jacob runs from his own family."

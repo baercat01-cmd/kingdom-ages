@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P05-alone"
+version = 1
+seconds = 7
+takes = 1
+never = "The other man being seen, eyes in the dark, a glow, any animal attack."
+physics = "A tired heavy man who has gone stiff with fear. Wet wool hangs and drips. The river keeps moving."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: The river, far-off sheep, his breath, one stone clicking in the dark. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P05-alone-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.2
+move = "One slow, continuous handheld move, closing in from two and a half metres and drifting to the left, so the dark reeds behind him come into the frame. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "He watches the small fires across the water, breathing unevenly. His hand tightens on the staff."
+
+[[beats]]
+from = 3
+to = 7
+action = "A stone shifts somewhere in the reeds behind him. He turns his head further, then his whole body, slowly, staff coming up across his chest, staring into the dark."
+
+[checks]
+set = "a stony ford of the Jabbok, the same place as the kept wrestling clip."
+bible = "Gen 32:7, 22-24: greatly afraid, he sends his family over the ford at night and is left alone."
+historians = "a known ford."
+archaeology = "gravel bar, reeds, wool dress, staff (32:10)."
+context = "his brother comes tomorrow with four hundred men."
+human_life = "he has sent away everyone he loves and is listening to the dark behind him."
+
+[story]
+line = "Twenty years later he came home, afraid. That night, alone by a river,"
+before = "As a young man he ran from the brother he cheated."
+shows = "The same man, older, has sent everyone across and hears something behind him."
+after = "A man is wrestling him in the water."

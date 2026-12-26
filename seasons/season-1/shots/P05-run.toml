@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P05-run"
+version = 1
+seconds = 6
+takes = 1
+never = "The old man getting up or seeing him, a second young man, animal hands instead of tied-on skins."
+physics = "He is hurried and clumsy, catching the flap with his shoulder. The old hand is heavy and slow. Dust swirls where he passes."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Cloth dragging, a quick breath, a bowl knocked over, feet running away on stony ground, fading. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P05-run-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 0.7
+move = "One continuous handheld move that pushes past the old man's soft raised hand toward the bright tent mouth, about one metre. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "The young man backs out, bent low, pulling the strips of goatskin off his forearm as he goes, and he does not look at his father."
+
+[[beats]]
+from = 3
+to = 6
+action = "He turns, lets the flap fall half shut and breaks into a run into the white daylight. In the near dark the old man's hand slowly sinks to the blanket."
+
+[checks]
+set = "inside Isaac's goat-hair tent, no Blender set."
+bible = "Gen 27:1, 16, 23, 30, 43: Isaac is blind and old; Jacob wears goatskin on his hands and neck; he is scarcely gone when Esau comes; he must flee."
+historians = "a father's blessing was binding."
+archaeology = "tent interior, low bed of skins and wool, clay bowl of stew."
+context = "midday, his brother is on the way back from the hunt."
+human_life = "he has just got what he lied for and can't look at his father; the old man is content and suspects a little."
+
+[story]
+line = "Abraham's grandson was Jacob. He stole his brother's blessing, and ran for his life."
+before = "A king hears Abraham and swears an oath at the well."
+shows = "A son in disguise slips away from his blind father, then runs."
+after = "Twenty years later, alone by a river at night."

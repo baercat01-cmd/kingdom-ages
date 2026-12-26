@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P03-stars"
+version = 1
+seconds = 10
+takes = 1
+never = "A shooting star, moving or swirling stars, purple or blue nebula colours, a glow, a beam of light, any figure in the sky, daylight."
+physics = "He is old and stiff and feels for the ground with bare feet. The stars are fixed points that do not slide, swirl or multiply."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: Night wind on open ground, a tent rope creaking, embers ticking, his bare feet, one breath. No voice. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P03-stars-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 28
+height_m = 0.6
+move = "One slow, continuous crane move: it begins behind the old man at knee height and tilts smoothly upward past his white head until the sky fills the frame and he is a small dark shape at the bottom edge. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The old man lets go of the tent rope, takes two slow barefoot steps away from the tent and stops."
+
+[[beats]]
+from = 4
+to = 10
+action = "He tips his head all the way back and stands still, looking up. The stars hold steady. The robe stirs in the night wind."
+
+[checks]
+set = "open plain by one tent, no Blender set."
+bible = "Gen 15:5: he brought him outside and said, look toward heaven and count the stars. God is never shown."
+historians = "naked-eye dark sky."
+archaeology = "low black goat-hair tent weighted with stones, small oil lamp or embers."
+context = "the household is asleep."
+human_life = "an old man called out of his tent in the night, barefoot, not sure what he is looking for yet."
+
+[story]
+line = "One night God brought him outside. Look up, he said. Count the stars, if you can. So shall your children be."
+before = "He is living in tents as a stranger in Canaan."
+shows = "One childless old man under more stars than he can count."
+after = "Years later, he holds his son."

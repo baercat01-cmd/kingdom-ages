@@ -38,3 +38,9 @@ historians = "A known ford on the east-west route; the lonely night is the text'
 archaeology = "Gravel bar, reeds and shrubs, wool tunics, sandals. An upper-body clinch is plausible in any period."
 context = "He has just sent his family and flocks across ahead of him, so the bank is empty."
 human_life = "Jacob does not know who this is. He is afraid and stubborn, and close to spent; he holds on because letting go feels worse."
+
+[story]
+line = "That night, alone by a river, a man wrestled with him until daybreak. And Jacob would not let go."
+before = "Jacob alone on the bank, listening behind him."
+shows = "He is worn out and still holding on."
+after = "Sunrise: alive, renamed and limping."

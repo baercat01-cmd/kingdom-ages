@@ -1,0 +1,42 @@
+# Opening v2 (E01-80, 81).
+id = "P06-grain"
+version = 1
+seconds = 8
+takes = 1
+never = "The kneeling men standing up, their number changing, the scribe touching him, gold everywhere, a crown."
+physics = "Grief held down by force. The men behind stay on their knees, dusty and tired, one easing his neck. Grain dust floats in the light."
+look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
+sound = "Close, natural sound: A held breath, a swallowed sob, grain pouring somewhere, a murmur in the court. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P06-grain-codex-v3.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 1.5
+move = "One slow, continuous move easing in half a metre on the man at the wall while drifting left, so the kneeling men stay visible behind him. It never stops moving."
+
+[[beats]]
+from = 0
+to = 4
+action = "The governor keeps his back to the court, wrist against his mouth, shoulders shaking once. A tear runs down and he wipes it hard."
+
+[[beats]]
+from = 4
+to = 8
+action = "He shuts his eyes, takes one long breath, straightens his collar and starts to turn back toward the kneeling men with his face made calm again."
+
+[checks]
+set = "an Egyptian granary court, no Blender set."
+bible = "Gen 42:6, 24: Joseph sold to all the people; his brothers bowed with faces to the ground; he turned away from them and wept."
+historians = "Egyptian grain administration."
+archaeology = "Middle Kingdom mudbrick granary court, linen kilts, scribes with palettes, grain heaps, wooden measures, baskets."
+context = "a famine year, buyers waiting."
+human_life = "he has known them since they walked in and they have no idea; he must not let the scribe see his face."
+
+[story]
+line = "They went to Egypt for grain. The governor who sold it to them was the brother they had sold. He wept, and he fed them."
+before = "Joseph is sold to traders by his brothers."
+shows = "The brothers bow to a governor and do not know him; he knows them and hides his tears."
+after = "The family settles in Egypt and becomes a people, then slaves."

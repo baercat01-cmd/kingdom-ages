@@ -1,0 +1,18 @@
+# CHECK 1 set: flat loess plain near Beersheba, raw new shaft well, no Blender set. 2 Bible: Gen 21:25: Abimelech's servants had violently taken the well. 3 historians: wells were property and worth fighting for. 4 archaeology: hand-dug shaft, wooden beam and rope, spoil heap, skin bucket, wooden staffs and spears, no swords. 5 context: morning watering, thirsty sheep pressing in. 6 human life: a young herdsman won't let go of the bucket rope; the king's man simply leans on him; an older herdsman pulls the young one back because he has seen men die over less.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: hard morning light on a flat pale dusty plain. Medium shot, 50 mm lens at chest height, close to a raw hand-dug well: a dark hole with a worn log beam across it, a rope, a heap of pale earth. A thickset man in a rust-red tunic, a staff held level across a young herdsman's chest, is shoving him backward off the well; the young man, thin, about 18, still has the wet bucket rope wound round his fist and it is pulling tight. An older herdsman has him by the shoulder of his tunic, dragging him away. A second of the king's men, in dull blue, is already sitting on the log beam with his back to us, drinking from the skin bucket. Thirsty sheep push between their legs. Dust, a waterskin spilled dark on the ground. Everyone is off balance. Six people at most, faces caught in effort, none looking at us.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

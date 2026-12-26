@@ -1,0 +1,18 @@
+# CHECK 1 set: open plain by one tent, no Blender set. 2 Bible: Gen 15:5: he brought him outside and said, look toward heaven and count the stars. God is never shown. 3 historians: naked-eye dark sky. 4 archaeology: low black goat-hair tent weighted with stones, small oil lamp or embers. 5 context: the household is asleep. 6 human life: an old man called out of his tent in the night, barefoot, not sure what he is looking for yet.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: deep night on a wide dry plain. Wide shot, 28 mm lens at knee height, from about seven metres behind an old man who has just come out of a low black goat-hair tent on the left. He is small in the lower third, seen from behind, white hair, a dark brown wool robe pulled round his shoulders, barefoot, one hand still on the tent rope, his head starting to lift. The sky fills the upper two thirds: a truthful naked-eye sky, thousands of small sharp white stars of different brightness, the Milky Way only a faint pale uneven band, no purple, no blue nebula colours. The exposure is a night exposure that an audience can read on a phone: the sky is a deep readable blue-grey, not black, crowded from edge to edge with thousands of stars, denser along the pale band, and the pale dry ground shows clearly in starlight as soft grey. The only other light is a weak orange ember glow inside the tent mouth that just touches his calf and the ground. His outline must read clearly against the sky.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

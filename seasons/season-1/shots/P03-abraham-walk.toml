@@ -38,3 +38,9 @@ historians = "A herding household moving between steppe and hill country; no dat
 archaeology = "Beni Hasan painting (about 1890 BCE): donkeys with loads and children, sandals, no camels. A small walled Bronze Age town far off."
 context = "One day's stage on a long move, not a march; early light, dry ground."
 human_life = "They are one household and know each other. They watch the ground and the animals; nobody looks at the camera; children tire and drift."
+
+[story]
+line = "He went. He came to Canaan, a stranger there, and lived in tents."
+before = "The childless old couple in camp."
+shows = "He really leaves, with everyone he is responsible for, toward a land where other people already have a town."
+after = "One night God brings him outside."

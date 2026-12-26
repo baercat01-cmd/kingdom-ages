@@ -1,0 +1,41 @@
+# Opening, "she bore him a son". Genesis 21:2-7. Reuses the approved-by-review still (briefs/P04-isaac.md: PASS). First clip on fal: also proves the price.
+id = "P04-isaac"
+version = 1
+seconds = 5
+takes = 1
+never = "The old man's face turning to the camera; the baby opening its eyes wide, smiling or talking; extra fingers; the hand passing through the cloth or the head."
+physics = "Almost nothing moves. The baby's chest rises and falls. The old man breathes. His thumb has weight and stops when it touches. The tent cloth stirs in a light breeze."
+look = "A real live-action film, only soft daylight from the tent mouth, true old skin and handwoven wool, the background falling out of focus."
+sound = "Close, natural sound: the baby's small breaths and one tiny sigh, the old man's slow breathing, wind on tent cloth, goats far off. No speech. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P04-isaac-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 65
+height_m = 1.1
+move = "One slow, continuous handheld move that eases in half a metre over the old man's shoulder toward the baby and drifts slightly to the right. It never stops moving."
+
+[[beats]]
+from = 0
+to = 2.5
+action = "The old man holds the sleeping newborn against his chest. His thumb moves slowly across the baby's forehead and stops."
+[[beats]]
+from = 2.5
+to = 5
+action = "The baby stirs, wrinkles its face and settles. The old man bends his head a little closer and stays there."
+
+[checks]
+set = "Inside Abraham's goat-hair tent, open side to daylight; no Blender set."
+bible = "Gen 21:2-7: Sarah bore Abraham a son in his old age, when he was a hundred."
+historians = "Patriarchal setting by convention."
+archaeology = "Goat-hair tent, wool, cloth swaddling (plain strips are our best guess)."
+context = "A few days after the birth; the household is about its work outside."
+human_life = "He has waited twenty-five years for this and hardly dares to move."
+
+[story]
+line = "And when he was a hundred years old, she bore him a son."
+before = "Abraham under the stars, promised children he can't count."
+shows = "The promise begins to come true: one very old man, one newborn."
+after = "A king's men take the well he dug."
