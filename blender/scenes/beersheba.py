@@ -13,14 +13,22 @@ C = P.SPEC
 # dressed for the road, from bible/cast (the farmer's head cloth and patched mantle; the landowner before and after he hands over his travelling cloak; a cream servant)
 C["farmer"] = dict(C["father"], cloak=(.20, .135, .085), wrap=(.44, .37, .27), hem=.24)
 C["landowner"] = dict(C["landowner"], cloth=(.50, .43, .32), cloak=(.20, .135, .085), stripe=None); C["landowner_cloaked"] = dict(C["landowner"], cloak=(.045, .036, .03))
-C["joel"] = dict(C["joel"], cloth=(.52, .45, .34), cloak=(.30, .045, .035)); C["abiah"] = dict(C["abiah"], cloth=(.52, .45, .34), cloak=(.045, .06, .16))
+C["joel"] = dict(C["joel"], cloth=(.52, .45, .34), cloak=(.21, .032, .026)); C["abiah"] = dict(C["abiah"], wide=1.0, cloth=(.52, .45, .34), cloak=(.035, .045, .10))
 C["neighbour"] = dict(C["man"], H=1.71, cloth=(.38, .30, .20), cloak=(.17, .13, .09), wrap=None); C["witness2"] = dict(C["witness"], H=1.65, cloth=(.30, .225, .15), hair=(.10, .09, .085), beard=.028, cloak=(.155, .115, .08), wrap=(.36, .29, .2))
 C["petitioner"] = dict(C["man"], H=1.70, wide=1.06, cloth=(.33, .23, .145), wrap=(.30, .22, .15), cloak=None); C["petitioner2"] = dict(C["elder"], cloth=(.40, .33, .24), cloak=(.13, .10, .075))
+C["old_witness"] = dict(C["old_witness"], wide=1.02)                         # the narrow men's sleeves came through their mantles
 ez, mix = S.ez, S.mix
 
 
 class H(tuple):                                    # a hand given from where its owner stands: H((right, forward, up), grip[, (finger direction, palm)])
     def __new__(c, p, grip=.35, ori=None): return tuple.__new__(c, (p, grip, ori))
+
+
+_hand = P.hand
+def hand(m, w, d, palm, sk, s, k, grip=0.):         # a grip below zero is one raised finger over a closed hand ("raises a finger")
+    _hand(m, w, d, palm, sk, s, k, .9 if grip < 0 else grip)
+    if grip < 0: d = P.unit(d); q = P.unit(palm - d * (palm @ d)); a = np.cross(d, q) * s; b = w + d * .080 * k + a * .027 * k; m.loft([b, b + d * .028 * k, b + d * .055 * k + q * .002, b + d * .080 * k + q * .005], [.0100 * k, .0094 * k, .0084 * k, .005 * k], sk, 0, a, 8, 3)
+P.hand = hand
 
 
 def where(s, who):                                 # x, y, ground, heading, eye height of somebody at this moment
@@ -46,12 +54,13 @@ def gaze(s, who):
 def room(m, s):
     """Everybody in the shot, where the scene's plan has them, changed by what this shot asks for."""
     o = s.shot["ov"](s) if s.shot.get("ov") else {}
-    for who in [*s.shot["ph"], *(w for w in o if w not in s.shot["ph"])]:
+    for who in [*(w for w in s.shot["ph"] if w[0] != "_"), *(w for w in o if w not in s.shot["ph"])]:
         k = {**s.shot["ph"].get(who, {}), **(o.get(who) or {})}
         if (who in o and o[who] is None) or not k: continue
         for h in ("left", "right"):
             if k.get(h): k[h] = put_hand(s, who, k[h])
         if "look" not in k: k["look"] = gaze(s, who)
+        if isinstance(k["look"], str): w = where(s, k["look"]); k["look"] = (w[0], w[1], w[4])         # also when they are out of this shot, behind the camera
         carry, st = k.pop("carry", None), k.pop("staff", None)
         if st and k.get("walk"): k["right"] = stride_staff(m, s, who, k["walk"])
         elif st: a = loc(s, who, .27, .30, .0); b = loc(s, who, .24, .27, 1.52); P.rod(m, a, b, .016); k["right"] = (loc(s, who, .255, .245, 1.02), .85, (way(s, who, (-.55, .8, .15)), way(s, who, (-.75, -.6, 0))))

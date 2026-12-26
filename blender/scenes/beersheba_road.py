@@ -18,12 +18,12 @@ def party(v, start):                               # one line of six, each keepi
 
 FROM_WELL = 21.7 + 7.0                              # metres along ROAD to the well
 SHOTS = [
-    dict(id="R1-past-the-well", light="night", exposure=2.2, sun=235, cam=lambda s: ((-4.9, -7.4 - .25 * s.u, 1.35), (-1.2, 3.5, 1.05), 32), ph=party(1.05, FROM_WELL - 5), secs=9,
+    dict(id="R1-past-the-well", light="night", exposure=2.8, sun=235, cam=lambda s: ((-4.9, -7.4 - .25 * s.u, 1.35), (-1.2, 3.5, 1.05), 32), ph=party(1.05, FROM_WELL - 5), secs=9,
          feel="They pass the well with its stone still on. Nobody stops. The farmer looks at it once and walks on.", ov=lambda s: dict(farmer=dict(yaw=42 * s.ease(1.6, 2.6) * (1 - s.ease(4.2, 5.2)), nod=5 + 8 * s.ease(1.6, 2.6)), neighbour=dict(yaw=30 * s.ease(6, 7)))),
-    dict(id="R2-hand-on-shoulder", light="night", exposure=2.2, sun=235, cam=lambda s: ((lambda p: (p[0][0] + 1.5, p[0][1] - 3.1, 1.5))(S.along(ROAD, FROM_WELL + 6 + .95 * s.t)), (lambda p: (p[0][0] + .15, p[0][1] + .3, 1.3))(S.along(ROAD, FROM_WELL + 6 + .95 * s.t)), 50), ph=party(.95, FROM_WELL + 6), secs=7,
+    dict(id="R2-hand-on-shoulder", light="night", exposure=2.8, sun=235, cam=lambda s: ((lambda p: (p[0][0] + 1.5, p[0][1] - 3.1, 1.5))(S.along(ROAD, FROM_WELL + 6 + .95 * s.t)), (lambda p: (p[0][0] + .15, p[0][1] + .3, 1.3))(S.along(ROAD, FROM_WELL + 6 + .95 * s.t)), 50), ph=party(.95, FROM_WELL + 6), secs=7,
          feel="The oldest is short of breath and will not say so. He puts a hand on the farmer's shoulder: partly to steady himself, partly to tell him he is not alone. The farmer does not look round; he slows for him.",
          ov=lambda s: dict(farmer=dict(yaw=-12 * s.ease(3.0, 3.8) * (1 - s.ease(5, 6)), nod=5 + 6 * s.ease(3, 4)), old_witness=dict(walk=dict(path=[(x - .50, y) for x, y in ROAD], v=.95, t0=-(FROM_WELL + 6 - .62) / .95), lean=6, nod=-2, **({"left": tuple([tuple(mix(loc(s, "old_witness", -.12, .15, .85), loc(s, "farmer", .165, -.06, 1.455), s.ease(1.2, 2.2))), .25, (way(s, "farmer", (-.3, .9, -.25)), A(0, 0, -1))])} if s.t > 1.2 else {})))),
-    dict(id="R3-into-the-dark", light="night", exposure=2.2, sun=235, cam=((-.2, -9.5, 1.7), (3.2, -33, 1.9), 35), ph=party(1.05, FROM_WELL + 19.5), secs=9, feel="Six people with a day's walk in front of them. The hills do not get any nearer."),
+    dict(id="R3-into-the-dark", light="night", exposure=2.8, sun=235, cam=((-.2, -9.5, 1.7), (3.2, -33, 1.9), 35), ph=party(1.05, FROM_WELL + 19.5), secs=9, feel="Six people with a day's walk in front of them. The hills do not get any nearer."),
 ]
 for q in SHOTS: q["play"] = room
 S.run("beersheba/road", SHOTS)
