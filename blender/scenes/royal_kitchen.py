@@ -17,5 +17,5 @@ def play(m, s):
     S.act(m, s, "elder#73", walk=dict(path=[(4.6, -1.9), (-4, -1.9)], v=.5), look=(0, -.8, .8))
 
 
-SHOTS = [dict(id="K1-kings-trough", light="morning", sun=160, top=2.6, exposure=1.3, fill=[(0, 1.6, 2.3, 70, .8, (1, .88, .74))], cam=lambda s: ((-1.5 + 1.5 * S.ez(s.u, 0, .9), 2.35, 1.35), (-1.1 + 1.1 * S.ez(s.u, 0, .9), -.75, .80), 30 + 6 * s.u), play=play, say=[("samuel", "He will take your daughters / to be his perfumers, / his cooks, / and his bakers.", .8)], secs=7)]
+SHOTS = [dict(id="K1-kings-trough", light="morning", sun=160, top=2.6, exposure=1.3, fill=[(0, 1.6, 2.3, 70, .8, (1, .88, .74))], cam=lambda s: ((-1.5 + 1.5 * S.ez(s.u, 0, .9), 2.35, 1.35), (-1.1 + 1.1 * S.ez(s.u, 0, .9), -.75, .80), 30 + 6 * s.u), play=play, over=True, at="she kneads at a long royal trough", secs=5)]
 S.run("royal-kitchen", SHOTS)
