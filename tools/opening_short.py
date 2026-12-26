@@ -5,7 +5,7 @@ from PIL import Image,ImageDraw,ImageFont
 from opening_cut import load,SR
 B="C:/Users/baerc/KingsData/"; K=B+"shots/for-cody/"; W,H=1280,720
 # picture: (file or None for black, from s, seconds, dissolve-in s, fade from black s, fade to black s)
-P=[("P01-book-v1",0,6.0,0,1.2,0),("P01-page-v4",0,6.0,.8,0,0),("P01-ink-v1",0,2.0,0,0,0),("P01-ink-v1",3.6,6.4,.6,0,0),
+P=[("P01-book-v1",0,6.0,0,1.2,0),("P01-page-v5",0,9.4,.8,0,0),("P01-inkroad-v1",0,6.6,.6,0,0),   # page: tools/opening_page.py, ink road: tools/opening_road.py
    ("P03-abraham-walk-v2",0.3,5.9,0,0,.9),(None,0,.6,0,0,0),("P04-well-taken-v2",0,5.9,0,.5,0),("P04-lambs-v1",0,8.0,0,0,1.0),
    ("CARD",0,3.6,0,.8,.8),(None,0,7.6,0,0,0),("P11-samuel-v1",2.0,6.0,0,.9,0),("P12-beersheba-v1",0,8.0,0,0,1.2),(None,0,1.0,0,0,0)]
 F=[];mark={}
@@ -30,8 +30,8 @@ for i,(n,a,d,x,fi,fo) in enumerate(P):
 T=len(F)/24; print({(P[i][0] or "black")+str(i):round(v,1) for i,v in mark.items()},"total",round(T,1))
 V=load(B+"voices/narration/clean/prologue-take1-clean.wav"); A=np.zeros(int(T*SR)+SR)
 # voice: (from, to, starts at)
-well=mark[6]; card=mark[8]; sam=mark[10]
-VO=((1.9,15.1,2.2),(15.3,23.15,mark[3]+3.5),(50.6,65.0,well-.1),(166.1,173.2,card+3.6),(178.3,187.2,sam+.5))
+well=mark[5]; card=mark[7]; sam=mark[9]
+VO=((1.9,15.1,2.2),(15.3,23.15,mark[2]+2.1),(50.6,65.0,well-.1),(166.1,173.2,card+3.6),(178.3,187.2,sam+.5))
 assert all(p[2]+p[1]-p[0]<=n[2] for p,n in zip(VO,VO[1:])) and VO[-1][2]+VO[-1][1]-VO[-1][0]<T,"voice lines overlap or run past the end"
 for a,b,t in VO:
     v=V[int(a*SR):int(b*SR)].copy(); e=int(.08*SR); v[:e]*=np.linspace(0,1,e); v[-e:]*=np.linspace(1,0,e); i=int(t*SR); A[i:i+len(v)]+=v; print("voice",round(t,1),"-",round(t+b-a,1))

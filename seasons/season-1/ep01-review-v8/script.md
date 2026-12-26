@@ -19,7 +19,7 @@ Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a short prologue
 
 *On screen and read aloud, Genesis 12:1–2 (KJV):* Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee: and I will make of thee a great nation. //
 
-> The ink of the verse runs together into one line and becomes a road; the paper becomes the hills of Canaan. Then Abram and his household walking with their flocks. [Gen 12:5–6]
+> At "shew thee" the ink drains out of the words and runs off the last one as a single line. The line becomes a road over hills of paper; from near to far the paper turns to dry, stony, brown country, the same land Abram and his household then walk through with their flocks. (E01-86) [Gen 12:5–6]
 
 Abram went. / He came south into the land of Canaan, / and lived there in tents, / a stranger in it. [Gen 12:4–6]
 

@@ -1,0 +1,42 @@
+# Opening, the ink road becomes the dry land (E01-86). Replaces P01-ink: its land was green and its ink tarry.
+id = "P01-road"
+version = 1
+seconds = 8
+takes = 1
+never = "Green grass, trees, flowers, blue sky, people, animals, buildings, letters, water, a sudden cut."
+physics = "Only the wind moves things: thin dust drifts low over the footpath, dry grass and thorn twigs tremble. Near stones slide past the camera faster than far hills."
+look = "A real live-action film shot on location in dry, brown, stony hills in late summer under a pale, hazy, nearly white warm sky. The colours stay exactly as in the given picture."
+sound = "Close, natural sound: open wind over dry ground. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P01-land-codex-v5.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 1.5
+move = "One slow, smooth, continuous glide forward above the footpath at a steady walking height, moving from the first frame to the last. It never stops, never speeds up, never tilts and never cuts."
+
+[[beats]]
+from = 0
+to = 4
+action = "The empty footpath winds ahead over the dry hills. Low dust drifts across it."
+
+[[beats]]
+from = 4
+to = 8
+action = "The camera keeps gliding along the path. A breath of wind bends the dry grass and lifts a little more dust. Nobody is there yet."
+
+[checks]
+set = "the hills Abraham crosses in the kept shot P03-abraham-walk, seen just before he arrives."
+bible = "Gen 12:1, 5-6: unto a land that I will shew thee; into the land of Canaan they came."
+historians = "the one drawn-map moment allowed in the opening (E01-52)."
+archaeology = "an unpaved footpath through open dry country; no walls, terraces or towns."
+context = "from the reader's day back to Abram's."
+human_life = "nobody is there yet; the land waits for the people in the next shot."
+
+[story]
+line = "and I will make of thee a great nation."
+before = "The verse on the page; its ink runs out from the last word."
+shows = "The road into a dry, empty land. (The first seconds are covered by the same hills as paper and the road as a line of ink, laid over by tools/opening_road.py.)"
+after = "Abram and his household walk through that same land."
