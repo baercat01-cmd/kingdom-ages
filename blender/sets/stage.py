@@ -12,6 +12,7 @@ A scene file (blender/scenes/<name>.py) looks like this:
     S.run("ramah", SHOTS)
 
 cam: (eye x, y, height above the ground), (look-at x, y, height) or (turn right +, tilt up +) in degrees, lens mm. "top" on the shot or in act(): only ground below this height counts (indoors, under a roof). cam may be a function of s for a moving camera.
+at="words from the script" says where a shot with no lines belongs, when it is not straight after the shot before it (blender/scenes/episode.py puts everything in order).
 s.t seconds, s.u 0..1 through the shot, s.D its length, s.ease(a, b) 0..1 between two times, s.said(i) when line i starts, s.on(who) is that person speaking.
 Run:  blender -b --factory-startup --python blender/scenes/<name>.py -- check [shot ...]     three pictures a shot (KingsData/scenes/<name>/<shot>-1..3.png) and one sheet of all of them
       ... -- list        every shot, its length and lines; also proves every spoken line is in the script word for word
@@ -57,8 +58,8 @@ LOOK = dict(earth=_dirt, sand=_dirt, earthcoat=_dirt, ground=_dirt, mud=_plaster
             v11_silo=_rock, v11_fold=_stone, v11_pit=_dirt, v11_lid=_rock, lichen=dict(a=(.33, .32, .24), b=(.48, .44, .33), scale=14, bump=1.), wool=_cloth, tan=_cloth, goathair=dict(_cloth, a=(.03, .025, .022), b=(.07, .06, .05)), goat=dict(_cloth, a=(.03, .025, .022), b=(.09, .07, .055)), donkey=dict(_cloth, a=(.20, .175, .15), b=(.29, .26, .225)), fresh_earth=dict(a=(.15, .105, .065), b=(.22, .16, .10), scale=5, bump=1.))
 
 
-def load(blend, hide=(), ground=("Ground",), keep=(), scatter=((0, 0, 40),)):
-    """hide: names (or beginnings) of collections/objects that are only blocking; ground: the objects feet stand on; scatter: (x, y, radius) places to strew with stones and dry grass."""
+def load(blend, hide=(), ground=("Ground",), keep=(), scatter=((0, 0, 40),), looks=True):
+    """hide: names (or beginnings) of collections/objects that are only blocking; ground: the objects feet stand on; scatter: (x, y, radius) places to strew with stones and dry grass; looks=False: the set already has its own finished surfaces."""
     global sc, cam, sun, W_
     bpy.ops.wm.open_mainfile(filepath=HERE + "/" + blend); sc = bpy.context.scene; h = tuple(hide)
     for c in bpy.data.collections:
@@ -67,11 +68,12 @@ def load(blend, hide=(), ground=("Ground",), keep=(), scatter=((0, 0, 40),)):
     for o in bpy.data.objects:
         if (h and o.name.startswith(h)) or o.type == "LIGHT": o.hide_render = True
         if o.animation_data and o.type == "CAMERA": o.animation_data_clear()
-    for m in bpy.data.materials:
+    for m in bpy.data.materials if looks else ():
         k = m.name.split(".")[0]
+        if k in ("water", "pool"): mat(m, (.018, .022, .020), (.03, .035, .03), 1, .04); n = m.node_tree.nodes; q = next(x for x in n if x.type == "BSDF_PRINCIPLED"); q.inputs["Roughness"].default_value = .06; q.inputs["Specular IOR Level"].default_value = .5; continue
         if k in LOOK: mat(m, **LOOK[k])
+        elif k in ("skin", "cream", "grey", "silver", "window", "white", "blue", "wine", "blue_cloth", "cloth") and m.use_nodes and not m.node_tree.nodes.get("Principled BSDF"): c = tuple(m.diffuse_color)[:3]; mat(m, tuple(v * .75 for v in c), c, 3, .5)      # sets drawn with fake light in their colours
         elif not m.use_nodes: c = tuple(m.diffuse_color)[:3]; mat(m, tuple(v * .75 for v in c), c, 3, .5)
-        elif k == "water": m.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = .08
     bv = {}
     for o in bpy.data.objects:                    # nothing built by hand has a razor edge
         if o.type == "MESH" and o.data.name not in bv and 6 < len(o.data.polygons) + 1 < 400 and min(o.dimensions) > .06 and not o.modifiers and not o.hide_render: bv[o.data.name] = 1; d = o.modifiers.new("worn", "BEVEL"); d.width = min(.05, min(o.dimensions) * .22); d.segments = 2; d.limit_method = "ANGLE"
@@ -182,7 +184,29 @@ def act(m, s, who, at=None, face=0., look=None, walk=None, sit=None, top=9e3, ha
     if hands is None:
         hands = [None, None]; sw = math.sin(2 * math.pi * mv) * .17 if mv is not None else 0
         for i, q in enumerate((left, right)): hands[i] = (np.asarray(q[0], float), *(list(q[1:]) + [None])[:2]) if q else ((local(who, (-.15, .15)[i] * H / 1.7 * sp["wide"], .06 + (sw, -sw)[i], .47 * H, s), .3, None) if mv is not None else (None, .25, None))
-    return P.person(m, who, at, hd, g, sit=sit, lean=k.pop("lean", 0.) + e, twist=tw, yaw=yaw, nod=nod + .8 * math.sin(t * .7) * still * 2, hands=hands, mouth=k.pop("mouth", syl), blink=max(0, 1 - abs(x - .1) / .09) if x < .2 else 0, **k)
+    return P.person(m, who, at, hd, g, sit=sit, lean=k.pop("lean", 0.) + e, twist=tw, yaw=yaw, nod=nod + .8 * math.sin(t * .7) * still * 2, hands=hands, mouth=k.pop("mouth", syl), blink=k.pop("blink", max(0, 1 - abs(x - .1) / .09) if x < .2 else 0), **k)
+
+
+def laid(m, pivot, R_, draw, shift=(0, 0, 0), tint=None, cut=None, above=None):
+    """Draw somebody or something with draw(mesh), then turn the whole of it by R_ (a P.Rx/P.Rz matrix) about the world point pivot: lying down, falling, a statue on its face.
+    tint = one colour for all of it (stone, bronze). cut = leave out what stands higher than this world height before turning (a broken-off head); above = keep only what stands higher."""
+    q = P.Mesh(); draw(q); V = np.concatenate(q.V); C = np.concatenate(q.C); keep = [i for i, f in enumerate(q.F) if (cut is None or max(V[j][2] for j in f) < cut) and (above is None or min(V[j][2] for j in f) > above)]; pv = np.asarray(pivot, float)
+    if tint is not None: C = np.broadcast_to(np.asarray(tint, float), C.shape) * (.7 + .6 * (C.mean(1, keepdims=True) > .2))
+    m.V.append(pv + (V - pv) @ np.asarray(R_).T + np.asarray(shift, float)); m.C.append(C); m.F += [tuple(j + m.n for j in q.F[i]) for i in keep]; m.M += [1 if tint is not None else q.M[i] for i in keep]; m.n += len(V)
+
+
+def fall(hd, deg): return Rz(-hd) @ Rx(-deg) @ Rz(hd)                 # for laid(): tip somebody who faces hd forward by deg (minus: backward)
+
+
+def prop(blend, names, to):
+    """Bring a locked prop (blender/props/<blend>) into the scene as one thing called `to`; move it from play() with S.put(to, x, y, z, turn, tip)."""
+    with bpy.data.libraries.load(HERE + "/../props/" + blend) as (a, b): b.objects = [n for n in a.objects if n in names]
+    e = bpy.data.objects.new(to, None); sc.collection.objects.link(e)
+    for o in b.objects: sc.collection.objects.link(o); o.parent = e
+    return e
+
+
+def put(name, x, y, h, turn=0., tip=(0., 0.)): o = bpy.data.objects[name]; o.location = (x, y, h); o.rotation_euler = (math.radians(tip[0]), math.radians(tip[1]), math.radians(-turn))
 
 
 # ---------------------------------------------------------------- playing the shots
@@ -238,7 +262,7 @@ def glow():
 
 
 def run(name, shots):
-    plan(shots); d = OUT + name + "/"; os.makedirs(d, exist_ok=True); json.dump([dict(id=q["id"], secs=round(q["_D"], 2), say=[(w, round(a, 2), round(b, 2), x) for w, a, b, x in q["_say"]]) for q in shots], open(d + "shots.json", "w"), indent=1)
+    plan(shots); d = OUT + name + "/"; os.makedirs(d, exist_ok=True); json.dump([dict(id=q["id"], secs=round(q["_D"], 2), at=q.get("at"), say=[(w, round(a, 2), round(b, 2), x) for w, a, b, x in q["_say"]]) for q in shots], open(d + "shots.json", "w"), indent=1)
     if ARGS[0] == "list": [print(q["id"], round(q["_D"], 1), "s", " | ".join(f"{w}: {x}" for w, _, _, x in q["_say"])) for q in shots]; print("LIST", len(shots), "shots", round(sum(q["_D"] for q in shots)), "s, every line is in the script", flush=True); return
     slot(); t0 = time.time()
     if ARGS[0] == "check":

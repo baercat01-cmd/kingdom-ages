@@ -2,6 +2,8 @@
 
   python tools/voices/design.py NAME ...     asks for one voice each (three readings come back) -> KingsData/voices/design/<NAME>/<seed>-<n>.mp3
 Every request is written to the shot ledger BEFORE it is sent, at the most it could cost, and counts against Cody's cap; this test stops at LIMIT cents.
+  python tools/voices/design.py farmer:Bill  the same lines read by one of ElevenLabs' ready voices (eleven-v4) -> <NAME>/Bill.mp3. On 2026-12-25 the design service failed on fal's side every time; this works.
+The girl is not designed here: the service refuses a described child's voice, and hers is already kept in her first clip (E01-90).
 A voice Cody keeps is held by the voice id in its reply.json."""
 import json, math, pathlib, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "shots"))
@@ -18,25 +20,37 @@ VOICES = {  # name: (who is speaking, seed, what is said)
 }
 
 
+def pay(take, most, url, body):
+    """Reserve the money, then ask; None when stopped, refused or failed."""
+    used = sum(e["cents"] for e in S.ledger() if e["event"] == "reserve" and e.get("shot") == WHAT)
+    if used + most > LIMIT or S.spent() + most > S.cap(): sys.exit(f"STOPPED: {take} could cost {most} cents; {used} of {LIMIT} used in this test, ${S.spent()/100:.2f} of ${S.cap()/100:.2f} in all")
+    S.write(event="reserve", shot=WHAT, version=1, take=take, cents=most); r = S.call("POST", url, json=body)
+    if r.status_code >= 300: S.write(event="refused", shot=WHAT, version=1, take=take, status=r.status_code, message=r.text[:300]); print(take, "refused", r.status_code, r.text[:300]); return None
+    j = r.json(); S.write(event="job", shot=WHAT, version=1, take=take, response_url=j["response_url"], status_url=j["status_url"])
+    for _ in range(90):
+        if S.call("GET", j["status_url"]).json().get("status") == "COMPLETED": break
+        time.sleep(2)
+    r = S.call("GET", j["response_url"]); a = r.json()
+    if r.status_code >= 300: S.write(event="failed", shot=WHAT, version=1, take=take, message=r.text[:300]); print(take, "failed", r.text[:300]); return None
+    return a
+
+
 def main(names):
     with S.Lock():
         for name in names:
+            if ":" in name:
+                name, v = name.split(":"); text = VOICES[name][2]; f = OUT / name / f"{v}.mp3"; f.parent.mkdir(parents=True, exist_ok=True)
+                if f.exists(): print(f, "already made"); continue
+                a = pay(f"{name}:{v}", math.ceil(len(text) * .08 / 10), "https://queue.fal.run/elevenlabs/tts/eleven-v4", dict(text=text, voice=v, stability=.35, seed=VOICES[name][1], output_format="mp3_44100_192"))
+                if a and "audio" in a: f.write_bytes(S.fetch(a["audio"]["url"])); print(f, flush=True)
+                continue
             who, seed, text = VOICES[name]; d = OUT / name; d.mkdir(parents=True, exist_ok=True)
             if (d / "reply.json").exists(): print(name, "already made"); continue
-            most = math.ceil(3 * len(text) * .1 / 10); used = sum(e["cents"] for e in S.ledger() if e["event"] == "reserve" and e.get("shot") == WHAT)
-            if used + most > LIMIT or S.spent() + most > S.cap(): sys.exit(f"STOPPED: {name} could cost {most} cents; {used} of {LIMIT} used in this test, ${S.spent()/100:.2f} of ${S.cap()/100:.2f} in all")
-            S.write(event="reserve", shot=WHAT, version=1, take=name, cents=most)
-            r = S.call("POST", URL, json=dict(prompt=who + REAL, text=text, auto_generate_text=False, seed=seed, guidance_scale=4, output_format="mp3_44100_192", voice_name="koi-" + name))
-            if r.status_code >= 300: S.write(event="refused", shot=WHAT, version=1, take=name, status=r.status_code, message=r.text[:300]); print(name, "refused", r.status_code, r.text[:300]); continue
-            j = r.json(); S.write(event="job", shot=WHAT, version=1, take=name, response_url=j["response_url"], status_url=j["status_url"])
-            for _ in range(90):
-                if S.call("GET", j["status_url"]).json().get("status") == "COMPLETED": break
-                time.sleep(2)
-            r = S.call("GET", j["response_url"]); a = r.json()
-            if "previews" not in a: S.write(event="failed", shot=WHAT, version=1, take=name, message=r.text[:300]); print(name, "failed", r.text[:300]); continue
+            a = pay(name, math.ceil(3 * len(text) * .1 / 10), URL, dict(prompt=who + REAL, text=text, auto_generate_text=False, seed=seed, guidance_scale=4, output_format="mp3_44100_128"))
+            if not a or "previews" not in a: continue
             (d / "reply.json").write_text(json.dumps(a, indent=1), encoding="utf-8")
             for i, p in enumerate(a["previews"]): (d / f"{seed}-{i}.mp3").write_bytes(S.fetch(p["audio"]["url"]))
-            print(name, len(a["previews"]), "readings,", [round(p["duration_seconds"], 1) for p in a["previews"]], "s, at most", most, "cents", flush=True)
+            print(name, len(a["previews"]), "readings,", [round(p["duration_seconds"], 1) for p in a["previews"]], "s", flush=True)
     print(f"${S.spent()/100:.2f} of ${S.cap()/100:.2f} used")
 
 
