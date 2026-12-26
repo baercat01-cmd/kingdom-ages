@@ -2,7 +2,7 @@
 
 Episode 1 · Working reading copy 8 · For story review
 
-Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a short prologue (E01-85: Abraham and the well at Beersheba, then Samuel), then the girl at the well, then the road south to the hearing. Plan and Codex review: [prologue-plan-v2](../opening-story-v1/prologue-plan-v2.md). Everything from "The hearing" on is unchanged from reading copy 7. Timings are provisional; the prologue's clip lengths are set from Cody's timed scratch read. Slashes mark breaths.
+Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a short prologue (E01-85: Abraham and the well at Beersheba, then Samuel), with the girl at the well inside it, without talking (E01-100), then straight to the hearing. Plan and Codex review: [prologue-plan-v2](../opening-story-v1/prologue-plan-v2.md). Everything from "The hearing" on is unchanged from reading copy 7. Timings are provisional; the prologue's clip lengths are set from Cody's timed scratch read. Slashes mark breaths.
 
 **Settled (C1, 2026-12-19):** the younger son is **Abiah** (KJV).
 **Open for Cody (C2, E01-29):** voiced lines use our close rendering; on-screen cards stay KJV. The 1 Sam 8:3 card is split in two (show-look §8.4, about 15 words a card).
@@ -11,7 +11,7 @@ Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a short prologue
 
 ## Prologue
 
-*66 seconds (E01-85, Cody, 2026-12-25). It replaces the 3-minute history from Abraham to Samuel, whose words are kept in [ep01-prologue-read](../ep01-prologue-read.md). The voice is Cody's take of 2026-12-20. Cut: `tools/opening_short.py`.*
+*73 seconds (E01-100, 2026-12-26; E01-85 before it). It replaces the 3-minute history from Abraham to Samuel, whose words are kept in [ep01-prologue-read](../ep01-prologue-read.md). The voice is Cody's take of 2026-12-20. Cut: `tools/opening_well.py`.*
 
 **NARRATOR • QUIETLY, TO ONE LISTENER • MUSIC UNDER**
 
@@ -27,59 +27,25 @@ Abram went. / He came south into the land of Canaan, / and lived there in tents,
 
 Here at Beersheba, / a king's servants seized a well that Abraham had dug. / Abraham set apart seven ewe lambs / as witness that the well was his. / And the king accepted his witness. // [Gen 21:22–31]
 
-> Black. A card: *About a thousand years later.* It fades, and the black holds under the voice.
+> Black. A card: *A thousand years later.*
 
-In those days there was no king in Israel. / Every man did what was right in his own eyes. // [Judg 21:25]
+> Hard cut, close and low, first light: a stone rolled over the mouth of a well. A man's open hand held out over it. A small jar against a girl's side. Nobody speaks.
+
+In those days there was no king in Israel. / [Judg 21:25]
+
+> Her face. She looks at the hand, then down at the jar, and holds it tighter. The music stops dead.
+
+Every man did what was right in his own eyes. // [Judg 21:25]
+
+> Past the man's shoulder she walks home alone with the jar empty. Wind, her bare feet.
 
 > Old Samuel, listening to a woman. Then an old well at Beersheba, the village behind it.
 
 Now Samuel was old. / And he had made his sons judges, / here at Beersheba, / where Abraham dug his well. // [1 Sam 8:1–2]
 
-> The music falls away. Hard cut to first light, a different well.
+> The music falls away. Black. Hard cut to the open place at Beersheba.
 
-## The well
-
-### EXT. A FARMING VILLAGE A DAY NORTH OF BEERSHEBA – THE WELL – FIRST LIGHT
-
-**CARD:** A day's walk north of Beersheba.
-
-> Day one only, in real time. A girl of about ten walks to the well with her jar, as she does every day. The well is within sight of the family’s houses. A stone has been rolled over the mouth. Two of the landowner’s men sit beside it. One holds out his open hand.
-
-**MAN** *(hand out)*  
-Not without something for it.
-
-**GIRL**  
-We’ve always drawn here.
-
-**MAN**  
-Not any more.
-
-> She looks at the hand, then the jar. She goes home with the jar empty.
-
-### EXT. THE FARMER’S HOUSE – FIRST LIGHT
-
-> The farmer looks up from his work as she sets down the empty jar.
-
-**GIRL**  
-They want something for the water.
-
-> He goes to the family’s storage jar and scoops a small bundle of barley into a cloth. [DRAMA: barley is what a farming household would pay with; silver belongs to the bribe]
-
-### EXT. THE WELL – MORNING
-
-> Back at the well, the barley in the farmer’s hand. He hands it over without taking his eyes off the men.
-
-**FARMER**  
-Who told you to do this?
-
-**MAN**  
-Ask him.
-
-> The stone is rolled back and she draws water. The week that follows is told at the hearing, not shown.
-
-## The road south
-
-> Night. The farmer, three old men and two neighbours with a travel water jar set out on a road south. The oldest rests a hand on the farmer’s shoulder. No narration; music only. [DRAMA: the walk]
+## Beersheba
 
 **NARRATOR**
 

@@ -1,0 +1,17 @@
+Turn the FIRST attached picture into a real photograph, a frame from a serious historical film. It is a plain 3D stand-in render from the exact camera of the shot. Use the built-in image generation tool, with that render as the picture to edit, and save the result as out.png in this folder, landscape 16:9.
+Keep the camera, lens, crop, where each person is, their pose and size, what the hands do, the houses, the horizon and the direction of the low sun exactly as in the render. The stand-ins are smooth dolls: replace them with real people of the same position and pose.
+Place: Beersheba about 1040 BC, a small UNWALLED village of low mud-brick houses on fieldstone footings around a wide bare trodden open place in dry, pale, dusty country. No town wall, no gate, no greenery.
+Light: late afternoon, low hard sun from the right of the bench, long shadows across the dust, dust hanging in the light, the near figures partly in deep shadow. Muted, cool-shadowed, restrained colour, like a film by a director who shoots real light. Strong depth: something close and dark in front, the story in the middle, people far behind.
+
+What we see: the bribe. Very close and low, at belt height. LEFT, close, from behind and the side: Joel, the heavy judge in the SECOND picture, seated on a rough stone bench, deep dull red wool mantle over a cream tunic, his right elbow just lifted a little. RIGHT, close: a lean young servant in a clean cream wool tunic with a plain leather belt leans in, his face out of the top of the frame, a folded dark cloak over his far arm. His hand slips a small worn dark leather drawstring pouch into the red fold at Joel's belt. The hand and the pouch are the one sharp thing in the picture and nearly at its centre. Beyond them, between the two bodies, soft and out of focus, a white-bearded old man in a grey-brown wool cloak stands waiting to speak, looking on politely, and has not seen it. One stone bench, one pouch, five fingers on each hand. No jewellery, no caps.
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

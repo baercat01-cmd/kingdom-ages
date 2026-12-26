@@ -5,7 +5,7 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from beersheba import *
 import animals, json
 if "list" not in sys.argv: S.load("beersheba_village_v15.blend", ground=("Ground_near", "Ground_mid", "Ground • DEM"), scatter=())
-K = dict(light="noon", sun=158, exposure=-.55)
+K = dict(light="late", sun=250, exposure=-.1)      # late in the day after a day's walk: low sun from the judges' right, long shadows, people half in the dark (E01-101)
 BELT = A(-.71, -.09, .67)                           # the red fold at Joel's belt, on his right, the landowner's side
 STEP = .165                                         # top of the witness stone at Abiah's end of the bench
 
@@ -136,7 +136,7 @@ SHOTS = [
     dict(id="A6-beckon", ph=BACK, secs=3.6, first="abiah", cam=((.62, -5.9, 1.62), (.25, 0, .92), 48), feel="Next. Abiah does this forty times a day.",
          ov=lambda s: dict(abiah=dict(left=arm(s, "abiah", -1, (-.22, .42 - .14 * math.sin(s.t * 7) * inout(s, 1.0, 2.4), 1.10), inout(s, .7, 2.5), (-.1, .7, .6), (0, -.6, .8), .25), look="farmer"), landowner=None, landowner_cloaked=dict(BACK["landowner"]), landowner_man=dict(carry=None), witness=None, witness2=None)),
     # ---------------- the hearing
-    dict(id="01-cloak-off", ph=BACK, secs=5, first="joel", cam=((-.05, 2.25, 1.78), (.1, -4.9, 1.0), 32), feel="The open place, the bench from behind. The landowner sheds his cloak the way a man does in his own house.",
+    dict(id="01-cloak-off", ph=BACK, secs=5, first="joel", cam=((0, 1.35, .98), (.1, -4.9, 1.02), 26), feel="The open place, the bench from behind. The landowner sheds his cloak the way a man does in his own house.",
          props=hand_over, ov=lambda s: dict(**({"landowner": None, "landowner_cloaked": dict(BACK["landowner"], look="landowner_man", left=H((-.10, .17, 1.38), .8), right=H((.10, .17, 1.38), .8))} if s.t < .7 else dict(landowner=dict(look=turn(s, (0, "landowner_man"), (2.8, "joel")), left=(tuple(held_cloak(s) + A(0, 0, .04)), .7, None) if s.t < 1.9 else None))), landowner_man=dict(carry="cloak" if s.t > 1.9 else None, left=(tuple(held_cloak(s) + A(-.05, 0, 0)), .5, None) if s.t < 1.9 else None, look=turn(s, (0, "landowner"), (2.4, (-1.7, -5.0, .8)), (3.6, "joel")), right=(loc(s, "landowner_man", -.02, .36, 1.10 - .06 * math.sin(s.t * 4)), .4, None) if 1.9 < s.t < 3.4 else None))),
     dict(id="02-pouch", ph=BACK, secs=3.2, first="landowner", cam=((-3.35, -4.15, 1.15), (-1.9, -5.3, .98), 60), feel="He folds the cloak once, twice, over the arm on the pouch's side. Tidy hands.",
          ov=lambda s: dict(landowner_man=dict(face=-35, look=(-1.9, -4.9, .9), nod=6, right=(loc(s, "landowner_man", -.05 + .12 * math.cos(s.t * 3), .34, 1.08), .35, None)), woman=None, neighbour=None)),
@@ -179,7 +179,7 @@ SHOTS = [
          ov=lambda s: dict(landowner=dict(look=turn(s, (0, (.8, -.3, 1.2)), (2.2, "landowner_man"), (3.4, "joel")), lean=9 * inout(s, .3, 3.0), twist=-34 * inout(s, .3, 3.0), at=(-1.55, -3.14)), **{w: dict(look="old_witness") for w in ("farmer", "joel", "abiah", "witness", "witness2", "petitioner", "petitioner2")}, landowner_man=dict(at=(-1.98, -3.46), look=turn(s, (0, "landowner"), (3.0, (-.6, 0, .8))), lean=11, nod=4), woman=None, neighbour=None)),
     dict(id="26-few-paces", ph=UP, secs=5.6, first="old_witness", ov=ov_pay, pouch=in_fist, cam=((-1.0, -7.3, 2.15), (-.22, -.6, .82), 35), feel="Everyone is watching an old man climb a step. The servant walks past all of them with it in his hand."),
     dict(id="27-you-remember", ph=UP, late=-2.2, say=[("joel", "You remember the day?", 1.3)], to=["old_witness"], first="old_witness", wait=.5, ov=ov_slip, pouch=in_hand, cam=lambda s: ((.10, -2.05, 1.18), tuple(mix((-.34, 0, 1.13), (-.70, -.08, .84), s.ease(2.3, 3.4))), 60), feel="The kindest question of the day, and his arm is already lifting."),
-    dict(id="28-the-red-fold", ph=UP, late=1.3, secs=3.0, first="old_witness", ov=ov_slip, pouch=in_hand, cam=((-.42, -1.75, 1.12), (-.74, -.12, .72), 65), feel="Wool over leather. The hand comes away empty. Nobody has looked down."),
+    dict(id="28-the-red-fold", ph=UP, late=1.3, secs=3.0, first="old_witness", ov=ov_slip, pouch=in_hand, cam=((-2.05, -.10, .80), (-.3, -.24, .98), 28), feel="Wool over leather. The hand comes away empty. Nobody has looked down."),
     dict(id="29-abiah-sees", ph=PAID, secs=4.8, first="old_witness", cam=((.12, -2.15, 1.20), (.10, 0, 1.06), 45), feel="He follows the hand back to the man who sent it. He looks at his brother. He says nothing, and that is his answer.",
          ov=lambda s: dict(landowner_man=dict(walk=dict(path=[(-1.18, -.50), (-2.0, -1.7), (-2.15, -3.65)], v=1.0, t0=0), face=(0, 0), look=None), abiah=dict(look=turn(s, (0, (-1.0, -.4, .8)), (.6, "landowner_man"), (1.7, "landowner"), (3.0, "joel")), nod=2), joel=dict(look="old_witness", right=H(tuple(mix((.29, .38, .95), (.17, .36, .61), s.ease(3.5, 4.2))), .4)), old_witness=dict(mouth=.3))),
     dict(id="30-thats-enough", ph=PAID, wait=.4, say=[("joel", "That’s enough.", .6)], to=["old_witness"], first="old_witness", cam=((.35, -2.05, 1.20), (-.50, 0, 1.14), 60), feel="Said as if sparing him the trouble."),

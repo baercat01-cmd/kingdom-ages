@@ -33,7 +33,7 @@ def main():
     raw = open(SCRIPT, encoding="utf-8").read(); full = norm(clean(raw)); shots = []
     for f in sorted(glob.glob(D + "**/shots.json", recursive=True)):
         scene = os.path.basename(os.path.dirname(f)); pos = None; S = json.load(open(f))
-        if scene in ("lineup", "stone"): continue      # the cast line-up, and an old copy of ramah-stone
+        if scene in ("lineup", "stone", "road"): continue      # the cast line-up, an old copy of ramah-stone, and the night road (cut, E01-100)
         for i, q in enumerate(S):
             key = q.get("at") or (q["say"][0][3].split("//")[0] if q["say"] else None); here = -1
             if key: k = norm(key); here = full.find(k, int(pos or 0)); here = full.find(k) if here < 0 else here

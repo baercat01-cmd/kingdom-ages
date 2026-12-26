@@ -41,7 +41,7 @@ The hearing set already exists as a chain of blocking studies (`blender/sets/bee
 | No pits or silos | **Missing** | **v11 adds** three big pit hollows (6–8 m across, rims of earth and stone), five small stone-lined silos with lids, an ash patch from an outdoor hearth |
 | No animals' place for petitioners who walked a day | **Missing** [DRAMA] | **v11 adds** a dry-stone fold 12 m across at the edge of the open place (the landowner's and the farmer's donkeys) |
 | No trees | **Missing** | **v11 adds** three tamarisks on the wadi side, well behind the bench [DOC: Gen 21:33 for the tree at Beersheba; PLAUS: tamarisk is native to the basin]. First placement read as a dome on the west house from 01-005; moved |
-| Sun 158° / 68°, "provisional" | **Keep.** Late April at 31.25° N, that is about 11:30 solar time (noon elevation about 72°) [PLAUS: solar geometry]. Honest noon suits the scene | None |
+| Sun 158° / 68°, "provisional" | **Keep.** Late April at 31.25° N, that is about 11:30 solar time (noon elevation about 72°) [PLAUS: solar geometry]. Honest noon suits the scene. **Changed 2026-12-26 (E01-101):** late sun, bearing 250°, 18° high | None |
 | Ring of houses (Stratum VII) | **Not in v10. Runner-up, not added** | See Decisions |
 
 ## 4. What v11 does
@@ -117,7 +117,7 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 - The woman carries the jar on her hip until she sets it down in shot 03.
 - Everyone else keeps the v10 marks: brothers at ±0.52 m, farmer (1.45, −3.1), landowner (−1.5, −3.1), next man on the east side.
 
-**Light:** one time of day for the whole hearing (sun bearing 158°, high). The arrival uses the same light, a little earlier in the same midday; no shot jumps the clock.
+**Light (E01-101, 2026-12-26):** one time of day for the whole hearing, late in the day: sun bearing 250°, 18° high, from the judges' right, long shadows. The party has walked since the night before. The arrival uses the same light; no shot jumps the clock. (Was: midday, 158°, high.)
 
 ## Decisions
 

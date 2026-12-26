@@ -7,11 +7,12 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- **2026-12-26 Voices:** listen to the short readings in `KingsData\voices\design\`: Samuel (`samuel-b`: Bill, George, Daniel), the farmer (Brian, Eric, Callum), the hired man (Adam, Roger). Answer: do any of these sound like real people, and which one for each? Suggested: Bill, Brian, Adam. Then the rest of the lines are read with the chosen voices, after a price is agreed. (E01-97)
-- **2026-12-25 The well scene rehearsal:** watch `KingsData\sets\farmer-valley\well-rehearsal-v1.mp4` (42 s, animated characters on the real set). One known fault: the barley bundle is in the wrong place in one shot. Does the scene play right? Then the four shots are pictured on the set and filmed, about $1.08, on his yes. (E01-93, E01-94)
+- **2026-12-26 The opening with the silent well:** watch `KingsData\prologue\cut\opening-well-v1.mp4` (73 s; the new part starts at 0:48). Answer: keep the well like this, with no talking? Then the story starts straight after it, at the hearing. (E01-100)
 
 ## Answered and older items
 
+- ~~2026-12-26 Do Bill, Brian and Adam sound right?~~ **No, 2026-12-26 (E01-102):** "I don't really like those voices."
+- ~~2026-12-25 Does the well rehearsal play right?~~ **No, 2026-12-26 (E01-100, 101):** "it's bland... There's no cinematography"; "should they even be talking?" The scene is now silent, inside the opening.
 - ~~2026-12-25 Do these talking faces look and sound real?~~ **Kept, 2026-12-25 (E01-90):** "Yes, keep it".
 - ~~2026-12-25 Which opening?~~ **The new one for now, 2026-12-25 (E01-88):** "good enough for now".
 - ~~2026-12-25 Short opening or long one?~~ **Short, 2026-12-25 (E01-85):** "Use the short one". The new narration (v2) is dropped, so nothing needs recording.
