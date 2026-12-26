@@ -44,7 +44,7 @@ def load(shot_id):
 def prompt(s):
     c = s["camera"]
     beats = "\n".join(f"{b['from']:g}-{b['to']:g} s: {b['action']}" for b in s["beats"])
-    return (f"{s['seconds']}-second continuous shot, one take, no cuts. It starts exactly on the given picture. Its people, animals, clothes, land and light stay the same.\n"
+    return (f"{s['seconds']}-second continuous shot, one take, no cuts. It starts exactly on the given picture. {s.get('constant', 'Its people, animals, clothes, land and light stay the same.')}\n"
             f"Camera: {c['lens_mm']} mm lens, {c['height_m']:g} m above the ground. {c['move']}\n"
             f"{beats}\nMovement: {s['physics']}\nLook: {s['look']}\nSound: {s['sound']}")
 

@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 - 2026-12-25 **Is this the story you want to tell?** `seasons/season-1/ep01-prologue-read-v2.md`. On a yes: Cody records it, and the pictures for each scene are made.
-- 2026-12-25 **The whole opening in story order:** `KingsData\prologue\cut\opening-in-order-v1.mp4`, 24 numbered clips with the new narration line written under each (two of them, 2 and 9, Cody already kept). Answer with the numbers to redo, if any. Separate clips: `KingsData\shots\for-cody\`. Then the opening can be cut to the narration.
+- 2026-12-25 **The whole opening in story order, now with the Bible:** `KingsData\prologue\cut\opening-in-order-v2.mp4` (phone copy beside it): the Bible is A, B, C, then 24 numbered clips with the new narration line under each; no sound on purpose (E01-84). Cody already kept 2 and 9. Answer with the letters or numbers to redo, if any. Separate clips: `KingsData\shots\for-cody\`.
 - 2026-12-25 **New narration recording:** Cody reads `seasons/season-1/ep01-prologue-read-v2.md` once the pictures are settled. Until then the clips can't be timed to the voice.
 
 ## Answered and older items

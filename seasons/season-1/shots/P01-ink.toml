@@ -1,0 +1,48 @@
+# Opening v2, the Bible (E01-52, E01-84).
+id = "P01-ink"
+version = 1
+seconds = 10
+takes = 1
+constant = "The picture then changes slowly and completely, from a printed page to real open country."
+never = "New words or letters forming, a map with labels, splashes, blood, people, buildings, roads with edges, cars, a sudden cut."
+physics = "Ink is wet, thin and glossy and soaks slightly into the paper as it runs. The paper bends slowly with real thickness. The change from paper to land is gradual and calm."
+look = "A real live-action film. The paper is real paper under window light; the land at the end is a real wide landscape at early morning."
+sound = "Close, natural sound: Paper creaking, a wet trickle, then open wind over grass. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P01-page-v4-end.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 0.3
+move = "One slow, continuous move: it sinks toward the page, then tilts up and glides forward low over it, along the line of ink, as the page opens out into wide country. It never stops moving and never cuts."
+
+[[beats]]
+from = 0
+to = 3
+action = "The printed letters go wet. Their black ink loosens and runs together across the paper into one thin winding line."
+
+[[beats]]
+from = 3
+to = 6
+action = "The line runs away across the cream paper like a road. The paper swells and folds into pale hills on both sides of it."
+
+[[beats]]
+from = 6
+to = 10
+action = "The paper hills become real: dry grass, olive trees, stones and long morning light. The ink line is now a real dusty footpath winding away through the wide empty hills to the horizon."
+
+[checks]
+set = "the page of P01, then open Canaan hills, no Blender set."
+bible = "Gen 12:1, 5-6: unto a land that I will shew thee; into the land of Canaan they came."
+historians = "the one drawn-map moment allowed in the opening (E01-52)."
+archaeology = "unpaved footpath, oak and olive, no towns."
+context = "from the reader's day back to Abram's."
+human_life = "he is told to go before he is told where."
+
+[story]
+line = "unto a land that I will shew thee."
+before = "The verse on the page."
+shows = "The words themselves become the road into the land."
+after = "Abram and Sarai at their tent."

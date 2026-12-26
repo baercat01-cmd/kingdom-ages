@@ -1,0 +1,42 @@
+# Opening v2, the Bible (E01-52, E01-84).
+id = "P01-book"
+version = 1
+seconds = 6
+takes = 1
+never = "Hands, people, the book closing, pages tearing, readable large letters, objects moving by themselves."
+physics = "Bible paper is very thin and light: it floats, trembles and settles. Steam rises from the mug. Leaves move outside the window."
+look = "A real live-action film shot in a quiet present-day kitchen by window light, shallow focus falling off softly behind the book."
+sound = "Close, natural sound: Thin pages whispering, birds outside, a wooden house creaking. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P01-book-codex-v2.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.2
+move = "One slow, continuous push in of about 60 centimetres toward the open right-hand page. It never stops moving."
+
+[[beats]]
+from = 0
+to = 3
+action = "A breath of air from the window lifts the loose thin pages; they curl over and hang."
+
+[[beats]]
+from = 3
+to = 6
+action = "The lifted pages settle flat, one after another, and the book lies still and open."
+
+[checks]
+set = "a present-day kitchen table, no Blender set."
+bible = "Gen 12:1 is read aloud here."
+historians = "the viewer's own time, before the story goes back."
+archaeology = "an ordinary worn leather Bible on a stand."
+context = "a quiet morning; someone was just reading."
+human_life = "the coffee is still hot and the glasses are off."
+
+[story]
+line = "Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee."
+before = "Black."
+shows = "Today, an old family Bible lies open by a window."
+after = "The verse itself, close."
