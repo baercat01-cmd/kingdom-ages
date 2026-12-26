@@ -6,6 +6,7 @@ S.load("ashdod_dagon_temple.blend", hide=("SET_ark", "DAGON_", "MORNING", "Dagon
 S.prop("ark_v1.blend", ("Ark hidden form (chest + cherubim)", "Ark cloth", "Ark pole S", "Ark pole N", "Torus", "Torus.001", "Torus.002", "Torus.003"), "Ark"); V = "judah (telling it)"; BRONZE = (.23, .20, .165)
 c, k = math.cos(math.radians(10)), math.sin(math.radians(10)); W = lambda x, y, *h: (x * c - y * k, x * k + y * c, *h)      # along the hall (doors at +), across it; the hall is turned ten degrees
 
+P.SPEC["dagon"] = dict(P.SPEC["philistine"], H=1.9, wide=1.12, beard=.030, blen=.07, hem=.08)      # the statue: a bearded man in a long robe, all bronze
 
 def dagon(m, s, broken=False):
     p = W(-8.15, 0); st = lambda q: S.act(q, s, "dagon", p, face=80, level=0., blink=0, mouth=0, still=0, left=(A(*W(-7.95, .34), 1.02), 0), right=(A(*W(-7.95, -.34), 1.02), 0))
