@@ -94,8 +94,8 @@ def hand(s, a, v, side):
     if v == "staff": tip = staff_tip(s, a, side); return S.local(n, side * .27, .17 + .35 * (tip - .30), 1.02 * H, s), .92, (B @ A(-side * .15, 1, .05), B @ A(-side, -.1, 0))
     if v == "staff2": return S.local(n, side * .035 - side * .02, .22, (1.10 if side > 0 else 1.01) * H, s), .92, (B @ A(-side * .75, .65, .05), B @ A(-side * .5, -.8, 0))
     if v[0] == "on":
-        if v[5] > .7:          # a hand closed round a wrist: from the front, fingers running across it away from the holder
-            w = S.local(v[1], *v[2:5], s); b = A(*s.at[n][:2], 0) - w; b[2] = 0; b = P.unit(b); c = P.unit(S.local(v[1], -.7, .7, 0, s) - S.local(v[1], 0, 0, 0, s)); return w + c * .05 + b * .07, v[5], (-c, -b)
+        if v[5] > .7:          # a hand closed round a wrist: from its outer side, fingers running across it away from the holder
+            w = S.local(v[1], *v[2:5], s); b = A(*s.at[n][:2], 0) - w; b[2] = 0; b = P.unit(b); c = P.unit(S.local(v[1], -.95, .3, 0, s) - S.local(v[1], 0, 0, 0, s)); return w + c * .075 + b * .06 + A(0, 0, .02), v[5], (-b, -c)
         return S.local(v[1], *v[2:5], s), v[5], (P.unit(s.at[v[1]][:3] - S.local(n, 0, 0, 0, s)) * A(1, 1, 0) + A(0, 0, .15), P.unit(S.local(v[1], 0, 0, v[4], s) - S.local(v[1], *v[2:5], s)))
     if v[0] == "world": w = W(v[1:3]); p = A(w[0], w[1], v[3]); u = P.unit((p - A(*s.at[n][:2], p[2])) * A(1, 1, 0)); flat = a.get("z", 0) > 2; low = v[3] < 1; return p - u * (.03 if flat else .10), v[4], (u + A(0, 0, -.1 if flat else -.4 if low else 1.1), A(0, 0, -1) if flat or low else u)
     if v[0] == "stone": p = A(STONE[0] + .172 + v[1], -(STONE[1] + .05), S.z(STONE[0] + .6, -STONE[1]) + D_HOLLOW - .075 + v[2]); return p + A(.030, .0, -.035), .06, (A(-.12, -.10, 1), A(-1, 0, 0))
