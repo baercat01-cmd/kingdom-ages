@@ -205,7 +205,7 @@ S("01-179", "Fields, vineyards, olives; a tenth.", D2, CS, yard2(ephraim=None, f
   crowd="day2", say=[("samuel", "He will take your fields, / your vineyards, / your olive groves, / the best of them, / and give them to his servants. // He will take a tenth of your grain / and of the yield of your vineyards, / and give it to his officials and his servants.", .7)], ref="8:14-15")
 gap("01-180", "Illustration under the line: an official walks a field with a scribe marking a potsherd; at the edge of the field, a well-head")
 S("01-181", "The farmer from Beersheba, in the yard, watching Samuel.", D2, ((11.7, 6.05, 1.55), (13.75, 7.15, 1.42), 60),
-  yard2(ephraim=None, farmer=dict(feel="a man with a cloth has already walked his field; he knows this shot", brow=.3, look=[(0, "samuel"), (1.7, (13.1, 6.7, .4)), (2.5, "samuel")])) + [step("")], crowd="day2", under="01-179", dur=3.2)
+  yard2(ephraim=None, farmer=dict(feel="his father's well has already gone to another man on a judge's word; he knows what taking is, and he goes on watching Samuel", brow=.3)) + [step("")], crowd="day2", under="01-179", dur=3.2)
 S("01-182", "The Judah elder, to the man beside him, not quietly enough.", D2, ((11.75, 7.35, 1.52), (12.85, 8.5, 1.42), 45),
   yard2(judah=dict(feel="contempt for a tenth, against what they already lose", look=[(0, "samuel"), (.4, "benjamin"), (5.3, "samuel")], lean=[(0, 0), (.5, 5)], twist=[(0, 0), (.5, 14)]), benjamin=dict(look=[(0, "samuel"), (1.0, "judah"), (4.4, "samuel")], brow=[(0, 0), (1, .5)], nod=[(0, 0), (4.4, 6)])) + [step("")],
   crowd="day2", say=[("judah", "A tenth. // What did the Philistines leave your father?", .8)], lead_in=.4)
