@@ -34,7 +34,7 @@ FOLDED = (.03, .27, .98, .5)
 # ====================================================================== 1. The road up to Ramah, and in at the gate (Day 1)
 SCENE, PLACE = "road up to Ramah", "ramah"
 CLIMB = [(68, 15.5), (62.5, 11.0), (58, 7.8), (52, 7.7)]
-FILE = [("judah", 5.0, .5), ("manasseh", 8.0, -.4), ("benjamin", 6.6, -.7), ("elder1", 9.6, .6), ("elder2", 11.4, -.3), ("elder3", 13.0, .5), ("elder4", 14.4, -.7), ("elder5", 16.4, .2), ("elder6", 18.3, -.5), ("elder1", 19.8, .7), ("elder4", 21.5, .0)]
+FILE = [("judah", 5.0, .5), ("manasseh", 8.0, -.4), ("benjamin", 6.6, -.7), ("elder1", 9.6, .6), ("elder2", 11.4, -.3), ("elder3", 13.0, .5), ("elder4", 14.4, -.7), ("elder5", 16.4, .2), ("elder6", 18.3, -.5), ("elder7", 19.8, .7), ("elder8", 21.5, .0)]
 
 
 def file(start, v=.95, first=0):              # the men strung out behind on the path: metres back from the front man, metres off its middle
@@ -42,7 +42,7 @@ def file(start, v=.95, first=0):              # the men strung out behind on the
     return [who(n, "trail", None, "tired; looking up at the town", trail=(path, start + back, off, v), R=[(0, STAFF)]) for n, back, off in FILE[first:]]
 
 
-S("01-122a", "The elders climbing toward the hill town, strung out along the path, the houses above them.", D1, (((97, 20.5, 1.7), (64, 10.5, 1.9), 40), ((95.6, 20.1, 1.7), (64, 10.5, 1.9), 40)),
+S("01-122a", "The elders climbing toward the hill town, strung out along the path, the houses above them.", D1, (((93.5, 26.5, 2.6), (67, 12.2, 1.9), 35), ((92.4, 26.0, 2.6), (66, 11.8, 1.9), 35)),
   [who("ephraim", "trail", None, "carrying the words he has to say; he walks ahead because he can't talk yet", trail=([(58, 7.8), (68, 15.5), (90, 22), (109, 28)], 15.0, 0, .95), R=[(0, STAFF)]),
    who("farmer", "trail", None, "footsore after five days; keeps his eyes on the ground", trail=([(58, 7.8), (68, 15.5), (90, 22), (109, 28)], 18.6, .5, .95), R=[(0, STAFF)], nod=8)] + file(17.5, first=0),
   dur=5, card="Ramah.", sound="sandals and staffs on stone, a donkey, a dog up in the town")
@@ -50,14 +50,14 @@ S("01-122b", "The Ephraim elder, ahead, hears the farmer behind him. He slows un
   [who("ephraim", "trail", None, "he won't go in without the man whose case it is", trail=([(58, 7.8), (68, 15.5), (90, 22)], 11.0, -.35, [(0, .95), (1.4, .25), (3.4, .85)]), look=[(1.3, "farmer"), (3.6, (58, 7.8, 1.4))], R=[(0, STAFF)]),
    who("farmer", "trail", None, "surprised to be waited for; straightens", trail=([(58, 7.8), (68, 15.5), (90, 22)], 14.1, .45, [(0, 1.05), (3.2, .85)]), look=[(0, (64, 12.5, .2)), (2.0, "ephraim"), (3.8, (58, 7.8, 1.4))], R=[(0, STAFF)], nod=5)] + file(14.4),
   dur=5.5)
-S("01-122c", "They go in at the gate together.", D1, ((63.4, 9.6, 1.6), (54.0, 7.7, 1.15), 40),
+S("01-122c", "They go in at the gate together.", D1, ((64.2, 8.5, 1.65), (54.0, 7.7, 1.2), 40),
   [who("ephraim", [(61.2, 10.0), (58.6, 7.45), (49, 7.35)], (50, 7.4), "braced", go=0, v=.95, R=[(0, STAFF)], look=[(0, (40, 7.6, 1.6)), (2.6, "farmer"), (3.6, (30, 7.6, 1.6))]),
    who("farmer", [(61.9, 10.9), (59.0, 8.15), (49, 8.2)], (50, 8.2), "looks up at the gate and the street as he goes under it", go=0, v=.98, R=[(0, STAFF)], look=[(0, (57, 8, 2.4)), (2.8, (40, 7.8, 1.5))])],
   dur=5, sound="the footsteps change as they come off the path into the lane")
 
 # ====================================================================== 2. Samuel's courtyard, Day 1: the demand
 SCENE = "courtyard, Day 1"
-E1, F1, F1B, J1, M1, B1, SAM = (11.95, 6.3), (12.75, 7.1), (12.1, 7.05), (13.1, 7.9), (12.05, 8.15), (13.85, 7.1), (11.0, 5.72)
+E1, F1, F1B, J1, M1, B1, SAM = (11.95, 6.3), (12.75, 7.1), (12.1, 7.05), (13.1, 7.9), (12.05, 8.15), (13.85, 7.1), (11.2, 5.86)
 
 
 def yard1(ephraim=None, farmer=None, eyes="samuel", drop=()):
@@ -70,17 +70,17 @@ def yard1(ephraim=None, farmer=None, eyes="samuel", drop=()):
     return [x for x in c if x["name"] not in drop]
 
 
-S("01-123", "The elders fill the yard and the lane. The door opens and Samuel comes out.", D1, ((16.9, 7.9, 1.95), (9.4, 5.75, 1.25), 45),
+S("01-123", "The elders fill the yard and the lane. The door opens and Samuel comes out.", D1, ((16.9, 7.9, 2.75), (9.6, 5.75, 1.1), 45),
   yard1() + [who("samuel", [(7.9, 5.7), (9.75, 5.7)], (12, 6), "he heard them come; doesn't yet know why so many", go=1.4, v=.7, look=[(0, (11, 5.9, 1.4)), (3.4, (14, 8, 1.5))])],
   crowd="day1", dur=5.5, door=[(.5, 0), (1.5, 1)], sound="murmur, a goat; the door bar; the murmur stops")
-S("01-124", "His face opens. He goes straight to the Ephraim elder, touches his arm, starts to draw him toward the house. The elder stays where he is.", D1, (((14.1, 7.35, 1.62), (11.0, 5.8, 1.28), 45), ((13.9, 7.3, 1.62), (11.1, 5.85, 1.28), 45)),
-  yard1(ephraim=dict(look=[(0, "samuel"), (4.1, (10.9, 6.2, .9))], lean=[(0, 0), (3.2, 0), (3.7, -2)]), drop=("benjamin", "farmer", "judah")) + [who("samuel", [(9.75, 5.7), SAM], "ephraim", "gladness: an old friend at his door; then the arm under his hand does not give", go=.1, v=.85, look=[(0, "ephraim")], brow=[(0, .8), (3.6, .8), (4.6, -.2)],
+S("01-124", "His face opens. He goes straight to the Ephraim elder, touches his arm, starts to draw him toward the house. The elder stays where he is.", D1, (((11.7, 8.75, 1.6), (11.05, 5.95, 1.22), 32), ((11.75, 8.45, 1.6), (11.3, 5.95, 1.25), 35)),
+  yard1(ephraim=dict(look=[(0, "samuel"), (4.1, (10.9, 6.2, .9))], lean=[(0, 0), (3.2, 0), (3.7, -2)]), drop=("benjamin", "farmer", "judah", "manasseh")) + [who("samuel", [(9.75, 5.7), SAM], "ephraim", "gladness: an old friend at his door; then the arm under his hand does not give", go=.1, v=.85, look=[(0, "ephraim")], brow=[(0, .8), (3.6, .8), (4.6, -.2)],
        R=[(0, HANG), (1.5, ("on", "ephraim", -.23, .05, 1.10, .45))], twist=[(0, 0), (2.5, 0), (3.2, -16), (4.3, -4)], lean=[(0, 3), (2.4, 4), (3.2, -3), (4.3, 2)])],
   crowd="day1", dur=5.5)
 S("01-125", "Samuel looks past him at the men filling the lane.", D1, ((12.55, 7.2, 1.58), (11.0, 5.75, 1.46), 55),
   yard1(drop=("farmer", "manasseh", "judah")) + [who("samuel", SAM, "ephraim", "counting them, and understanding this is no visit", look=[(0, "ephraim"), (.7, (15, 8.0, 1.5)), (1.6, (20, 7.8, 1.3))], R=[(0, ("on", "ephraim", -.23, .05, 1.10, .3)), (1.3, HANG)], brow=[(0, .3), (1.8, -.3)])],
   crowd="day1", dur=2.8)
-S("01-126", "\"Here, then.\" The visit is over; the hearing has begun.", D1, ((12.55, 7.2, 1.58), (11.0, 5.75, 1.46), 55),
+S("01-126", "\"Here, then.\" The visit is over; the hearing has begun.", D1, ((12.4, 7.0, 1.58), (11.0, 5.75, 1.5), 65),
   yard1(drop=("farmer", "manasseh", "judah")) + [who("samuel", SAM, "ephraim", "a judge again: he will hear it where it stands", look=[(0, (15, 8, 1.5)), (.3, "ephraim")], brow=-.2, nod=[(0, 0), (.6, 3), (1.6, 0)])],
   crowd="day1", say=[("samuel", "Here, then.", .8)])
 S("01-127", "The Ephraim elder says it: careful, he has carried this up the hill.", D1, (((10.3, 5.95, 1.55), (11.95, 6.3, 1.5), 45), ((10.42, 5.98, 1.55), (11.95, 6.3, 1.5), 50)),
@@ -109,38 +109,38 @@ S("01-133", "Samuel takes that in: the remedy he reached for is already spent.",
 S("01-134", "\"Stay tonight.\"", D1, ((12.75, 6.75, 1.55), (11.0, 5.72, 1.48), 60),
   yard1(farmer=dict(at=F1B, face=SAM), drop=("manasseh", "judah", "benjamin", "ephraim")) + [who("samuel", SAM, F1B, "gentle; he has no answer and won't pretend to one", look=[(0, "farmer"), (1.5, "ephraim")], nod=2, brow=.2)],
   crowd="day1", say=[("samuel", "Stay tonight.", .9)], slow=1.2)
-S("01-135", "He starts inside, notices the farmer still standing in the sun, steps aside and gestures him into the shade of the house.", D1, ((13.3, 7.5, 1.6), (9.9, 5.7, 1.12), 35),
+S("01-135", "He starts inside, notices the farmer still standing in the sun, steps aside and gestures him into the shade of the house.", D1, ((13.0, 8.0, 1.65), (9.95, 5.75, 1.1), 35),
   yard1(farmer=dict(at=[F1B, (11.75, 5.95), (10.55, 5.68)], go=4.0, v=.6, face=DOOR, look=[(0, "samuel"), (3.2, (9.0, 5.7, 1.0)), (4.4, "samuel")], nod=[(0, 2), (4, 6)], feel="doesn't think it can be meant for him"), ephraim=dict(at=(12.45, 6.62), look=[(0, "samuel"), (4.4, "farmer")]), drop=("judah", "benjamin")) +
   [who("samuel", [(10.7, 5.7), (9.85, 5.45), (9.72, 5.1)], F1B, "a small courtesy when there is nothing else to give", go=.1, v=.6, look=[(0, (9, 5.7, 1.3)), (1.6, (12.1, 7.05, 1.4)), (4.6, "farmer")], turn=(1.4, 2.4), R=[(0, HANG), (2.5, (.30, .46, 1.02, 0)), (3.3, (-.18, .50, .98, 0))], brow=.3)],
   crowd="day1", dur=6.0)
 
 # ====================================================================== 3. Samuel's house, Night 1
 SCENE, N1 = "Samuel's house, Night 1", "lamp"
-MAT, LAMP = (5.78, 3.92), (6.02, 4.62)
+MAT, LAMP, LAMP_Z = (5.78, 3.92), (6.24, 4.40), .40           # the lamp stands on a low stone at his left hand, its flame level with his chest
 
 
-def sat(feel, **k): return who("samuel", MAT, (5.72, 6.0), feel, **{**dict(sit=.06, against=True, lean=-7, feet="ground", R=[(0, (.20, .40, .47, .3))], L=[(0, (-.20, .38, .47, .3))], look=[(0, (*LAMP, .06))]), **k})
+def sat(feel, **k): return who("samuel", MAT, (5.72, 6.0), feel, **{**dict(sit=.06, against=True, lean=-7, feet="ground", R=[(0, (.20, .40, .47, .3))], L=[(0, (-.20, .38, .47, .3))], look=[(0, (*LAMP, LAMP_Z + .05))]), **k})
 
 
 S("01-143", "One clay lamp. Samuel on a mat, his back against the pillar. He looks at the flame a long time.", N1, (((4.0, 6.8, 1.0), (6.5, 4.4, .72), 35), ((4.25, 6.45, .98), (6.35, 4.35, .72), 35)),
   [sat("emptied out; he is listening for a voice and hearing his own")], dur=6, card="Ramah. Night.", sound="insects, a dog a long way off, the small sound of the flame")
-S("01-144", "The flame.", N1, ((5.52, 5.42, .16), (*LAMP, .085), 100), [sat("")], dur=3, match="Shiloh lamp bowl: flame in the middle of the frame, the same height")
+S("01-144", "The flame.", N1, ((5.80, 5.22, .50), (*LAMP, LAMP_Z + .05), 100), [sat("")], dur=3, match="Shiloh lamp bowl: flame in the middle of the frame, the same height")
 gap("01-145", "MATCH CUT. Shiloh, when Samuel was a boy: the lamp of God, the boy on his mat, GOD (V.O.) \"Samuel, / Samuel.\" [3:10], the boy's eyes open (01-145 to 01-147)")
 S("01-148", "The old man's eyes, in the same place in the frame. Ordinary night sounds come back.", N1, ((5.92, 4.86, .80), (5.76, 3.98, .765), 100),
-  [sat("coming back from fifty years ago", look=[(0, (*LAMP, .06))], blinkless=True, wide=.3)], dur=3, sound="insects, a dog", match="the boy's eyes")
-S("01-149", "A long time before he speaks.", N1, ((5.25, 5.28, .82), (5.77, 3.98, .72), 85),
-  [sat("the worst thing he knows about himself", look=[(0, (*LAMP, .06)), (1.7, (5.6, 5.6, .5))], brow=.4)], say=[("samuel", "I made them judges.", 1.0)], lead_in=2.2, slow=1.3)
+  [sat("coming back from fifty years ago", look=[(0, (*LAMP, LAMP_Z + .05))], blinkless=True, wide=.3)], dur=3, sound="insects, a dog", match="the boy's eyes")
+S("01-149", "A long time before he speaks.", N1, ((5.25, 5.28, .82), (5.77, 3.98, .79), 85),
+  [sat("the worst thing he knows about himself", look=[(0, (*LAMP, LAMP_Z + .05)), (1.7, (5.6, 5.6, .5))], brow=.4)], say=[("samuel", "I made them judges.", 1.0)], lead_in=2.2, slow=1.3)
 S("01-150", "He rubs the heel of his hand against his eyes.", N1, ((4.95, 5.75, .85), (5.76, 4.0, .62), 50),
   [sat("sixty-one and not slept", nod=[(0, 6), (.6, 14), (2.2, 14), (2.9, 4)], blink=[(0, 0), (.5, 1), (2.4, 1), (2.8, 0)], R=[(0, (.20, .40, .47, .3)), (.2, ("eyes",)), (2.3, (.20, .40, .47, .3))])], dur=3.2)
-S("01-151", "\"They have asked me for a king.\"", N1, ((5.25, 5.28, .82), (5.77, 3.98, .72), 85),
+S("01-151", "\"They have asked me for a king.\"", N1, ((5.25, 5.28, .82), (5.77, 3.98, .79), 85),
   [sat("a report, to someone who already knows", look=[(0, (5.6, 5.6, .5)), (.9, (5.4, 6.8, 2.2))], brow=.2, nod=[(0, 2), (1, -5)])], say=[("samuel", "They have asked me for a king.", 1.0)], lead_in=.8, slow=1.2)
-S("01-152", "Everything drops out. The whole speech plays on Samuel's face. Nothing else.", N1, (((5.28, 5.42, .84), (5.77, 3.98, .70), 70), ((5.42, 5.10, .82), (5.77, 3.98, .74), 85)),
+S("01-152", "Everything drops out. The whole speech plays on Samuel's face. Nothing else.", N1, (((5.28, 5.42, .84), (5.77, 3.98, .76), 70), ((5.42, 5.10, .82), (5.77, 3.98, .81), 85)),
   [sat("he knows the voice before the first word is over. 'Not you': it should be a comfort and it is worse. 'Now listen to their voice': he would rather have been told no", brow=[(0, .2), (1.5, .6), (9, .1), (22, -.2), (34, .5)],
-       look=[(0, (5.4, 6.8, 2.2)), (2.2, (5.3, 6.6, 1.1)), (9, (*LAMP, .06)), (20, (5.2, 6.4, .8)), (33, (*LAMP, .06)), (41, (5.4, 6.8, 1.6))], nod=[(0, -5), (2.2, 0), (9, 6), (20, 1), (33, 7), (41, -2)])],
+       look=[(0, (5.4, 6.8, 2.2)), (2.2, (5.3, 6.6, 1.1)), (9, (*LAMP, LAMP_Z + .05)), (20, (5.2, 6.4, .8)), (33, (*LAMP, LAMP_Z + .05)), (41, (5.4, 6.8, 1.6))], nod=[(0, -5), (2.2, 0), (9, 6), (20, 1), (33, 7), (41, -2)])],
   say=[("god", "Listen to the voice of the people / in all that they say to you. // For it is not you they have rejected, / but me they have rejected / from being king over them. // According to all the deeds they have done / from the day I brought them up out of Egypt / to this day, / in that they have forsaken me / and served other gods, / so they are doing to you also. // Now listen to their voice. / Only, you must solemnly warn them, / and declare to them the ways of the king / who will reign over them.", 4.0)],
   lead_in=2.0, sound="SILENCE: insects, dog and flame all stop, 2 s before the voice and until the lamp goes out", ref="8:7-9")
-S("01-153", "He reaches out and pinches out the lamp. Black.", N1, ((5.35, 5.55, .34), (5.98, 4.5, .14), 70),
-  [sat("he has his orders", R=[(0, (.20, .40, .47, .3)), (.4, ("world", LAMP[0] - .01, LAMP[1] - .10, .135, .55))], lean=[(0, -7), (.4, -7), (1.5, 26)], look=[(0, (*LAMP, .06))])], dur=3, out=1.9, sound="the wick; then nothing")
+S("01-153", "He reaches out and pinches out the lamp. Black.", N1, ((5.55, 5.60, .62), (6.12, 4.40, .44), 60),
+  [sat("he has his orders", L=[(0, (-.20, .38, .47, .3)), (.4, ("world", LAMP[0] - .02, LAMP[1] - .04, LAMP_Z + .07, .55))], lean=[(0, -7), (.4, -7), (1.5, 8)], look=[(0, (*LAMP, LAMP_Z + .05))])], dur=3, out=1.9, sound="the wick; then nothing")
 
 # ====================================================================== 4. The ridge road and the standing stone, first light (Day 2)
 SCENE, PLACE, FL = "standing stone, first light", "stone", "firstlight"
@@ -155,8 +155,8 @@ S("01-165", "\"Hitherto.\" Barely aloud.", FL, ((-.95, -.98, 1.53), (.66, .10, 1
 S("01-166", "He waits. Wind. This time he takes his hand away.", FL, ((.80, -.62, 1.30), (.18, .06, 1.20), 70),
   [who("samuel", (.66, .10), (0, .02), "no answer comes", R=[(0, ("stone", 0, 0)), (2.7, ("stone", .05, -.02)), (3.2, (.17, .22, .92, .15))], L=[(0, STAFF)], look=[(0, (-8, 2, 1.0)), (2.4, (.17, .05, 1.2))], nod=[(0, 0), (2.4, 8)])], dur=4.8, hold=True, sound="wind")
 SCENE, PLACE = "standing stone, first light", "ramah"
-S("01-167", "CUT TO: his hand on his own doorpost at Ramah.", D2 + "early", ((9.95, 5.05, 1.36), (9.02, 6.14, 1.24), 70),
-  [who("samuel", (9.62, 6.0), (8.6, 6.05), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.05, 6.10, 1.22, .05))], look=[(0, (9.0, 6.0, 1.2))], nod=8)], dur=2.4, match="the hand on the stone: same size, same place in the frame")
+S("01-167", "CUT TO: his hand on his own doorpost at Ramah.", D2 + "early", ((9.85, 5.15, 1.40), (9.05, 6.22, 1.24), 60),
+  [who("samuel", (9.62, 6.0), (8.6, 6.05), "the same hand, the same height; a house he has to go into and come out of", R=[(0, ("world", 9.0, 6.27, 1.24, .05))], L=[(0, STAFF)], look=[(0, (9.0, 6.2, 1.2))], nod=8)], dur=2.4, match="the hand on the stone: same size, same place in the frame")
 
 # ====================================================================== 5. The courtyard and lane, Day 2: the ways of the king, and the answer
 SCENE = "courtyard, Day 2"
@@ -186,7 +186,7 @@ S("01-170", "Not shouting; a judge reading out terms.", D2, CS, yard2(ephraim=No
   crowd="day2", say=[("samuel", "These will be the ways of the king / who will reign over you.", .8)], ref="8:11")
 S("01-171", "Sons.", D2, CS, yard2(ephraim=None, farmer=None) + [step("goes along the faces, one at a time", look=[(0, (14.5, 8, 1.4)), (3.0, (15.6, 7.8, 1.4)), (6.2, (13, 8.4, 1.4))], R=[(0, HANG), (1.2, (.24, .34, 1.02, .1)), (5.2, (.30, .30, .96, .1)), (7.6, HANG)])],
   crowd="day2", say=[("samuel", "He will take your sons / and put them in his own service: / some with his chariots, / some as his horsemen. / Some will run ahead of his chariots.", .6)], ref="8:11")
-S("01-172", "At \"chariots\" a young man at the back leans forward. His father follows his gaze, then closes a hand round his son's wrist.", D2, (((13.75, 6.55, 1.55), (15.85, 7.95, 1.22), 50), ((13.85, 6.62, 1.55), (15.85, 7.95, 1.2), 50)),
+S("01-172", "At \"chariots\" a young man at the back leans forward. His father follows his gaze, then closes a hand round his son's wrist.", D2, (((13.8, 8.4, 1.5), (15.85, 7.98, 1.22), 45), ((13.95, 8.4, 1.5), (15.85, 7.98, 1.2), 45)),
   yard2(farmer=None, judah=None, benjamin=None, son=dict(feel="he has never seen a chariot and wants to", look=[(0, (14.5, 9, 1.2)), (.6, "samuel")], lean=[(0, 0), (.7, 9)], brow=.7, L=[(0, HANG), (2.6, (-.24, .10, .80, .2))]),
         dad=dict(look=[(0, "samuel"), (1.4, "son"), (2.2, "samuel"), (3.0, "son")], L=[(0, HANG), (2.6, WRIST)], brow=[(0, 0), (1.6, .5)], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=5.2)
 gap("01-173", "Illustration under the line: the same young man runs ahead of a chariot, the horses close behind him, his breath failing")
@@ -194,7 +194,7 @@ S("01-174", "Captains, ploughing, harvest, weapons.", D2, (CS, ((11.1, 5.85, 1.6
   crowd="day2", say=[("samuel", "He will make some captains over thousands, / others over fifties. / He will put men to plough his ground, / and reap his harvest, / and make his weapons / and the fittings for his chariots.", .8)], ref="8:12")
 S("01-175", "Daughters.", D2, CS, yard2(ephraim=None, farmer=None) + [step("his eyes go down to the woman at the oven beside him, and stay there", look=[(0, (13, 8, 1.4)), (1.4, (10.02, 6.32, .8))], nod=[(0, 0), (1.5, 9)], brow=.2)],
   crowd="day2", say=[("samuel", "He will take your daughters / to be his perfumers, / his cooks, / and his bakers.", .6)], ref="8:13")
-S("01-176", "The woman of Samuel's household, who has been baking for the visitors since dawn.", D2, ((11.05, 5.35, 1.12), (10.02, 6.34, .72), 42),
+S("01-176", "The woman of Samuel's household, who has been baking for the visitors since dawn.", D2, ((11.45, 6.25, 1.05), (10.08, 6.38, .72), 45),
   yard2(ephraim=None, woman=dict(look=[(0, (10.6, 7.0, .7)), (1.0, (12.5, 7.2, 1.4)), (3.0, (10.6, 7.0, .7))], feel="her hands stop at 'bakers'; she looks up at the men she has fed, then goes back to the dough")) + [step("")], crowd="day2", dur=4)
 gap("01-177", "Illustration under the line: she kneads at a long royal trough among strangers; her own oven at home stands cold (01-177, 01-178)")
 S("01-179", "Fields, vineyards, olives; a tenth.", D2, CS, yard2(ephraim=None, farmer=None) + [step("he finds the farmer for 'the best of them'", look=[(0, (12, 6.5, 1.4)), (3.2, (13.75, 7.15, 1.45)), (8.5, (12.35, 8.85, 1.4)), (12, (13.0, 8.35, 1.4))], R=[(0, HANG), (3.0, (.22, .36, 1.0, .3)), (7, HANG)])],
@@ -209,9 +209,9 @@ S("01-183", "Samuel waits until Judah looks at him. Then goes on.", D2, CS, yard
 S("01-184", "Servants, men and women.", D2, CS, yard2(ephraim=None, farmer=None) + [step("", look=[(0, (13.0, 8.35, 1.45)), (1.8, (14.5, 7.8, 1.4))])], crowd="day2", say=[("samuel", "He will take your servants, / men and women…", .2)], ref="8:16")
 gap("01-185", "CUT TO the hills, the same hour: hoofprints, the raw heel, Saul takes the bag, the thorn (01-185, 01-186), under SAMUEL (V.O.) \"…your finest young men, / and your donkeys, / and put them to work for himself.\" [8:16]", "the search session")
 S("01-187", "Back in the yard: a tenth of your flocks.", D2, CS, yard2(ephraim=None, farmer=None) + [step("", look=[(0, (13.0, 8.35, 1.45)), (1.6, (15.8, 7.9, 1.4))])], crowd="day2", say=[("samuel", "He will take a tenth of your flocks.", .8)], ref="8:17")
-S("01-188", "The young man's father still has his son's wrist.", D2, ((14.85, 7.15, 1.10), (15.72, 7.98, .84), 60), yard2(farmer=None, judah=None, son=dict(HELD, look=[(0, "samuel")]), dad=dict(L=[(0, WRIST)], look=[(0, "samuel")], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.2)
+S("01-188", "The young man's father still has his son's wrist.", D2, ((14.75, 8.75, 1.10), (15.6, 8.02, .92), 45), yard2(farmer=None, judah=None, son=dict(HELD, look=[(0, "samuel")]), dad=dict(L=[(0, WRIST)], look=[(0, "samuel")], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.2)
 S("01-189", "\"And you, / you will be his servants.\"", D2, (CSCLOSE, ((11.22, 5.88, 1.62), (9.12, 5.7, 1.62), 85)), yard2(ephraim=None, farmer=None) + [step("the first line he says as himself", look=[(0, (12.6, 7.3, 1.45))], brow=.3)], crowd="day2", say=[("samuel", "And you, / you will be his servants.", 1.0)], ref="8:17", slow=1.2)
-S("01-190", "At \"his servants\" the son gently works his wrist free.", D2, ((14.85, 7.15, 1.10), (15.72, 7.98, .84), 60),
+S("01-190", "At \"his servants\" the son gently works his wrist free.", D2, ((14.75, 8.75, 1.10), (15.6, 8.02, .92), 45),
   yard2(farmer=None, judah=None, son=dict(L=[(0, (-.24, .10, .80, .2)), (.5, (-.13, .24, .92, .35)), (1.3, (-.08, .20, .98, .4))], look=[(0, "samuel"), (.6, (15.7, 8, .9)), (1.6, "samuel")], feel="not a quarrel; he has already gone"), dad=dict(L=[(0, WRIST), (.9, (-.20, .36, .86, .25))], look=[(0, "samuel"), (.7, (15.7, 8, .9))], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.4)
 S("01-191", "Quiet. The last of it.", D2, (((11.55, 5.88, 1.62), (9.12, 5.7, 1.56), 50), ((11.25, 5.86, 1.62), (9.12, 5.7, 1.6), 60)), yard2(ephraim=None, farmer=None) + [step("he would give anything to be wrong", look=[(0, (13, 8.3, 1.4)), (4.2, (14.5, 7.8, 1.4)), (8.0, (12.0, 6.55, 1.45))], brow=[(0, 0), (6.5, .5)], nod=[(0, 0), (9.5, 3)])],
   crowd="day2", say=[("samuel", "And on that day you will cry out / because of the king you chose for yourselves. // And the LORD / will not answer you / on that day.", 1.4)], ref="8:18", slow=1.15)
@@ -221,7 +221,7 @@ S("01-194a", "A silence long enough for Samuel to find the speaker. Then he look
 S("01-194b", "The Ephraim elder holds his look.", D2, ((10.35, 5.75, 1.6), (12.0, 6.55, 1.5), 60), yard2(ephraim=dict(feel="he understood every word. He doesn't look away", brow=.3)) + [step("")], crowd="day2", dur=2.4, hold=True)
 S("01-195", "\"But we will have a king over us.\"", D2, ((10.35, 5.75, 1.6), (12.0, 6.55, 1.5), 60), yard2(ephraim=dict(feel="quietly, to one man, in front of a hundred", brow=.3, nod=[(0, 0), (1.6, 3), (2.6, 0)])) + [step("")], crowd="day2", say=[("ephraim", "But we will have a king over us.", .8)], lead_in=.5, ref="8:19")
 S("01-196", "The farmer.", D2, ((11.75, 6.1, 1.55), (13.75, 7.15, 1.44), 60), yard2(ephraim=None, farmer=dict(feel="it isn't glory he wants; it's one judge who can be found", brow=.4, look=[(0, "ephraim"), (.6, "samuel")])) + [step("")], crowd="day2", say=[("farmer", "Then we too will be like all the nations.", .6)], lead_in=.4, ref="8:20")
-S("01-197", "Voices, several, joining.", D2, ((11.3, 6.55, 1.7), (14.6, 9.0, 1.3), 35), yard2(ephraim=None, benjamin=dict(brow=.3), judah=dict(brow=-.3)) + [step("")], crowd="day2", say=[("voices", "Our king will judge us…", .2)], ref="8:20", loud=True)
+S("01-197", "Voices, several, joining.", D2, ((11.35, 6.2, 1.7), (15.0, 7.7, 1.3), 35), yard2(ephraim=None, benjamin=dict(brow=.3), judah=dict(brow=-.3)) + [step("")], crowd="day2", say=[("voices", "Our king will judge us…", .2)], ref="8:20", loud=True, mood="voices")
 S("01-198", "The Judah elder takes it over.", D2, ((11.6, 7.05, 1.55), (13.0, 8.35, 1.46), 55), yard2(judah=dict(feel="sees it catch", brow=-.4, R=[(0, STAFF)], L=[(0, HANG), (.2, (-.30, .42, 1.18, .7))], lean=4)) + [step("")], crowd="day2", say=[("judah", "…go out ahead of us…", .2)], ref="8:20", loud=True)
 S("01-199", "The yard draws breath, the same sound as the camp near Aphek. The old Manasseh elder is the only man whose mouth is closed.", D2, ((10.75, 7.95, 1.62), (11.85, 9.05, 1.42), 38), yard2(manasseh=dict(feel="he knows this breath. He was twenty-one", brow=.6, look=[(0, "samuel"), (.8, (13.5, 9, 1.5)), (1.8, "samuel")])) + [step("")], crowd="day2", mood="breath", dur=2.6, sound="a hundred men breathing in")
 S("01-200", "\"…and fight our battles!\" The roar.", D2, ((14.3, 4.75, 4.15), (11.3, 7.9, .7), 26), yard2(judah=dict(L=[(0, (-.30, .30, 1.72, .9))]), son=dict(R=[(0, (.28, .22, 1.80, .9))])) + [step("alone in the noise", look=[(0, (13, 8, 1.4)), (1.5, (11, 6.4, .2))], nod=[(0, 0), (1.6, 10)])], crowd="day2", mood="roar", say=[("crowd", "…and fight our battles!", 1.6)], ref="8:20", loud=True)

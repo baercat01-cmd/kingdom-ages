@@ -101,6 +101,8 @@ Origin (0, −1200): 1.2 km north of the summit, on the ridge road toward Jeshan
 
 **Built (2026-12-19):** `blender/sets/mizpah_and_the_stone.py` → `mizpah_and_the_stone.blend`. Two terrain patches (the Mizpah hilltop and valley; the ridge at the stone) and the road between; the summit, the field altar, house clusters with silos and cisterns (no wall), a crowd of about 80 scale figures with Samuel at the altar, the Philistine line in the valley, the stone with its hollow as a marker, in two collections: `STONE_1056_new` (fresh socket, men raising it) and `STONE_1038_day2` (Samuel alone). Cameras M1–M9 and D1–D3 (plus M4 and D2), top views, a grey west light; Samuel's Day 2 walk (`DAY2_163_walk`) and the D1 follow keyed over frames 1–96. Checks: Ramah to the stone, Mizpah to the stone, the hollow's height against Samuel's hand, and the line of sight from the west brow to the Philistine line. Workbench previews only.
 
+**Rebuilt round the stone for the scenes (2026-12-25, E01-93):** the ridge, its road and the land beyond are now smooth ground a person can walk on, and the stone is a rough weathered block with the hollow really in it (east face, 1.20 m up) and lichen on its north face. Position, height, distances and light are unchanged. Samuel stands at 0.66 m east of the stone's foot to reach the hollow (`blender/scenes/ramah.py`, shots 163 to 166).
+
 ## 9. AI prompt blocks (stills)
 
 **Mizpah, 1056:**

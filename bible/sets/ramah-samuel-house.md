@@ -187,6 +187,15 @@ Late April, solar declination about +13° (as Gibeah, `gibeah-kish-compound` §8
 
 **Built (2026-12-18):** `blender/sets/ramah_samuel_house.py` makes `ramah_samuel_house.blend`: the house, kin house, compound, the street dropping about 4 m to the town gate, the high place on the skyline, 40 elders placed in the yard (they fit at about 0.7 m spacing, clear of the oven, quern, cistern, fig and door), cameras R1–R10 plus a top view, and collections per scene. Checks: Samuel on the mounting stone has his eyes about 0.39 m above the heads of 1.65 m men at the gate. The cold-open Samuel is a standing figure sunk to seated height (a placeholder). Previews: `blender/previews/ramah_*.jpg`.
 
+**Rebuilt for the scenes (2026-12-25, E01-93):** the lane is one smooth slope of trodden earth with a gully down its middle (it was a stair of flat boxes: feet and staffs could not stand on it), climbing about 10 % from the town gate (x 58) to Samuel's gate (x 18). The street houses are real houses with roofs and parapets, 21 more stand behind them so no camera sees an empty town, the hills go on to the horizon, and the fig is a branching tree. The plan, distances and sun are unchanged.
+
+**Marks found by playing the scenes** (`blender/scenes/ramah.py`; the set to open is `ramah_high_place_and_path.blend`, which holds the house, the town, the path and the fork together):
+
+- **Samuel on the roof: (8.30, 2.75)**, hands on the east parapet. The old mark further south hung over the part of the house that is open to the sky.
+- **The night lamp** stands on a low stone 40 cm high at his left hand, not on the floor: from the floor his own knees hid it and his face was black.
+- **Day 1:** Ephraim elder (11.95, 6.3), Samuel (11.2, 5.86) an arm's length from him, farmer behind the elder (12.75, 7.1). **Day 2:** Samuel on his step (9.12, 5.7), Ephraim elder (12.0, 6.55), Judah elder (13.0, 8.35), farmer (13.75, 7.15). **Day 3:** Samuel on the mounting stone (18.45, 8.86), Ephraim elder below him in the lane (20.35, 8.05).
+- The oven stays clear: the woman of the house bakes at it on both days, sitting at (10.02, 6.32).
+
 ## 10. AI prompt block (stills)
 
 > The modest family compound of an old prophet in an Iron Age I hill town at Ramah, c. 1050 BCE. A small flat-roofed house with rough irregular fieldstone lower walls and mudbrick above, coated in old, cracked, patched brown mud plaster, one low dark doorway with a worn stone threshold, an outside stone stair climbing to a flat roof with a low mud parapet; no upper storey. A small beaten-earth courtyard littered with sherds and ash, a charred and cracked open-topped clay tannur oven by the door, one saddle quern, a big fig tree in new leaf, a clay water jar, a few goats and a donkey in a small stone pen, a low fieldstone wall with a simple pole gate opening onto a narrow earthen street between other compound walls.
