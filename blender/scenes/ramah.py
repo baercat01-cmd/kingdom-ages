@@ -148,9 +148,9 @@ SCENE, PLACE, FL = "standing stone, first light", "stone", "firstlight"
 S("01-163", "Samuel walking alone, his mantle pulled round him. The stone ahead of him, off the road.", FL, (((6.1, 16.6, 1.6), (2.6, 2.2, 1.1), 35), ((5.2, 12.8, 1.6), (2.0, .6, 1.05), 35)),
   [who("samuel", [(4.3, 10.6), (3.7, 7.2), (3.1, 5.4)], (.6, 0), "cold, no sleep, walking because lying there was worse", go=-1, v=1.0, look=[(0, (0, 0, 1.1))], R=[(0, STAFF)], L=[(0, (.06, .20, 1.18, .8))], lean=5)],
   script="Samuel walking alone, his mantle pulled round him", dur=4.6, card="Between Mizpah and Shen. First light.", sound="wind in dry grass, one lark, his staff on the stones")
-S("01-164", "He puts his hand on it; his thumb finds the hollow. Now we see his face.", FL, ((1.72, -1.42, 1.50), (.42, .02, 1.27), 40),
+S("01-164", "He puts his hand on it; his thumb finds the hollow. Now we see his face.", FL, ((.02, -1.72, 1.50), (.42, .04, 1.30), 38),
   [who("samuel", (.66, .10), (0, .02), "he has not been here for years and his hand still knows the place", R=[(0, (.12, .30, 1.0, .2)), (.5, ("stone", .03, .06)), (1.4, ("stone", -.01, -.03)), (2.1, ("stone", 0, 0))], L=[(0, STAFF)], look=[(0, (.17, .05, 1.2)), (2.8, (-3, .4, 1.4))], nod=[(0, 8), (2.8, 0)], brow=[(0, 0), (2.6, .4)])], dur=4.4)
-S("01-165", "\"Hitherto.\" Barely aloud.", FL, ((-.95, -.98, 1.53), (.66, .10, 1.50), 85),
+S("01-165", "\"Hitherto.\" Barely aloud.", FL, ((-.02, -1.12, 1.52), (.60, .09, 1.50), 75),
   [who("samuel", (.66, .10), (0, .02), "the word he gave the stone; tonight it sounds like the end of something", R=[(0, ("stone", 0, 0))], L=[(0, STAFF)], look=[(0, (-3, .4, 1.4)), (1.8, (.17, .05, 1.2))], brow=.4, whisper=True)],
   say=[("samuel", "Hitherto.", 1.2)], lead_in=1.0, slow=1.6)
 S("01-166", "He waits. Wind. This time he takes his hand away.", FL, ((.80, -.62, 1.30), (.18, .06, 1.20), 70),
@@ -179,8 +179,8 @@ def yard2(**over):
     return [{**x, **over.get(x["name"], {})} for x in c if over.get(x["name"], 1) is not None]
 
 
-WRIST = ("on", "son", -.27, -.06, .92, .8)      # the father's hand round his son's left wrist
-HELD = dict(L=[(0, (-.27, -.06, .92, .2))])
+WRIST = ("on", "son", -.29, -.06, .92, .85)      # the father's hand round his son's left wrist
+HELD = dict(L=[(0, (-.27, -.06, .92, .2, "down"))])
 S("01-168", "Hard high light. The yard and the lane packed. Samuel on his threshold step.", D2, (((14.3, 4.75, 4.15), (11.3, 7.9, .7), 26), ((14.0, 4.75, 4.1), (11.0, 7.7, .75), 26)),
   yard2() + [step("he has said it all once to himself on the road back")], crowd="day2", say=[("narrator", "Samuel told the people who had asked him for a king / everything the LORD had said.", .6)], ref="8:10", lead_in=.6, sound="a hundred men being quiet; the oven; a donkey in the lane")
 S("01-169", "Samuel finds the Ephraim elder in the crowd and speaks to him first.", D2, ((14.6, 8.0, 1.85), (9.4, 5.75, 1.5), 55),
@@ -190,7 +190,7 @@ S("01-170", "Not shouting; a judge reading out terms.", D2, CS, yard2(ephraim=No
 S("01-171", "Sons.", D2, CS, yard2(ephraim=None, farmer=None) + [step("goes along the faces, one at a time", look=[(0, (14.5, 8, 1.4)), (3.0, (15.6, 7.8, 1.4)), (6.2, (13, 8.4, 1.4))], R=[(0, HANG), (1.2, (.24, .34, 1.02, .1)), (5.2, (.30, .30, .96, .1)), (7.6, HANG)])],
   crowd="day2", say=[("samuel", "He will take your sons / and put them in his own service: / some with his chariots, / some as his horsemen. / Some will run ahead of his chariots.", .6)], ref="8:11")
 S("01-172", "At \"chariots\" a young man at the back leans forward. His father follows his gaze, then closes a hand round his son's wrist.", D2, (((13.8, 8.4, 1.5), (15.85, 7.98, 1.22), 45), ((13.95, 8.4, 1.5), (15.85, 7.98, 1.2), 45)),
-  yard2(farmer=None, judah=None, benjamin=None, son=dict(feel="he has never seen a chariot and wants to", look=[(0, (14.5, 9, 1.2)), (.6, "samuel")], lean=[(0, 0), (.7, 9)], brow=.7, L=[(0, HANG), (2.6, (-.27, -.06, .92, .2))]),
+  yard2(farmer=None, judah=None, benjamin=None, son=dict(feel="he has never seen a chariot and wants to", look=[(0, (14.5, 9, 1.2)), (.6, "samuel")], lean=[(0, 0), (.7, 9)], brow=.7, L=[(0, HANG), (2.6, (-.27, -.06, .92, .2, "down"))]),
         dad=dict(look=[(0, "samuel"), (1.4, "son"), (2.2, "samuel"), (3.0, "son")], R=[(0, HANG), (2.6, WRIST)], brow=[(0, 0), (1.6, .5)], face=(12.5, 6.4))) + [step("")], crowd="day2", under="01-171", dur=5.2)
 GRIP.update(son=HELD, dad=dict(R=[(0, WRIST)]))
 gap("01-173", "Illustration under the line: the same young man runs ahead of a chariot, the horses close behind him, his breath failing")
@@ -198,7 +198,7 @@ S("01-174", "Captains, ploughing, harvest, weapons.", D2, (CS, ((11.1, 5.85, 1.6
   crowd="day2", say=[("samuel", "He will make some captains over thousands, / others over fifties. / He will put men to plough his ground, / and reap his harvest, / and make his weapons / and the fittings for his chariots.", .8)], ref="8:12")
 S("01-175", "Daughters.", D2, CS, yard2(ephraim=None, farmer=None) + [step("his eyes go down to the woman at the oven beside him, and stay there", look=[(0, (13, 8, 1.4)), (1.4, (10.02, 6.32, .8))], nod=[(0, 0), (1.5, 9)], brow=.2)],
   crowd="day2", say=[("samuel", "He will take your daughters / to be his perfumers, / his cooks, / and his bakers.", .6)], ref="8:13")
-S("01-176", "The woman of Samuel's household, who has been baking for the visitors since dawn.", D2, ((11.45, 6.25, 1.05), (10.08, 6.38, .72), 45),
+S("01-176", "The woman of Samuel's household, who has been baking for the visitors since dawn.", D2, ((11.5, 6.3, 1.1), (10.12, 6.45, .62), 40),
   yard2(ephraim=None, woman=dict(stops=(1.0, 3.0), look=[(0, (10.6, 7.0, .7)), (1.0, (12.5, 7.2, 1.4)), (3.0, (10.6, 7.0, .7))], feel="her hands stop at 'bakers'; she looks up at the men she has fed, then goes back to the dough")) + [step("")], crowd="day2", under="01-175", dur=4)
 gap("01-177", "Illustration under the line: she kneads at a long royal trough among strangers; her own oven at home stands cold (01-177, 01-178)")
 S("01-179", "Fields, vineyards, olives; a tenth.", D2, CS, yard2(ephraim=None, farmer=None) + [step("he finds the farmer for 'the best of them'", look=[(0, (12, 6.5, 1.4)), (3.2, (13.75, 7.15, 1.45)), (8.5, (12.35, 8.85, 1.4)), (12, (13.0, 8.35, 1.4))], R=[(0, HANG), (3.0, (.22, .36, 1.0, .3)), (7, HANG)])],
@@ -216,7 +216,7 @@ S("01-187", "Back in the yard: a tenth of your flocks.", D2, CS, yard2(ephraim=N
 S("01-188", "The young man's father still has his son's wrist.", D2, ((14.75, 8.75, 1.10), (15.6, 8.02, .92), 45), yard2(farmer=None, judah=None, son=dict(HELD, look=[(0, "samuel")]), dad=dict(R=[(0, WRIST)], look=[(0, "samuel")], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.2)
 S("01-189", "\"And you, / you will be his servants.\"", D2, (CSCLOSE, ((11.22, 5.88, 1.62), (9.12, 5.7, 1.62), 85)), yard2(ephraim=None, farmer=None) + [step("the first line he says as himself", look=[(0, (12.6, 7.3, 1.45))], brow=.3)], crowd="day2", say=[("samuel", "And you, / you will be his servants.", 1.0)], ref="8:17", slow=1.2)
 S("01-190", "At \"his servants\" the son gently works his wrist free.", D2, ((14.75, 8.75, 1.10), (15.6, 8.02, .92), 45),
-  yard2(farmer=None, judah=None, son=dict(L=[(0, (-.27, -.06, .92, .2)), (.5, (-.13, .24, .92, .35)), (1.3, (-.08, .20, .98, .4))], look=[(0, "samuel"), (.6, (15.7, 8, .9)), (1.6, "samuel")], feel="not a quarrel; he has already gone"), dad=dict(R=[(0, WRIST), (.9, (.20, .34, .90, .25))], look=[(0, "samuel"), (.7, (15.7, 8, .9))], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.4)
+  yard2(farmer=None, judah=None, son=dict(L=[(0, (-.27, -.06, .92, .2, "down")), (.5, (-.13, .24, .92, .35)), (1.3, (-.08, .20, .98, .4))], look=[(0, "samuel"), (.6, (15.7, 8, .9)), (1.6, "samuel")], feel="not a quarrel; he has already gone"), dad=dict(R=[(0, WRIST), (.9, (.20, .34, .90, .25))], look=[(0, "samuel"), (.7, (15.7, 8, .9))], face=(12.5, 6.4))) + [step("")], crowd="day2", dur=2.4)
 GRIP.clear()
 S("01-191", "Quiet. The last of it.", D2, (((11.55, 5.88, 1.62), (9.12, 5.7, 1.56), 50), ((11.25, 5.86, 1.62), (9.12, 5.7, 1.6), 60)), yard2(ephraim=None, farmer=None) + [step("he would give anything to be wrong", look=[(0, (13, 8.3, 1.4)), (4.2, (14.5, 7.8, 1.4)), (8.0, (12.0, 6.55, 1.45))], brow=[(0, 0), (6.5, .5)], nod=[(0, 0), (9.5, 3)])],
   crowd="day2", say=[("samuel", "And on that day you will cry out / because of the king you chose for yourselves. // And the LORD / will not answer you / on that day.", 1.4)], ref="8:18", slow=1.15)
@@ -246,7 +246,7 @@ SCENE, MOON, RS = "Samuel's roof, Night 2", "moon", (8.30, 2.75)
 def roof(feel, **k): return who("samuel", RS, (20, 5.5), feel, **{**dict(z=2.5, look=[(0, (14, 8, 0))], R=[(0, ("world", 8.80, 2.98, 3.08, .3))], L=[(0, ("world", 8.80, 2.46, 3.08, .3))], lean=9), **k})
 
 
-S("01-208", "Samuel alone at the parapet in the moonlight. Below, men asleep in the courtyard and the lane.", MOON, (((5.6, .95, 4.75), (14.2, 7.4, .9), 30), ((5.75, 1.05, 4.7), (14.2, 7.4, .9), 30)), [roof("he can't come down until he has said it")], sleepers=True, script="Samuel alone at the parapet in the moonlight", dur=5, sound="sleep: breath, a cough, a donkey shifting")
+S("01-208", "Samuel alone at the parapet in the moonlight. Below, men asleep in the courtyard and the lane.", MOON, (((6.5, .85, 5.9), (12.1, 8.4, .2), 28), ((6.65, 1.0, 5.8), (12.1, 8.4, .2), 28)), [roof("he can't come down until he has said it")], sleepers=True, script="Samuel alone at the parapet in the moonlight", dur=5, sound="sleep: breath, a cough, a donkey shifting")
 S("01-209", "Low; giving back their words, in the rhythms of the men who said them.", MOON, ((10.75, 3.95, 4.12), (8.42, 2.78, 3.98), 85),
   [roof("careful, like a witness: he will not make it better or worse than it was", look=[(0, (14, 8, 0)), (1.6, (20, 2, 6)), (5.5, (12, 7, 0)), (9.0, (20, 2, 6))], nod=[(0, 8), (1.6, -6), (5.5, 6), (9.0, -4)], lean=4)], sleepers=True,
   say=[("samuel", "They said, / \"No. / But we will have a king over us. // Then we too will be like all the nations. // Our king will judge us…\"", .8)], slow=1.15)
@@ -272,8 +272,8 @@ S("01-213", "Samuel on the mounting stone by his gate. The elders below, their d
 S("01-214", "\"Go home.\"", D3, ((21.35, 7.35, 1.75), (18.45, 8.86, 1.78), 65), lane3(ephraim=None) + [stone("he says less than he knows", look=[(0, (24, 7.9, 1.0)), (1.8, (21, 8, 1.2))])], crowd="day3", donkeys=True, say=[("samuel", "Go home. / Every man, to his own town.", 1.2)], lead_in=.5, slow=1.15, ref="8:22")
 S("01-215", "They wait for more. There isn't any.", D3, ((17.55, 9.35, 2.35), (24.0, 7.7, 1.1), 40), lane3() + [stone("lets them look")], crowd="day3", donkeys=True, dur=3.2, hold=True)
 S("01-216", "\"And the king?\"", D3, ((19.1, 8.35, 1.8), (20.35, 8.05, 1.52), 45), lane3(ephraim=dict(feel="he asks it for them, and he is afraid of the answer", brow=.4, lean=3)) + [stone("")], crowd="day3", donkeys=True, say=[("ephraim", "And the king?", .8)], lead_in=.4)
-S("01-217", "Behind him the others have stopped loading. They're waiting for him to bring them an answer.", D3, ((19.0, 7.35, 1.85), (24.5, 7.95, 1.05), 32), lane3(ephraim=dict(at=(20.1, 8.35)), judah=dict(R=[(0, (.34, .20, 1.10, .8)), (.7, HANG)], look=[(0, (23.6, 8.3, 1.0)), (.6, "ephraim")]), benjamin=dict(look=[(0, (26.3, 7.2, .9)), (1.0, "ephraim")]), farmer=dict(look=[(0, "samuel"), (1.2, "ephraim")]), manasseh=dict(look=[(0, "ephraim")])) + [stone("")], crowd="day3", donkeys=True, dur=3.2, hold=True)
-S("01-218", "He puts his hand on the elder's arm, as he did when he first received him. This time the elder draws his arm away.", D3, ((21.6, 6.95, 1.6), (19.7, 8.3, 1.25), 42),
+S("01-217", "Behind him the others have stopped loading. They're waiting for him to bring them an answer.", D3, ((18.95, 7.6, 1.85), (24.5, 7.95, 1.1), 32), lane3(ephraim=dict(at=(20.35, 8.2)), judah=dict(R=[(0, (.34, .20, 1.10, .8)), (.7, HANG)], look=[(0, (23.6, 8.3, 1.0)), (.6, "ephraim")]), benjamin=dict(look=[(0, (26.3, 7.2, .9)), (1.0, "ephraim")]), farmer=dict(look=[(0, "samuel"), (1.2, "ephraim")]), manasseh=dict(look=[(0, "ephraim")])) + [stone("")], crowd="day3", donkeys=True, dur=3.2, hold=True)
+S("01-218", "He puts his hand on the elder's arm, as he did when he first received him. This time the elder draws his arm away.", D3, ((21.15, 8.86, 1.6), (19.72, 8.28, 1.25), 40),
   lane3(ephraim=dict(at=(20.15, 8.15), face="samuel", look=[(0, "samuel"), (2.7, (19.6, 8.3, .9)), (3.3, (22, 8, 1.3))], L=[(0, HANG), (2.9, (-.10, -.02, .86, .4))], twist=[(0, 0), (2.7, 0), (3.3, 18)], feel="it would be easier if Samuel were angry"), farmer=None, judah=None, benjamin=None, manasseh=None) +
   [who("samuel", [(18.95, 8.45), (19.42, 8.34)], "ephraim", "the only answer he can give; it is refused", go=0, v=.4, look=[(0, "ephraim"), (.2, (23, 7.8, 1.2)), (1.2, "ephraim")], R=[(0, HANG), (1.5, ("on", "ephraim", -.24, .13, 1.08, .45)), (3.2, (.18, .42, 1.02, .15))], brow=[(0, .1), (3.0, .5)])], crowd="day3", donkeys=True, dur=4.8, match="01-124: same hand, same arm")
 S("01-219", "He turns to the men. He has nothing to tell them.", D3, ((22.75, 7.75, 1.55), (20.35, 8.05, 1.46), 50), lane3(ephraim=dict(face=(26, 7.8), look=[(0, (24, 8, 1.2)), (1.4, (22.6, 7.3, 1.4)), (2.3, (21.6, 8, .2))], nod=[(0, 0), (2.2, 9)], brow=.4, turn=(0, .9), start_face=MS, feel="forty men, and no answer to carry"), farmer=None, judah=None, manasseh=None, benjamin=None) + [who("samuel", (19.2, 8.4), (22, 8), "", look=[(0, "ephraim")])], crowd="day3", donkeys=True, dur=3.4)

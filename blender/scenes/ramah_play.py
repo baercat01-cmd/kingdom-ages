@@ -12,7 +12,9 @@ P.SPEC.update(farmer=dict(P.SPEC["father"], cloak=(.23, .165, .11), wrap=(.42, .
 for _i in range(1, 9): P.SPEC[f"elder{_i}"] = dict(P.spec(f"{'elder' if _i % 2 else 'man'}#{_i}"))
 P.SPEC["woman"] = dict(P.SPEC["woman"], cloth=(.165, .10, .075), veil=(.40, .32, .22))
 _sky = ((.72, .77, .90), (.24, .37, .78)); S.LIGHT.update(ramah1=(*_sky, 1.35, 4.2, 34, 100, (1, .90, .76), .45), ramah2=(*_sky, 1.45, 4.6, 58, 140, (1, .95, .86), .3))      # brighter shade than the shared lights: the elders have the sun behind them and their faces must read
-LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("night", 165, 1.6), "firstlight": ("dawn", None, .45)}
+S.LIGHT["ramahfirst"] = ((.68, .69, .78), (.36, .42, .62), 1.2, 0, 3, 100, (1, .8, .6), .55)      # first light: blue-grey, no sun yet
+S.LIGHT["ramahmoon"] = ((.045, .060, .105), (.014, .022, .050), 1.25, .55, 44, 165, (.66, .77, 1), 1.9)      # a high full moon: the sleepers and his face must read
+LIGHTS = {"day1": ("ramah1", 100, .45), "day2": ("ramah2", 140, .3), "day2early": ("early", 85, .45), "day3": ("early", 82, .45), "noon": ("noon", 178, -.1), "lamp": ("inside", 170, 1.35), "moon": ("ramahmoon", 165, 1.9), "firstlight": ("ramahfirst", None, .55)}
 STONE = (-4.0, -1200.0)
 where = "ramah"
 
@@ -90,11 +92,14 @@ def hand(s, a, v, side):
     if v is None: return S.local(n, side * .175 * P.spec(n)["wide"], .05 - sw, (.80 if not a.get("sit") else .3) * H, s), .25, (B @ A(-side * .10, .12, -1), B @ A(-side, 0, 0))
     if v == "staff": tip = staff_tip(s, a, side); return S.local(n, side * .27, .17 + .35 * (tip - .30), 1.02 * H, s), .92, (B @ A(-side * .15, 1, .05), B @ A(-side, -.1, 0))
     if v == "staff2": return S.local(n, side * .035 - side * .02, .22, (1.10 if side > 0 else 1.01) * H, s), .92, (B @ A(-side * .75, .65, .05), B @ A(-side * .5, -.8, 0))
-    if v[0] == "on": return S.local(v[1], *v[2:5], s), v[5], (P.unit(s.at[v[1]][:3] - S.local(n, 0, 0, 0, s)) * A(1, 1, 0) + A(0, 0, .15), P.unit(S.local(v[1], 0, 0, v[4], s) - S.local(v[1], *v[2:5], s)))
+    if v[0] == "on":
+        if v[5] > .7: w = S.local(v[1], *v[2:5], s); b = A(*s.at[n][:2], 0) - w; b[2] = 0; b = P.unit(b); return w + b * .085 + A(0, 0, .02), v[5], (-b + A(0, 0, -.1), P.unit(S.local(v[1], 0, 0, v[4], s) - w))          # a hand closed round a wrist
+        return S.local(v[1], *v[2:5], s), v[5], (P.unit(s.at[v[1]][:3] - S.local(n, 0, 0, 0, s)) * A(1, 1, 0) + A(0, 0, .15), P.unit(S.local(v[1], 0, 0, v[4], s) - S.local(v[1], *v[2:5], s)))
     if v[0] == "world": w = W(v[1:3]); p = A(w[0], w[1], v[3]); u = P.unit((p - A(*s.at[n][:2], p[2])) * A(1, 1, 0)); flat = a.get("z", 0) > 2; low = v[3] < 1; return p - u * (.03 if flat else .10), v[4], (u + A(0, 0, -.1 if flat else -.4 if low else 1.1), A(0, 0, -1) if flat or low else u)
     if v[0] == "stone": p = A(STONE[0] + .172 + v[1], -(STONE[1] + .05), S.z(STONE[0] + .6, -STONE[1]) + D_HOLLOW - .075 + v[2]); return p + A(.030, .0, -.035), .06, (A(-.12, -.10, 1), A(-1, 0, 0))
     if v[0] == "eyes": e = s.at[n]; rub = math.sin(s.t * 8); return S.local(n, .045 + .008 * rub, .20, e[4] - .16 + .014 * rub, s), .2, (B @ A(-.25, -.05, 1), B @ A(0, -1, -.1))
-    x, f, u, g = v
+    x, f, u, g = v[:4]
+    if len(v) > 4: return S.local(n, x, f, u * H, s), g, (B @ A(-side * .1, .1, -1), B @ A(-side, 0, 0))          # the hand hangs
     if n == "woman": q = key([(0, 1.), *zip(a.get("stops", ()), (0., 1.))], s.t, .4); f, u = f + .03 * q * math.sin(s.t * 4), u - .025 * q * math.cos(s.t * 4)          # kneading
     return S.local(n, x, f, u * H, s), g, (B @ A(-side * .35, 1, .25), B @ A(-side * .55, .1, 1 if a.get("sit") is None and g < .3 else -.4))
 
@@ -152,7 +157,7 @@ def play_one(m, s, a, shot):
 
 
 # ---------------------------------------------------------------- the crowd: fourteen men, each built once a mood, standing in many places
-P.SPEC["son"]["cloth"], P.SPEC["dad"]["cloth"] = (.40, .29, .14), (.24, .20, .15)
+P.SPEC["son"]["cloth"], P.SPEC["dad"]["cloth"] = (.32, .25, .155), (.24, .20, .15)
 SPOTS = {}
 def spots(day):
     """Where the unnamed men stand: always the same men in the same places all through a day."""
@@ -183,8 +188,8 @@ TPL = {}
 def template(i, mood):
     """One of the fourteen, in a mood: calm | breath | roar | wait | sleep. Built once at the world's origin, then stood where he belongs."""
     if (i, mood) in TPL: return TPL[i, mood]
-    n = f"{'elder' if i % 3 else 'man'}#{i + 20}"; q = random.Random(i * 7 + 1); sp = P.spec(n); sp["cloth"] = ((.46, .40, .29), (.20, .14, .09), (.36, .29, .19), (.24, .22, .19), (.40, .29, .14), (.24, .10, .07), (.13, .10, .07))[(i * 3) % 7]; H = sp["H"]; m = P.Mesh(); f = H / 1.7; hang = lambda sd: (A(sd * .175 * P.spec(n)["wide"], .05, .80 * f), .25, (A(-sd * .1, .12, -1), A(-sd, 0, 0))); L, R_ = hang(-1), hang(1); k = dict(yaw=q.uniform(-7, 7), nod=q.uniform(-3, 4), lean=q.uniform(-1, 3))
-    if mood == "sleep": P.person(m, n, (0, 0), 0, 0, hands=[(A(-.10, .16, .95 * f), .3, None), (A(.10, .17, 1.0 * f), .3, None)], blink=1., nod=10, feet=[(-.07, .02, 0, 30), (.08, .0, 0, 34)])
+    n = f"{'elder' if i % 3 else 'man'}#{i + 20}"; q = random.Random(i * 7 + 1); sp = P.spec(n); sp["cloth"] = ((.46, .40, .29), (.20, .14, .09), (.36, .29, .19), (.24, .22, .19), (.30, .235, .145), (.15, .068, .05), (.13, .10, .07))[(i * 3) % 7]; H = sp["H"]; m = P.Mesh(); f = H / 1.7; hang = lambda sd: (A(sd * .175 * P.spec(n)["wide"], .05, .80 * f), .25, (A(-sd * .1, .12, -1), A(-sd, 0, 0))); L, R_ = hang(-1), hang(1); k = dict(yaw=q.uniform(-7, 7), nod=q.uniform(-3, 4), lean=q.uniform(-1, 3))
+    if mood == "sleep": P.person(m, n, (0, 0), 0, 0, hands=[(A(-.12, .11, .84 * f), .6, None), (A(.12, .11, .86 * f), .6, None)], blink=1., nod=10, feet=[(-.07, .02, 0, 30), (.08, .0, 0, 34)])
     else:
         st = i % 3 == 1; fold = i % 5 == 2 and not st
         if fold: L, R_ = (A(.05, .235, 1.02 * f), .5, (A(1, .1, .1), A(0, -1, 0))), (A(-.05, .265, 1.05 * f), .5, (A(-1, .1, .1), A(0, -1, 0)))
@@ -213,11 +218,12 @@ def crowd(s, shot):
     for o in OUTFIT.values(): o.hide_render = True
     day = shot.get("crowd")
     if day:
-        mood = shot.get("mood", "calm"); e, l, _ = shot["_plan"](s); eye, tgt = A(*e[:2]), A(*l[:2]); L = np.linalg.norm(tgt - eye); u = (tgt - eye) / L; low = e[2] < 2.4; first = [A(*shot["_plan"](s, k)[0][:2]) for k in (0, 1)]
+        mood = shot.get("mood", "calm"); ends = [shot["_plan"](s, k) for k in (0, 1)]; low = ends[0][0][2] < 2.4          # judged from both ends of the camera's move, so nobody pops in or out
+        def blocks(p, e, l): eye, tgt = A(*e[:2]), A(*l[:2]); L = np.linalg.norm(tgt - eye); u = (tgt - eye) / L; q = (p - eye) @ u; return np.linalg.norm(p - eye) < 1.0 or (0 < q < L + .1 and abs((p - eye) @ A(-u[1], u[0])) < (.34 if e[2] < 1.8 else .22) + .06 * q)
         here = [a["_p"] for a in shot["cast"]]
         for i, (x, y, f, who) in enumerate(spots(day)):
-            p = A(x, y); along_ = (p - eye) @ u; off = abs((p - eye) @ A(-u[1], u[0]))
-            if low and (min(np.linalg.norm(p - c) for c in first) < 1.0 or (0 < along_ < L + .1 and off < (.34 if e[2] < 1.8 else .22) + .06 * along_)): continue
+            if low and any(blocks(A(x, y), e, l) for e, l, _ in ends): continue
+            p = (x, y)
             if any(math.dist(p, h) < .52 for h in here): continue
             r = random.Random(i); o = instance(f"{day} {i}", template(who, mood)); w = W((x, y)); o.location = (w[0], w[1], S.z(*w)); o.rotation_euler = (math.radians(.6 * math.sin(s.t * 1.1 + i)), 0, -math.radians(bearing((f[0] - x, f[1] - y)) + r.uniform(-9, 9) + 1.5 * math.sin(s.t * .8 + i * 2)))
     if shot.get("sleepers"):
@@ -285,7 +291,7 @@ def main():
         if S.ARGS[0] == "check" and args[1:] and not any(q["id"] in args[1:] for q in todo): continue
         OUTFIT.clear(); TPL.clear(); S._g.clear()
         if place == "ramah":
-            paths = tuple(f"Path_{i}_{k}" for i in range(3) for k in range(16)) + tuple(f"Fork_branch{i}_{k}" for i in (0, 1) for k in range(8))
+            paths = ("Path", "Path_to_high_place", "Path_south")
             load("ramah_high_place_and_path.blend", hide=("EP01_day", "EP01_night", "EP01_endhook", "EP01_d7", "EP02_hall", "EP02_altar", "EP02_fold", "EP02_anoint", "EP02_fork", "EP02_roof", "Donkey_standin", "Goat_standin", "Fold_thorn", "Sam_lamp"), ground=("Ground", "Courtyard", "Street_lane") + paths, scatter=((*W((80, 20)), 30), (*W((125, 32)), 32), (*W((38, 7.8)), 21)))
             furnish()
         else: load("mizpah_and_the_stone.blend", hide=("MIZPAH_1056", "STONE_1056", "DAY2_163", "Samuel_day2", "The_stone_hollow"), keep=("STONE_1038_day2",), ground=("Stone_ridge", "RidgeRoad"), scatter=((-4, 1200, 26),))

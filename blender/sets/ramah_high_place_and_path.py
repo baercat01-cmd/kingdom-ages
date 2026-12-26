@@ -14,7 +14,7 @@ from _common import *  # noqa: F401,F403
 import _common as C
 from _derive import open_base
 import bpy
-from mathutils import Vector
+from mathutils import Vector, noise
 from bpy_extras.object_utils import world_to_camera_view
 
 sc = open_base("ramah_samuel_house.blend", "RAMAH_root", hide=["EP01_day1_elders", "CAMERAS"])
@@ -116,16 +116,32 @@ box("Cook_board", 168.8, 170.0, -16.3, -15.7, ZT, ZT + .8, "wood")
 
 # ---------------------------------------------------------------- the path down from the gate, the fold, the fork
 PATH = [GATE, ANOINT, (90.0, 22.0), FORK]
-for i in range(len(PATH) - 1):
-    a, b = PATH[i], PATH[i + 1]
-    n = max(1, int(math.dist(a, b) / 3))
-    for k in range(n):
-        px, py = lerp(a, b, (k + .5) / n)
-        cyl(f"Path_{i}_{k}", px, py, zr(px, py) - .15, .17, 1.1, "earth", segs=8)
-for k, end in enumerate([(150.0, -6.0), (150.0, 90.0)]):  # the two branches at the fork
-    for j in range(8):
-        px, py = lerp(FORK, end, (j + .5) / 8)
-        cyl(f"Fork_branch{k}_{j}", px, py, zr(px, py) - .15, .17, 1.0, "earth", segs=8)
+GROUND = bpy.data.objects["Ground"]
+
+
+def ribbon(name, pts, w=1.25):
+    """A trodden path laid on the ground itself, one smooth strip: a little crowned, two worn lines, edges running out into the field."""
+    S = [Vector(lerp(a, b, k / max(1, round(math.dist(a, b))))) for a, b in zip(pts, pts[1:]) for k in range(max(1, round(math.dist(a, b))))] + [Vector(pts[-1])]
+    for _ in range(12):  # round off the corners
+        S = [S[0]] + [(p + q * 2 + r) / 4 for p, q, r in zip(S, S[1:], S[2:])] + [S[-1]]
+    V = []
+    for i, p in enumerate(S):
+        d = (S[min(i + 1, len(S) - 1)] - S[max(i - 1, 0)]).normalized()
+        for j in range(11):
+            o = (j / 5 - 1) * w * (1 + .18 * noise.noise((i * .21, j // 6, 4)))
+            x, y = p.x - d.y * o, p.y + d.x * o
+            hit, loc, *_ = GROUND.ray_cast((x, -y, 50), (0, 0, -1))
+            u = abs(j / 5 - 1)
+            V.append((x, -y, (loc.z if hit else zr(x, y)) + .05 - .10 * u ** 4 - .02 * math.exp(-((u - .4) / .16) ** 2) + .012 * noise.noise((x * 1.4, y * 1.4, 7))))
+    me = bpy.data.meshes.new(name); me.from_pydata(V, [], [(i * 11 + j, i * 11 + j + 1, i * 11 + j + 12, i * 11 + j + 11) for i in range(len(S) - 1) for j in range(10)])
+    me.materials.append(C.mat("bedrock")); me.shade_smooth(); me.update()
+    if me.polygons[0].normal.z < 0: me.flip_normals()
+    return C._link(bpy.data.objects.new(name, me))
+
+
+ribbon("Path", PATH)
+for name, end in (("Path_to_high_place", (150.0, -6.0)), ("Path_south", (150.0, 90.0))):  # the two branches at the fork
+    ribbon(name, [FORK, end], 1.1)
 for k in range(28):  # the last compound walls the path drops below (south of the gate), and the fold's ring wall
     a = k * 2 * math.pi / 28
     if 0.2 < a < 0.75:

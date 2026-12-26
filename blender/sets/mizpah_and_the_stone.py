@@ -141,13 +141,21 @@ for i, (dx, dy, f) in enumerate([(-.9, .7, 0), (-.9, -.8, 10), (.6, 1.0, 230), (
     mannequin(f"Raiser{i}", 1.66, SX + dx, SY + dy, f, "avg", z=ZS)
 use(s1038)
 cyl("Socket_grassed", SX, SY, ZS - .02, .1, .6, "grass")
+from mathutils.bvhtree import BVHTree
+import random
+
+
 def lichen():
     """Patches of lichen on the damp north face only, a hair proud of the stone (1038 only: this object is hidden in 1056)."""
-    keep = [p for p in STONE_ME.polygons if p.normal.y > 0.35 and p.center.z > 0.12 and noise.noise(p.center * 7) + 0.5 * noise.noise(p.center * 19) > -0.05]
-    V, F = [], []
-    for p in keep:
-        n = len(V); V += [STONE_ME.vertices[i].co + p.normal * 0.004 for i in p.vertices]; F.append(tuple(range(n, len(V))))
-    me = bpy.data.meshes.new("Lichen_north_face"); me.from_pydata([tuple(v) for v in V], [], F); me.materials.append(C.mat("lichen"))
+    tree = BVHTree.FromPolygons([v.co for v in STONE_ME.vertices], [tuple(p.vertices) for p in STONE_ME.polygons]); q = random.Random(3)
+    keep = [p for p in STONE_ME.polygons if p.normal.y > 0.35 and p.center.z > 0.12 and noise.noise(p.center * 5) > -0.1]; V, F = [], []
+    for p in q.sample(keep, min(150, len(keep))):  # small crusts with ragged round edges, a few grown together
+        r0, n, up = min(.055, .010 * q.paretovariate(1.5)), len(V), p.normal.normalized(); s = up.cross(Vector((0, 0, 1))).normalized(); w = s.cross(up); R = 18
+        for ring in (0, .55, 1):
+            for j in range(R if ring else 1):
+                th = j / R * 2 * math.pi; r = r0 * ring * (1 + .45 * noise.noise((math.cos(th) * 1.6 + n, math.sin(th) * 1.6, 1))); loc, nn, *_ = tree.find_nearest(p.center + s * r * math.cos(th) + w * r * math.sin(th)); V.append(loc + nn * (.0035 if ring < 1 else .0004))
+        F += [(n, n + 1 + j, n + 1 + (j + 1) % R) for j in range(R)] + [(n + 1 + j, n + 1 + R + j, n + 1 + R + (j + 1) % R, n + 1 + (j + 1) % R) for j in range(R)]
+    me = bpy.data.meshes.new("Lichen_north_face"); me.from_pydata([tuple(v) for v in V], [], F); me.materials.append(C.mat("lichen")); me.shade_smooth()
     C._link(bpy.data.objects.new("Lichen_north_face", me)).location = (SX, -SY, ZS)
 
 
