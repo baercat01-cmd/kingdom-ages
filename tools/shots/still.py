@@ -15,11 +15,12 @@ import json, shutil, subprocess, sys, tomllib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import shot
-from shot import REPO, SHOTS
+from shot import REPO, SHOTS, stamp
 
 SHEET = tomllib.loads((REPO / "seasons/season-1/opening-sheet.toml").read_text(encoding="utf-8"))
 LOCKED = {k: v for part in ("people", "props", "places", "light") for k, v in SHEET[part].items()}
 STYLE = (REPO / "concept-art/ep01/prologue/prompt-P03-abraham-walk-v3.txt").read_text(encoding="utf-8")   # the look Cody kept (E01-78, 79)
+PLACE = SHEET.get("place_pictures", {})      # one finished picture per place (E01-92): every picture set there is drawn from it and checked against it
 TRIES = shot.OUT / "stills"
 
 
@@ -31,13 +32,17 @@ def read(shot_id):
     return s
 
 
+def places(s):
+    return [PLACE[u] for u in s["uses"] if u in PLACE]
+
+
 def rules(s):
     return "\n".join(f"- {x}" for x in [*(LOCKED[u] for u in s["uses"]), *SHEET["always"].values()])
 
 
 def prompt(s):
     checks = " ".join(f"{k}: {v}" for k, v in s["checks"].items())
-    like = "\nThe attached pictures are finished frames of this same scene. Keep the same people, faces, hair, clothes, jar, well and village; make a new picture from the new camera position below.\n" if s["still"].get("like") else ""
+    like = "\nThe attached pictures are finished frames of this same scene. Keep the same people, faces, hair, clothes, jar, well and village; make a new picture from the new camera position below.\n" if s["still"].get("like") or places(s) else ""
     return (f"# CHECKED {checks}\n{like}{STYLE[STYLE.index('Use ONLY'):STYLE.index('SHOT:')]}SHOT: {s['still']['shot']}\n\n"
             f"LOCKED: these must be exactly so, they match the rest of the film\n{rules(s)}\n\n{STYLE[STYLE.index('WHAT MAKES IT REAL'):]}")
 
@@ -48,16 +53,24 @@ def codex(args, text, folder, timeout):
 
 
 def check(s, picture, folder):
+    here = places(s)
+    same = ("The FIRST picture is the frame to judge. The next one is a finished frame of the same place in the same film. The camera may stand elsewhere, but it must plainly be the same spot: "
+            "the same well, trees and bushes and their size, houses and how near they are, walls, ground and hills, and people sitting where they sat. "
+            "Where the words below and the finished frame differ about the place, the finished frame is right. FIX if someone watching one cut to the other would think it is another place.\n") if here else ""
     ans = folder / "check.txt"
     ans.unlink(missing_ok=True)
-    codex(["-m", "gpt-6.2-sol", "-s", "read-only", "-i", str(picture), "-o", str(ans)],
-          f"Look at the attached film frame; change no files. It must show this part of a story: {json.dumps(s['story'], ensure_ascii=False)}\n"
+    codex(["-m", "gpt-6.2-sol", "-s", "read-only", "-i", str(picture), *(x for f in here for x in ("-i", str(REPO / f))), "-o", str(ans)],
+          f"Look at the attached film frame; change no files. {same}It must show this part of a story: {json.dumps(s['story'], ensure_ascii=False)}\n"
           f"It must match every line that applies to something visible in it:\n{rules(s)}\n"
           "This is only the FIRST frame of a moving shot: an action that comes later is not missing, and unnamed people in the background are fine. "
           "First line of your answer: PASS or FIX, nothing else. FIX only for a plain mismatch a viewer would notice, a malformed body, or a picture that would "
           "confuse someone new to the story; something out of frame, hidden or turned away is not a mismatch. Then at most 50 words: each problem and how the picture should look.", folder, 300)
     t = ans.read_text(encoding="utf-8").strip() if ans.exists() else "FIX\nthe checker didn't answer"
-    return t.split()[0].strip("*.:") == "PASS", t
+    ok = t.split()[0].strip("*.:") == "PASS"
+    if ok:      # shot.py pays only for pictures on this list
+        with open(TRIES / "passed.txt", "a") as f:
+            f.write(f"{stamp(picture, here)} {s['id']}\n")
+    return ok, t
 
 
 def make(shot_id):
@@ -70,7 +83,7 @@ def make(shot_id):
         folder = TRIES / shot_id / str(len(list((TRIES / shot_id).glob("*"))) + 1)
         folder.mkdir(parents=True)
         (folder / "prompt.txt").write_text(prompt(s) + fix, encoding="utf-8")
-        codex(["-m", "gpt-6.3-astra", "-s", "workspace-write", *(x for f in s["still"].get("like", []) for x in ("-i", str(REPO / f)))], prompt(s) + fix, folder, 560)
+        codex(["-m", "gpt-6.3-astra", "-s", "workspace-write", *(x for f in dict.fromkeys([*places(s), *s["still"].get("like", [])]) for x in ("-i", str(REPO / f)))], prompt(s) + fix, folder, 560)
         if not (folder / "out.png").exists():
             continue
         ok, said = check(s, folder / "out.png", folder)
@@ -87,6 +100,7 @@ def selftest():
     p = prompt(s)
     assert "Never a bright rainbow" in p and "No stone wall" in p and "SHOT: A test." in p and "Hands have one thumb" in p
     assert "Abram leads his household" not in p, "the old shot's own words must not leak into new pictures"
+    assert all(u in LOCKED and (REPO / f).exists() for u, f in PLACE.items()), "a place picture is missing or names no locked place"
     print("selftest ok:", len(LOCKED), "locked entries")
 
 

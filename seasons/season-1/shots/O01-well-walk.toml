@@ -1,32 +1,32 @@
 # The well scene (E01-30; E01-91).
 id = "O01-well-walk"
-version = 1
+version = 3
 seconds = 7
 takes = 1
 uses = ["well_girl", "well_man", "village_well", "first_light"]
-never = "Houses in the distance, running. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
+never = "Running, anyone speaking, the girl growing or changing size suddenly. Extra words, any writing, smiling, music, people appearing or vanishing, extra fingers, a metal bucket."
 physics = "Real people at real speed with real weight. They blink, breathe and shift their weight. Cloth and loose hairs stir a little in the morning air."
 look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the background softly out of focus. Real-time speed."
 sound = "Natural sound only, no voices, no music: bare feet on a dusty path, one far goat, a dove, faint air."
 
 [[references]]
-file = "concept-art/ep01/slice/O01-well-walk-codex-v2.png"
+file = "concept-art/ep01/slice/O01-well-walk-codex-v5.png"
 role = "the opening frame"
 
 [camera]
-lens_mm = 50
+lens_mm = 40
 height_m = 1.4
-move = "One slow, smooth, level move forward, following the girl down the path at her own walking speed, from the first frame to the last. No tilt, no shake."
+move = "One very slow, smooth, level push forward toward the well at one constant speed, about half a metre in all. No tilt, no shake."
 
 [[beats]]
 from = 0
 to = 4
-action = "The girl walks away from us down the path toward the well at an ordinary walking pace, the empty jar on her hip, her braid swinging a little."
+action = "The girl walks toward us from the houses, at an ordinary walking pace, the empty jar on her hip, heading for the near left side of the well. Both men stay seated where they are."
 
 [[beats]]
 from = 4
 to = 7
-action = "She sees the stone lying over the well and the two men. Her steps slow, but she keeps walking toward them. The man in dark brown turns his head and watches her come."
+action = "She sees the stone lying over the well. Her steps slow and she comes to a stop at the left side of the well, looking at the man in dark brown. He lifts his head and looks at her. Nobody speaks."
 
 [checks]
 set = "farmer-village-well.md layout and the kept clip O01-well-talk."
@@ -43,5 +43,5 @@ shows = "A girl on her daily walk finds two men and a stone on her family's well
 after = "The man holds out his hand."
 
 [still]
-like = ["concept-art/ep01/slice/O01-well-talk-codex-v1.png", "blender/previews/light/farmer_village_well_V7_from_farmers_roof.jpg", "concept-art/ep01/slice/01-O01-codex-v1.png"]
-shot = "The attached pictures are finished frames of this scene. The plain grey 3D view gives the layout only: path, single fig tree, line of old boundary stones, the well below with a tree and the men beside it, open valley behind; never copy its plain grey look. 50 mm lens just behind the girl, a little above her head height. She walks away from us down a worn chalky footpath, seen from behind from head to bare feet, in mid-step, small jar on her hip, about a third of the frame's height, left of centre. Ahead of her, about twenty metres on and clearly readable, the low stone ring of the well closed by its flat slab, the man in dark brown and the older grey-bearded man both sitting on the ring. The small stunted tamarisk beside it. Pale dry open valley and low hills behind. Boundary stones and cut barley stubble beside the path. Dry ground, no lush green. No houses in this direction. Exactly three people."
+like = ["concept-art/ep01/slice/O01-well-talk-codex-v3.png"]
+shot = "The FIRST attached picture shows the place: the well far out in the open valley, the houses small and high on the ridge at the top of the long stony slope, the worn winding path, the tiny bush. The SECOND attached picture is the very next moment at the same well: keep its people, faces, hair, clothes, jar, slab, stone ring, bush, slope, path and houses exactly, and both men seated exactly where they sit there. Now, a few moments earlier: 40 mm lens, 1.4 m above the ground, a little further back on the same side. In the right third the man in dark brown sits on the stone ring beside the big flat slab, seen from the side, looking toward the path, his hands resting on his knees. The older man in the oatmeal cloak sits on his low boulder at the left, behind. In the open gap between them the girl walks toward us on the worn path, about eight metres away, alone, the empty jar on her hip, her tunic to the middle of her calves, bare feet, one foot mid-step, her whole body clear of everything. Far behind her the path climbs the long bare slope to the tiny houses on the ridge: she has plainly come a long way from the village. No house, wall, yard or oven near the well. Exactly three people."

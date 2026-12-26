@@ -14,7 +14,7 @@ The key is read from FAL_KEY, never printed or saved. One take at a time: raise 
 THE CAP: KingsData/shots/budget.json. Only Cody raises it. Every take is written to ledger.jsonl BEFORE it is sent, and a
 take that failed or got lost still counts as spent, so the total here can only be too high, never too low.
 """
-import base64, io, json, os, shutil, subprocess, sys, time, tomllib
+import base64, hashlib, io, json, os, shutil, subprocess, sys, time, tomllib
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -47,6 +47,25 @@ def prompt(s):
     return (f"{s['seconds']}-second continuous shot, one take, no cuts. It starts exactly on the given picture. {s.get('constant', 'Its people, animals, clothes, land and light stay the same.')}\n"
             f"Camera: {c['lens_mm']} mm lens, {c['height_m']:g} m above the ground. {c['move']}\n"
             f"{beats}\nMovement: {s['physics']}\nLook: {s['look']}\nSound: {s['sound']}")
+
+
+def stamp(pic, frames):
+    """One picture judged against these place frames: change either and it has to pass again."""
+    return hashlib.sha256(b"".join(Path(f).read_bytes() for f in [pic, *(REPO / f for f in frames)])).hexdigest()
+
+
+def same_place(s):
+    """No money for a picture that hasn't passed against the finished frame of its place (Cody, E01-92: "make sure that doesnt happen again")."""
+    sheet = tomllib.loads((REPO / "seasons/season-1/opening-sheet.toml").read_text(encoding="utf-8"))
+    here, locked, pic = [u for u in s.get("uses", []) if u in sheet["places"]], sheet.get("place_pictures", {}), s["references"][0]["file"]
+    if not here:
+        sys.exit(f"{s['id']}: say which place this is in `uses` (opening-sheet.toml, [places]). Nothing was spent.")
+    for u in here:
+        if u not in locked:
+            sys.exit(f"{s['id']}: {u} has no finished frame yet. Put its best picture in opening-sheet.toml, [place_pictures], first. Nothing was spent.")
+    done = OUT / "stills/passed.txt"
+    if pic not in [locked[u] for u in here] and stamp(REPO / pic, [locked[u] for u in here]) not in (done.read_text() if done.exists() else ""):
+        sys.exit(f"{s['id']}: its picture hasn't passed against the finished frame of {', '.join(here)}. Run: still.py check {s['id']}. Nothing was spent.")
 
 
 # ---------- the money ----------
@@ -322,6 +341,8 @@ def make(ids):
     global USD_PER_S
     from concurrent.futures import ThreadPoolExecutor
     shots = [load(i) for i in ids]
+    for s in shots:
+        same_place(s)
     key()
     USD_PER_S = todays_price()
     print(f"fal's price today: ${USD_PER_S} a second", flush=True)
@@ -430,6 +451,12 @@ def selftest():
     call, fetch = (lambda m, u, **kw: R(answers[u])), (lambda u: b"clip")
     collect(s | {"version": 9}, d)
     assert (d / "t1.mp4").read_bytes() == b"clip" and sent_takes(s | {"version": 9}) == {1, 2} and ledger()[-1]["message"] == "boom"
+    # a picture that never passed against its place is refused; the place's own frame is not
+    pic = "concept-art/ep01/slice/O01-well-home-codex-v1.png"
+    for uses, file, good in ((["village_well"], pic, True), (["village_well"], "concept-art/ep01/slice/O01-well-walk-codex-v2.png", False), ([], pic, False)):
+        try: same_place({"id": "x", "uses": uses, "references": [{"file": file}]}); ok = True
+        except SystemExit: ok = False
+        assert ok == good, (uses, file)
     with Lock():
         try:
             with Lock(): raise AssertionError("two makers at once")

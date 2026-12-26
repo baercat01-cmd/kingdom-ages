@@ -13,6 +13,8 @@ Cody: "I need to have an AI system that does the majority of the work, where I c
 5. **Cody only judges finished clips:** up to six at a time, twice a week, each keep or redo. Never send him plans, tests, drafts or technical choices. If he's busy, go on to the next shot.
 6. **Trial first.** Until Cody keeps clips from the two-shot test (P03-abraham-walk and P05-jabbok), only the session he is talking to runs `shot.py make`. The hourly check-in never does. If he rejects the test, stop and rethink; don't spend more.
 
+7. **One place looks like one place** (Cody, 2026-12-25, E01-92: "the scene of the girl walking to the well and talking with the man does not have the same background and looks like different scenes"; "make sure that doesnt happen again"). Every place has one finished frame, in `opening-sheet.toml` under `[place_pictures]`. That frame must first match the approved plan in `bible/sets/`, distances included (Cody: "didnt we put the well a bit out of the village?"): the farmer's well stands alone in the valley, about 125 m from the houses. Every new picture there is drawn from it and checked against it: same well, trees, houses, walls, ground, and people sitting where they sat. `shot.py make` refuses to pay for a picture that hasn't passed. Never get round it by hand. Before Cody sees a cut, put every shot next to its place's frame and look.
+
 ## How we build: deep first (Cody, 2026-12-19, overrides everything below it)
 
 1. **Episode 1 only.** No work on Episodes 2–6 (scripts, sets, cameras, shot lists, faces, training, renders) until Episode 1 is finished. Their branches and files stay as they are. Don't delete them, just don't extend them. Bible research is allowed only where Episode 1 needs it.

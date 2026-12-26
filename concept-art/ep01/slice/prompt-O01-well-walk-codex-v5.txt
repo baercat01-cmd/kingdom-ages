@@ -1,0 +1,35 @@
+# CHECKED set: farmer-village-well.md layout and the kept clip O01-well-talk. bible: Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; owners roll a stone off a well in Gen 29:8. historians: control of a well was power over a village. archaeology: unshaped stone kerb, stone slab, clay jar on a rope, handwoven wool, no metal bucket, no winch, no coins. context: mid-April, barley harvest, early morning. human_life: she does this every morning without thinking; the stone on the well is the first strange thing.
+
+The attached pictures are finished frames of this same scene. Keep the same people, faces, hair, clothes, jar, well and village; make a new picture from the new camera position below.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: The FIRST attached picture shows the place: the well far out in the open valley, the houses small and high on the ridge at the top of the long stony slope, the worn winding path, the tiny bush. The SECOND attached picture is the very next moment at the same well: keep its people, faces, hair, clothes, jar, slab, stone ring, bush, slope, path and houses exactly, and both men seated exactly where they sit there. Now, a few moments earlier: 40 mm lens, 1.4 m above the ground, a little further back on the same side. In the right third the man in dark brown sits on the stone ring beside the big flat slab, seen from the side, looking toward the path, his hands resting on his knees. The older man in the oatmeal cloak sits on his low boulder at the left, behind. In the open gap between them the girl walks toward us on the worn path, about eight metres away, alone, the empty jar on her hip, her tunic to the middle of her calves, bare feet, one foot mid-step, her whole body clear of everything. Far behind her the path climbs the long bare slope to the tiny houses on the ridge: she has plainly come a long way from the village. No house, wall, yard or oven near the well. Exactly three people.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- The farmer's daughter: clearly a small child of nine or ten, never a teenager: only about 130 cm tall, narrow shoulders, thin neck and arms, a head that is large for her body, soft child's cheeks and chin, a small nose, narrow sun-browned face, heavy straight level dark brows, steady dark brown eyes, a small gap between the upper front teeth, thick black hair in one long braid, bare-headed, undyed oatmeal wool tunic to mid-calf with a cord belt, one dark stone bead on a cord at her throat, barefoot, a small clay water jar held on her hip.
+- The landowner's man: about thirty, lean, short dark beard, dark curly hair, plain dark brown wool tunic. The second man: older, grey-bearded, dull grey-brown wool.
+- The farmer's village well, alone in the open dry valley OUTSIDE the village: about 125 metres from the nearest house and well below it (bible/sets/farmer-village-well.md, E01-32). A low ring of large rough unshaped stones about knee high, its mouth closed by one heavy flat round limestone slab, one tiny stunted bush with a short bent trunk near it, standing to the LEFT of the path as you look from the well up to the village, open trampled stony ground all around. No house, wall, yard, oven or fence anywhere near the well. The village is a small cluster of five or six low flat-roofed rough-stone houses far off and high up on the ridge, at the top of a long bare stony slope, tiny in the picture, one thread of smoke; a single worn path winds down from it. No bucket, winch, frame or roof on the well.
+- Weak cold blue-grey light just before dawn, soft and nearly colourless.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.
+
+
+A first try was rejected. Make a new picture from nothing and avoid this: FIX
+
+The village reads much farther away than in the finished frame. Make the ridge houses appear closer and more substantial, with the winding path connecting them to the well across the same open, stony slope.
