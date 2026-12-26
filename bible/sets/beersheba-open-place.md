@@ -97,6 +97,25 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 
 **How images are made from it:** render the shot's camera; Codex reviews the brief (six checks, E01-55); Codex generates over the render keeping its land, layout and camera; check the result against the brief. Same land and layout every time; only the surface changes.
 
+## 8. The filming set (v15) and the played scenes (2026-12-25)
+
+**Set of record for filming: `blender/sets/beersheba_village_v15.blend`**, made by `blender/sets/beersheba_v15.py --save` from v14 (kept as it was). Same land, houses, bench, tracks and trees; only the surfaces change, so the place is the same place.
+- Real ground: loess with worn tracks, stones, straw, dry grass and low shrubs, on the same terrain. Plastered walls uneven and patched, fieldstone at the foot, beam ends on the two houses at the open place.
+- v13 mistakes removed: fold stones, jars, looms and goats that had landed on roofs; the drying grain is back on the ground.
+- The block-out villagers are gone from the file. `beersheba_village_folk.json` keeps where they were; the scene puts the rehearsal cast there, doing the same work.
+- **The step.** Abiah says "Come up here" and "Mind the step", so there is one: a flat fieldstone, 0.86 × 0.74 m, 0.16 m high, at Abiah's end of the bench, where a witness stands to be heard. [DRAMA: no source describes one; a stone to stand on is within what an unwalled village of this date had.]
+
+**The scenes, in code, every shot with its people, light, camera and lines:** `blender/scenes/beersheba_road.py` (the night road out of the farmer's valley) and `blender/scenes/beersheba_hearing.py` (arrival, hearing, the road home). Shared people and helpers: `blender/scenes/beersheba.py`. Check pictures: `KingsData/scenes/beersheba/`.
+
+**Where v10's blocking changed, because reading copy 8 asks for it:**
+- The three witnesses stand **behind the farmer** (script), not across the front. That leaves the servant's way to Joel open.
+- The woman with the jar and her neighbour stand at the south-west edge, behind the landowner's servant. From there the servant's back hides Joel's belt, which is why nobody on the farmer's side sees the pouch. The neighbour's half step sideways is to see the old man's face; it does not clear the view.
+- The farmer and the landowner start about 2 m farther back and walk up, so the offer ("Drop this, and your daughter draws free") is made on the way to the bench.
+- The staff lies along the farmer's right, on the old man's line to the step, so that his sandal catches it.
+- Everyone else keeps the v10 marks: brothers at ±0.52 m, farmer (1.45, −3.1), landowner (−1.5, −3.1), next man on the east side.
+
+**Light:** one time of day for the whole hearing (sun bearing 158°, high). The arrival uses the same light, a little earlier in the same midday; no shot jumps the clock.
+
 ## Decisions
 
 - 2026-12-19: Beersheba in Ep 1 is **Stratum VIII**: a few houses of mudbrick on stone foundations, pits and silos, no enclosure. Reason: Herzog dates VIII to the 11th century and VII to its end; 1038 BCE sits in VIII on the conventional dating, and the scattered look keeps "the open place" literal. Runner-up: the Stratum VII ring of houses, whose date may overlap Ep 1.
@@ -104,3 +123,4 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 - 2026-12-19: The Tel Beer-sheba well, the gate and the horned altar never appear in Ep 1. Reason: Iron II (REVISIONS §3; Herzog's guide). Abraham's well (O4–O5) is a different, open-steppe place (`opening-story-v1/eras-v1.md`).
 - 2026-12-19: Tamarisks are the trees of the Beersheba set. Reason: Gen 21:33 and the native vegetation of the basin; they also keep the hearing visually distinct from the farmer's village (fig) and from Deborah's palm.
 - 2026-12-20 (Cody): the whole village is built (v12) and every Beersheba shot is made from it. About 20 households in grown family groups on the real terrain, tracks and flock bands, scenes placed. Supersedes the text-only P12 stills v1–v6 and §6.1's "no v12 scheduled".
+- 2026-12-25: the hearing is filmed on **v15** (§8). The witnesses stand behind the farmer and a witness stone gives Abiah's "Mind the step" something to mean. Reason: reading copy 8's stage directions and lines. v10's marks stand for everyone else.
