@@ -41,6 +41,8 @@ Now Samuel was old. / And he had made his sons judges, / here at Beersheba, / wh
 
 ### EXT. A FARMING VILLAGE A DAY NORTH OF BEERSHEBA – THE WELL – FIRST LIGHT
 
+**CARD:** A day's walk north of Beersheba.
+
 > Day one only, in real time. A girl of about ten walks to the well with her jar, as she does every day. The well is within sight of the family’s houses. A stone has been rolled over the mouth. Two of the landowner’s men sit beside it. One holds out his open hand.
 
 **MAN** *(hand out)*  
@@ -258,7 +260,7 @@ The last light in a valley below a hill town. Donkeys hobbled; fires being lit. 
 - the MANASSEH ELDER: white-bearded, the oldest man there, both hands on his staff; remembers people and sounds, not victories;  
 - and, at the edge of the light, beside the Judah elder, who brought him, a sunburnt man in a patched mantle. We know him: the farmer from Beersheba.
 
-We come in on an argument already going.
+The Judah elder makes room for him and hands him his own cup. We come in on an argument already going.
 
 **EPHRAIM ELDER**  
 I will speak to him about his sons.
@@ -326,21 +328,21 @@ Warmer, softer: the past. Long lens, dust, a defeated camp; men carrying the wou
 **MANASSEH ELDER (V.O.)**  
 We lost about four thousand men. / And the elders said, / "Why has the LORD struck us down today / before the Philistines? / Let us bring the Ark of the covenant of the LORD / to us from Shiloh, / so that it may come among us / and save us from the hand of our enemies." [4:2–3]
 
-The Ark (show-look §6: never glowing), covered, carried on poles into the camp. Two priests walk with it: Hophni and Phinehas, from behind. A YOUNG MAN of Manasseh shouting with everyone, his face full of relief. Beside him, a wounded man on a mat tries to stand up.
+The Ark (show-look §6: never glowing), covered, carried on poles into the camp. Two priests walk with it: Hophni and Phinehas, from behind. A YOUNG MAN of Manasseh shouting with everyone, his face full of relief. Beside him, a wounded man on a mat tries to stand up and reaches toward it, relieved.
 
 **SOUND:** The camp drawing breath, then the great shout.
 
 **MANASSEH ELDER (V.O.)**  
 We shouted so loud / the ground rang. // When the Philistines fought us again, / thirty thousand of our foot soldiers fell. / Both Eli's sons were killed, / Hophni and Phinehas. / And the Philistines took the Ark. [4:5, 4:10–11]
 
-The Ark tipping as its bearers fall; foreign hands on the poles. Cut away.  (under the line)
+The army breaks and runs past the same wounded man on his mat, and nobody stops for him. The Ark tipping as its bearers fall; foreign hands on the poles. Cut away.  (under the line)
 
 **CARD:** Shiloh.
 
 ### EXT. SHILOH – BY THE GATE – DAY (WHAT HE HEARD AFTERWARDS)
 
 **MANASSEH ELDER (V.O.)**  
-We heard afterwards / what happened at Shiloh.
+We heard afterwards / how their father Eli / took the news.
 
 An old, heavy, blind man on a seat by the road: ELI, from behind. A runner, clothes torn, earth on his head. The wailing of a town. Eli's face, listening. When the runner says the word "Ark", Eli goes over backward off the seat. Only the sound of the fall.  (5 seconds)
 
@@ -369,7 +371,7 @@ The doors opening a second time. One of the temple servants is already trying no
 
 ### EXT. THE SPRING BELOW RAMAH – NIGHT
 
-Laughter round the fire, short and tired. The farmer from Beersheba doesn't laugh. The Manasseh elder smiles, and then doesn't. (3 seconds)
+Laughter round the fire, short and tired. Straight to the farmer from Beersheba: he doesn't laugh. Hold on him. The Manasseh elder smiles, and then doesn't. (3 seconds)
 
 ### EXT. KISH'S COMPOUND – NIGHT
 
@@ -388,7 +390,7 @@ Shall I take your supper to the gate?
 Kish looks at her. She is quite prepared to do it. Saul laughs quietly into his bread.
 
 **KISH**  
-Half of Israel is on the road to Ramah. / By sunrise those tracks will be trampled.
+Half of Israel is on the road to Ramah. / By noon those tracks will be trampled.
 
 **JONATHAN** *(to his father, fast)*  
 I can be ready before it is light.
@@ -478,6 +480,11 @@ The Ephraim elder looks at the farmer. A silence.
 
 **FARMER**  
 I have stood before the men he chose.
+
+**JUDAH ELDER**  
+When the Philistines come, / who calls our men together?
+
+Nobody answers.
 
 **JUDAH ELDER**  
 Then ask him for a king.
@@ -614,7 +621,7 @@ One clay lamp. Samuel on a mat, his back against the pillar. He looks at the fla
 
 MATCH CUT: another flame, in a lamp bowl on a stand, in the dark of a sanctuary.
 
-**CARD:** Shiloh. When Samuel was a boy.
+**CARD:** Shiloh. The night God first called Samuel.
 
 A boy lying on a mat beside the lamp of God .
 
@@ -929,7 +936,9 @@ Saul moves a little further aside.
 
 Samuel is still looking at him.
 
-Cut to black.
+Two seconds of the day before: the empty midday road outside Ramah, Samuel stopped on it, no sound at all. [9:15–16]
+
+Back to Samuel's eyes on Saul. Cut to black.
 
 ## What’s real
 
