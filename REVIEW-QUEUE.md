@@ -7,10 +7,11 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- 2026-12-25 **Do these talking faces look and sound real?** `KingsData\shots\for-cody\O01-well-talk-v1-air.mp4` (10 s, the girl at the well). Answer: keep, or what looks or sounds wrong. On a keep: the rest of the well scene, with its own yes for the money.
+Nothing is waiting.
 
 ## Answered and older items
 
+- ~~2026-12-25 Do these talking faces look and sound real?~~ **Kept, 2026-12-25 (E01-90):** "Yes, keep it".
 - ~~2026-12-25 Which opening?~~ **The new one for now, 2026-12-25 (E01-88):** "good enough for now".
 - ~~2026-12-25 Short opening or long one?~~ **Short, 2026-12-25 (E01-85):** "Use the short one". The new narration (v2) is dropped, so nothing needs recording.
 - ~~2026-12-25 Go on with the opening on fal~~ **Yes, 2026-12-25 (E01-80):** "Yes, $20 cap".
