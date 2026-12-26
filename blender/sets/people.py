@@ -16,6 +16,50 @@ SPEC = {"girl": dict(H=1.32, head=1.0, skin=SKIN["girl"], cloth=(.46, .37, .25),
         "hired": dict(H=1.75, head=1.04, skin=SKIN["hired"], cloth=(.105, .062, .042), hair=(.014, .010, .009), style="curls", beard=.010, hem=.24, wide=1.05, iris=(.055, .028, .013)),
         "old": dict(H=1.70, head=1.04, skin=SKIN["old"], cloth=(.27, .215, .16), hair=(.15, .145, .135), style="short", beard=.034, hem=.16, wide=1.08, cloak=(.235, .185, .135), iris=(.05, .028, .014)),
         "father": dict(H=1.70, head=1.03, skin=SKIN["father"], cloth=(.45, .36, .235), hair=(.055, .048, .043), style="short", beard=.012, hem=.27, wide=.98, thin=.93, iris=(.05, .026, .013))}
+# Episode 1 cast, from bible/cast/. hair styles: braid, curls, short, tied (long, tied at the nape), loose (to the shoulders), bald (dark or white back and sides, tied). veil/wrap = head cloth colour;
+# beard = thickness, blen = how far it hangs, cloak = mantle colour, stripe = its bands, belly = stomach.  "name#3" is the same kind of person with his own height, cloth and hair: use it for crowds.
+_e = (.055, .028, .013); _blk = (.014, .010, .009); _oat = (.42, .34, .235); _brown = (.16, .105, .07)
+SPEC.update({
+    "samuel": dict(H=1.65, head=1.03, skin=(.33, .19, .115), cloth=(.50, .44, .34), hair=(.27, .26, .24), style="tied", beard=.030, blen=.075, hem=.07, wide=.92, thin=.93, cloak=(.60, .53, .41), iris=_e),
+    "samuel_prime": dict(H=1.65, head=1.03, skin=(.33, .19, .115), cloth=(.50, .44, .34), hair=(.045, .038, .034), style="tied", beard=.028, blen=.05, hem=.07, wide=.96, thin=.94, cloak=(.60, .53, .41), iris=_e),
+    "samuel_boy": dict(H=1.40, head=1.0, skin=(.38, .225, .14), cloth=(.58, .54, .45), hair=(.02, .015, .012), style="tied", hem=.17, wide=.88, bare=1, young=1, iris=_e),
+    "joel": dict(H=1.68, head=1.06, skin=(.38, .23, .145), cloth=(.46, .33, .19), hair=(.03, .021, .016), style="short", beard=.018, blen=.02, hem=.07, wide=1.18, belly=.35, cloak=(.21, .075, .055), iris=_e),
+    "abiah": dict(H=1.72, head=1.0, skin=(.41, .26, .17), cloth=(.45, .37, .25), hair=(.035, .025, .02), style="short", beard=.008, hem=.07, wide=.88, thin=.90, cloak=(.13, .13, .16), iris=_e),
+    "landowner": dict(H=1.74, head=1.07, skin=(.36, .215, .135), cloth=(.40, .24, .13), hair=(.16, .16, .155), style="short", beard=.016, blen=.015, hem=.07, wide=1.22, belly=.28, cloak=(.12, .06, .045), iris=_e),
+    "landowner_man": dict(H=1.72, head=1.02, skin=(.36, .215, .135), cloth=(.55, .48, .36), hair=_blk, style="tied", beard=.010, hem=.27, wide=.98, iris=_e),
+    "witness": dict(H=1.68, head=1.03, skin=(.33, .185, .115), cloth=_oat, hair=(.06, .052, .046), style="short", beard=.022, hem=.24, wide=1.0, cloak=(.24, .18, .12), iris=_e),
+    "old_witness": dict(H=1.62, head=1.03, skin=(.32, .18, .11), cloth=(.33, .26, .18), hair=(.36, .35, .33), style="bald", beard=.030, blen=.05, hem=.10, wide=.94, thin=.92, cloak=(.20, .15, .105), iris=_e),
+    "ephraim": dict(H=1.68, head=1.04, skin=(.36, .215, .135), cloth=_oat, hair=(.10, .095, .09), style="bald", beard=.026, blen=.04, hem=.08, wide=1.05, belly=.12, cloak=(.105, .062, .04), stripe=(.55, .47, .35), iris=_e),
+    "ephraim_prime": dict(H=1.68, head=1.04, skin=(.36, .215, .135), cloth=_oat, hair=(.02, .015, .013), style="tied", beard=.024, blen=.03, hem=.08, wide=1.0, cloak=(.105, .062, .04), stripe=(.55, .47, .35), iris=_e),
+    "manasseh": dict(H=1.64, head=1.04, skin=(.32, .18, .11), cloth=(.40, .34, .25), hair=(.52, .51, .48), style="tied", beard=.034, blen=.10, hem=.08, wide=.95, thin=.93, cloak=(.12, .078, .052), iris=_e),
+    "manasseh_young": dict(H=1.68, head=1.02, skin=(.34, .195, .12), cloth=(.36, .28, .18), hair=_blk, style="curls", beard=.010, hem=.30, wide=.98, iris=_e),
+    "judah": dict(H=1.70, head=1.07, skin=(.22, .115, .068), cloth=(.38, .31, .21), hair=(.055, .052, .05), style="loose", beard=.034, blen=.05, hem=.10, wide=1.20, wrap=(.30, .24, .17), cloak=(.05, .042, .037), iris=_e),
+    "benjamin": dict(H=1.65, head=1.02, skin=(.33, .19, .115), cloth=_oat, hair=(.03, .025, .022), style="loose", beard=.016, blen=.12, hem=.10, wide=.93, thin=.94, wrap=(.46, .39, .28), cloak=(.18, .125, .085), iris=_e),
+    "elder": dict(H=1.67, head=1.03, skin=(.33, .19, .118), cloth=_oat, hair=(.12, .115, .11), style="short", beard=.026, blen=.04, hem=.09, wide=1.03, cloak=(.20, .14, .095), iris=_e),
+    "man": dict(H=1.68, head=1.03, skin=(.33, .19, .118), cloth=(.36, .28, .185), hair=(.02, .016, .014), style="short", beard=.014, hem=.25, wide=1.0, iris=_e),
+    "young_man": dict(H=1.70, head=1.01, skin=(.36, .21, .13), cloth=(.42, .33, .22), hair=_blk, style="curls", beard=.004, hem=.27, wide=.95, iris=_e),
+    "soldier": dict(H=1.70, head=1.03, skin=(.32, .18, .112), cloth=(.27, .20, .13), hair=_blk, style="short", beard=.014, hem=.30, wide=1.06, wrap=(.33, .27, .19), iris=_e),
+    "philistine": dict(H=1.72, head=1.03, skin=(.40, .25, .165), cloth=(.24, .055, .04), hair=(.03, .02, .015), style="short", hem=.30, wide=1.06, wrap=(.42, .09, .06), iris=_e),
+    "saul": dict(H=1.98, head=1.10, skin=(.31, .17, .105), cloth=(.36, .27, .175), hair=(.022, .016, .013), style="loose", beard=.022, blen=.015, hem=.24, wide=1.07, cloak=None, iris=_e),
+    "servant": dict(H=1.62, head=1.0, skin=(.29, .16, .095), cloth=(.43, .35, .24), hair=_blk, style="curls", beard=.011, hem=.29, wide=.93, iris=_e),
+    "kish": dict(H=1.68, head=1.08, skin=(.28, .155, .092), cloth=(.40, .32, .21), hair=(.50, .49, .46), style="short", beard=.030, blen=.025, hem=.09, wide=1.15, cloak=(.22, .15, .10), iris=_e),
+    "jonathan": dict(H=1.72, head=1.0, skin=(.31, .17, .105), cloth=(.44, .36, .25), hair=(.018, .013, .011), style="tied", hem=.28, wide=.90, young=1, bare=1, iris=_e),
+    "ahinoam": dict(H=1.65, head=.98, skin=(.41, .26, .17), cloth=(.30, .20, .135), hair=_blk, style="tied", veil=(.58, .51, .40), hem=.05, wide=.90, young=1, iris=_e),
+    "woman": dict(H=1.55, head=.98, skin=(.36, .21, .13), cloth=(.33, .24, .16), hair=_blk, style="tied", veil=(.46, .38, .27), hem=.05, wide=.92, young=1, iris=_e),
+    "maiden": dict(H=1.52, head=.98, skin=(.39, .235, .15), cloth=(.48, .37, .24), hair=_blk, style="braid", hem=.08, wide=.88, young=1, bare=1, iris=_e),
+    "child": dict(H=1.12, head=.94, skin=(.38, .225, .14), cloth=(.42, .34, .23), hair=_blk, style="curls", hem=.18, wide=.88, young=1, bare=1, iris=_e),
+    "eli": dict(H=1.68, head=1.07, skin=(.44, .295, .21), cloth=(.62, .58, .49), hair=(.55, .54, .51), style="bald", beard=.032, blen=.10, hem=.05, wide=1.22, belly=.45, cloak=(.19, .125, .085), iris=(.25, .25, .25)),
+    "priest": dict(H=1.68, head=1.03, skin=(.35, .205, .128), cloth=(.63, .59, .50), hair=(.03, .023, .02), style="short", beard=.026, blen=.03, hem=.05, wide=1.03, wrap=(.60, .56, .47), iris=_e)})
+
+
+def spec(name):
+    """SPEC[name]; for "elder#7" the same with that person's own height, build, cloth, cloak and hair."""
+    if name in SPEC: return SPEC[name]
+    b, k = name.split("#"); q = np.random.default_rng(sum(map(ord, b)) * 101 + int(k)); s = dict(SPEC[b]); v = lambda c, a: tuple(np.clip(A(*c) * q.uniform(1 - a, 1 + a) * q.uniform(.93, 1.07, 3), .01, .7)); s.update(H=s["H"] * q.uniform(.96, 1.04), wide=s["wide"] * q.uniform(.93, 1.1), skin=v(s["skin"], .14), cloth=v(s["cloth"], .4), hair=v(s["hair"], .5))
+    if s.get("cloak"): s["cloak"] = v(s["cloak"], .45)
+    if s.get("beard"): s["beard"] *= q.uniform(.7, 1.2)
+    if s["style"] == "short" and b in ("elder", "man"): s["style"] = ("short", "curls", "tied", "short")[int(q.integers(4))]; s["wrap"] = (None, None, v((.38, .31, .21), .3))[int(q.integers(3))]
+    SPEC[name] = s; return s
 
 
 class Mesh:
@@ -55,7 +99,7 @@ def ik(a, b, l1, l2, pole):
 
 def face(d, sp):
     """Unit directions -> points of a real-ish head: brow, sockets, nose, cheekbones, lips, chin, jaw."""
-    x, y, z = d.T; th = sp.get("thin", 1); young = sp["style"] == "braid"; g = lambda cx, cz, sx, sz: np.exp(-((x - cx) / sx) ** 2 - ((z - cz) / sz) ** 2) * smooth(y, 0, .5)
+    x, y, z = d.T; th = sp.get("thin", 1); young = sp["style"] == "braid" or sp.get("young"); g = lambda cx, cz, sx, sz: np.exp(-((x - cx) / sx) ** 2 - ((z - cz) / sz) ** 2) * smooth(y, 0, .5)
     w = .076 * th * (1 - (.30 if not young else .26) * smooth(-z, .15, 1.0)); r = np.stack([x * w, y * .094 * (1 - .10 * smooth(-z, .5, 1)), z * (.116 if not young else .108)], 1)
     f = -.007 * smooth(y, .6, 1) + .006 * (g(.3, .2, .3, .09) + g(-.3, .2, .3, .09)) * (0 if young else 1) - .011 * (g(.36, .05, .17, .11) + g(-.36, .05, .17, .11)) + .006 * (g(.55, -.16, .2, .16) + g(-.55, -.16, .2, .16))
     f += (.021 if young else .029) * np.exp(-(x / np.interp(z, [-.3, .15], [.13, .09])) ** 2) * smooth(z, -.32, -.22) * (1 - smooth(z, -.2, .22)) * smooth(y, 0, .5) + .007 * (g(.12, -.24, .07, .05) + g(-.12, -.24, .07, .05)) + .005 * g(0, -.46, .28, .14) + .009 * g(0, -.80, .22, .14)
@@ -79,7 +123,8 @@ def head(m, sp, c, R, po):
         b = [put(face(unit_rows(A([s * q, .9, .235 + .035 * math.sin((q - .1) * 4) + po.get("brow", 0) * .05])), sp)[0] + A(0, .002, 0)) for q in np.linspace(.13, .64, 6)]; m.loft(b, [(.004, .003), (.0058, .004), (.006, .004), (.0055, .0035), (.004, .003), (.0015, .001)], A(*hc) * (1 if sp["style"] != "short" else .9), 1, R[:, 2], 8, 3)
         m.ball(put(A(s * .077 * sp.get("thin", 1), -.008, .0)), A(.008, .018, .031) * k, sk * .94, 0, R @ Rz(-s * 18), 10)
     rng = np.random.default_rng(3); nz = np.sin(x * 37 + 3 * np.sin(z * 23)) * np.sin(y * 31 + 2 * np.sin(x * 19)) * .5
-    line = z - y * .72 - .9 * np.maximum(0, -z - .15) - (.05 if sp["style"] != "short" else .16 - .10 * np.abs(x)); on = smooth(line, 0, .16); T = dict(braid=.013, curls=.012, short=.010)[sp["style"]]
+    line = z - y * .72 - .9 * np.maximum(0, -z - .15) - (.05 if sp["style"] != "short" else .16 - .10 * np.abs(x)); on = smooth(line, 0, .16); T = dict(braid=.013, curls=.012, short=.010).get(sp["style"], .012)
+    if sp["style"] == "bald": on = on * smooth(-z - .5 * np.maximum(0, y), -.42, -.22)
     if sp["style"] == "braid": T = T * (1 + .16 * np.sin(np.arctan2(x, z + .2) * 46))
     O = np.stack([x * .077 * sp.get("thin", 1), y * .096 - .002, z * .117], 1); Q = O * (.70 + .30 * smooth(line, -.05, .05))[:, None] + U * (on * (T + .0025 * nz * (sp["style"] != "braid")))[:, None]; m.add(put(Q), F, A(*hc) * (1 + .35 * nz[:, None]), 1)
     if sp["style"] == "curls":
@@ -92,8 +137,14 @@ def head(m, sp, c, R, po):
             for q in np.linspace(0, 1, n): a = q * 19 + ph; path.append(top + R @ A(math.sin(a) * .013 + sway * .05 * q * q, 0, 0) + A(0, 0, -.40 * q) + (R[:, 1] * A(1, 1, 0)) * (-.030 - .028 * math.sin(q * 2.4) + math.sin(2 * a) * .007))
             m.loft(path, [.0135 * (1 - .35 * q) for q in np.linspace(0, 1, n)], A(*hc) * 1.3, 1, R[:, 0], 8, 1)
         m.ball(path[-1] + A(0, 0, -.012), A(.011, .011, .03), hc, 1)
+    fw = lambda a, rx, ry, h: put(A(math.sin(a) * rx, -math.cos(a) * ry, h))             # a = 0 behind the head
+    def drape(lv, span, col, wav=.03): th = np.linspace(-span, span, 40); m.add(np.concatenate([[fw(a, rx * (1 + wav * math.sin(a * 11 + h * 30)), ry * (1 + wav * math.sin(a * 9)), h) for a in th] for h, rx, ry in lv]), [(i * 40 + j, i * 40 + j + 1, (i + 1) * 40 + j + 1, (i + 1) * 40 + j) for i in range(len(lv) - 1) for j in range(39)], col, 1)
+    if sp["style"] in ("tied", "bald") and not sp.get("veil"): L = .20 if sp["style"] == "tied" else .12; m.loft([put(A(0, -.070, -.045)), put(A(0, -.103, -.075)), put(A(0, -.112, -.10)), put(A(0, -.112, -.10)) - A(0, 0, L * .5) - R[:, 1] * A(.012, .012, 0), put(A(0, -.105, -.10)) - A(0, 0, L)], [(.05, .02), (.024, .018), (.017, .015), (.030, .020), (.006, .005)], A(*hc) * 1.15, 1, R[:, 0], 16, 6, lambda th, u: 1 + .10 * np.sin(6 * th + 5 * u))
+    if sp["style"] == "loose": drape([(.075, .070, .090), (.0, .090, .106), (-.08, .098, .108), (-.15, .108, .106), (-.20, .112, .100), (-.225, .100, .088)], 1.95, A(*hc) * 1.15, .045)
+    if sp.get("wrap"): m.loft([fw(a, .087 * sp.get("thin", 1), .108, .052 - .018 * math.cos(a)) for a in np.linspace(0, 6.283, 28)], [(.017, .006)] * 28, A(*sp["wrap"]), 1, R[:, 2], 8, 1, cap=False)
+    if sp.get("veil"): v = A(*sp["veil"]); keep = [f for f in F if all(line[i] > -.03 for i in f)]; m.add(put(O + U * .022 + A(0, 0, .002)), keep, v, 1); drape([(.06, .092, .110), (-.02, .100, .118), (-.10, .108, .122), (-.18, .130, .128), (-.26, .165, .140), (-.33, .180, .148)], 2.05, v, .04)
     if sp.get("beard"):
-        ax = np.abs(x); ln = -.27 - .20 * np.exp(-((ax - .48) / .17) ** 2) + .55 * smooth(ax, .74, .97); b = smooth(ln - z, -.04, .16) * smooth(y, -.28, .05) * (1 - np.exp(-(x / .25) ** 4 - ((z + .50) / .080) ** 4) * (y > 0)); tb = sp["beard"] * (.45 + .55 * smooth(-z, .45, .85)); O = face(U, sp); Q = O * (.90 + .10 * smooth(b, 0, .35))[:, None] + U * A(.7, .9, 1.25) * (b * (tb + .0022 * nz))[:, None]; Q[:, 2] -= jaw * .006 * smooth(-z, .5, .9)
+        ax = np.abs(x); ln = -.27 - .20 * np.exp(-((ax - .48) / .17) ** 2) + .55 * smooth(ax, .74, .97); b = smooth(ln - z, -.04, .16) * smooth(y, -.28, .05) * (1 - np.exp(-(x / .25) ** 4 - ((z + .50) / .080) ** 4) * (y > 0)); tb = sp["beard"] * (.45 + .55 * smooth(-z, .45, .85)); O = face(U, sp); Q = O * (.90 + .10 * smooth(b, 0, .35))[:, None] + U * A(.7, .9, 1.25) * (b * (tb + .0022 * nz))[:, None]; Q[:, 2] -= jaw * .006 * smooth(-z, .5, .9); hang = sp.get("blen", 0) * smooth(-z, .5, .95) * b * (y > -.1); Q[:, 2] -= hang; Q[:, 0] *= 1 - .35 * hang / .12; Q[:, 1] += hang * .10
         m.add(put(Q), F, A(*hc) * (1.15 + .5 * nz[:, None]), 1)
 
 
@@ -116,7 +167,7 @@ def leg_at(hip, knee, ank, zz):
 
 def person(m, name, pos, heading, g, sit=None, lean=0., twist=0., yaw=0., nod=0., hands=((None, 0, None), (None, 0, None)), feet=None, bob=0., **po):
     """pos (x, y); g = ground height; hands = 2 x (world wrist target or None, grip, (pointing, palm) or None); feet = 2 x local (x, y, z, toe-down degrees)"""
-    sp = SPEC[name]; H = sp["H"]; sk = A(*sp["skin"]); wd = sp["wide"]; B = Rz(-heading); o = A(pos[0], pos[1], g); hz = (sit + .09 if sit else .505 * H + bob); hip = o + A(0, 0, hz); Ru = B @ Rz(-twist) @ Rx(-lean); up = lambda *v: hip + Ru @ (A(*v) * H)
+    sp = spec(name); H = sp["H"]; sk = A(*sp["skin"]); wd = sp["wide"]; B = Rz(-heading); o = A(pos[0], pos[1], g); hz = (sit + .09 if sit else .505 * H + bob); hip = o + A(0, 0, hz); Ru = B @ Rz(-twist) @ Rx(-lean); up = lambda *v: hip + Ru @ (A(*v) * H)
     side, fwd = Ru[:, 0], Ru[:, 1]; feet = feet or ([(-.10, .44, 0, 0), (.13, .38, 0, 0)] if sit else [(-.065 * H, .0, 0, 0), (.065 * H, .02, 0, 0)]); legs = []
     for i, s in enumerate((-1, 1)):
         fx, fy, fz, toe = feet[i]; h = hip + B @ A(s * .052 * H * wd, 0, 0); an = o + B @ A(fx, fy, fz) + A(0, 0, .045 * H); kn, an = ik(h, an, .246 * H, .246 * H, B @ A(s * .12, 1, 0)); legs.append((h, kn, an)); tf = B @ Rx(-toe)
@@ -125,7 +176,7 @@ def person(m, name, pos, heading, g, sit=None, lean=0., twist=0., yaw=0., nod=0.
         if not sp.get("bare"): so = A(0, 0, -.021 * H); m.loft([f + so + tf @ A(0, -.05, 0) * H, f + so + tf @ A(0, .05, 0) * H, f + so + tf @ A(0, .118, .0) * H], np.array([(.022, .006), (.03, .006), (.02, .005)]) * H, (.10, .055, .03), 1, B[:, 0], 12, 4); m.loft([f + tf @ A(-.032, .055, -.012) * H, f + tf @ A(0, .055, .016) * H, f + tf @ A(.032, .055, -.012) * H], [.005 * H] * 3, (.10, .055, .03), 1, B[:, 1], 6, 4)
     # clothes
     cl, ph = A(*sp["cloth"]), sum(map(ord, name)); fold = lambda amt, n: (lambda th, u: 1 + amt * smooth(np.array(u), .05, 1.) * (np.sin(n * th + ph) * .6 + np.sin((n * 2 - 3) * th + ph * 2 + 3 * u) * .4)); waist = up(0, 0, .035)
-    m.loft([up(0, .004, .347), up(0, .002, .328), up(0, 0, .300), up(0, .006, .235), up(0, .008, .13), waist], np.array([(.038, .036), (.064 * wd, .046), (.096 * wd, .056), (.100 * wd, .068), (.094 * wd, .067), (.090 * wd, .066)]) * H, cl, 1, side, 32, 5, fold(.035, 5))
+    m.loft([up(0, .004, .347), up(0, .002, .328), up(0, 0, .300), up(0, .006, .235), up(0, .008 + .05 * sp.get("belly", 0), .13), waist], np.array([(.038, .036), (.064 * wd, .046), (.096 * wd, .056), (.100 * wd, .068), (.094 * wd, .067 + .05 * sp.get("belly", 0)), (.090 * wd, .066 + .03 * sp.get("belly", 0))]) * H, cl, 1, side, 32, 5, fold(.035, 5))
     m.loft([up(0, 0, .046), up(0, 0, .022)], np.array([(.100 * wd, .070)] * 2) * H, cl * .55, 1, side, 28, 2)
     if sit:
         for h, kn, an in legs: e = an + (kn - an) * (.55 if name == "hired" else .28); m.loft([h + A(0, 0, .02), (h + kn) / 2 + A(0, 0, .012), kn + A(0, 0, .008), kn + (e - kn) * .5, e], np.array([(.085, .078), (.075, .068), (.062, .060), (.060, .060), (.070, .066)]) * H, cl, 1, B[:, 0], 24, 5, fold(.07, 4))
@@ -143,7 +194,7 @@ def person(m, name, pos, heading, g, sit=None, lean=0., twist=0., yaw=0., nod=0.
     if sp.get("cloak"):                                   # a wool cloak round the shoulders, open in front
         ck = A(*sp["cloak"]); th = np.linspace(math.radians(118), math.radians(422), 34); V = []; lv = [(.345, .050, .046), (.322, .092, .062), (.29, .128, .080), (.20, .150, .104), (.08, .158, .122), (-.04, .172, .142), (-.13, .190, .155)]
         for zz, rx, ry in lv: f = 1 + .05 * np.sin(9 * th + zz * 9) * (zz < .25); V.append(up(0, -.004, zz) + (np.outer(np.cos(th) * rx * f, side) + np.outer(np.sin(th) * ry * f, fwd)) * H)
-        n = len(th); m.add(np.concatenate(V), [(k * n + j, k * n + j + 1, (k + 1) * n + j + 1, (k + 1) * n + j) for k in range(len(lv) - 1) for j in range(n - 1)], ck, 1)
+        n = len(th); m.add(np.concatenate(V), [(k * n + j, k * n + j + 1, (k + 1) * n + j + 1, (k + 1) * n + j) for k in range(len(lv) - 1) for j in range(n - 1)], ck if not sp.get("stripe") else np.where((np.tile(np.arange(n), len(lv)) % 6 < 2)[:, None], A(*sp["stripe"]), ck), 1)
     k = sp["head"]; Rh = B @ Rz(-twist * .6) @ Rz(-yaw) @ Rx(-lean * .45 - nod); pv = up(0, .008, .352); m.loft([up(0, .0, .315), (up(0, .0, .315) + pv) / 2, pv + Rh @ A(0, .008, .035)], np.array([.040, .034, .033]) * H * (.82 if name == "girl" else 1.0), sk * .93, 0, side, 18, 4)
     c = pv + Rh @ A(0, .024, .100) * k; head(m, sp, c, Rh, po)
     if name == "girl":
@@ -156,6 +207,9 @@ def jar(m, c, R=np.eye(3), s=1.):
     m.add(np.asarray(c) + V @ R.T, [(k * 28 + j, k * 28 + (j + 1) % 28, (k + 1) * 28 + (j + 1) % 28, (k + 1) * 28 + j) for k in range(len(prof) - 1) for j in range(28)], (.33, .165, .095), 1); hd = [A(.098, 0, .15), A(.135, 0, .185), A(.115, 0, .225), A(.045, 0, .228)]; m.loft([np.asarray(c) + R @ (q * s) for q in hd], [.011 * s] * 4, (.33, .165, .095), 1, R[:, 1], 8, 4)
 
 
+def rod(m, a, b, r=.014, col=(.17, .11, .065)): a, b = np.asarray(a, float), np.asarray(b, float); m.loft([a, (a * 2 + b) / 3 + A(.006, 0, 0), (a + b * 2) / 3 - A(.005, .004, 0), b], [r, r * 1.1, r, r * .9], col, 1, (.3, .9, .1) if abs(unit(b - a)[1]) < .9 else (1, 0, 0), 8, 3)      # a staff, spear shaft or stick
+def bowl(m, c, r=.085, col=(.36, .19, .11), full=None): th = np.arange(24) / 24 * 6.2832; pr = [(.35, 0), (.8, .25), (1, .6), (.93, .6), (.7, .3), (0.01, .12)]; V = np.concatenate([np.stack([np.cos(th) * q * r, np.sin(th) * q * r, np.full(24, h * r)], 1) for q, h in pr]); m.add(np.asarray(c) + V, [(k * 24 + j, k * 24 + (j + 1) % 24, (k + 1) * 24 + (j + 1) % 24, (k + 1) * 24 + j) for k in range(5) for j in range(24)], col, 1); full and m.ball(np.asarray(c) + A(0, 0, r * .42), A(.86, .86, .12) * r, full, 1)
+def loaf(m, c, r=.085, half=0): m.ball(c, A(r, r * (.5 if half else 1), r * .28), (.46, .30, .15), 1)
 def rope(m, P, r=.011): m.loft(P, [r] * len(P), (.12, .085, .05), 1, (.3, .5, .8), 8, 4)
 
 
