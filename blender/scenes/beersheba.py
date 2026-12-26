@@ -13,7 +13,7 @@ C = P.SPEC
 # dressed for the road, from bible/cast (the farmer's head cloth and patched mantle; the landowner before and after he hands over his travelling cloak; a cream servant)
 C["farmer"] = dict(C["father"], cloak=(.20, .135, .085), wrap=(.44, .37, .27), hem=.24)
 C["landowner"] = dict(C["landowner"], cloth=(.50, .43, .32), cloak=(.20, .135, .085), stripe=None); C["landowner_cloaked"] = dict(C["landowner"], cloak=(.045, .036, .03))
-C["joel"] = dict(C["joel"], cloth=(.52, .45, .34), cloak=(.21, .032, .026)); C["abiah"] = dict(C["abiah"], wide=1.0, cloth=(.52, .45, .34), cloak=(.035, .045, .10))
+C["joel"] = dict(C["joel"], cloth=(.52, .45, .34), cloak=(.131, .040, .037)); C["abiah"] = dict(C["abiah"], wide=1.0, cloth=(.52, .45, .34), cloak=(.034, .039, .067))
 C["neighbour"] = dict(C["man"], H=1.71, cloth=(.38, .30, .20), cloak=(.17, .13, .09), wrap=None); C["witness2"] = dict(C["witness"], H=1.65, cloth=(.30, .225, .15), hair=(.10, .09, .085), beard=.028, cloak=(.155, .115, .08), wrap=(.36, .29, .2))
 C["petitioner"] = dict(C["man"], H=1.70, wide=1.06, cloth=(.33, .23, .145), wrap=(.30, .22, .15), cloak=None); C["petitioner2"] = dict(C["elder"], cloth=(.40, .33, .24), cloak=(.13, .10, .075))
 C["old_witness"] = dict(C["old_witness"], wide=1.02)                         # the narrow men's sleeves came through their mantles

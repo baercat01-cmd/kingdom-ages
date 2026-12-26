@@ -36,7 +36,7 @@ def donkey(m, pos, heading, g, walk=None, graze=0., look=0., ears=0., sway=0., l
     for s in (-1, 1):
         e = q(.115, .035, s * .060); m.ball(L(e), A(.013, .021, .019) * size, (c * .8 if horse else pale * .95), 1, B / size @ Rz(-look * .9), 10); m.ball(L(q(.115, .035, s * .066)), A(.011, .014, .013) * size, (.012, .008, .006), 2, B / size @ Rz(-look * .9), 10)
         m.ball(L(q(.385, .012, s * .020)), A(.008, .008, .008) * size, (.03, .022, .02), 1, n=6)
-        back = math.radians(ears); r = q(-.01, .055, s * .040); up = unit(hu * math.cos(back) - hd * (.35 + math.sin(back)) + hs * s * .38) * (.55 if horse else 1); m.loft([L(r), L(r + up * .08), L(r + up * .17), L(r + up * .245)], np.array([(.020, .014), (.034, .014), (.030, .011), (.005, .004)]) * size, c * .9, 1, B @ np.cross(up, hd) / size, 12, 4)
+        back = math.radians(ears); r = q(-.01, .055, s * .040); up = unit(hu * math.cos(back) - hd * (.35 + math.sin(back)) + hs * s * .38) * (.40 if horse else 1); m.loft([L(r), L(r + up * .08), L(r + up * .17), L(r + up * .245)], np.array([(.020, .014), (.034, .014), (.030, .011), (.005, .004)]) * size, c * .9, 1, B @ np.cross(up, hd) / size, 12, 4)
         inner = r + unit(np.cross(hs, up)) * 0 + hd * .010; m.loft([L(inner + up * .03), L(inner + up * .09), L(inner + up * .19)], np.array([(.010, .006), (.022, .007), (.012, .005)]) * size, dark, 1, B @ np.cross(up, hd) / size, 10, 4)
     for t in np.linspace(0, 1, 15):                          # short upright mane
         a = (A(0, .40, 1.03) * (1 - t) + mid * t + hu * 0) if t < .5 else None; b0, b1, b2 = A(0, .40, 1.02), mid + unit(np.cross(hs, poll - mid)) * .112, poll + unit(np.cross(hs, poll - mid)) * .075

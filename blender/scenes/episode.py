@@ -45,7 +45,7 @@ def main():
     shots.sort(key=lambda q: q["pos"] or 0); json.dump(shots, open(D + "episode.json", "w"), indent=1); last, said, T = None, " | ".join(norm(w[3]) for q in shots for w in q["say"]), 0
     for q in shots:
         if q["scene"] != last: print(f"{int(T) // 60:2d}:{int(T) % 60:02d}  {q['scene']:<14} from {q['id']}")
-        last = q["scene"]; T += q["secs"]
+        last = q["scene"]; T += 0 if q.get("over") else q["secs"]      # over: a picture laid over the voice of the shot before it
     L = [l for l in lines(raw) if not any(k in l[2] for k in ELSE)]; miss = [(h, w, x) for w, x, h in L if not all(norm(clean(p)) in said for p in re.split(r"/+|(?<=[.?!])\s+", x) if norm(clean(p)))]
     print(f"{len(shots)} shots, {T / 60:.1f} minutes; {len(L) - len(miss)} of {len(L)} spoken paragraphs covered whole"); [print("  not yet:", h[:52], "|", w, "|", " ".join(clean(x).split())[:90]) for h, w, x in miss]
     if "pages" in sys.argv: pages(shots)

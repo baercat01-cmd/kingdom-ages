@@ -26,7 +26,7 @@ def run(m, s):
     for sd, o in ((-1, 0), (1, .5)):               # a running step: off the ground between footfalls
         p = (d / L + o) % 1
         if p < .32: u = p / .32; f.append((sd * .07, .36 - .72 * u, .05 * u * u, 40 * u * u))
-        else: u = (p - .32) / .68; f.append((sd * .07, -.36 + .72 * S.ez(u, .1, .95), .05 + .34 * math.sin(math.pi * u), 60 * (1 - u) ** 2 - 12 * u))
+        else: u = (p - .32) / .68; f.append((sd * .07, -.36 + .72 * S.ez(u, .1, .95), .05 + .20 * math.sin(math.pi * u), 60 * (1 - u) ** 2 - 12 * u))
     S.act(m, s, RUNNER, q, face=hd, lean=13, nod=-14 + 3 * math.sin(w * 2), yaw=5 * math.sin(s.t * 2.1), feet=f, bob=-.05 + .035 * math.sin(w * 2 + .6), mouth=.55 + .3 * math.sin(s.t * 9), brow=-.4, left=(loc(-.20, .16 + .20 * math.sin(w), 1.02 + .07 * math.sin(w)), .8), right=(loc(.20, .16 - .20 * math.sin(w), 1.02 - .07 * math.sin(w)), .8)); chariot(m, s, ROAD, V_, d0=9.2)
 
 
@@ -36,6 +36,6 @@ def official(m, s):                                  # he walks the edge of the 
     S.act(m, s, "young_man#72", walk=dict(path=b, v=.75), face=165, nod=20, left=(L(-.09, .32, 1.05), .5), right=(L(.06 + st, .28, 1.14), .6)); m.ball(L(-.02, .34, 1.08), A(.075, .055, .012), (.42, .24, .14), 1); P.rod(m, L(.01 + st, .33, 1.10), L(.07 + st, .27, 1.21), .004, (.12, .09, .05))
 
 
-SHOTS = [dict(id="T1-runs-ahead", light="grey", exposure=.8, cam=lambda s: ((-52 + 14.8 + V_ * s.t + 4.4, -9.9 + .3 * s.u, 1.25), (-52 + 14.8 + V_ * s.t - 1.6, -13.1, 1.2), 32), play=run, say=[("samuel", "Some will run ahead of his chariots.", .8)], secs=4),
-         dict(id="T2-the-official", light="noon", cam=lambda s: ((-25.6 + 1.2 * s.u, 32.6 - 1.2 * s.u, 1.9), (-12.0, 16.0, 1.0), 35), play=official, say=[("samuel", "He will take a tenth of your grain / and of the yield of your vineyards, / and give it to his officials and his servants.", .8)])]
+SHOTS = [dict(id="T1-runs-ahead", light="grey", exposure=.8, cam=lambda s: ((-52 + 14.8 + V_ * s.t + 4.4, -9.9 + .3 * s.u, 1.25), (-52 + 14.8 + V_ * s.t - 1.6, -13.1, 1.2), 32), play=run, over=True, at="the same young man runs ahead of a chariot", secs=4),
+         dict(id="T2-the-official", light="noon", cam=lambda s: ((-25.6 + 1.2 * s.u, 32.6 - 1.2 * s.u, 1.9), (-12.0, 16.0, 1.0), 35), play=official, over=True, at="an official walks a field", secs=6)]
 S.run("taking", SHOTS)

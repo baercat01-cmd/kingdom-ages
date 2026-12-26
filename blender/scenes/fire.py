@@ -3,6 +3,7 @@ import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(
 import stage as S, people as P, animals as N
 from people import A
 S.load("ramah_spring_v1.blend", hide=("06 •", "07 •", "08 •", "Fire tongue", "Barrel", "Belly", "Cannon", "Hoof", "Soft hobble", "Slack", "Neck", "Head", "Muzzle", "Ear", "Eye", "Tail"), ground=("Slope • al-Ram working location",), scatter=((0, 0, 14),))
+P.SPEC["father"].update(cloak=(.23, .165, .11), wrap=(.42, .36, .27))      # the farmer as he is dressed at Ramah (ramah_play.py)
 SEAT = {"ephraim": (-1.52, .43), "judah": (1.48, .35), "manasseh": (0, 1.62), "benjamin": (-1.05, 1.42), "father": (1.72, 1.72)}; F = (0, 0)
 FAR = [(-6, 2, 5), (6, 3.2, 4)]                                   # the other fires: x, y, how many men
 

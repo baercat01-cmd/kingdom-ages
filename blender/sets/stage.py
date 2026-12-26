@@ -268,7 +268,7 @@ def glow():
 
 
 def run(name, shots):
-    plan(shots); d = OUT + name + "/"; os.makedirs(d, exist_ok=True); json.dump([dict(id=q["id"], secs=round(q["_D"], 2), at=q.get("at"), say=[(w, round(a, 2), round(b, 2), x) for w, a, b, x in q["_say"]]) for q in shots], open(d + "shots.json", "w"), indent=1)
+    plan(shots); d = OUT + name + "/"; os.makedirs(d, exist_ok=True); json.dump([dict(id=q["id"], secs=round(q["_D"], 2), at=q.get("at"), over=q.get("over", False), say=[(w, round(a, 2), round(b, 2), x) for w, a, b, x in q["_say"]]) for q in shots], open(d + "shots.json", "w"), indent=1)
     if ARGS[0] == "list": [print(q["id"], round(q["_D"], 1), "s", " | ".join(f"{w}: {x}" for w, _, _, x in q["_say"])) for q in shots]; print("LIST", len(shots), "shots", round(sum(q["_D"] for q in shots)), "s, every line is in the script", flush=True); return
     slot(); t0 = time.time()
     if ARGS[0] == "check":

@@ -37,7 +37,8 @@ def line(m, s):
 
 
 def offering(m, s):
-    g = S.z(*AL); [P.rod(m, A(AL[0] + a, AL[1] - .55, .86 + .06 * j), A(AL[0] + a + .04, AL[1] + .55, .88 + .06 * j), .05) for j in range(2) for a in (-.45, -.15, .15, .45)]; S.flame(m, s, *AL, .95, 1.5, 260, "altar", logs=False); p = (-40.35, 0); w = .05 * math.sin(s.t * 1.7)
+    g = S.z(*AL); [P.rod(m, A(AL[0] + a, AL[1] - .55, .86 + .06 * j), A(AL[0] + a + .04, AL[1] + .55, .88 + .06 * j), .05) for j in range(2) for a in (-.45, -.15, .15, .45)]; [m.ball(A(AL[0] + x, AL[1] + y, z), A(*r), (.60, .55, .46), 1, n=14) for x, y, z, r in ((.02, -.02, 1.06, (.15, .33, .13)), (.03, -.40, 1.05, (.075, .12, .075)))]      # the lamb, whole, small on the wood; the fire is just taking
+    S.flame(m, s, *AL, .95, .7 + .7 * s.u, 200, "altar", logs=False); p = (-40.35, 0); w = .05 * math.sin(s.t * 1.7)
     S.act(m, s, "samuel_prime", p, face=270, nod=-20 - 4 * s.u, lean=-4, mouth=.6, left=(A(-40.62, -.46, 1.86 + w), 0., (A(0, 0, 1), A(-1, 0, 0))), right=(A(-40.62, .46, 1.88 + w), 0., (A(0, 0, 1), A(-1, 0, 0)))); crowd(m, s, 20, x0=-38.6, look=(*AL, 1.4), seed=5)
 
 
