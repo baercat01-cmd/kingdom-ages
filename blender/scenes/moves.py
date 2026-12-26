@@ -33,11 +33,13 @@ def lie(m, s, who, at, heading, side=0., flat=None, cover=None, level=None, **k)
 
 
 _dn = lambda who, s: max(0., .93 * P.spec(who)["H"] - s.at[who][4])      # how far the shoulders come down when seated (after act())
-def bag(m, s, who, full=1., side=1, col=BAG, lean=0):
-    """A cloth bag on a strap across the body, hanging at the hip."""
-    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; dn = _dn(who, s); L = lambda *v: S.local(who, v[0] * H * side, (v[1] + math.tan(math.radians(lean)) * max(0, v[2] - .5)) * H, max(.22, v[2] * H - dn), s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full
+def bag(m, s, who, full=1., side=1, col=BAG, lean=0, frm=None, q=1.):
+    """A cloth bag on a strap across the body, hanging at the hip. frm=(bag, top of the strap) and q: on its way there from somebody's hand (q=0) over the head (q=1)."""
+    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; dn = _dn(who, s); L = lambda *v: S.local(who, v[0] * H * side, (v[1] + math.tan(math.radians(lean)) * max(0, v[2] - .5)) * H, max(.22, v[2] * H - dn), s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full; u = 1.3 if P.spec(who).get("cloak") else 1.; T = [L(.115 * w * (1.08 if u > 1 else 1), .062 * u, .66), L(.02, .080 * (1.08 if u > 1 else 1), .775), L(-.085 * w, .035, .822), L(-.095 * w, -.03, .812), *((L(-.05 * w, -.100, .765), L(.03, -.112, .68), L(.125 * w, -.095, .56)) if u > 1 else (L(0, -.082, .72), L(.12 * w, -.060, .58)))]
+    if frm is not None:
+        b, t = (np.asarray(v, float) for v in frm); o = _turn(who, s, (.05, 0, 0)); b0 = b + A(0, 0, .10); up = A(0, 0, .30 * math.sin(math.pi * q)); T = [S.mix(b0 + (t - b0) * k + o * g, p, q) + up * h for p, (k, g, h) in zip(T, ((.4, 1, .2), (.75, 1, .6), (1, .3, 1), (1, -.3, 1), *(((.85, -1, .9),) if len(T) > 6 else ()), (.75, -1, .8), (.4, -1, .3)))]; c = S.mix(b, c, q)
     m.loft([c + A(0, 0, .11), c + A(0, 0, .06), c - A(0, 0, .05), c - A(0, 0, .15), c - A(0, 0, .19)], [(.10, .02), (.125, .35 * d + .012), (.14, .8 * d), (.135, d), (.08, .4 * d)], col, 1, f, 18, 4, lambda th, u: 1 + .06 * np.sin(5 * th + 8 * u))
-    P.rope(m, [c + A(0, 0, .10), L(.115 * w, .062, .66), L(.02, .080, .775), L(-.085 * w, .035, .822), L(-.095 * w, -.03, .812), L(0, -.082, .72), L(.12 * w, -.060, .58), c + A(0, 0, .10)], .009)
+    P.rope(m, [c + A(0, 0, .10), *T, c + A(0, 0, .10)], .009)
     return c
 
 

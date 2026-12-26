@@ -8,7 +8,13 @@ import bpy
 _c, _s = math.cos(math.radians(10)), math.sin(math.radians(10)); W = lambda x, y, *h: (x * _c - y * _s, -x * _s - y * _c, *h); mix = S.mix; L = lambda s, w, *v: S.local(w, *v, s)
 if __name__ == "__main__":
     HIDE = ("EP01_day", "EP01_night", "EP01_endhook", "EP01_d7", "EP02_hall", "EP02_altar", "EP02_fold", "EP02_anoint", "EP02_fork", "EP02_roof", "Donkey_standin", "Goat_standin", "Fold_thorn", "Sam_lamp")
-    S.load("ramah_high_place_and_path.blend", ground=("Ground", "Courtyard", "Street_lane") + tuple(f"Street_seg{i}" for i in range(10)) + tuple(f"Path_{i}" for i in range(9)), scatter=((*W(64, 11), 9), (*W(50, 7.8), 9), (*W(82, 20.5), 16)))
+    S.load("ramah_high_place_and_path.blend", ground=("Ground", "Courtyard", "Street_lane", "Path", "Path_to_high_place", "Path_south"), scatter=((*W(64, 11), 9), (*W(50, 7.8), 9), (*W(82, 20.5), 16)))
+    def ramp(n=24):                                  # the street and the path outside are two sheets with a step and a dark gap between them: one trodden ramp joins them
+        e = lambda v, a, b: S.ez(v, a, b); V_ = []
+        for i in range(n + 1):
+            for j in range(n + 1): x, y = 57.5 + 2.7 * i / n, 6.2 + 3.2 * j / n; X, Y = W(x, y); V_.append((X, Y, -3.955 - .085 * (x - 57.7) + .022 - .09 * (1 - e(x, 57.5, 57.9) * (1 - e(x, 59.6, 60.2)) * (1 - e(x, 59, 59.4) * (1 - e(y, 6.2, 6.9))))))
+        F = [(a, a + 1, a + n + 2, a + n + 1) for i in range(n) for j in range(n) for a in [i * (n + 1) + j]]; me = bpy.data.meshes.new("ramp"); me.from_pydata(V_, [], F); me.materials.append(bpy.data.materials["trodden"]); me.shade_smooth(); S.sc.collection.objects.link(bpy.data.objects.new("Gate ramp", me)); S._g["t"].append(S.BVHTree.FromPolygons([S.Vector(v) for v in V_], F))
+    ramp()
     for c in bpy.data.collections:
         if c.name.startswith(HIDE): [setattr(o, "hide_render", True) for o in list(c.all_objects)]
     for o in bpy.data.objects:
