@@ -2,7 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sets"))
 import stage as S, people as P, animals as N, math, numpy as np
 from people import A
-S.load("farmer_valley_v2.blend", ground=("Ground", "Ground_near", "Land"), scatter=(), looks=False); RUNNER = "young_man"
+S.load("farmer_valley_v2.blend", ground=("Ground", "Ground_near", "Land"), scatter=(), looks=False); RUNNER = "son"; P.SPEC["son"] = dict(P.SPEC["young_man"], cloth=(.40, .29, .14))      # dressed as in Ramah's yard (ramah_play.py)
 
 
 def chariot(m, s, path, v, d0=0.):

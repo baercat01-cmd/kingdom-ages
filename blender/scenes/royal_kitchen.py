@@ -2,7 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sets"))
 import stage as S, people as P, math
 from people import A
-S.load("royal_kitchen_illustration.blend", hide=("PEOPLE", "Kneader", "W2_HER", "Grinder", "Overseer", "Scribe", "Oven_woman", "Tannur0_glow"), ground=("Floor",), scatter=()); HER = "woman"
+S.load("royal_kitchen_illustration.blend", hide=("PEOPLE", "Kneader", "W2_HER", "Grinder", "Overseer", "Scribe", "Oven_woman", "Tannur0_glow"), ground=("Floor",), scatter=()); HER = "her"; P.SPEC["her"] = dict(P.SPEC["woman"], cloth=(.165, .10, .075), veil=(.40, .32, .22))      # dressed as in Ramah's yard (ramah_play.py)
 
 
 def knead(m, s, w, x, side, k):
