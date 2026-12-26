@@ -54,7 +54,7 @@ def mat(m, a, b, scale=3., bump=.5, cells=0., fine=40, peb=0):
 _dirt = dict(a=(.235, .185, .12), b=(.35, .285, .195), scale=.5, bump=1., peb=1); _plaster = dict(a=(.42, .335, .225), b=(.56, .465, .335), scale=.9, bump=.9, fine=22); _wood = dict(a=(.12, .085, .055), b=(.2, .15, .1), scale=5, bump=.8); _roof = dict(a=(.27, .22, .16), b=(.36, .30, .22), scale=1.5, bump=.8); _leaf = dict(a=(.08, .115, .045), b=(.14, .17, .085), scale=6, bump=.4)
 _stone = dict(a=(.40, .335, .25), b=(.52, .45, .35), scale=1.2, bump=1., cells=5.2); _rock = dict(a=(.30, .265, .21), b=(.47, .43, .36), scale=2., bump=1., fine=30); _straw = dict(a=(.40, .33, .17), b=(.52, .44, .25), scale=4, bump=.8, fine=90); _pot = dict(a=(.33, .19, .11), b=(.44, .26, .16), scale=5, bump=.4); _cloth = dict(a=(.20, .145, .095), b=(.30, .23, .155), scale=4, bump=.6, fine=150)
 LOOK = dict(earth=_dirt, sand=_dirt, earthcoat=_dirt, ground=_dirt, mud=_plaster, mud_plaster=_plaster, mud_plaster_fresh=dict(_plaster, a=(.34, .26, .17), b=(.45, .36, .25)), fieldstone=_stone, limestone=dict(_rock, a=(.42, .385, .32), b=(.58, .54, .46)), bedrock=_rock, rock=_rock, wood=_wood, umber=_wood, cedar=dict(_wood, a=(.22, .11, .06), b=(.32, .18, .10)), clay_roof=_roof,
-            brush=dict(_straw, a=(.24, .19, .11), b=(.36, .29, .17)), wattle=dict(_straw, a=(.26, .19, .11), b=(.38, .29, .17)), straw=_straw, grass=_straw, leaf=_leaf, leaves=_leaf, sage=_leaf, v11_leaf=_leaf, v11_trunk=_wood, pottery=_pot, dung=dict(a=(.10, .08, .05), b=(.16, .13, .08), scale=6, bump=1.), charred=dict(a=(.015, .013, .012), b=(.05, .045, .04), scale=8, bump=1.), ash=dict(a=(.18, .175, .165), b=(.32, .31, .29), scale=8, bump=.6), v11_ash=dict(a=(.18, .175, .165), b=(.32, .31, .29), scale=8, bump=.6),
+            brush=dict(_straw, a=(.24, .19, .11), b=(.36, .29, .17)), wattle=dict(_straw, a=(.26, .19, .11), b=(.38, .29, .17)), straw=_straw, grass=dict(_dirt, a=(.28, .22, .145), b=(.41, .335, .225)), leaf=_leaf, leaves=_leaf, sage=_leaf, v11_leaf=_leaf, v11_trunk=_wood, pottery=_pot, dung=dict(a=(.10, .08, .05), b=(.16, .13, .08), scale=6, bump=1.), charred=dict(a=(.015, .013, .012), b=(.05, .045, .04), scale=8, bump=1.), ash=dict(a=(.18, .175, .165), b=(.32, .31, .29), scale=8, bump=.6), v11_ash=dict(a=(.18, .175, .165), b=(.32, .31, .29), scale=8, bump=.6),
             v11_silo=_rock, v11_fold=_stone, v11_pit=_dirt, v11_lid=_rock, lichen=dict(a=(.33, .32, .24), b=(.48, .44, .33), scale=14, bump=1.), wool=_cloth, tan=_cloth, goathair=dict(_cloth, a=(.03, .025, .022), b=(.07, .06, .05)), goat=dict(_cloth, a=(.03, .025, .022), b=(.09, .07, .055)), donkey=dict(_cloth, a=(.20, .175, .15), b=(.29, .26, .225)), fresh_earth=dict(a=(.15, .105, .065), b=(.22, .16, .10), scale=5, bump=1.))
 
 
@@ -201,6 +201,7 @@ def fall(hd, deg): return Rz(-hd) @ Rx(-deg) @ Rz(hd)                 # for laid
 def prop(blend, names, to):
     """Bring a locked prop (blender/props/<blend>) into the scene as one thing called `to`; move it from play() with S.put(to, x, y, z, turn, tip)."""
     with bpy.data.libraries.load(HERE + "/../props/" + blend) as (a, b): b.objects = [n for n in a.objects if n in names]
+    assert to not in bpy.data.objects, f"the set already has something called {to}: give the prop another name"
     e = bpy.data.objects.new(to, None); sc.collection.objects.link(e)
     for o in b.objects: sc.collection.objects.link(o); o.parent = e
     return e
@@ -251,6 +252,11 @@ def frame(q, t, path, prev={}):
     for o in bpy.data.objects:
         if o.name.startswith("flame "): o.hide_render = o.get("used") != s.key
     if q.get("light", "morning") != _g.get("lit") or q.get("sun") != _g.get("sun"): light(q.get("light", "morning"), q.get("sun")); _g["lit"], _g["sun"] = q.get("light", "morning"), q.get("sun")
+    for i in range(4):      # fill=[(x, y, height, watts, softness, colour)]: light bounced from a doorway or a lamp, only in this shot
+        o = bpy.data.objects.get(f"fill {i}"); f = q.get("fill", ())[i:i + 1]
+        if f and not o: o = bpy.data.objects.new(f"fill {i}", bpy.data.lights.new(f"fill {i}", "POINT")); sc.collection.objects.link(o)
+        if o: o.hide_render = not f
+        if f: o.location = f[0][:3]; o.data.energy, o.data.shadow_soft_size, o.data.color = f[0][3:]
     e, l, mm = (q["cam"](s) if callable(q["cam"]) else q["cam"])[:3]; top = q.get("top", 9e3); cam.data.lens = mm; cam.location = (e[0], e[1], z(e[0], e[1], top) + e[2])
     cam.rotation_euler = (math.radians(90 + l[1]), 0, math.radians(-l[0])) if len(l) == 2 else (Vector((l[0], l[1], z(l[0], l[1], top) + l[2])) - cam.location).to_track_quat("-Z", "Y").to_euler()
     if "exposure" in q: sc.view_settings.exposure = q["exposure"]; _g["lit"] = None
