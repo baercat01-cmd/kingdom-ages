@@ -7,8 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 - 2026-12-25 **Is this the story you want to tell?** `seasons/season-1/ep01-prologue-read-v2.md`. On a yes: Cody records it, and the pictures for each scene are made.
-- 2026-12-25 **The whole opening in story order, now with the Bible:** `KingsData\prologue\cut\opening-in-order-v2.mp4` (phone copy beside it): the Bible is A, B, C, then 24 numbered clips with the new narration line under each; no sound on purpose (E01-84). Cody already kept 2 and 9. Answer with the letters or numbers to redo, if any. Separate clips: `KingsData\shots\for-cody\`.
-- 2026-12-25 **New narration recording:** Cody reads `seasons/season-1/ep01-prologue-read-v2.md` once the pictures are settled. Until then the clips can't be timed to the voice.
+- 2026-12-25 **Short opening or long one?** Cody, on the 3-minute version: "everything is pretty chopped and doesn't really make sense… I don't want to lose people before the real story even starts." Watch `KingsData\prologue\cut\opening-short-v1.mp4` (66 s, Cody's own Dec 20 voice, no music yet): the promise, the well at Beersheba, black for the thousand years, old Samuel, the same well. Answer: use the short one, or not. If yes, no new narration recording is needed, and the Jacob-to-Gideon clips are kept for flashbacks or a separate backstory video. No more opening clips are made until then. Long version: `opening-in-order-v2.mp4`.
 
 ## Answered and older items
 

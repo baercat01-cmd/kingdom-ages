@@ -1,11 +1,11 @@
 # Opening v2, the Bible (E01-52, E01-84).
 id = "P01-ink"
-version = 1
+version = 2
 seconds = 10
 takes = 1
 constant = "The picture then changes slowly and completely, from a printed page to real open country."
-never = "New words or letters forming, a map with labels, splashes, blood, people, buildings, roads with edges, cars, a sudden cut."
-physics = "Ink is wet, thin and glossy and soaks slightly into the paper as it runs. The paper bends slowly with real thickness. The change from paper to land is gradual and calm."
+never = "Thick, raised, glossy or tar-like ink, New words or letters forming, a map with labels, splashes, blood, people, buildings, roads with edges, cars, a sudden cut."
+physics = "The ink is watery and thin as a pen stroke, always flat and soaked into the paper, never raised, thick or shiny. The paper bends slowly with real thickness. The change from paper to land is gradual and calm."
 look = "A real live-action film. The paper is real paper under window light; the land at the end is a real wide landscape at early morning."
 sound = "Close, natural sound: Paper creaking, a wet trickle, then open wind over grass. No words. No music."
 
@@ -21,17 +21,17 @@ move = "One slow, continuous move: it sinks toward the page, then tilts up and g
 [[beats]]
 from = 0
 to = 3
-action = "The printed letters go wet. Their black ink loosens and runs together across the paper into one thin winding line."
+action = "The printed letters stay flat and gently come loose, like fine strands of brown-black ink washing across the paper. They thin out, drift together and join into one fine pen line that winds away up the page. The rest of the page is left clean."
 
 [[beats]]
 from = 3
 to = 6
-action = "The line runs away across the cream paper like a road. The paper swells and folds into pale hills on both sides of it."
+action = "The fine pen line runs on across the cream paper like a road drawn on a map. The paper swells and folds into pale hills on both sides of it."
 
 [[beats]]
 from = 6
 to = 10
-action = "The paper hills become real: dry grass, olive trees, stones and long morning light. The ink line is now a real dusty footpath winding away through the wide empty hills to the horizon."
+action = "The paper hills become real: dry straw-coloured grass, pale limestone, a few olive trees, soft hazy morning light. The pen line fades from ink to dust and is now a real narrow footpath winding away through the wide empty hills to the horizon."
 
 [checks]
 set = "the page of P01, then open Canaan hills, no Blender set."
