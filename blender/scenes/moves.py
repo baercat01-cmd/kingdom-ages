@@ -33,9 +33,9 @@ def lie(m, s, who, at, heading, side=0., flat=None, cover=None, level=None, **k)
 
 
 _dn = lambda who, s: max(0., .93 * P.spec(who)["H"] - s.at[who][4])      # how far the shoulders come down when seated (after act())
-def bag(m, s, who, full=1., side=1, col=BAG):
+def bag(m, s, who, full=1., side=1, col=BAG, lean=0):
     """A cloth bag on a strap across the body, hanging at the hip."""
-    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; dn = _dn(who, s); L = lambda *v: S.local(who, v[0] * H * side, v[1] * H, max(.22, v[2] * H - dn), s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full
+    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; dn = _dn(who, s); L = lambda *v: S.local(who, v[0] * H * side, (v[1] + math.tan(math.radians(lean)) * max(0, v[2] - .5)) * H, max(.22, v[2] * H - dn), s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full
     m.loft([c + A(0, 0, .11), c + A(0, 0, .06), c - A(0, 0, .05), c - A(0, 0, .15), c - A(0, 0, .19)], [(.10, .02), (.125, .35 * d + .012), (.14, .8 * d), (.135, d), (.08, .4 * d)], col, 1, f, 18, 4, lambda th, u: 1 + .06 * np.sin(5 * th + 8 * u))
     P.rope(m, [c + A(0, 0, .10), L(.115 * w, .062, .66), L(.02, .080, .775), L(-.085 * w, .035, .822), L(-.095 * w, -.03, .812), L(0, -.082, .72), L(.12 * w, -.060, .58), c + A(0, 0, .10)], .009)
     return c

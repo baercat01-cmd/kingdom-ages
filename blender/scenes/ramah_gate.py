@@ -16,7 +16,7 @@ if __name__ == "__main__":
 P.SPEC["saul"]["cloak"] = V.MANTLE
 CAM = lambda e, l, mm: (W(*e), W(*l), mm)
 IN, ASIDE, MORE, SV = (57.0, 7.75), (57.05, 8.22), (57.2, 8.52), (58.5, 8.25); STOP1, STOP2 = (52.9, 7.65), (55.95, 7.85)
-def two(m, s, at, face=STOP1, look="samuel", sv=SV, **k): S.act(m, s, "saul", W(*at), face=W(*face) if isinstance(face, tuple) else face, look=W(*look) if isinstance(look, tuple) else look, **k); V.scratch(m); V.bag(m, s, "saul", 0., side=-1); servant(m, s, sv)
+def two(m, s, at, face=STOP1, look="samuel", sv=SV, **k): S.act(m, s, "saul", W(*at), face=W(*face) if isinstance(face, tuple) else face, look=W(*look) if isinstance(look, tuple) else look, **k); V.scratch(m); V.bag(m, s, "saul", 0., side=-1, lean=k.get("lean", 0)); servant(m, s, sv)
 def servant(m, s, at, **k):
     V.place(s, "servant", W(*at), W(50, 7.8)); h = L(s, "servant", .23, .24, 1.05); k.setdefault("right", (h, .85, None)) if "walk" not in k else None; S.act(m, s, "servant", W(*at), face=W(50, 7.8), **{**dict(look="samuel"), **k}); V.skin(m, s, "servant"); V.staff(m, s, "servant", h if "walk" not in k else L(s, "servant", .16, .08, .76), top=.42)
 def samuel(m, s, at, face=IN, look="saul", walk=None, **k):

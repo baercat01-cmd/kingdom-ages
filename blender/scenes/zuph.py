@@ -10,9 +10,9 @@ mix, ez = S.mix, S.ez; L = lambda s, w, *v: S.local(w, *v, s)
 
 def dress():
     """Daylight shows what dusk hid: the solid crowns become leaves in the same places, and the rise gets its outcrops."""
-    st = next(o.data.materials[0] for o in bpy.data.objects if o.type == "MESH" and o.name.startswith("Limestone outcrop") and o.data.materials and "sage" not in o.data.materials[0].name)
+    st = next(o.data for o in bpy.data.objects if o.type == "MESH" and o.name.startswith("Limestone outcrop") and o.data.materials and o.data.materials[0].name == "rock")
     for o in bpy.data.objects:
-        if o.type == "MESH" and o.name.startswith("Limestone outcrop") and "sage" in o.data.materials[0].name: o.data.materials[0] = st      # stone, not leaves
+        if o.type == "MESH" and o.name.startswith("Limestone outcrop") and "sage" in o.data.materials[0].name: o.data = st      # stone, not leaves; swap the mesh, because the olives share the old one
     q = np.random.default_rng(4); S.LOOK["leaf"] and None
     for o in [o for o in bpy.data.objects if o.type == "MESH" and o.data.materials and o.data.materials[0] and o.data.materials[0].name.split(".")[0] in ("sage", "leaves", "leaf") and (o.name.startswith(("Canopy", "Crown", "Tree", "Olive")) or max(o.dimensions) > 1.2) and "outcrop" not in o.name]:
         d = np.array(o.dimensions) / 2; near = math.hypot(o.matrix_world.translation.x, o.matrix_world.translation.y) < 60; k = int((2600 if near else 900) * min(3., d[0] * d[1])); u = q.normal(size=(k, 3)); u /= np.linalg.norm(u, axis=1)[:, None]; c = np.mean([o.matrix_world @ S.Vector(b) for b in o.bound_box], axis=0); lump = 1 + .22 * np.sin(u @ A(5.1, 2.3, 3.7) + 1.3 * len(o.name)); p = c + u * d * (q.uniform(.15, 1, (k, 1)) ** .4) * lump[:, None]
