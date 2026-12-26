@@ -2,7 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sets"))
 import stage as S, people as P, math
 from people import A
-S.load("shiloh_by_the_gate.blend", hide=("Eli_body", "Eli_head", "Eli_thigh", "Eli_shin", "Eli_staff", "S_runner", "Runner", "Townswoman"), ground=("Tell_and_slope", "Road"), scatter=((-2, -9, 13), (0, -24, 12)))
+S.load("shiloh_by_the_gate.blend", hide=("Eli_body", "Eli_head", "Eli_thigh", "Eli_shin", "Eli_staff", "S_runner", "Runner", "Townswoman", "Road", "Seat_flat"), ground=("Tell_and_slope",), scatter=((-2, -9, 13), (0, -24, 12)))
 E_ = (-3.2, -7.0)
 
 
@@ -29,7 +29,7 @@ def g3(m, s): eli(m, s, turn=-14 * s.ease(.8, 1.8)); runner(m, s, (-1.75, -8.35)
 def g4(m, s): eli(m, s, tip=82 * s.ease(1.9, 2.75) ** 1.6); runner(m, s, (-1.75, -8.35), face="eli", look="eli", lean=14 - 10 * s.ease(1.9, 2.3), mouth=.6 * abs(math.sin(s.t * 6)) * (s.t < 1.8)); mourners(m, s)
 
 
-SHOTS = [dict(id="G1-eli-from-behind", light="late", cam=lambda s: ((-4.5, -4.5, 1.85 + .1 * s.u), (-1.9, -14, .9), 35), play=g1, say=[("manasseh (telling it)", "We heard afterwards / how their father Eli / took the news.", .8)], secs=4.5),
+SHOTS = [dict(id="G1-eli-from-behind", light="late", cam=lambda s: ((-4.0, -5.25, 1.55 + .1 * s.u), (-1.9, -14, .9), 28), play=g1, say=[("manasseh (telling it)", "We heard afterwards / how their father Eli / took the news.", .8)], secs=4.5),
          dict(id="G2-runner", light="late", cam=((1.9, -15.4, .95), (.1, -28, .8), 50), play=g2, secs=3),
          dict(id="G3-eli-listening", light="late", cam=lambda s: ((-1.5, -9.6, 1.25), (-3.2, -7.0, 1.16), 78 + 8 * s.u), play=g3, secs=4),
          dict(id="G4-he-falls", light="late", cam=((-9.4, -12.6, 1.5), (-2.4, -6.6, .85), 40), play=g4, secs=3)]
