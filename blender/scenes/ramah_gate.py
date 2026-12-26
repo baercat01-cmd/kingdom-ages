@@ -13,17 +13,18 @@ if __name__ == "__main__":
         if c.name.startswith(HIDE): [setattr(o, "hide_render", True) for o in list(c.all_objects)]
     for o in bpy.data.objects:
         if o.name.startswith(HIDE): o.hide_render = True
+P.SPEC["saul"]["cloak"] = V.MANTLE
 CAM = lambda e, l, mm: (W(*e), W(*l), mm)
 IN, ASIDE, MORE, SV = (57.0, 7.75), (57.05, 8.22), (57.2, 8.52), (58.5, 8.25); STOP1, STOP2 = (52.9, 7.65), (55.95, 7.85)
-def two(m, s, at, face=STOP1, look="samuel", sv=SV, **k): S.act(m, s, "saul", W(*at), face=W(*face) if isinstance(face, tuple) else face, look=W(*look) if isinstance(look, tuple) else look, **k); V.bag(m, s, "saul", 0., side=-1); servant(m, s, sv)
+def two(m, s, at, face=STOP1, look="samuel", sv=SV, **k): S.act(m, s, "saul", W(*at), face=W(*face) if isinstance(face, tuple) else face, look=W(*look) if isinstance(look, tuple) else look, **k); V.scratch(m); V.bag(m, s, "saul", 0., side=-1); servant(m, s, sv)
 def servant(m, s, at, **k):
     V.place(s, "servant", W(*at), W(50, 7.8)); h = L(s, "servant", .23, .24, 1.05); k.setdefault("right", (h, .85, None)) if "walk" not in k else None; S.act(m, s, "servant", W(*at), face=W(50, 7.8), **{**dict(look="samuel"), **k}); V.skin(m, s, "servant"); V.staff(m, s, "servant", h if "walk" not in k else L(s, "servant", .16, .08, .76), top=.42)
 def samuel(m, s, at, face=IN, look="saul", walk=None, **k):
     if walk: S.act(m, s, "samuel", W(*at), face=W(*face), look=look, walk=walk, **k); mv = 0
     else: V.place(s, "samuel", W(*at), W(*face)); h = L(s, "samuel", .25, .28, 1.08); S.act(m, s, "samuel", W(*at), face=W(*face), look=look, right=(h, .85, None), **k)
     V.staff(m, s, "samuel", L(s, "samuel", .15, .08, .78) if walk and s.t < .1 + sum(math.dist(a, b) for a, b in zip(walk["path"], walk["path"][1:])) / walk["v"] + walk.get("t0", 0) else L(s, "samuel", .25, .28, 1.08), top=.55)
-def t1(m, s): S.act(m, s, "saul", W(*IN), face=W(50, 7.8), look=W(40, 7.8, 1.4), walk=dict(path=[W(63.0, 11.2), W(59.6, 8.0), W(*IN)], v=1.35)); V.bag(m, s, "saul", 0., side=-1); servant(m, s, SV, look=W(40, 7.8, 1.4), walk=dict(path=[W(64.4, 12.3), W(60.6, 8.8), W(*SV)], v=1.35))
-def t2(m, s): two(m, s, IN); samuel(m, s, (47, 7.7), look=W(52, 7.8, 0) if s.t < 2 else "saul", walk=dict(path=[W(42.6, 7.7), W(52.9, 7.65)], v=1.05))
+def t1(m, s): S.act(m, s, "saul", W(*IN), face=W(50, 7.8), look=W(40, 7.8, 1.4), walk=dict(path=[W(63.0, 11.2), W(59.6, 8.0), W(*IN)], v=1.35)); V.scratch(m); V.bag(m, s, "saul", 0., side=-1); servant(m, s, SV, look=W(40, 7.8, 1.4), walk=dict(path=[W(64.4, 12.3), W(60.6, 8.8), W(*SV)], v=1.35))
+def t2(m, s): two(m, s, IN); samuel(m, s, (52.9, 7.65), look=W(52, 7.8, 0) if s.t < 2 else "saul", walk=dict(path=[W(48.3, 7.7), W(52.9, 7.65)], v=1.05))
 def t3(m, s): q = s.ease(1.0, 3.2); a = W(*IN); samuel(m, s, STOP1, look=(a[0], a[1], .25 + 1.60 * q), nod=-3 * q, brow=.35 * q); two(m, s, IN)
 def t4(m, s):                                        # an old man in a narrow gate: Saul makes room, without thinking about it
     q = s.ease(.9, 1.7); at = tuple(mix(IN, ASIDE, q)); st = math.sin(math.pi * q); two(m, s, at, face=tuple(mix((50, 7.75), (53.5, 5.2), q)), look="samuel" if s.t < 1.9 or s.t > 2.7 else W(54, 8, 0), nod=7 * q, feet=[(-.09 - .10 * st, .0, .05 * st, 0), (.09, .02, 0, 0)], sv=tuple(mix(SV, (58.6, 8.55), q))); samuel(m, s, STOP1)

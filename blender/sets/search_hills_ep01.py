@@ -72,6 +72,7 @@ for j in range(150):
     if math.hypot(x - bedx(0), y) > 1.3 or s < .07: T.clone([q.choice(rk)], BED + x, y, s, -.2 * s)
 T.prints("Bed_hoofprints", [(BED + bedx(0) + .16 * (-1) ** i + .22 * (i // 14) + q.gauss(0, .04), 1.7 - .21 * (i % 14) + q.gauss(0, .03), q.gauss(.1, .2)) for i in range(28)], dz=.032)
 TH = (BED + 2.25, -.55); T.thorns("Bed_thorn", TH[0] - .55, TH[0] + .55, TH[1] - .7, TH[1] + .7, land(*TH) + .15, 1.5, 46); T.thorns("Bed_thorn_low", TH[0] - .7, TH[0] + .4, TH[1] - .6, TH[1] + .6, land(*TH) - .05, .9, 34)
+TW = (BED - 1.12, 2.1); T.thorns("Bed_thorn_west", TW[0] - .4, TW[0] + .36, TW[1] - .4, TW[1] + .4, land(*TW) + .1, 1.3, 44)      # the one that catches Saul
 # ---------------------------------------------------------------- Shalim: bare high ground and a table of rock; the hillside: a rock at their backs
 T.rock("Table_rock", SHA, -.6, (1.5, .95, .62), 61, .95, -.10); T.rock("Table_rock2", SHA + 2.0, -1.6, (1.0, .9, .9), 62, .9, -.2); T.clone(oak, SHA - 9.5, -8.5, 1.35, -.1)
 T.rock("Back_rock", HIL + .1, -1.75, (1.9, 1.0, 1.15), 71, .95, -.2); T.rock("Back_rock2", HIL - 2.4, -1.3, (1.1, .9, .7), 72, .9, -.2)

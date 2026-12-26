@@ -12,6 +12,7 @@ P.SPEC.update(jonathan=mk("jonathan", H=1.82, iris=_amber), saul=mk("saul", iris
               girl1=mk("maiden", H=1.56, cloth=(.47, .30, .17)), girl2=mk("woman", H=1.58, veil=None, style="tied", cloth=(.30, .235, .165), hem=.08), girl3=mk("maiden", H=1.44, cloth=(.52, .46, .34), wide=.84))
 _d = lambda a, b, **k: dict(dict(a=a, b=b, scale=4, bump=.4), **k)
 S.LOOK.update(ash=_d((.15, .132, .108), (.25, .22, .18), scale=8), olive=_d((.12, .14, .085), (.21, .23, .155)), scrub=_d((.12, .135, .07), (.22, .22, .13)), trodden=_d((.30, .245, .17), (.40, .34, .25), scale=.8, bump=1., peb=1), twig=_d((.16, .12, .075), (.27, .21, .14)), rope=_d((.17, .125, .075), (.24, .18, .11)), green=_d((.17, .19, .075), (.29, .28, .13)), damp=_d((.115, .085, .055), (.17, .13, .085), bump=1.), oven=_d((.09, .06, .042), (.30, .21, .14), scale=2.5, bump=1.), water=_d((.012, .015, .016), (.018, .022, .022), bump=.05), rough=_d((.25, .22, .175), (.42, .38, .315), scale=1.1, bump=1., fine=18))
+MANTLE = (.215, .175, .13)            # Saul's grey-brown wool mantle, worn from the dawn he leaves; his blanket at night
 BAG, CLOTH, LEATHER = (.23, .155, .095), (.50, .43, .32), (.13, .08, .05)
 
 
@@ -42,6 +43,15 @@ def bag(m, s, who, full=1., side=1, col=BAG):
 
 def skin(m, s, who, side=-1):      # seated: it lies on the ground beside them
     H = P.spec(who)["H"]; down = _dn(who, s) > .2; c = S.local(who, side * (.24 if down else .155) * H, (.10 if down else -.03) * H, .14 if down else .47 * H, s); m.loft([c + A(0, 0, .16), c + A(0, 0, .12), c + A(0, 0, .02), c - A(0, 0, .10), c - A(0, 0, .15)], [.018, .03, .068, .06, .02], (.055, .038, .028), 1, (1, 0, 0), 14, 4); P.rope(m, [c + A(0, 0, .15), c + A(.05, .05, .10), c + A(.10, .06, -.04), c + A(.08, .10, -.125), c + A(.02, .12, -.125)] if down else [c + A(0, 0, .15), S.local(who, side * .10 * H, .02 * H, .83 * H, s), S.local(who, side * .10 * H, -.045 * H, .81 * H, s), c + A(0, 0, .15)], .007)   # goatskin water bag
+
+
+_ik, IK = P.ik, []
+def _keep(*a): r = _ik(*a); IK.append(r); del IK[:-2]; return r
+P.ik = _keep                                          # the last two are always the elbows and wrists of whoever was drawn last
+def scratch(m):                                       # the thorn's marks along the left forearm of the person just drawn (Saul, from the stream bed on)
+    el, wr = IK[0]; u = unit(wr - el); o = unit(A(0, 0, 1) - u * u[2]); v = np.cross(u, o); r = float(np.linalg.norm(wr - el)) / .152 * .0225
+    for a, b, t in ((.30, .72, .5), (.38, .80, .9), (.52, .74, 1.25)):
+        for g in (1, -1): n = o * math.cos(t) + v * g * math.sin(t); p, q = el + (wr - el) * a + n * r, el + (wr - el) * b + n * r * .86; m.loft([p, (p + q) / 2 + n * r * .06, q], [.0008, .0022, .0008], (.30, .035, .028), 1, n, 5, 2)
 
 
 def staff(m, s, who, hand, tip=None, top=.55): h = np.asarray(hand, float); e = h - A(0, 0, h[2] - s.at[who][2]) if tip is None else np.asarray(tip, float); u = unit(h - e); P.rod(m, e, h + u * top, .014)

@@ -7,7 +7,7 @@ from people import A, unit
 import bpy
 S.load("gibeah_kish_compound.blend", hide=("SCALE_figures", "BLOCK_", "SCALE_", "Water_jar_door", "Water_jar_juglet", "Tannur_loaves"), ground=("Ground", "Ground_hill", "Ground_land"), scatter=())
 _c, _s = math.cos(math.radians(30)), math.sin(math.radians(30)); W = lambda x, y, *h: (x * _c + y * _s, x * _s - y * _c, *h); CAM = lambda e, l, mm: (W(*e), W(*l), mm)
-HINGE = bpy.data.objects["Pen_gate_hinge"]; OVEN, GATEK, GATES = (12.5, 18.0), (7.0, 16.85), (8.05, 16.95)
+HINGE = bpy.data.objects["Pen_gate_hinge"]; OVEN, GATEK, GATES = (12.5, 18.0), (7.0, 16.85), (6.78, 17.43)
 ez = S.ez; mix = S.mix; L = lambda s, w, *v: S.local(w, *v, s)
 def swing(s, a=-14, amp=0.): HINGE.rotation_euler.z = math.radians(a + amp * math.sin(s.t * 1.9) * math.exp(-s.t * .12))
 def loaves(m, c, k=3):
@@ -47,7 +47,7 @@ def s6(m, s):                                        # over the hurdle, one long
         q = ez(u, a, b); fy = y0 + (y1 - y0) * q; F.append((sx, -(fy - y), .93 * math.sin(math.pi * min(1, max(0, (u - a) / (b - a)))) ** .75, -8 * math.sin(math.pi * q)))
     V.place(s, "saul", W(x, y), hd); S.act(m, s, "saul", W(x, y), face=hd, look=W(6.2, 13.4, 0), feet=F, bob=.05 * math.sin(math.pi * u) - .02, lean=10 * math.sin(math.pi * u), right=(A(*W(7.68, 15.68), 1.56), .5, (V._turn("saul", s, (0, .9, -.3)), A(0, 0, -1))) if .05 < u < .82 else None)
 def s7(m, s): swing(s); q = s.ease(1.2, 3.0); crouch(m, s, mix((5.9, 14.7, 0), (7.6, 18.2, 0), q).tolist() if 0 else tuple(mix((6.2, 14.7, 0), (7.6, 18.6, 0), q)), nod=4, point=s.ease(.3, 1.0) * (1 - q)); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul")
-def s8(m, s): swing(s); crouch(m, s, (6.7, 15.0, 0)); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul")
+def s8(m, s): swing(s); crouch(m, s, (6.95, 15.9, .1) if s.t < 2.4 else "kish"); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul")
 def s9(m, s): swing(s); crouch(m, s, "kish"); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul", brow=-.6)
 def s10(m, s): swing(s); q = s.ease(.1, .7); crouch(m, s, "kish" if q > .5 else (6.7, 15.0, 0), nod=2); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul")
 def s11(m, s): swing(s); crouch(m, s, "kish"); kish(m, s, at=(7.55, 16.95), face=(6.8, 14), look="saul" if s.t < 2.4 else (4, 12, .3), brow=-.5)
@@ -63,7 +63,7 @@ def eat(m, s, who, a=.4, b=1.2, side=1, bread=1, **k):
     V.place(s, who, W(*SEAT[who]), W(*MID)); h = mouthful(s, who, a, b, side); near = s.ease(b, b + .4) * (1 - s.ease(b + 2.2, b + 2.8)); up = s.ease(a, a + .5) * (1 - s.ease(b, b + .6)); k["right" if side > 0 else "left"] = (h, .7, (V._turn(who, s, (-side * .25, -.15 * up + .5 * (1 - up), .9 * up + .2)), V._turn(who, s, (-side * .5, -.8, 0)))); k.setdefault("mouth", .20 * near * max(0, math.sin(s.t * 6.3)) if not s.on(who) else .5 + .4 * math.sin(s.t * 15)); down(m, s, who, **k); bread and V.loaf(m, h + V._turn(who, s, (-side * .02, .05 - .06 * up, .05 + .05 * up)), .05, .5)
 def board(m, s, merab=1, lit=1):                      # what is on the ground between them
     V.mat(m, W(11.5, 21.4), W(11.0, 18.5), .95); V.mat(m, W(14.1, 21.2), W(13.9, 18.4), .95, (.38, .30, .17)); V.mat(m, W(12.0, 21.3), W(13.5, 21.3), .8); V.cloth(m, A(*W(12.55, 19.9), .012), .42, (.42, .35, .25), .012); P.bowl(m, A(*W(12.75, 20.05), .03), .17, full=(.17, .10, .045)); loaves(m, W(12.35, 19.65, .05), 3); P.bowl(m, A(*W(12.95, 19.55), .02), .10, full=(.10, .12, .04)); P.jar(m, A(*W(14.65, 19.15), .0), s=.9)
-    if lit: oven(m, s); lamp(m, s); m.ball(A(*W(12.62, 20.42), .05), A(.16, .13, .11), (.34, .30, .24), 1, n=9); P.bowl(m, A(*W(12.62, 20.42), .155), .06); S.flame(m, s, *W(12.62, 20.42), h=.19, size=.09, power=26, name="meal lamp")
+    if lit: oven(m, s); lamp(m, s); m.ball(A(*W(12.62, 20.38), .05), A(.16, .13, .11), (.34, .30, .24), 1, n=9); P.bowl(m, A(*W(12.62, 20.38), .155), .06); S.flame(m, s, *W(12.62, 20.38), h=.19, size=.09, power=19, name="meal lamp")
     if merab: V.lie(m, s, "merab", W(13.45, 18.95), S.toward(W(13.45, 18.95), W(14.45, 18.5)), side=24, level=.17, cover=(.33, .24, .16)); 
 def aloud(s, who, a, b): return .55 * s.ease(a, a + .25) * (1 - s.ease(b, b + .5)) * (.6 + .4 * math.sin(s.t * 13 + len(who)))     # laughing
 def family(m, s, skip=(), laugh=None, look={}, merab=1, **over):
@@ -80,7 +80,7 @@ def family(m, s, skip=(), laugh=None, look={}, merab=1, **over):
     if "ahinoam" not in skip: V.place(s, "ahinoam", W(*SEAT["ahinoam"]), W(*MID)); down(m, s, "ahinoam", look=lk("ahinoam", "merab"), lean=2, left=(L(s, "ahinoam", -.10, .36, .30), .15, (V._turn("ahinoam", s, (.6, .7, -.2)), A(0, 0, -1))), **{"mouth": aloud(s, "a", *laugh) * .5, **over.get("ahinoam", {})} if laugh else over.get("ahinoam", {}))
     if "saul" not in skip: eat(m, s, "saul", *over.get("saul_eats", (.8, 1.5)), look=lk("saul", tuple(MID) + (.4,)), **({"mouth": aloud(s, "s", *laugh)} if laugh else {}), **over.get("saul", {}))
 def n1(m, s):
-    q = s.ease(.5, 3.4); family(m, s, skip=("ahinoam",), laugh=(.1, 2.2), merab=1, look=dict(saul="ahinoam")); down(m, s, "kish"); V.place(s, "ahinoam", W(13.95, 18.55), W(*MID)); H = 1.65
+    q = s.ease(.5, 3.4); family(m, s, skip=("ahinoam",), laugh=(.1, 2.2), merab=0, look=dict(saul="ahinoam")); V.lie(m, s, "merab", W(13.45, 18.95), S.toward(W(13.45, 18.95), W(14.45, 18.5)), side=24, level=.17 + .53 * (1 - q), cover=(.33, .24, .16)); down(m, s, "kish"); V.place(s, "ahinoam", W(13.95, 18.55), W(*MID)); H = 1.65
     S.act(m, s, "ahinoam", W(13.95, 18.55), face=W(*MID), look="merab", sit=.60 - .53 * q, lean=24 * math.sin(math.pi * min(1, q * .9 + .1)) + 3, feet=[tuple(mix((-.12, .16, 0, 0), (.10, .30, 0, 14), ez(q, .55, 1))), tuple(mix((.14, .20, 0, 0), (-.11, .25, 0, 14), ez(q, .55, 1)))], left=(L(s, "ahinoam", -.05, .30, .72 - .42 * q), .1, None), right=(A(*W(14.35, 18.35), .10 + .52 * (1 - q)), .1, None))
 def n2(m, s): family(m, s, skip=("saul", "ahinoam", "servant"), laugh=(0, 1.6), look=dict(jonathan="abinadab" if s.t > 1.8 else (12.0, 20.5, .4))); down(m, s, "kish", look="abinadab")
 def n3(m, s):
@@ -97,12 +97,12 @@ def n11(m, s): swing(s); family(m, s, look=dict(saul="kish", jonathan="saul" if 
 
 # ================================================================ night: the pen gate
 HILLS = (-60, 24, 1.0)
-def p1(m, s): swing(s); oven(m, s, 45); lamp(m, s); board(m, s, 0, 0); kish(m, s, face=(1.0, 14.6), look=HILLS, mouth=.18 * max(0, math.sin(s.t * 7) * math.sin(s.t * 2.3)), nod=5); saul(m, s, GATES, (1.5, 15.2), look="kish" if s.t < 3.2 else HILLS, walk=dict(path=path((11.6, 19.9), (9.2, 18.4), GATES), v=1.1), lean=8 * s.ease(3.6, 4.5), twist=6 * s.ease(3.6, 4.5))
+def p1(m, s): swing(s); family(m, s, skip=("saul",)); kish(m, s, face=(1.0, 14.6), look=HILLS, mouth=.18 * max(0, math.sin(s.t * 7) * math.sin(s.t * 2.3)), nod=5); saul(m, s, GATES, (1.0, 15.3), look="kish" if s.t < 3.2 else HILLS, walk=dict(path=path((11.4, 20.0), (8.9, 18.7), GATES), v=1.1), lean=8 * s.ease(3.6, 4.5), twist=6 * s.ease(3.6, 4.5))
 def beside(m, s, hand=1., talk=0, **k):
-    swing(s); oven(m, s, 60); lamp(m, s); kish(m, s, face=(1.0, 14.6), look=k.pop("klook", HILLS), nod=4, mouth=.16 * max(0, math.sin(s.t * 7) * math.sin(s.t * 2.3)) * (s.t < 1.4) * talk); V.place(s, "saul", W(*GATES), W(1.5, 15.2)); sh = L(s, "kish", .16, -.06, 1.44)      # his left hand lies on the old man's shoulder: Kish stands at his left
-    sh = L(s, "kish", .17, -.02, 1.43); a = mix(L(s, "saul", -.24, .10, .92), sh, hand); S.act(m, s, "saul", W(*GATES), face=W(1.5, 15.2), look=k.pop("slook", "kish"), lean=10 * k.pop("bend", 1.), left=(a, .1, (V._turn("saul", s, (-.75, .5, -.25)), A(0, 0, -1)) if hand > .6 else None), **k)
+    swing(s); family(m, s, skip=("saul",)); kish(m, s, face=(1.0, 14.6), look=k.pop("klook", HILLS), nod=4, mouth=.16 * max(0, math.sin(s.t * 7) * math.sin(s.t * 2.3)) * (s.t < 1.4) * talk); V.place(s, "saul", W(*GATES), W(1.0, 15.3))      # side by side: Kish stands at his right hand, and the hand lies on the near shoulder
+    sh = L(s, "kish", -.15, -.03, 1.46); a = mix(L(s, "saul", .24, .10, .92), sh, hand); S.act(m, s, "saul", W(*GATES), face=W(1.0, 15.3), look=k.pop("slook", "kish"), lean=10 * k.pop("bend", 1.), right=(a, .1, (V._turn("saul", s, (.75, .5, -.25)), A(0, 0, -1)) if hand > .6 else None), **k)
 def p2(m, s): beside(m, s, s.ease(1.2, 2.0), 1)
-def p3(m, s): b = 1 - s.ease(.6, 1.6); board(m, s, 0, 0); beside(m, s, 1 - .0 * b, 0, bend=.4 + .6 * b, slook="kish" if s.t < 1.4 else W(*HILLS))
+def p3(m, s): b = 1 - s.ease(.6, 1.6); beside(m, s, 1 - .0 * b, 0, bend=.4 + .6 * b, slook="kish" if s.t < 1.4 else W(*HILLS))
 
 # ================================================================ dawn, Day 1
 SA, JO, AH, SV = (13.75, 20.05), (14.55, 18.55), (13.45, 17.35), (14.45, 17.95); JARP = (13.42, 19.52)
@@ -143,13 +143,13 @@ def d9(m, s):                                        # a loaf off the inner wall
         ahin(m, s, face=face, look=(*OVEN, .8) if s.t < 1.4 else None, nod=18 if s.t >= 1.4 else 6, lean=20 * lv, left=(lap + A(0, 0, -.03), .1, (V._turn("ahinoam", s, (.7, .6, 0)), A(0, 0, 1))), right=(hh, .5, None)); servant(m, s, SV, "ahinoam" and AH, look="ahinoam")
     else:
         c = mix(L(s, "ahinoam", .02, .34, .95), gb, give); f = V._turn("ahinoam", s, (0, 1, 0)); m.loft([c + A(0, 0, .12), c + A(0, 0, .06), c - A(0, 0, .06), c - A(0, 0, .16), c - A(0, 0, .20)], [(.09, .02), (.125, .06), (.14, .09), (.13, .09), (.08, .04)], V.BAG, 1, V._turn("ahinoam", s, (1, 0, 0)), 18, 4); m.ball(c + V._turn("ahinoam", s, (.105, .0, 0)) - A(0, 0, .155), A(.028, .04, .026), (.10, .068, .045), 1, n=8)      # the darned corner
-        ahin(m, s, face=SV, look="servant", left=(c + V._turn("ahinoam", s, (-.12, 0, 0)) + A(0, 0, .08), .7, None), right=(c + V._turn("ahinoam", s, (.12, 0, 0)) + A(0, 0, .08), .7, None)); V.place(s, "servant", W(*SV), W(*AH)); servant(m, s, SV, AH, look="ahinoam", left=(mix(L(s, "servant", -.24, .1, .8), c + A(0, 0, .13), s.ease(3.8, 4.5)), .5, None))
+        ahin(m, s, face=SV, look="servant", left=(c + V._turn("ahinoam", s, (-.12, 0, 0)) + A(0, 0, .08), .7, None), right=(mix(c + A(0, 0, .36 - .28 * s.ease(2.95, 3.4)), c + V._turn("ahinoam", s, (.12, 0, 0)) + A(0, 0, .08), s.ease(3.4, 3.6)), .7, None)); s.t < 3.42 and m.ball(c + A(0, 0, .28 - .28 * s.ease(2.95, 3.4)), A(.10, .06, .075), V.CLOTH, 1); V.place(s, "servant", W(*SV), W(*AH)); servant(m, s, SV, AH, look="ahinoam", left=(mix(L(s, "servant", -.24, .1, .8), c + A(0, 0, .13), s.ease(3.8, 4.5)), .5, None))
     saul(m, s, (12.9, 20.5), AH, look="ahinoam")
 def given(m, s, **k): V.place(s, "ahinoam", W(*AH), W(*SV)); servant(m, s, SV, AH, look="ahinoam", bagged=1, **k)
 def d10(m, s): fire(m, s); given(m, s); q = s.ease(3.4, 3.8) * (1 - s.ease(4.8, 5.3)); a = mix(L(s, "ahinoam", .05, .24, .98), L(s, "servant", .20, .16, .86), q); ahin(m, s, face=SV, look="servant", nod=10 * q, right=(a, .5, None), left=(L(s, "ahinoam", -.02, .24, .92), .1, None), brow=.4); saul(m, s, (12.6, 19.9), AH, look="ahinoam", brow=.3)
 def d11(m, s):                                       # Merab: a fistful of tunic, up over his head, a shriek, and back to her mother
     fire(m, s); at = (14.0, 19.6); t = s.t; up = s.ease(1.6, 2.3) * (1 - s.ease(3.3, 3.9)); grab = s.ease(.9, 1.3); give = s.ease(3.6, 4.3); face = tuple(mix((13.3, 18.5), (13.2, 18.3), give)); hd = S.toward(W(*at), W(*face)); V.place(s, "saul", W(*at), hd); scoop = s.ease(1.1, 1.7); dn = s.ease(.7, 1.1) * (1 - s.ease(1.3, 1.9))
-    lv = mix(0, .72, scoop) + 1.26 * up - .10 * give; fwd = mix(.30, .42, scoop) - .20 * up + .12 * give; c = L(s, "saul", .02, fwd, 0); V.place(s, "merab", c[:2], hd + 180, lv); back = hd + 180; sd = P.Rz(-hd) @ A(1, 0, 0); hz = A(c[0], c[1], lv + .55)
+    lv = mix(0, .72, scoop) + .86 * up - .10 * give; fwd = mix(.30, .42, scoop) - .20 * up + .12 * give; c = L(s, "saul", .02, fwd, 0); V.place(s, "merab", c[:2], hd + 180, lv); back = hd + 180; sd = P.Rz(-hd) @ A(1, 0, 0); hz = A(c[0], c[1], lv + .55)
     hang = [(-.07, .05 + .03 * math.sin(t * 9), -.02, 24), (.07, -.03 + .04 * math.sin(t * 9 + 2), .03, 30)]; m_ = dict(feet=hang, mouth=.95 * s.ease(2.1, 2.4) * (1 - s.ease(3.4, 3.8)) + .1) if scoop > .1 else dict(left=(L(s, "saul", -.04, .13, .62), .8, None), right=(L(s, "saul", .06, .12, .60), .8, None)); arms = {} if scoop < .3 else dict(left=(hz + sd * (.26 + .10 * up) + A(0, 0, .10 + .22 * up), .1, None), right=(hz - sd * (.26 + .10 * up) + A(0, 0, .10 + .22 * up), .1, None))
     S.act(m, s, "merab", tuple(c[:2]), face=back, look="saul", level=lv, lean=14 * up, **m_, **arms); hold = grab * (t < 4.6); S.act(m, s, "saul", W(*at), face=hd, look="merab" if t > .6 else "ahinoam", lean=44 * dn - 5 * up, bob=-.22 * dn, mouth=.35 * up, brow=.4, left=(mix(L(s, "saul", -.26, .1, .92), hz - sd * .085, hold), .25, (sd * .5 + V._turn("saul", s, (0, .8, 0)), sd) if hold > .5 else None), right=(mix(L(s, "saul", .26, .1, .92), hz + sd * .085, hold), .25, (-sd * .5 + V._turn("saul", s, (0, .8, 0)), -sd) if hold > .5 else None))
     aw = (13.25, 18.62); V.place(s, "ahinoam", W(*aw), W(*at)); g = s.ease(3.5, 4.3); ahin(m, s, aw, at, look="merab", left=(mix(L(s, "ahinoam", -.12, .26, .95), hz + sd * .10 - A(0, 0, .12), g), .2, None), right=(mix(L(s, "ahinoam", .12, .26, .95), hz - sd * .10 - A(0, 0, .12), g), .2, None), mouth=.12 * up); servant(m, s, (15.5, 18.7), at, look="merab", bagged=1); jon(m, s, (15.3, 20.9), at, look="merab", jar=1)
@@ -172,27 +172,31 @@ def k1(m, s):                                        # Jonathan, a full jar in b
 def k2(m, s):
     lamp(m, s); oven(m, s); P.jar(m, A(*W(13.62, 18.32), 0), P.Rz(-60), 1.2); q = s.ease(.6, 1.0) * (1 - s.ease(3.0, 3.8)); r = s.ease(3.6, 4.4); hd = S.toward(W(*AH), W(*mix(OVEN, (17.5, 25), q * .55))); V.place(s, "ahinoam", W(*AH), hd); o = A(*W(12.72, 17.88), .84 - .06 * r); ahin(m, s, face=tuple(mix(OVEN, (17.5, 25), q * .55)), look=(18.6, 27.5, 1.4) if q > .4 else (*OVEN, .75), brow=.7 * q, lean=5 + 13 * r, right=(o + A(0, 0, .10 * (1 - r)), .5, None), left=(L(s, "ahinoam", -.02, .24, .90), .1, None))
     V.loaf(m, o + A(0, 0, .02), .13, tilt=(math.sin(r * 2.6), .1, math.cos(r * 2.6)))
-    jon(m, s, (15.3, 18.9), (18.4, 26), look=(18.6, 27.5, 1.3) if q > .3 else "ahinoam")
+    S.act(m, s, "jonathan", W(15.3, 18.9), face=W(18.4, 26), look=W(18.6, 27.5, 1.3) if q > .3 else "ahinoam")
 
 
-Q = lambda id, light, cam, play, secs=0, say=(), **k: dict(id=id, light=light, cam=cam if callable(cam) else CAM(*cam), play=play, secs=secs, say=list(say), **k)
-DK, NT, DN = dict(exposure=2.15), dict(exposure=1.9, sun=228), dict(sun=78, exposure=.95)
+def Q(id, light, cam, play, secs=0, say=(), **k):
+    def p(m, s): P.SPEC["saul"]["cloak"] = V.MANTLE if id.startswith("32b") else None; play(m, s)      # he puts his mantle on to leave
+    return dict(id=id, light=light, cam=cam if callable(cam) else CAM(*cam), play=p, secs=secs, say=list(say), **k)
+
+
+DK, NT, DN = dict(exposure=2.9), dict(exposure=2.1, sun=228), dict(sun=78, exposure=.95)
 SHOTS = [  # ids: scene of the shot list, then the order
     Q("32-01", "dusk", ((2.6, 25.0, 1.75), (10.2, 15.6, 1.75), 24), s1, 5, **DK), Q("32-02", "dusk", ((6.55, 11.4, .85), (6.95, 16.2, .92), 34), s2, 4, **DK),
     Q("32-03", "dusk", ((6.0, 13.6, 1.42), (6.95, 16.85, 1.50), 48), s3, 0, [("kish", "Saul!", 1.2)], wait=1.6, **DK), Q("32-04", "dusk", ((14.5, 20.1, 1.57), (14.0, 16.2, 1.45), 32), s4, 4.6, **DK),
-    Q("32-05", "dusk", ((3.4, 20.7, 1.60), (7.9, 17.0, 1.30), 35), s5, 5.6, **DK), Q("32-06", "dusk", ((3.7, 12.7, 1.25), (6.9, 15.35, 1.00), 30), s6, 3.4, **DK), Q("32-07", "dusk", ((7.42, 15.75, 1.45), (6.5, 14.15, .38), 30), s7, 3.6, **DK),
-    Q("32-08", "dusk", ((7.2, 15.9, 1.35), (6.45, 14.0, .90), 45), s8, 0, [("saul", "Was the grey one first?", .8)], **DK), Q("32-09", "dusk", ((6.3, 14.9, 1.15), (7.52, 16.95, 1.45), 48), s9, 0, [("kish", "Does it matter?", .8)], **DK),
-    Q("32-10", "dusk", ((7.2, 15.9, 1.35), (6.45, 14.0, .90), 45), s10, 0, [("saul", "She always comes back for the barley.", .9)], **DK), Q("32-11", "dusk", ((6.3, 14.9, 1.15), (7.52, 16.95, 1.45), 48), s11, 0, [("kish", "She has eaten it.", 1.2)], **DK), Q("32-12", "dusk", ((9.6, 19.7, 1.68), (6.0, 15.5, 1.55), 34), s12, 4.2, **DK),
-    Q("32a-01", "night", ((16.2, 23.4, 1.55), (12.7, 19.2, .80), 30), n1, 5, **NT), Q("32a-02", "night", ((13.55, 19.05, .95), (11.4, 20.2, .55), 32), n2, 3.6, **NT), Q("32a-03", "night", ((9.9, 18.5, 1.40), (12.9, 20.6, .80), 30), n3, 4.8, **NT),
+    Q("32-05", "dusk", ((3.4, 20.7, 1.60), (7.9, 17.0, 1.30), 35), s5, 5.6, **DK), Q("32-06", "dusk", ((3.7, 12.7, 1.25), (6.9, 15.35, 1.00), 30), s6, 3.4, **DK), Q("32-07", "dusk", ((7.5, 15.95, 1.50), (6.5, 14.15, .55), 28), s7, 3.6, **DK),
+    Q("32-08", "dusk", ((7.15, 15.95, 1.08), (6.45, 14.0, .92), 42), s8, 0, [("saul", "Was the grey one first?", .8)], **DK), Q("32-09", "dusk", ((6.3, 14.9, 1.15), (7.52, 16.95, 1.45), 48), s9, 0, [("kish", "Does it matter?", .8)], **DK),
+    Q("32-10", "dusk", ((7.15, 15.95, 1.08), (6.45, 14.0, .92), 42), s10, 0, [("saul", "She always comes back for the barley.", .9)], **DK), Q("32-11", "dusk", ((6.3, 14.9, 1.15), (7.52, 16.95, 1.45), 48), s11, 0, [("kish", "She has eaten it.", 1.2)], **DK), Q("32-12", "dusk", ((9.6, 19.7, 1.68), (6.0, 15.5, 1.55), 34), s12, 4.2, **DK),
+    Q("32a-01", "night", ((8.5, 22.0, 1.65), (13.0, 19.6, .72), 30), n1, 5, **NT), Q("32a-02", "night", ((13.55, 19.05, .95), (11.4, 20.2, .55), 32), n2, 3.6, **NT), Q("32a-03", "night", ((9.9, 18.5, 1.40), (12.9, 20.6, .80), 30), n3, 4.8, **NT),
     Q("32a-04", "night", ((12.15, 20.25, .80), (13.8, 18.8, .60), 42), n4, 0, [("ahinoam", "Shall I take your supper to the gate?", .9)], **NT), Q("32a-05", "night", ((13.1, 20.6, 1.10), (9.4, 19.4, 1.25), 38), n5, 2.6, **NT), Q("32a-06", "night", ((12.5, 19.1, .85), (14.25, 19.95, .84), 45), n6, 2.8, **NT),
-    Q("32a-07", "night", ((9.0, 19.0, 1.50), (7.1, 16.95, 1.52), 50), n7, 0, [("kish", "Half of Israel is on the road to Ramah. / By noon those tracks will be trampled.", .7)], light2=1, **dict(NT, exposure=2.5)), Q("32a-08", "night", ((13.3, 19.5, .92), (11.9, 21.0, .78), 45), n8, 0, [("jonathan", "I can be ready before it is light.", .5)], **NT),
+    Q("32a-07", "night", ((9.0, 19.0, 1.50), (7.1, 16.95, 1.52), 50), n7, 0, [("kish", "Half of Israel is on the road to Ramah. / By noon those tracks will be trampled.", .7)], **dict(NT, exposure=3.0, sun=165)), Q("32a-08", "night", ((13.3, 19.5, .92), (11.9, 21.0, .78), 45), n8, 0, [("jonathan", "I can be ready before it is light.", .5)], **NT),
     Q("32a-09", "night", ((12.5, 19.1, .85), (14.25, 19.95, .86), 45), n9, 0, [("saul", "Your grandfather will want you here.", .5)], **NT), Q("32a-10", "night", ((13.3, 19.5, .92), (11.9, 21.0, .78), 45), n8, 0, [("jonathan", "He will want you here.", .6)], **NT), Q("32a-11", "night", ((15.55, 21.05, 1.20), (9.6, 18.2, .95), 34), n11, 3.8, **NT),
-    Q("32a-12", "night", ((9.9, 21.0, 1.60), (6.6, 16.2, 1.60), 36), p1, 5.4, **dict(NT, exposure=2.4)), Q("32a-13", "night", ((6.72, 14.1, 1.52), (7.5, 16.9, 1.58), 40), p2, 0, [("saul", "Come and sit, my father. / We can look for them at first light.", 1.0)], wait=2.2, **dict(NT, exposure=2.6)), Q("32a-14", "night", ((2.3, 20.4, 1.60), (8.2, 17.0, 1.35), 35), p3, 4, **dict(NT, exposure=2.4)),
+    Q("32a-12", "night", ((2.9, 19.4, 1.55), (8.4, 17.6, 1.35), 34), p1, 5.4, **dict(NT, exposure=2.4)), Q("32a-13", "night", ((4.3, 17.55, 1.50), (6.9, 17.12, 1.56), 38), p2, 0, [("saul", "Come and sit, my father. / We can look for them at first light.", 1.0)], wait=2.2, **dict(NT, exposure=2.6)), Q("32a-14", "night", ((2.3, 20.4, 1.60), (8.2, 17.0, 1.35), 35), p3, 4, **dict(NT, exposure=2.4)),
     Q("32b-01", "dawn", ((2.0, 20.9, 1.60), (7.5, 16.6, 1.35), 38), d1, 4, **DN), Q("32b-02", "dawn", ((8.45, 20.1, 1.62), (7.55, 17.1, 1.46), 45), d2, 0, [("kish", "Take one of the servants with you. / Get up, / and go look for the donkeys.", .8)], **DN), Q("32b-03", "dawn", ((9.0, 21.9, 1.35), (11.25, 20.6, 1.22), 48), d3b, 3.8, **DN),
     Q("32b-04", "dawn", ((15.9, 21.6, 1.55), (13.95, 16.9, 1.25), 32), d4, 4, **DN), Q("32b-05", "dawn", ((15.35, 18.95, 1.62), (13.75, 20.05, 1.74), 48), d5, 0, [("saul", "Who will help your grandfather?", .4)], **DN), Q("32b-06", "dawn", ((12.75, 19.55, 1.62), (14.55, 18.55, 1.60), 46), d6, 0, [("jonathan", "He has servants.", .4)], **DN),
     Q("32b-07", "dawn", ((15.35, 18.95, 1.62), (13.75, 20.05, 1.74), 48), d5, 0, [("saul", "He has you.", .9)], **DN), Q("32b-08", "dawn", ((16.3, 21.2, 1.50), (13.9, 19.1, 1.08), 34), d8, 4.4, **DN), Q("32b-09", "dawn", ((11.0, 19.9, 1.45), (13.4, 17.7, 1.02), 38), d9, 5.2, **DN),
     Q("32b-10", "dawn", ((15.0, 18.9, 1.55), (13.45, 17.35, 1.42), 48), d10, 0, [("ahinoam", "Three loaves. / Two days.", 1.5), ("ahinoam", "You divide them.", 1.0)], **DN), Q("32b-11", "dawn", ((10.6, 21.6, 1.50), (13.7, 19.1, 1.52), 25), d11, 5, **DN), Q("32b-12", "dawn", ((12.55, 19.05, 1.62), (14.3, 19.9, 1.78), 45), d12, 0, [("saul", "We will be home by tomorrow night.", .7)], **DN),
-    Q("32b-13", "dawn", ((12.7, 16.9, 1.60), (17.6, 24.5, 1.15), 28), d13, 4.6, **DN), Q("32b-14", "dawn", ((13.4, 19.6, 1.55), (7.4, 16.7, 1.20), 50), d14, 3, **DN),
+    Q("32b-13", "dawn", ((12.7, 16.9, 1.60), (17.6, 24.5, 1.15), 28), d13, 5.8, **DN), Q("32b-14", "dawn", ((13.4, 19.6, 1.55), (7.4, 16.7, 1.20), 50), d14, 3, **DN),
     Q("32c-01", "night", ((12.0, 21.7, 1.45), (13.65, 18.2, .92), 36), k1, 4.2, **NT), Q("32c-02", "night", ((11.35, 19.75, 1.40), (13.4, 17.5, 1.30), 44), k2, 5, **NT)]
 for q in SHOTS: q["at"] = q.get("at") or {'32-01': 'Gibeah. The same evening.', '32a-01': 'Laughter here too, for a different reason', '32a-12': 'Kish at the gate in the dark', '32b-01': 'Gibeah. Dawn.', '32c-01': 'Jonathan brings the water jar, full'}.get(q["id"])      # where the silent openings belong in the script (episode.py)
 if __name__ == "__main__": S.run("gibeah", SHOTS)

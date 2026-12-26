@@ -8,7 +8,7 @@ X = 0.; W = lambda x, y, *h: (x + X, -y, *h); mix, ez = S.mix, S.ez; L = lambda 
 EPH, HOL, BED, SHA, HIL, BEN = 0, 500, 1000, 1500, 2000, 2500
 if __name__ == "__main__": S.load("search_hills_ep01.blend", ground=("Ground_far",) + tuple(f"Ground_mid{i}" for i in range(6)) + tuple(f"Ground_{i}" for i in range(6)), scatter=((0, -2, 26), (500, 0, 9), (1000, 0, 18), (1500, -2, 22), (2000, -3, 18), (2500, -6, 18)))
 p_ = lambda q: W(*q) if isinstance(q, tuple) else q
-def act(m, s, who, at, face=None, look=None, **k): S.act(m, s, who, W(*at), face=p_(face) if face is not None else 0., look=p_(look), **k)
+def act(m, s, who, at, face=None, look=None, **k): S.act(m, s, who, W(*at), face=p_(face) if face is not None else 0., look=p_(look), **k); who == "saul" and X >= SHA and V.scratch(m)      # the scratch stays
 def set_(s, who, at, face): V.place(s, who, W(*at), p_(face) if isinstance(face, tuple) else S.toward(W(*at), s.before.get(face, W(0, 0))[:2]) if isinstance(face, str) else face)
 def staffed(m, s, h, top=.42): V.staff(m, s, "servant", h, top=top)
 pathx = lambda y: 1.3 * math.sin(y / 11.); road = lambda a, b, dx=0: [W(pathx(y) + dx, y) for y in np.linspace(a, b, 8)]
@@ -17,7 +17,7 @@ pathx = lambda y: 1.3 * math.sin(y / 11.); road = lambda a, b, dx=0: [W(pathx(y)
 # ================================================================ the hills of Ephraim, Day 1
 def servant(m, s, at, face=None, look=None, bagged=1, stick=1, **k):
     if "walk" not in k and stick: set_(s, "servant", at, face); h = L(s, "servant", .25, .27, 1.05); k.setdefault("right", (h, .85, None))
-    act(m, s, "servant", at, face, look, **k); V.skin(m, s, "servant"); bagged and V.bag(m, s, "servant", full=.8 if bagged is 1 else bagged)
+    act(m, s, "servant", at, face, look, **k); V.skin(m, s, "servant"); bagged and V.bag(m, s, "servant", full=.8 if bagged == 1 else bagged)
     if stick: staffed(m, s, h if "walk" not in k else L(s, "servant", .15, .06 + 0, .76))
 def e1(m, s): act(m, s, "saul", (pathx(17), 17), (0, 0), (2, -40, 14), walk=dict(path=road(27.5, 14), v=1.25)); servant(m, s, (1, 19), (0, 0), (0, 0, 0), walk=dict(path=road(30, 17, .5), v=1.2))
 def e2(m, s):                                        # noon in the shade of an olive: the servant divides the first loaf
@@ -54,10 +54,10 @@ def h2(m, s): c = lapof(s); r = s.ease(.1, .55) * (1 - s.ease(1.1, 1.8)); b = s.
 def h3(m, s):                                        # he tears one and holds out the larger piece; Saul looks at the two, gives it back, and takes the smaller
     c = lapof(s) + A(0, 0, .12); u = lambda *v: V._turn("servant", s, v); t = s.ease(.5, 1.); g = s.ease(1.2, 1.9); x = s.ease(3.0, 3.8); y = s.ease(3.8, 4.5); mid = (L(s, "saul", .10, .34, .52) + L(s, "servant", -.10, .34, .52)) / 2; big, small = c + u(-.03 - .06 * t, .03, 0), c + u(.03 + .06 * t, .03, 0); big1 = mix(big, mid + A(0, -.03, 0), g); sm1 = mix(small, mid + A(.10, -.10, -.03), ez(s.t, 2.6, 3.1)); sa = L(s, "saul", .06, .30, .46)
     big2 = mix(big1, c + u(-.06, .02, -.02), y); sm2 = mix(sm1, sa, y); rs = mix(L(s, "saul", .10, .34, .34), big1 + A(-.04, 0, 0), s.ease(1.4, 2.0)); rs = mix(rs, sm1 + A(-.04, 0, 0), x) if s.t < 3.8 else sm2
-    hollow(m, s, dict(look=(.0, -.7, .5) if s.t < 4.1 else "servant", nod=4, right=(rs, .6, None)), dict(look="saul" if s.t > 1.1 else None, nod=18 if s.t <= 1.1 else 2, left=(big2 + A(.02, 0, -.02), .6, None), right=(sm1 + A(.03, 0, 0) if s.t < 3.8 else mix(sm1, L(s, "servant", .14, .30, .36), y), .6, None))); V.loaf(m, big2 + A(0, 0, .03), .125, .60, (.1, .5, .8), 2.6); V.loaf(m, sm2 + A(0, 0, .03), .125, .40, (.1, .5, .8), .2)
+    hollow(m, s, dict(look=(.0, -.7, .5) if s.t < 4.1 else "servant", nod=4, right=(rs, .6, None)), dict(look="saul" if s.t > 1.1 else None, nod=18 if s.t <= 1.1 else 2, left=(big2 + A(.02, 0, -.02), .6, None), right=(sm1 + A(.03, 0, 0) if s.t < 3.8 else mix(sm1, L(s, "servant", .14, .30, .36), y), .6, None)), 1); V.loaf(m, big2 + A(0, 0, .03), .125, .60, (.1, .5, .8), 2.6); V.loaf(m, sm2 + A(0, 0, .03), .125, .40, (.1, .5, .8), .2)
 def eatb(s, w, a=.5): h = mix(L(s, w, .08, .30, .36), L(s, w, .03, .17, .50 * P.spec(w)["H"]), s.ease(a, a + .4) * (1 - s.ease(a + .7, a + 1.2))); return h
-def h4(m, s): lapof(s); b = eatb(s, "saul", .3); h = L(s, "servant", .06, .28, .40); hollow(m, s, dict(look="servant", right=(b, .6, None)), dict(look=(.1, 0, .05), nod=14, right=(h, .6, None), left=(L(s, "servant", -.08, .28, .38), .5, None))); V.loaf(m, b + A(0, 0, .04), .125, .4, (.1, .5, .8)); V.loaf(m, h + A(0, 0, .04), .125, .5, (.1, .5, .8), 2.6)
-def h5(m, s): lapof(s); b = L(s, "saul", .06, .30, .38); f = s.ease(.3, .8) * (1 - s.ease(1.9, 2.6)); hollow(m, s, dict(look="servant" if s.t < 1.6 else (0, 0, .1), right=(b, .6, None), mouth=.55 * f * (.6 + .4 * math.sin(s.t * 14)), brow=.35, nod=-6 * f, lean=6 + 2 * math.sin(s.t * 14) * f), dict(look=(.1, 0, .05), nod=14)); V.loaf(m, b + A(0, 0, .04), .125, .3, (.1, .5, .8))
+def h4(m, s): lapof(s); b = eatb(s, "saul", .3); h = L(s, "servant", .06, .28, .40); hollow(m, s, dict(look="servant", right=(b, .6, None)), dict(look=(.1, 0, .05), nod=14, right=(h, .6, None), left=(L(s, "servant", -.08, .28, .38), .5, None)), 1); V.loaf(m, b + A(0, 0, .04), .125, .4, (.1, .5, .8)); V.loaf(m, h + A(0, 0, .04), .125, .5, (.1, .5, .8), 2.6)
+def h5(m, s): lapof(s); b = L(s, "saul", .06, .30, .38); f = s.ease(.3, .8) * (1 - s.ease(1.9, 2.6)); hollow(m, s, dict(look="servant" if s.t < 1.6 else (0, 0, .1), right=(b, .6, None), mouth=.55 * f * (.6 + .4 * math.sin(s.t * 14)), brow=.35, nod=-6 * f, lean=6 + 2 * math.sin(s.t * 14) * f), dict(look=(.1, 0, .05), nod=14), 1); V.loaf(m, b + A(0, 0, .04), .125, .3, (.1, .5, .8))
 def mend(m, s, saul={}, up=0):                        # foot drawn up, both hands at the strap
     lapof(s); ft = [(-.15, .36, 0, 8), (.06, .24, .0, 0)]; a = L(s, "servant", .02, .30, .12 + .01 * math.sin(s.t * 6)); b = L(s, "servant", .12, .31, .12 + .015 * math.sin(s.t * 6 + 2)); hollow(m, s, saul, dict(feet=ft, look=None if not up else "saul", nod=27 if not up else 6, lean=20, left=(a, .75, None), right=(b, .75, None)), cloth=0); P.rope(m, [a, (a + b) / 2 - A(0, 0, .03), b], .004)
 def h6(m, s): mend(m, s, dict(look="servant" if s.t > 1.8 else (0, 0, .2)))
@@ -65,19 +65,21 @@ def h7(m, s): mend(m, s, dict(look="servant", brow=.5, nod=2))
 def h8(m, s): mend(m, s, dict(look="servant"), up=s.t > s.said(0) + 2.6)
 def h9(m, s): k = (4 - 3 * s.u, 9, 1.0); mend(m, s, dict(look=k if s.t > .5 else (0, 0, .2), nod=-4), 0); 
 def h10(m, s):
-    S.flame(m, s, *W(0, 0), .0, .30, 20, "hollow"); mv = V.lie(m, s, "saul", W(-1.35, -1.75), 180 - 8, cover=(.27, .21, .15), blink=max(0, 1 - abs((s.t % 2.9) - 1.4) / .1), hands=[(A(-.10, .155, 1.22), .3, (A(.9, .1, .3), A(0, -1, 0))), (A(.10, .15, 1.14), .3, (A(-.9, .1, .2), A(0, -1, 0)))]); V.lie(m, s, "servant", W(1.25, -1.35), 180 + 10, side=48, cover=(.30, .245, .17), blink=1., feet=[(-.05, .06, 0, 24), (.06, .16, 0, 18)])
+    P.SPEC["saul"]["cloak"] = None                    # it is his blanket
+    S.flame(m, s, *W(0, 0), .0, .30, 20, "hollow"); mv = V.lie(m, s, "saul", W(-1.35, -1.75), 180 - 8, cover=V.MANTLE, blink=max(0, 1 - abs((s.t % 2.9) - 1.4) / .1), hands=[(A(-.10, .155, 1.22), .3, (A(.9, .1, .3), A(0, -1, 0))), (A(.10, .15, 1.14), .3, (A(-.9, .1, .2), A(0, -1, 0)))]); V.lie(m, s, "servant", W(1.25, -1.35), 180 + 10, side=48, cover=(.30, .245, .17), blink=1., feet=[(-.05, .06, 0, 24), (.06, .16, 0, 18)])
 
 # ================================================================ the stream bed, Day 2, under Samuel's words
-KN = (-.42, .75)
+KN, SB = (-.42, .75), (-.2, 2.7)
 def kneel(m, s, look=(.1, -.2, 0), q=1.):
     set_(s, "servant", KN, (.15, -.4)); h = L(s, "servant", .17, .42, .05); act(m, s, "servant", KN, (.15, -.4), look, sit=.27, lean=22, feet=[(-.13, .33, 0, 0), (.12, -.26, .055, 52)], right=(mix(L(s, "servant", .16, .40, .30), h, q), .1, (V._turn("servant", s, (0, .6, -.8)), A(0, 0, -1))), left=(L(s, "servant", -.16, .32, .50), .3, None)); V.skin(m, s, "servant"); V.bag(m, s, "servant", .35)
 def raw(m, s, r=.12, f=-.26): c = L(s, "servant", r, f, .055) + V._turn("servant", s, (0, -.057, .066)); m.ball(c, A(.013, .006, .012), (.24, .055, .04), 1, n=9)
-def b1(m, s): kneel(m, s, (.15 - .1 * s.u, -.3 - 2.4 * s.u, 0), 1 - .6 * s.ease(1.8, 2.8)); raw(m, s); act(m, s, "saul", (-.75, 2.65), (-.3, .4), (.1, -.3, 0) if s.t < 1.8 else (-.55, 1.1, .08), nod=3)
-def b2(m, s): kneel(m, s, (.1, -1.2, 0)); raw(m, s); act(m, s, "saul", (-.75, 2.65), (-.3, .4), (-.55, 1.1, .08))
-def b3(m, s):                                        # Saul lifts the bag off him; the thorn has his left forearm
-    a, b = (.62, .30), (.98, -.78); set_(s, "servant", a, b); set_(s, "saul", b, a); q = s.ease(.1, .8); lift = s.ease(.8, 1.7); on = s.ease(1.9, 2.8); st = L(s, "servant", .13, .06, 1.33); hip = L(s, "servant", .27, .04, .78); mine = L(s, "saul", .30, .10, 1.02)
-    top = mix(mix(st, L(s, "saul", -.34, .30, 1.42), lift), L(s, "saul", .12, .04, 1.62), on); bg = mix(mix(hip, L(s, "saul", -.24, .32, .98), lift), mine, on); act(m, s, "servant", a, b, "saul" if s.t > .5 else (.7, -1, .1), right=(L(s, "servant", .24, .16, .80), .2, None), nod=2); V.skin(m, s, "servant")
-    jerk = math.exp(-((s.t - 1.35) / .16) ** 2); act(m, s, "saul", b, a, (1.75, -.65, 1.1) if 1.25 < s.t < 1.9 else "servant", left=(mix(L(s, "saul", -.24, .15, .95), top + A(0, 0, -.03), q * (1 - on)) + V._turn("saul", s, (.06 * jerk, 0, .03 * jerk)), .7, None), right=(mix(L(s, "saul", .24, .12, .95), top + A(0, 0, -.12), s.ease(1.6, 2.2)), .6, None), brow=-.5 * jerk)
+def b1(m, s): kneel(m, s, (.15 - .1 * s.u, -.3 - 2.4 * s.u, 0), 1 - .6 * s.ease(1.8, 2.8)); raw(m, s); act(m, s, "saul", SB, (-.3, .4), (.1, -.3, 0) if s.t < 1.8 else (-.55, 1.1, .08), nod=3)
+def b2(m, s): kneel(m, s, (.1, -1.2, 0)); raw(m, s); act(m, s, "saul", SB, (-.3, .4), (-.55, 1.1, .08))
+def b3(m, s):                                        # the servant gets up and turns; Saul steps in and lifts the bag off him; the thorn beside him has his left forearm
+    a, b = (-.30, .86), (-.14, 2.02); up, w = s.ease(0, .7), s.ease(0, .7); at = tuple(mix(SB, b, w)); h0, h1 = S.toward(W(*a), W(.15, -.4)), S.toward(W(*a), W(*b)); hd = h0 + ((h1 - h0 + 180) % 360 - 180) * s.ease(.15, 1.); set_(s, "servant", a, hd); set_(s, "saul", at, a); t = s.t - .6; q = S.ez(t, .1, .8); lift = S.ez(t, .8, 1.7); on = S.ez(t, 1.9, 2.8); lo = A(0, 0, -.48 * (1 - up)); st = L(s, "servant", .13, .06, 1.33) + lo; hip = L(s, "servant", .27, .04, .78) + lo; mine = L(s, "saul", .30, .10, 1.02)
+    top = mix(mix(st, L(s, "saul", -.34, .30, 1.42), lift), L(s, "saul", .12, .04, 1.62), on); bg = mix(mix(hip, L(s, "saul", -.24, .32, .98), lift), mine, on); f = [tuple(mix(p, r, up)) for p, r in (((-.13, .33, 0, 0), (-.105, 0, 0, 0)), ((.12, -.26, .055, 52), (.105, .03, 0, 0)))]
+    act(m, s, "servant", a, hd, "saul" if s.t > .8 else None, feet=f, lean=22 * (1 - up), right=(L(s, "servant", .24, .16, .80) + lo * .6, .2, None), nod=2, **({} if up > .99 else dict(sit=.27 + .455 * up))); V.skin(m, s, "servant")
+    jerk = math.exp(-((t - 1.35) / .16) ** 2); act(m, s, "saul", at, a, (-1.0, 1.95, 1.1) if 1.25 < t < 1.9 else "servant", feet=S.steps(.69 * w, .5, .07, .06) if .02 < w < .98 else None, left=(mix(L(s, "saul", -.24, .15, .95), top + A(0, 0, -.03), q * (1 - on)) + V._turn("saul", s, (.07 * jerk, 0, .03 * jerk)), .7, None), right=(mix(L(s, "saul", .24, .12, .95), top + A(0, 0, -.12), S.ez(t, 1.6, 2.2)), .6, None), brow=-.5 * jerk); t > 1.35 and V.scratch(m)
     m.loft([bg + A(0, 0, .11), bg + A(0, 0, .06), bg - A(0, 0, .05), bg - A(0, 0, .15), bg - A(0, 0, .19)], [(.10, .02), (.12, .03), (.135, .045), (.13, .055), (.08, .025)], V.BAG, 1, (0, 1, 0), 18, 4); P.rope(m, [bg + A(0, .05, .10), (bg + top) / 2 + A(.04, .04, .06), top, (bg + top) / 2 + A(-.04, -.04, .06), bg + A(0, -.05, .10)], .009)
 
 # ================================================================ Shalim, Day 2; the hillside, Night 2
@@ -94,7 +96,7 @@ NS, NV = (-.55, -.62), (.50, -.60)
 def night(m, s, saul={}, sv={}): f = [(-.13, .40, 0, 8), (.15, .32, 0, 12)]; k = dict(sit=.10, lean=3, feet=f); set_(s, "servant", NV, (.4, 6)); set_(s, "saul", NS, (-.9, 60)); act(m, s, "saul", NS, (-.9, 60), **{**k, "look": (-8, 400, -20), **saul}); act(m, s, "servant", NV, (.4, 6), **{**k, "look": (0, 9, .2), **sv}); c = L(s, "saul", -.34, .02, .05); m.loft([c + A(0, 0, .16), c + A(0, 0, .11), c + A(0, 0, .04), c], [(.05, .02), (.12, .05), (.15, .08), (.13, .07)], V.BAG, 1, (0, 1, 0), 18, 4)
 def n1(m, s):
     set_(s, "servant", NV, (.4, 6)); c = L(s, "servant", .02, .32, .50); sh = .018 * math.sin(s.t * 19) * (s.t < 1.4); e = s.ease(1.9, 2.5) * (1 - s.ease(3.0, 3.5)); p = L(s, "servant", .02, .31, .37); k = s.ease(1.4, 1.9); top = mix(c + A(0, 0, .12 + sh), L(s, "servant", -.16, .30, .32), k); pal = mix(p, L(s, "servant", .02, .16, .80), e); m.loft([top, top - A(0, 0, .09), top - A(0, 0, .19)], [(.03, .012), (.055, .02), (.09, .012)], V.CLOTH, 1, V._turn("servant", s, (1, 0, 0)), 16, 4)
-    night(m, s, {}, dict(look=None, nod=18 * (1 - e), left=(top, .8, None), right=(pal, .15, (V._turn("servant", s, (-.6, .6, .1 + .6 * e)), A(0, 0, 1))), mouth=.3 * e)); [m.ball(pal + A(.01 * math.cos(i * 2.2), .01 * math.sin(i * 2.2), .02), .005, (.46, .32, .17), 1, n=5) for i in range(5) if s.t > .5 and e < .9]
+    night(m, s, {}, dict(look=None, nod=18 * (1 - e), left=(top, .8, None), right=(pal, .15, (V._turn("servant", s, (-.6, .6, .1 + .6 * e)), A(0, 0, 1))), mouth=.3 * e)); [m.ball(pal + A(.01 * math.cos(i * 2.2), .01 * math.sin(i * 2.2), .02), .005, (.46, .32, .17), 1, n=5) for i in range(5) if .5 < s.t < 2.45]
 def n2(m, s): night(m, s, dict(nod=-1, brow=.2), dict(look=(0, 3, .05), nod=8))
 
 # ================================================================ Benjamin, first light, Day 3
@@ -106,7 +108,7 @@ def f2(m, s): fold(m, s, "saul" if s.t > 1.7 else None); act(m, s, "saul", (.55,
 
 
 def Q(id, ox, light, cam, play, secs=0, say=(), **k):
-    def p(m, s): global X; X = ox; play(m, s)
+    def p(m, s): global X; X = ox; P.SPEC["saul"]["cloak"] = V.MANTLE; play(m, s)
     def c(s): global X; X = ox; e, l, mm = cam(s) if callable(cam) else cam; return W(*e), W(*l), mm
     return dict(id=id, light=light, cam=c, play=p, secs=secs, say=list(say), **k)
 NI = dict(exposure=1.8)
@@ -116,7 +118,7 @@ SHOTS = [
     Q("35-01", HOL, "night", ((1.5, 3.2, 1.25), (-.02, -.8, .52), 36), h1, 3.4, **NI), Q("35-02", HOL, "night", ((.25, 1.25, .86), (-.03, -1.0, .62), 36), h2, 0, [("servant", "Your wife gave these to me.", .7)], **NI), Q("35-03", HOL, "night", ((.0, 1.15, .90), (-.04, -1.0, .60), 38), h3, 5, **NI),
     Q("35-04", HOL, "night", ((-.1, .75, .80), (.52, -1.0, .72), 55), h4, 0, [("servant", "She told me you would do that.", .5)], **NI), Q("35-05", HOL, "night", ((.52, .20, .90), (-.60, -.98, .84), 45), h5, 2.8, **NI), Q("35-06", HOL, "night", ((-.30, 1.15, .66), (.60, -.95, .56), 42), h6, 0, [("servant", "When we find them, / I shall ride one home.", .5)], wait=1.0, **NI),
     Q("35-07", HOL, "night", ((.52, .20, .90), (-.60, -.98, .84), 45), h7, 2, **NI), Q("35-08", HOL, "night", ((-.1, .75, .74), (.52, -1.0, .62), 50), h8, 0, [("servant", "Your father said to bring them back. / He did not say how.", .8)], **NI), Q("35-09", HOL, "night", ((2.1, 3.6, 1.5), (-.02, -.8, .6), 35), h9, 3.2, **NI), Q("35-10", HOL, "night", ((-1.95, .75, 1.55), (-.60, -1.40, .10), 28), h10, 4, **dict(exposure=1.9)),
-    Q("36-01", BED, "morning", ((1.9, -2.3, 1.35), (-.45, 1.1, .72), 30), b1, 0, [("samuel", "…your finest young men, / and your donkeys,", .1)], wait=.4), Q("36-02", BED, "morning", ((-1.15, 1.85, .40), (-.50, 1.02, .13), 50), b2, 1.6), Q("36-03", BED, "morning", ((-1.7, -1.5, 1.45), (1.0, -.25, 1.12), 32), b3, 3.4, [("samuel", "and put them to work for himself.", .4)], wait=.3),
+    Q("36-01", BED, "morning", ((1.9, -2.3, 1.35), (-.45, 1.1, .72), 30), b1, 0, [("samuel", "…your finest young men, / and your donkeys,", .1)], wait=.4), Q("36-02", BED, "morning", ((.22, 1.95, .42), (-.44, 1.04, .13), 48), b2, 1.6), Q("36-03", BED, "morning", ((2.5, 1.30, 1.42), (-.25, 1.45, 1.08), 26), b3, 4.2, [("samuel", "and put them to work for himself.", .4)], wait=.3),
     Q("37-01", SHA, "noon", ((2.6, 4.6, 1.25), (-.1, 0, .72), 35), a1, 3.2), Q("37-02", SHA, "noon", ((.40, 2.4, 1.16), (-.05, .2, .82), 38), a2, 2.8), Q("38-01", HIL, "night", ((2.6, 2.0, .95), (-.05, -.6, .55), 36), n1, 3.8, **dict(exposure=3.8)), Q("38-02", HIL, "night", ((1.0, .95, .92), (-.55, -.62, .92), 48), n2, 3, **dict(exposure=3.8)),
     Q("41-01", BEN, "dawn", ((4.9, 10.2, 1.55), (.9, 4.4, .85), 32), f1, 4, sun=85, exposure=.95), Q("41-02", BEN, "dawn", ((.2, 8.2, .85), (2.2, 6.1, .62), 42), f2, 2.8, sun=85, exposure=.95)]
 for q in SHOTS: q["at"] = q.get("at") or {'34-01': 'The hills of Ephraim.', '35-01': 'The land of Shalisha.', '37-01': 'The land of Shalim.', '38-01': 'The servant shakes the last crumbs', '41-01': 'The land of Benjamin.'}.get(q["id"])      # where the silent openings belong in the script (episode.py)

@@ -27,7 +27,8 @@ if __name__ == "__main__":
 
 ROAD = [(-14.0, -29.5), (-14.4, -36), (-15.4, -43), (-16.0, -47.0)]                      # the shoulder, and the homeward path running down off it
 TOWN = (8, 205, 6)
-def bagon(m, s, full=0.): V.bag(m, s, "saul", full, side=-1)
+P.SPEC["saul"]["cloak"] = V.MANTLE
+def bagon(m, s, full=0.): V.scratch(m); V.bag(m, s, "saul", full, side=-1)
 def servant(m, s, at, face, look=None, stick=1, **k):
     if "walk" not in k and stick and "right" not in k: V.place(s, "servant", at, s.before.get(face, at)[:2] if isinstance(face, str) else face); k["right"] = (L(s, "servant", .25, .27, 1.05), .85, None)
     S.act(m, s, "servant", at, face=face, look=look, **k); V.skin(m, s, "servant"); stick and V.staff(m, s, "servant", L(s, "servant", .25, .27, 1.05) if "walk" not in k else L(s, "servant", .16, .08, .76), top=.42)
@@ -53,7 +54,7 @@ def pair(m, s, saul={}, sv={}, face=SERV, palm=0, knot=0):
         if o > .55 or palm: silver(m, h + V._turn("servant", s, (-.02, .085, .022)))
         elif s.t < 2.6: m.ball(b, A(.019, .017, .020), (.52, .45, .33), 1, n=8)
     if "right" not in kw: kw["right"] = (L(s, "servant", .24, .2, .95), .6, None)
-    S.act(m, s, "saul", SAUL, face=face, **{**dict(look="servant"), **saul}); bagon(m, s); S.act(m, s, "servant", SERV, face=SAUL, **{**dict(look="saul"), **kw}); V.skin(m, s, "servant")
+    S.act(m, s, "saul", SAUL, face=face, **{**dict(look="servant"), **saul}); bagon(m, s); S.act(m, s, "servant", SERV, face=SAUL, **{**dict(look="saul"), **kw}); V.skin(m, s, "servant"); P.rod(m, L(s, "servant", -.17, .20, .0), L(s, "servant", -.135, -.03, 1.62), .014)      # his staff leans in the crook of his arm while he needs both hands
 def silver(m, c): m.loft([c + A(-.011, -.003, 0), c + A(-.003, .001, .001), c + A(.011, .003, .0)], [(.0052, .002), (.0066, .0026), (.0040, .0018)], (.62, .62, .60), 1, (0, 1, 0), 6, 1)      # cut silver: a snipped strip, 2 cm long; a quarter shekel is under 3 grams
 def z4(m, s): V.place(s, "servant", SERV, SAUL); pair(m, s, dict(nod=2), dict(left=(mix(L(s, "servant", -.2, .15, .9), L(s, "servant", -.26, .40, 1.12), .5 + .5 * math.sin(s.t * 1.7)), .1, None), lean=4))
 def z5(m, s):
@@ -70,7 +71,7 @@ def z11(m, s): S.act(m, s, "saul", UP[2], face=(0, 0), look=(0, 0, 3), walk=dict
 G1, G2, G3, M1, M2 = (2.35, -.75), (3.35, -.55), (3.0, .35), (1.95, -2.35), (.95, -2.0)
 def girl(m, s, w, at, face, look, side=1, **k):       # an empty jar carried on the shoulder, one hand up to it
     H = P.spec(w)["H"]; hand = k.pop("hand", None); S.act(m, s, w, at, face=face, look=look, **{("left" if side > 0 else "right"): (hand, .3, None) if hand is not None else None, **k}) if 0 else None
-    if "walk" in k: p, h = S.along(k["walk"]["path"], max(0, k["walk"].get("v", 1.1) * (s.t - k["walk"].get("t0", 0)))); V.place(s, w, p, h)
+    if "walk" in k: wk = k["walk"]; v = wk.get("v", 1.1); q = s.t - wk.get("t0", 0); D = sum(math.dist(a, b) for a, b in zip(wk["path"], wk["path"][1:])); p, h = S.along(wk["path"], min(D, max(0, v * q))); fc = S.toward(p, s.before.get(face, at)[:2] if isinstance(face, str) else face); st = S.ez(q, D / v, D / v + .7) if q >= 0 else 1; V.place(s, w, p, h + ((fc - h + 180) % 360 - 180) * st)      # she turns as stage.py turns her
     else: V.place(s, w, at, face if not isinstance(face, str) else s.before.get(face, at)[:2])
     c = L(s, w, side * .125 * H, -.02, .835 * H); u = V._turn(w, s, (side * .30, -.05, 1)); h = c + unit(u) * .20 + V._turn(w, s, (side * .10, .07, 0)); S.act(m, s, w, at, face=face, look=look, **{"right" if side > 0 else "left": (h, .3, (V._turn(w, s, (-side * .5, .2, .8)), V._turn(w, s, (-side, 0, 0)))), **k}); a = math.atan2(.30 * side, 1); hd = s.at[w][3]; P.jar(m, c - A(0, 0, .02), P.Rz(-hd) @ np.array([[math.cos(a), 0, math.sin(a)], [0, 1, 0], [-math.sin(a), 0, math.cos(a)]]) @ P.Rz(80), .92)
 def men(m, s, saul={}, sv={}): S.act(m, s, "saul", M1, **{**dict(face=G1, look="girl1", nod=5), **saul}); bagon(m, s); servant(m, s, M2, **{**dict(face=G1, look="girl1"), **sv})
@@ -86,8 +87,8 @@ A1 = (1.72, -1.38); late = dict(face=(0, 0), at=0)
 def rest(m, s, a={}, b={}, c={}, saul={}): girls(m, s, {**dict(at=A1, face="saul", nod=-5), **a}, {**dict(look="saul"), **b}, c); S.act(m, s, "saul", M1, **{**dict(face=A1, look="girl1", nod=5), **saul}); bagon(m, s); servant(m, s, (.75, 7.0), (1.5, -1), "saul")
 def g6(m, s): rest(m, s, a=dict(look="girl3"), b=dict(look="girl3"), c=dict(at=(2.65, -.1), look="saul", nod=-4), saul=dict(look="girl3"))
 def g7(m, s): rest(m, s, c=dict(at=(2.65, -.1), look="girl1"), b=dict(look="girl1" if s.t < 2 else "saul"))
-def g8(m, s): b = (2.35, -.98); q = s.ease(.1, .7); rest(m, s, a=dict(look="girl2" if q > .5 and s.t < 2 else "saul", twist=5 * q), b=dict(at=b, face=M1, look="saul" if s.t > .8 else "girl1", right=(mix(L(s, "girl2", .2, .1, .8) if "girl2" in s.at else A(*b, 1), A(1.95, -1.22, S.z(1.95, -1.22) + .98), q), .7, None)), c=dict(at=(2.95, 0), look="girl2"))
-def g9(m, s): n = s.ease(.2, .5) * (1 - s.ease(.8, 1.1)); girls(m, s, dict(at=A1, face=(1, 4), look="saul"), dict(at=(2.35, -.98), face=(1.6, 2), look="girl1" if s.t > 2.4 else "saul"), dict(at=(2.95, 0), face=(1, 3), look="saul")); w = dict(path=[M1, (.75, -1.2), (.45, 2), (.6, 7)], t0=1.0, v=1.3); S.act(m, s, "saul", (.6, 7), face=(1, 20), look="girl1" if s.t < 1.1 else (.75, 9, 1.5), nod=14 * n, walk=w) if s.t > 1. else S.act(m, s, "saul", M1, face=A1, look="girl1", nod=5 + 14 * n); bagon(m, s); servant(m, s, (.75, 8.2), (.6, 0) if s.t < 3 else (2, 30), "saul" if s.t < 3.2 else TOWN)
+def g8(m, s): b = (2.35, -.98); q = s.ease(.45, .95); rest(m, s, a=dict(look="girl2" if q > .5 and s.t < 2 else "saul", twist=5 * q), b=dict(at=b, face=M1, walk=dict(path=[G2, b], v=1.5, t0=-.25), look="saul" if s.t > .8 else "girl1", right=(mix(L(s, "girl2", .2, .1, .8) if "girl2" in s.at else A(*b, 1), A(1.95, -1.22, S.z(1.95, -1.22) + .98), q), .7, None)), c=dict(at=(2.65, -.1), look="girl2"))
+def g9(m, s): n = s.ease(.2, .5) * (1 - s.ease(.8, 1.1)); girls(m, s, dict(at=A1, face=(1, 4), look="saul"), dict(at=(2.35, -.98), face=(1.6, 2), look="girl1" if s.t > 2.4 else "saul"), dict(at=(2.65, -.1), face=(1, 3), look="saul")); w = dict(path=[M1, (.75, -1.2), (.45, 2), (.6, 7)], t0=1.0, v=1.3); S.act(m, s, "saul", (.6, 7), face=(1, 20), look="girl1" if s.t < 1.1 else (.75, 9, 1.5), nod=14 * n, walk=w) if s.t > 1. else S.act(m, s, "saul", M1, face=A1, look="girl1", nod=5 + 14 * n); bagon(m, s); servant(m, s, (.75, 8.2), (.6, 0) if s.t < 3 else (2, 30), "saul" if s.t < 3.2 else TOWN)
 
 
 def Q(id, cam, play, secs=0, say=(), light="morning", **k): return dict(id=id, light=light, cam=cam, play=play, secs=secs, say=list(say), **k)
