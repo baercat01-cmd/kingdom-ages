@@ -37,6 +37,10 @@ T.begin(land); use(land_); GROUND = []
 T.grid("Ground_far", -900, 3400, -1300, 1300, 20, dz=-.35, keep=lambda x, y: min(math.hypot(x - c, 0) if abs(y) < 100 else 999 for c in ST) > 100)
 for i, c in enumerate(ST): T.grid(f"Ground_mid{i}", c - 120, c + 120, -120, 120, 2, dz=-.05, hole=(c - 22, c + 22, -22, 22)); T.grid(f"Ground_{i}", c - 24, c + 24, -24, 24, .3)
 use(things)
+for o_, R_ in [(bpy.data.objects[f"Ground_{i}"], 24) for i in range(6)] + [(bpy.data.objects[f"Ground_mid{i}"], 120) for i in range(6)]:      # each finer piece of ground tucks its edge under the next, so no gap shows
+    c = ST[int(o_.name[-1])]
+    for v in o_.data.vertices:
+        if max(abs(v.co.x - c), abs(v.co.y)) > R_ - .01: v.co.z -= .9
 clear = {EPH: lambda x, y: abs(x - pathx(y)) < 4 or (y < 0 and -9 < x < 30 - y * .2) or (3 < x < 16 and 0 < y < 16), HOL: lambda x, y: math.hypot(x, y) < 6, BED: lambda x, y: abs(x - bedx(y)) < 4.5, SHA: lambda x, y: math.hypot(x, y) < 9 or (y > 0 and abs(x) < 12), HIL: lambda x, y: math.hypot(x, y) < 9 or (y > 0 and abs(x) < 16), BEN: lambda x, y: math.hypot(x, y) < 10}
 oliv = T.tree("Olive", 3000, 900); oak = T.tree("Oak", 3010, 900, trunk=(.05, .1, 1), l=1.05, r=.2, leaf="leaf", size=.075, spread=.8, wide=.3); sh = [T.shrub("Shrub", 180, h) for h in (.5, .75)]; [setattr(o, "location", (3020, -900, land(3020, 900))) for o in sh]
 rk = [T.rock(f"Rock_seed{i}", 3030 + i * 6, 900, 1., i + 3) for i in range(5)]
@@ -66,15 +70,7 @@ T.mound("Bed_damp", BED + bedx(0) + .1, .1, 1.35, 2.3, .012, "damp", 5); T.strip
 for j in range(150):
     y = q.uniform(-20, 20); x = bedx(y) + q.gauss(0, 1.5); s = min(.42, .055 * q.paretovariate(1.6))
     if math.hypot(x - bedx(0), y) > 1.3 or s < .07: T.clone([q.choice(rk)], BED + x, y, s, -.2 * s)
-def prints(name, pts, material="charred"):            # small hoofprints, two deep half-rings each, along a wandering line
-    V, F = [], []
-    for i, (x, y, a) in enumerate(pts):
-        for k in range(13):
-            t = math.radians(-125 + 250 * k / 12); u = (math.sin(t) * .038, math.cos(t) * .050); w = .30 + .1 * math.sin(k * 1.7 + i)
-            for s in (1, 1 - w): X, Y = u[0] * s, u[1] * s; px, py = x + X * math.cos(a) + Y * math.sin(a), y + X * math.sin(a) - Y * math.cos(a); V.append((px, -py, T.Z(px, py) + .030))
-            if k: b = len(V) - 4; F.append((b, b + 1, b + 3, b + 2))
-    return T.mesh(name, V, F, material)
-prints("Bed_hoofprints", [(BED + bedx(0) + .16 * (-1) ** i + .22 * (i // 14) + q.gauss(0, .04), 1.7 - .21 * (i % 14) + q.gauss(0, .03), q.gauss(.1, .2)) for i in range(28)], "damp")
+T.prints("Bed_hoofprints", [(BED + bedx(0) + .16 * (-1) ** i + .22 * (i // 14) + q.gauss(0, .04), 1.7 - .21 * (i % 14) + q.gauss(0, .03), q.gauss(.1, .2)) for i in range(28)], dz=.032)
 TH = (BED + 2.25, -.55); T.thorns("Bed_thorn", TH[0] - .55, TH[0] + .55, TH[1] - .7, TH[1] + .7, land(*TH) + .15, 1.5, 46); T.thorns("Bed_thorn_low", TH[0] - .7, TH[0] + .4, TH[1] - .6, TH[1] + .6, land(*TH) - .05, .9, 34)
 # ---------------------------------------------------------------- Shalim: bare high ground and a table of rock; the hillside: a rock at their backs
 T.rock("Table_rock", SHA, -.6, (1.5, .95, .62), 61, .95, -.10); T.rock("Table_rock2", SHA + 2.0, -1.6, (1.0, .9, .9), 62, .9, -.2); T.clone(oak, SHA - 9.5, -8.5, 1.35, -.1)
@@ -88,7 +84,7 @@ for j in range(20):
     if j % 2 == 0: T.thorns(f"Fold_thorn{j}", x - .5, x + .5, y - .3, y + .3, g + 1.0, .5, 14)
 hin = bpy.data.objects.new("Fold_gate_hinge", None); things.objects.link(hin); hin.location = (BEN + 1.15, -4.95, land(BEN + 1.15, 4.95)); hin.rotation_euler = (math.radians(-9), 0, math.radians(118)); T.hurdle("Fold_gate", 1.5, .95, hin)
 T.mound("Fold_dung", BEN, -.3, 3.3, 3.0, .03, "dung", 6); T.strip("Fold_path", [(BEN + .1, 3.4), (BEN + .5, 7), (BEN + 1.4, 12), (BEN - 1, 24), (BEN - 4, 40)], 1.0, seed=12); T.rock("Fold_seat", BEN + 2.35, 6.15, (.42, .36, .40), 81, .9, -.08)
-prints("Fold_old_prints", [(BEN + .1 + q.gauss(0, .30), 3.6 + q.random() * 2.6, 3.1 + q.gauss(0, .3)) for i in range(34)], "damp")
+T.prints("Fold_old_prints", [(BEN + .1 + q.gauss(0, .30), 3.6 + q.random() * 2.6, 3.1 + q.gauss(0, .3)) for i in range(34)], dz=.032)
 T.roughen(("fieldstone",), .4, .07)
 
 chk = lambda t, ok, d: print("CHECK", "PASS" if ok else "FAIL", t, d)

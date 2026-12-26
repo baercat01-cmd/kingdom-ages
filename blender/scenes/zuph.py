@@ -55,7 +55,7 @@ def pair(m, s, saul={}, sv={}, face=SERV, palm=0, knot=0):
     if "right" not in kw: kw["right"] = (L(s, "servant", .24, .2, .95), .6, None)
     S.act(m, s, "saul", SAUL, face=face, **{**dict(look="servant"), **saul}); bagon(m, s); S.act(m, s, "servant", SERV, face=SAUL, **{**dict(look="saul"), **kw}); V.skin(m, s, "servant")
 def silver(m, c): m.loft([c + A(-.011, -.003, 0), c + A(-.003, .001, .001), c + A(.011, .003, .0)], [(.0052, .002), (.0066, .0026), (.0040, .0018)], (.62, .62, .60), 1, (0, 1, 0), 6, 1)      # cut silver: a snipped strip, 2 cm long; a quarter shekel is under 3 grams
-def z4(m, s): pair(m, s, dict(nod=2), dict(left=(mix(L(s, "servant", -.2, .15, .9), L(s, "servant", -.26, .40, 1.12), .5 + .5 * math.sin(s.t * 1.7)), .1, None), lean=4))
+def z4(m, s): V.place(s, "servant", SERV, SAUL); pair(m, s, dict(nod=2), dict(left=(mix(L(s, "servant", -.2, .15, .9), L(s, "servant", -.26, .40, 1.12), .5 + .5 * math.sin(s.t * 1.7)), .1, None), lean=4))
 def z5(m, s):
     n = s.said(0); look = (TOWN if s.t < n - 1.3 else (-15.8, -44.6, .1)) if s.t < n - .2 else "servant"; V.place(s, "saul", SAUL, SERV); b = L(s, "saul", -.32, .12, .98); q = s.ease(n + 2.8, n + 3.4) * (1 - s.ease(n + 5.4, n + 6)); pair(m, s, dict(look=look if q < .5 else b, left=(mix(L(s, "saul", -.27, .05, .95), b, q), .5, None)), {})
 def z6(m, s): pair(m, s, dict(look=L(s, "servant", .06, .16, .85) if 0 else (-15.1, -44.9, .85) if s.t < 3.1 else (-15.35, -45.1, 1.0)), dict(look=None if s.t < 3.4 else "saul", nod=22 * (1 - s.ease(3.2, 3.8))), knot=1)

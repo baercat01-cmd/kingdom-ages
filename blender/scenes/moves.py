@@ -6,12 +6,12 @@ from people import A, Rx, Rz, unit
 _e, _amber = (.055, .028, .013), (.10, .048, .016)
 B_ = P.SPEC; mk = lambda base, **k: dict(B_[base], **k)
 # the family, from bible/cast/: the boys, Merab, and the three at the spring, as different people; Jonathan at his cast height (1.82 m), Ahinoam carrying Michal
-P.SPEC.update(jonathan=mk("jonathan", H=1.82, iris=_amber), saul=mk("saul", iris=_amber), kish=mk("kish", iris=_amber), ahinoam=mk("ahinoam", belly=1.15),
+P.SPEC.update(jonathan=mk("jonathan", H=1.82, iris=_amber), saul=mk("saul", iris=_amber), kish=mk("kish", iris=_amber), ahinoam=mk("ahinoam", belly=.55),
               malchishua=mk("young_man", H=1.70, style="short", beard=0, young=1, bare=1, wide=1.0, cloth=(.38, .30, .20), skin=(.32, .18, .11), iris=_amber), abinadab=mk("child", H=1.50, head=.98, style="curls", wide=1.02, hem=.27, cloth=(.30, .215, .14)), ishbosheth=mk("child", H=1.42, head=.96, style="loose", wide=.86, hem=.25, cloth=(.48, .40, .28), skin=(.41, .26, .17), hair=(.012, .009, .008)),
               merab=mk("child", H=.86, head=.80, style="curls", wide=1.12, hem=.13, cloth=(.55, .47, .34)), terrace_farmer=mk("man", H=1.66, wrap=(.40, .32, .22), cloth=(.33, .25, .16), beard=.02, hair=(.05, .045, .04)),
               girl1=mk("maiden", H=1.56, cloth=(.47, .30, .17)), girl2=mk("woman", H=1.58, veil=None, style="tied", cloth=(.30, .235, .165), hem=.08), girl3=mk("maiden", H=1.44, cloth=(.52, .46, .34), wide=.84))
 _d = lambda a, b, **k: dict(dict(a=a, b=b, scale=4, bump=.4), **k)
-S.LOOK.update(olive=_d((.12, .14, .085), (.21, .23, .155)), scrub=_d((.12, .135, .07), (.22, .22, .13)), trodden=_d((.30, .245, .17), (.40, .34, .25), scale=.8, bump=1., peb=1), twig=_d((.16, .12, .075), (.27, .21, .14)), rope=_d((.17, .125, .075), (.24, .18, .11)), green=_d((.17, .19, .075), (.29, .28, .13)), damp=_d((.115, .085, .055), (.17, .13, .085), bump=1.), oven=_d((.09, .06, .042), (.30, .21, .14), scale=2.5, bump=1.), water=_d((.012, .015, .016), (.018, .022, .022), bump=.05), rough=_d((.25, .22, .175), (.42, .38, .315), scale=1.1, bump=1., fine=18))
+S.LOOK.update(ash=_d((.15, .132, .108), (.25, .22, .18), scale=8), olive=_d((.12, .14, .085), (.21, .23, .155)), scrub=_d((.12, .135, .07), (.22, .22, .13)), trodden=_d((.30, .245, .17), (.40, .34, .25), scale=.8, bump=1., peb=1), twig=_d((.16, .12, .075), (.27, .21, .14)), rope=_d((.17, .125, .075), (.24, .18, .11)), green=_d((.17, .19, .075), (.29, .28, .13)), damp=_d((.115, .085, .055), (.17, .13, .085), bump=1.), oven=_d((.09, .06, .042), (.30, .21, .14), scale=2.5, bump=1.), water=_d((.012, .015, .016), (.018, .022, .022), bump=.05), rough=_d((.25, .22, .175), (.42, .38, .315), scale=1.1, bump=1., fine=18))
 BAG, CLOTH, LEATHER = (.23, .155, .095), (.50, .43, .32), (.13, .08, .05)
 
 
@@ -26,20 +26,22 @@ def lie(m, s, who, at, heading, side=0., flat=None, cover=None, level=None, **k)
     if cover is not None:
         rows = np.linspace(.74, .12, 15); cols = np.linspace(-1, 1, 17); V = []
         for r in rows:
-            for c in cols: w = .30 * H / 1.7; y = .19 * (1 - abs(c) ** 2.6) + .012 * math.sin(c * 9 + r * 14) + br * (r > .5); V.append(move(A(c * w * 1.12, 0, r * H)[None])[0] * A(1, 1, 0) + A(0, 0, max(g + .015 + .006 * math.sin(c * 20 + r * 30), g + .03 + y + .03 * math.sin(r * 9))))
+            for c in cols: w = .34 * H / 1.7; y = (.21 + .11 * r) * (1 - abs(c) ** 2.6) + .012 * math.sin(c * 9 + r * 14) + br * (r > .5); V.append(move(A(c * w * 1.12, 0, r * H)[None])[0] * A(1, 1, 0) + A(0, 0, max(g + .015 + .006 * math.sin(c * 20 + r * 30), g + .03 + y + .03 * math.sin(r * 9))))
         m.add(np.array(V), [(i * 17 + j, i * 17 + j + 1, (i + 1) * 17 + j + 1, (i + 1) * 17 + j) for i in range(14) for j in range(16)], cover, 1)
     s.at[who] = (at[0], at[1], g, heading, .15); return move
 
 
+_dn = lambda who, s: max(0., .93 * P.spec(who)["H"] - s.at[who][4])      # how far the shoulders come down when seated (after act())
 def bag(m, s, who, full=1., side=1, col=BAG):
     """A cloth bag on a strap across the body, hanging at the hip."""
-    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; L = lambda *v: S.local(who, v[0] * H * side, v[1] * H, v[2] * H, s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full
+    H = P.spec(who)["H"]; w = P.spec(who)["wide"]; dn = _dn(who, s); L = lambda *v: S.local(who, v[0] * H * side, v[1] * H, max(.22, v[2] * H - dn), s); c = L(.165 * w, .02, .47); f = unit(L(0, 1, 0) - L(0, 0, 0)); d = .035 + .05 * full
     m.loft([c + A(0, 0, .11), c + A(0, 0, .06), c - A(0, 0, .05), c - A(0, 0, .15), c - A(0, 0, .19)], [(.10, .02), (.125, .35 * d + .012), (.14, .8 * d), (.135, d), (.08, .4 * d)], col, 1, f, 18, 4, lambda th, u: 1 + .06 * np.sin(5 * th + 8 * u))
     P.rope(m, [c + A(0, 0, .10), L(.115 * w, .062, .66), L(.02, .080, .775), L(-.085 * w, .035, .835), L(-.095 * w, -.03, .825), L(0, -.082, .72), L(.12 * w, -.060, .58), c + A(0, 0, .10)], .009)
     return c
 
 
-def skin(m, s, who, side=-1): H = P.spec(who)["H"]; c = S.local(who, side * .155 * H, -.03 * H, .47 * H, s); m.loft([c + A(0, 0, .16), c + A(0, 0, .12), c + A(0, 0, .02), c - A(0, 0, .10), c - A(0, 0, .15)], [.018, .03, .068, .06, .02], (.055, .038, .028), 1, (1, 0, 0), 14, 4); P.rope(m, [c + A(0, 0, .15), S.local(who, side * .10 * H, .02 * H, .83 * H, s), S.local(who, side * .10 * H, -.045 * H, .81 * H, s), c + A(0, 0, .15)], .007)   # goatskin water bag
+def skin(m, s, who, side=-1):      # seated: it lies on the ground beside them
+    H = P.spec(who)["H"]; down = _dn(who, s) > .2; c = S.local(who, side * (.24 if down else .155) * H, (.10 if down else -.03) * H, .14 if down else .47 * H, s); m.loft([c + A(0, 0, .16), c + A(0, 0, .12), c + A(0, 0, .02), c - A(0, 0, .10), c - A(0, 0, .15)], [.018, .03, .068, .06, .02], (.055, .038, .028), 1, (1, 0, 0), 14, 4); P.rope(m, [c + A(0, 0, .15), c + A(.05, .05, .10), c + A(.10, .06, -.04), c + A(.08, .10, -.125), c + A(.02, .12, -.125)] if down else [c + A(0, 0, .15), S.local(who, side * .10 * H, .02 * H, .83 * H, s), S.local(who, side * .10 * H, -.045 * H, .81 * H, s), c + A(0, 0, .15)], .007)   # goatskin water bag
 
 
 def staff(m, s, who, hand, tip=None, top=.55): h = np.asarray(hand, float); e = h - A(0, 0, h[2] - s.at[who][2]) if tip is None else np.asarray(tip, float); u = unit(h - e); P.rod(m, e, h + u * top, .014)
@@ -61,7 +63,7 @@ def loaf(m, c, r=.115, part=1., tilt=(0, 0, 1), turn=0.):
     n = unit(A(*tilt)); u = unit(np.cross(n, A(.31, .92, .22))); v = np.cross(n, u); K = 20; V, C = [], []
     for sgn in (1, -1):
         for k in range(6):
-            for a in range(K + 1): t = turn + a / K * 6.2832 * part; q = r * k / 5 * (1 + .05 * math.sin(a * 2.1)); V.append(np.asarray(c, float) + u * q * math.cos(t) + v * q * math.sin(t) + n * (.05 * (q * math.cos(t - turn) / r) ** 2 + sgn * .011 * (1 - (k / 5) ** 4) + .003 * math.sin(a * 3 + k * 5))); C.append(np.array((.47, .31, .155)) * (.55 if (a * 7 + k * 5) % 11 == 0 else 1. if k < 5 else .8))
+            for a in range(K + 1): t = turn + a / K * 6.2832 * part; q = r * k / 5 * (1 + .05 * math.sin(a * 2.1)); V.append(np.asarray(c, float) + u * q * math.cos(t) + v * q * math.sin(t) + n * (.032 * (q * math.cos(t - turn) / r) ** 2 + sgn * .011 * (1 - (k / 5) ** 4) + .003 * math.sin(a * 3 + k * 5))); C.append(np.array((.50, .36, .20)) * (.55 if (a * 7 + k * 5) % 11 == 0 else 1. if k < 5 else .8))
     F = []
     for b in (0, 6 * (K + 1)):
         for k in range(5): F += [(b + k * (K + 1) + a, b + (k + 1) * (K + 1) + a, b + (k + 1) * (K + 1) + a + 1, b + k * (K + 1) + a + 1) for a in range(K)]

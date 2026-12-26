@@ -203,7 +203,7 @@ box("Loom_cloth", 21.5, 21.56, 16.2, 17.3, 0.6, 1.8, "straw")
 cyl("Cistern_mouth", 13.0, 22.0, 0, 0.25, 0.45, "limestone")
 cyl("Cistern_hole", 13.0, 22.0, 0.0, 0.26, 0.3, "water")
 box("Cistern_cover", 13.6, 14.3, 21.6, 22.3, 0, 0.12, "limestone")
-box("Cistern_channel", 12.5, 12.7, 16.5, 21.6, 0, 0.015, "mud_plaster_fresh")
+T.strip("Cistern_channel", [(12.6, 18.9), (12.55, 20.2), (12.75, 21.6)], .22, "damp", .012, 6)
 for i, x in enumerate((24.8, 26.4)):
     cyl(f"Silo{i}_cover", x, 23.0, 0, 0.12, 0.6, "mud_plaster_fresh")
 cyl("Water_jar_door", 13.0, 16.55, 0, 0.7, 0.24, "pottery", r_top=0.12)
@@ -219,10 +219,9 @@ box("Yoke_leaning", 7.25, 7.4, 3.0, 4.3, 0.2, 1.4, "wood")
 box("Threshing_sledge", 5.6, 5.8, 1.0, 3.0, 0, 0.9, "wood")
 box("Fleece_on_wall", 4.0, 5.0, 25.7, 26.3, CW_H, CW_H + 0.06, "straw")
 T.mound("Midden", -2.8, 19.0, 1.8, 2.2, .55, "dung", 4)
-for i in range(9):  # hoofprints from the trough out through the gate
-    t = i / 8
-    x, y = 5.8 + t * 2.2, 14.9 + t * 4.0
-    cyl(f"Hoofprint{i}", x, y, 0, 0.015, 0.05, "charred", segs=8)
+_r = random.Random(9); P_ = [(6.2, 13.2), (6.7, 14.4), (7.0, 15.6), (7.1, 17.0), (8.6, 19.6), (12.0, 23.2), (18.6, 26.6)]; _h = []      # hoofprints: four she-asses, one behind another, from the pen out through its gate and over the yard to the lane
+for i in range(96): u = i / 95 * (len(P_) - 1.001); k = int(u); a, b = P_[k], P_[k + 1]; _h.append((a[0] + (b[0] - a[0]) * (u - k) + _r.gauss(0, .13), a[1] + (b[1] - a[1]) * (u - k) + _r.gauss(0, .10), math.atan2(b[0] - a[0], -(b[1] - a[1])) + _r.gauss(0, .15)))
+T.prints("Hoofprints", _h)
 for i, (x, y) in enumerate([(26.5, 17.0), (27.6, 16.9)]):  # child's sling + knucklebones by Saul's door
     box(f"Child_toys{i}", x, x + 0.1, y, y + 0.06, 0, 0.03, "limestone")
 # ---------------- the land's growth (E01-93): olives on the slopes, thorn scrub, stones; the same places every time

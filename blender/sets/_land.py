@@ -134,3 +134,14 @@ def mound(name, x, y, rx, ry, h, material, seed=0):  # ash, dung, damp earth: a 
         for a in range(32): u = k / 7; t = a / 32 * 6.2832; e = u * (1 + .22 * n(math.cos(t) * 2, math.sin(t) * 2, 1, seed)); px, py = x + rx * e * math.cos(t), y + ry * e * math.sin(t); V.append((px, -py, Z(px, py) - .012 + (h + .012) * (1 - u * u) * (1 + .3 * n(px, py, .35, seed))))
     F = [(0, 1 + (a + 1) % 32, 1 + a) for a in range(32)] + [(1 + k * 32 + a, 1 + k * 32 + (a + 1) % 32, 1 + (k + 1) * 32 + (a + 1) % 32, 1 + (k + 1) * 32 + a) for k in range(6) for a in range(32)]
     return mesh(name, V, F, material, True)
+
+
+
+def prints(name, pts, material="damp", dz=.020):      # small hoofprints, two deep half-rings each: (x, y, turn in radians)
+    V, F = [], []
+    for i, (x, y, a) in enumerate(pts):
+        for k in range(13):
+            t = math.radians(-125 + 250 * k / 12); X, Y = math.sin(t) * .038, math.cos(t) * .050; w = .34 + .1 * math.sin(k * 1.7 + i)
+            for s in (1, 1 - w): px, py = x + s * (X * math.cos(a) + Y * math.sin(a)), y + s * (X * math.sin(a) - Y * math.cos(a)); V.append((px, -py, Z(px, py) + dz))
+            if k: b = len(V) - 4; F.append((b, b + 1, b + 3, b + 2))
+    return mesh(name, V, F, material)
