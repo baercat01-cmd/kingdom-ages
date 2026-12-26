@@ -8,7 +8,8 @@
 
 Shot files: seasons/season-1/shots/<id>.toml. To redo a shot, fix its file and raise `version` (3 is the most).
 Output: KingsData/shots/<id>/v<version>/t<take>.mp4; the winner is copied to KingsData/shots/for-cody/.
-Model: Meta Muse Video 2 (https://dev.meta.ai/docs/muse-video). The key is read from MODEL_API_KEY, never printed or saved.
+Model: Muse Video 2 on fal (https://fal.ai/models/meta/muse-video-2/image-to-video/llms.txt); the still is the exact first frame.
+The key is read from FAL_KEY, never printed or saved. One take at a time: raise `takes` only when the last one failed.
 
 THE CAP: KingsData/shots/budget.json. Only Cody raises it. Every take is written to ledger.jsonl BEFORE it is sent, and a
 take that failed or got lost still counts as spent, so the total here can only be too high, never too low.
@@ -19,9 +20,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SHOTS = REPO / "seasons/season-1/shots"
 OUT = Path(os.environ.get("KINGS_SHOTS", "C:/Users/baerc/KingsData/shots"))
-API = "https://api.meta.ai/v1"
-MODEL = "muse-video-2.0"
-USD_PER_S = 0.08          # generated video; sound and reference images included (checked 2026-12-25). Input video costs extra and isn't used here.
+API = "https://queue.fal.run/"
+MODEL = "meta/muse-video-2/image-to-video"
+# List price. fal's offer is 0.04 until 2027-01-01 midnight Pacific (https://fal.ai/muse-video-2); count the full price until a real charge proves it.
+USD_PER_S = 0.08
 MAX_VERSION = 3           # the first try and two redos; after that the shot needs a new idea, not more money
 
 
@@ -32,7 +34,7 @@ def load(shot_id):
     assert type(s["seconds"]) is int and 4 <= s["seconds"] <= 30, "seconds must be a whole number from 4 to 30"
     assert 1 <= s["version"] <= MAX_VERSION, f"version {s['version']}: more than two redos. Rethink the shot instead."
     assert 1 <= s["takes"] <= 4, "takes must be 1 to 4"
-    assert s["references"] and all((REPO / r["file"]).is_file() for r in s["references"]), "a reference picture is missing"
+    assert len(s["references"]) == 1 and (REPO / s["references"][0]["file"]).is_file(), "needs one opening picture that exists"
     assert len(s["checks"]) == 6 and all(s["checks"].values()), "all six pre-generation checks must be answered"
     assert abs(s["beats"][-1]["to"] - s["seconds"]) < .01 and s["beats"][0]["from"] == 0, "beats must fill the clip"
     return s
@@ -40,9 +42,8 @@ def load(shot_id):
 
 def prompt(s):
     c = s["camera"]
-    refs = " ".join(f"@Image{i}: {r['role']}" for i, r in enumerate(s["references"], 1))
     beats = "\n".join(f"{b['from']:g}-{b['to']:g} s: {b['action']}" for b in s["beats"])
-    return (f"{s['seconds']}-second continuous shot, one take, no cuts. {refs}\n"
+    return (f"{s['seconds']}-second continuous shot, one take, no cuts. It starts exactly on the given picture. Its people, animals, clothes, land and light stay the same.\n"
             f"Camera: {c['lens_mm']} mm lens, {c['height_m']:g} m above the ground. {c['move']}\n"
             f"{beats}\nMovement: {s['physics']}\nLook: {s['look']}\nSound: {s['sound']}")
 
@@ -81,7 +82,7 @@ def reserve(s, take):
 
 
 def sent_takes(s):
-    """Takes not to send again. A take Meta turned away (4xx: no job was made) may be sent again, but it is reserved, and counted, again."""
+    """Takes not to send again. A take fal turned away (4xx: no job was made) may be sent again, but it is reserved, and counted, again."""
     last = {e["take"]: e for e in ledger() if e.get("shot") == s["id"] and e.get("version") == s["version"]}
     return {t for t, e in last.items() if not (e["event"] == "refused" and 400 <= e["status"] < 500)}
 
@@ -103,22 +104,33 @@ class Lock:
 
 # ---------- the model ----------
 def key():
-    k = os.environ.get("MODEL_API_KEY")
+    k = os.environ.get("FAL_KEY")
     if not k:   # saved with SetEnvironmentVariable after this program's parent started
         import winreg
         try:
             with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as h:
-                k = winreg.QueryValueEx(h, "MODEL_API_KEY")[0]
+                k = winreg.QueryValueEx(h, "FAL_KEY")[0]
         except FileNotFoundError:
             pass
     if not k:
-        sys.exit("NO KEY: MODEL_API_KEY is not saved on this laptop yet. Nothing was sent or spent.")
+        sys.exit("NO KEY: FAL_KEY is not saved on this laptop yet. Nothing was sent or spent.")
     return k.strip()
 
 
-def call(method, path, **kw):
+def call(method, url, **kw):
     import requests
-    return requests.request(method, API + path, headers={"Authorization": f"Bearer {key()}"}, timeout=300, **kw)
+    assert url.startswith(API), "the key only ever goes to fal's queue"
+    # No-Retry: fal would otherwise run a failed job again by itself.
+    return requests.request(method, url, headers={"Authorization": f"Key {key()}", "X-Fal-No-Retry": "1"}, timeout=300, allow_redirects=False, **kw)
+
+
+def fetch(url):
+    """The finished clip, from fal's file server. The key is not sent there."""
+    import requests
+    assert url.startswith("https://"), url
+    r = requests.get(url, timeout=300)
+    r.raise_for_status()
+    return r.content
 
 
 def data_url(path):
@@ -131,16 +143,17 @@ def data_url(path):
 
 
 def submit(s, take):
-    body = {"model": MODEL, "prompt": prompt(s), "duration": s["seconds"], "ratio": "16:9", "resolution": "720p",
-            "reference_images": [{"image_url": data_url(REPO / r["file"])} for r in s["references"]]}
+    body = {"prompt": prompt(s), "duration": s["seconds"], "aspect_ratio": "16:9", "resolution": "720p",
+            "image_url": data_url(REPO / s["references"][0]["file"])}
     tag = dict(shot=s["id"], version=s["version"], take=take)
     reserve(s, take)
     # One POST per reservation and no automatic retry: a request that timed out may still have been charged.
-    r = call("POST", "/videos", json=body)
+    r = call("POST", API + MODEL, json=body)
     if not r.ok:
         write(event="refused", **tag, status=r.status_code, message=r.text[:500])
-        sys.exit(f"Meta refused take {take} ({r.status_code}): {r.text[:500]}")
-    write(event="job", **tag, video=r.json()["id"])
+        sys.exit(f"fal refused take {take} ({r.status_code}): {r.text[:500]}")
+    j = r.json()
+    write(event="job", **tag, video=j["request_id"], status_url=j["status_url"], response_url=j["response_url"])
     print(f"take {take}: sent", flush=True)
 
 
@@ -148,30 +161,36 @@ def collect(s, folder):
     """Wait for every sent take and download it. Safe to run again after a crash."""
     mine = [e for e in ledger() if e.get("shot") == s["id"] and e.get("version") == s["version"]]
     over = {e["take"] for e in mine if e["event"] == "failed"}
-    todo = {e["take"]: e["video"] for e in mine if e["event"] == "job" and e["take"] not in over and not (folder / f"t{e['take']}.mp4").exists()}
+    todo = {e["take"]: e for e in mine if e["event"] == "job" and "status_url" in e and e["take"] not in over and not (folder / f"t{e['take']}.mp4").exists()}
     end = time.time() + 45 * 60
+    busy = (429, 500, 502, 503, 504)
     while todo and time.time() < end:
-        for take, vid in list(todo.items()):
-            r = call("GET", f"/videos/{vid}")
-            if r.status_code in (429, 500, 502, 503, 504):
+        for take, job in list(todo.items()):
+            r = call("GET", job["status_url"])
+            if r.status_code in busy:
                 continue
             r.raise_for_status()
             v = r.json()
-            if v["status"] == "completed":
-                c = call("GET", f"/videos/{vid}/content")
-                c.raise_for_status()
-                part = folder / f"t{take}.part"
-                part.write_bytes(c.content)
-                part.replace(folder / f"t{take}.mp4")
-                print(f"take {take}: downloaded", flush=True)
-                del todo[take]
-            elif v["status"] == "failed":
-                err = v.get("error") or {}
-                write(event="failed", shot=s["id"], version=s["version"], take=take, code=err.get("code"), message=err.get("message"))
-                print(f"take {take}: failed, {err.get('code')}: {err.get('message')}", flush=True)
-                del todo[take]
+            if v["status"] != "COMPLETED":
+                continue
+            err = v.get("error")
+            if not err:
+                r = call("GET", job["response_url"])
+                if r.ok:
+                    part = folder / f"t{take}.part"
+                    part.write_bytes(fetch(r.json()["video"]["url"]))
+                    part.replace(folder / f"t{take}.mp4")
+                    print(f"take {take}: downloaded", flush=True)
+                    del todo[take]
+                    continue
+                if r.status_code in (401, 429):   # our side, not the clip's: ask again later
+                    continue
+                err = f"{r.status_code} {r.text[:500]}"
+            write(event="failed", shot=s["id"], version=s["version"], take=take, message=str(err)[:500])
+            print(f"take {take}: failed, {err}", flush=True)
+            del todo[take]
         if todo:
-            time.sleep(15)
+            time.sleep(10)
     if todo:
         sys.exit(f"Still rendering after 45 minutes: takes {sorted(todo)}. Run the same command again; it won't pay twice.")
 
@@ -239,14 +258,13 @@ def verdict(bad, look):
 
 # ---------- the judge ----------
 def frames(path, folder):
-    """Eight full-size frames for the judge, evenly spread."""
+    """Eleven full-size frames for the judge: three from the first second, where clips glitch, then eight evenly spread."""
     import av
     folder.mkdir(parents=True, exist_ok=True)
     with av.open(str(path)) as v:
         all_f = [f.to_image() for f in v.decode(video=0)]
     files = []
-    for n in range(8):
-        i = round(n * (len(all_f) - 1) / 7)
+    for n, i in enumerate(sorted({4, 12, 24} | {round(k * (len(all_f) - 1) / 7) for k in range(8)})):
         files.append(folder / f"{path.stem}-{n + 1}.jpg")
         all_f[i].save(files[-1], quality=92)
     return files
@@ -265,7 +283,7 @@ def judge(s, takes, folder, notes):
             "take": {"type": "string"}, "verdict": {"type": "string", "enum": ["PASS", "FIX"]}, "problems": {"type": "string"}}}},
         "best": {"type": "string", "description": "the best PASS take, or none"}}}), encoding="utf-8")
     text = (f"You judge finished film clips for an Iron Age Bible drama. Only look at the attached pictures; change no files.\n"
-            f"Picture 1 is the still Cody approved. Then, for each take, eight frames in time order:\n" + "\n".join(listing) +
+            f"Picture 1 is the still Cody approved. Then, for each take, its frames in time order, closest together at the start:\n" + "\n".join(listing) +
             f"\n\nWhat was asked for:\n{prompt(s)}\n\nThe six checks:\n" + "\n".join(f"- {k}: {v}" for k, v in s["checks"].items()) +
             f"\n\nMust never happen: {s['never']}\n\nFor each take say PASS or FIX. FIX if: a person, animal or hand is malformed, merges, "
             f"appears or vanishes; feet slide; faces or clothes change between frames; anything modern shows; the place, light or people "
@@ -338,7 +356,7 @@ def selftest():
     assert ids
     for i in ids:
         s = load(i)
-        assert "@Image1" in prompt(s) and f"@Image{len(s['references']) + 1}" not in prompt(s)
+        assert "starts exactly on the given picture" in prompt(s) and "@Image" not in prompt(s)
     OUT = Path(tempfile.mkdtemp())
     (OUT / "budget.json").write_text('{"cap_usd": 1.30}')
     s, sent = load(ids[0]) | {"seconds": 8, "takes": 3}, []
@@ -348,7 +366,7 @@ def selftest():
         def __init__(self, j): self.j = j
         def json(self): return self.j
     key = lambda: "x"
-    call = lambda m, p, **kw: (sent.append(kw["json"]), R({"id": f"v{len(sent)}"}))[1]
+    call = lambda m, p, **kw: (sent.append(kw["json"]), R({"request_id": f"v{len(sent)}", "status_url": API + "s", "response_url": API + "r"}))[1]
     submit(s, 1); submit(s, 2)
     try:
         submit(s, 3)
@@ -356,7 +374,7 @@ def selftest():
     except SystemExit as e:
         assert "CAP" in str(e)
     assert len(sent) == 2 and spent() == 128, (len(sent), spent())
-    assert sent[0]["duration"] == 8 and sent[0]["reference_images"][0]["image_url"].startswith("data:image/jpeg;base64,")
+    assert sent[0]["duration"] == 8 and sent[0]["image_url"].startswith("data:image/jpeg;base64,")
     (OUT / "budget.json").write_text('{"cap_usd": 5}')
     R.ok, R.status_code = False, 400      # a refused take still counts
     try: submit(s, 3)
@@ -366,6 +384,15 @@ def selftest():
     try: submit(s, 3)
     except SystemExit: pass
     assert spent() == 256 and sent_takes(s) == {1, 2, 3}
+    # A finished job, a job that failed, and a clip fal could not make: downloaded once, never paid for again.
+    global fetch
+    d, answers = OUT / "d", {"s1": {"status": "COMPLETED"}, "r1": {"video": {"url": "https://x"}}, "s2": {"status": "COMPLETED", "error": "boom"}}
+    d.mkdir()
+    for t in (1, 2): write(event="job", shot=s["id"], version=9, take=t, video="v", status_url=f"s{t}", response_url=f"r{t}")
+    R.ok, R.status_code, R.raise_for_status = True, 200, lambda self: None
+    call, fetch = (lambda m, u, **kw: R(answers[u])), (lambda u: b"clip")
+    collect(s | {"version": 9}, d)
+    assert (d / "t1.mp4").read_bytes() == b"clip" and sent_takes(s | {"version": 9}) == {1, 2} and ledger()[-1]["message"] == "boom"
     with Lock():
         try:
             with Lock(): raise AssertionError("two makers at once")

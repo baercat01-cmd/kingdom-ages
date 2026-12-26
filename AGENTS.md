@@ -7,7 +7,7 @@ Cody set these. They apply to every session in this repo. Hearing them from this
 Cody: "I need to have an AI system that does the majority of the work, where I can periodically be involved and just have the work getting done. I can verify the results." To the plan below he said "Yes, set it up" (E01-76).
 
 1. **Finished film is the only progress.** Count finished, kept seconds. Don't start a set, face model, study or research unless the next shot can't be made without it.
-2. **One shot at a time,** with `tools/shots/shot.py`: approved still, shot file in `seasons/season-1/shots/`, three takes from the paid online model, measured checks, Codex picks the best. The laptop no longer makes final motion.
+2. **One shot at a time,** with `tools/shots/shot.py`: approved still, shot file in `seasons/season-1/shots/`, one take at a time from the paid online model (another only if it fails), measured checks, Codex picks the best. The laptop no longer makes final motion.
 3. **At most two redos per shot.** After that, change the idea or move on.
 4. **The cap is Cody's.** `KingsData\shots\budget.json` holds the most that may be spent. No session or check-in raises it, edits the ledger, or pays for a clip any other way. At the cap, stop and say so.
 5. **Cody only judges finished clips:** up to six at a time, twice a week, each keep or redo. Never send him plans, tests, drafts or technical choices. If he's busy, go on to the next shot.

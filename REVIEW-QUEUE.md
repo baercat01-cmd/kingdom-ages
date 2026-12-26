@@ -6,10 +6,12 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-25 **Go on with the opening at the cheaper price?** Needs a fal.ai account and a new cap from Cody (about $20). The half price ends 2027-01-01, midnight Pacific.
+- 2026-12-25 **Is this the story you want to tell?** `seasons/season-1/ep01-prologue-read-v2.md`. On a yes: Cody records it, and the pictures for each scene are made.
+- 2026-12-25 **fal account:** $20 added and the key saved as FAL_KEY on this laptop (Cody does both). The half price ends 2027-01-01, midnight Pacific.
 
 ## Answered and older items
 
+- ~~2026-12-25 Go on with the opening on fal~~ **Yes, 2026-12-25 (E01-80):** "Yes, $20 cap".
 - ~~2026-12-25 The first two finished clips~~ **Kept, 2026-12-25 (E01-79):** "id say they look good".
 - ~~2026-12-25 New Abraham and Jabbok stills (v3)~~ **Yes, 2026-12-25:** "Yes, but will the movements look natural and proper and professional and long enough".
 - ~~2026-12-22 OK two free downloads for smooth 720p motion?~~ **No longer needed (E01-76, 2026-12-25):** the online model replaces the laptop for motion.
