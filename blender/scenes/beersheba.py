@@ -76,5 +76,6 @@ def stride_staff(m, s, who, w):                    # the staff is set down every
     P.rod(m, tip, tip + (h - tip) * 1.45, .016); return h, .85, (way(s, who, (-.55, .8, .15)), way(s, who, (-.75, -.6, 0)))
 
 
-def cloak(m, s, who, side): c = loc(s, who, side * .185, .20, 1.03); a = way(s, who, (0, 1, 0)); m.loft([c + A(0, 0, .055), c + A(0, 0, .035), c + A(0, 0, -.12), c + A(0, 0, -.30), c + A(0, 0, -.44)], [(.09, .035), (.125, .070), (.135, .062), (.145, .052), (.14, .042)], (.045, .036, .03), 1, a, 28, 5, lambda th, u: 1 + .07 * np.sin(5 * th + 4 * u))
+def cloak(m, s, who, side): drape(m, loc(s, who, side * .185, .20, 1.03), way(s, who, (0, 1, 0)))
+def drape(m, c, a): m.loft([c + A(0, 0, .055), c + A(0, 0, .035), c + A(0, 0, -.12), c + A(0, 0, -.30), c + A(0, 0, -.44)], [(.09, .035), (.125, .070), (.135, .062), (.145, .052), (.14, .042)], (.045, .036, .03), 1, a, 28, 5, lambda th, u: 1 + .07 * np.sin(5 * th + 4 * u))
 def pouch(m, c, k=1.): c = np.asarray(c, float); m.ball(c, A(.036, .030, .044) * k, (.085, .048, .028), 1); m.ball(c + A(0, 0, .044) * k, A(.014, .014, .020) * k, (.085, .048, .028), 1, n=8); m.ball(c + A(0, 0, .032) * k, A(.017, .017, .005) * k, (.03, .02, .014), 1, n=8)
