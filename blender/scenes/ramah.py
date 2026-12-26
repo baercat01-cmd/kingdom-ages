@@ -127,8 +127,8 @@ S("01-143", "One clay lamp. Samuel on a mat, his back against the pillar. He loo
   [sat("emptied out; he is listening for a voice and hearing his own")], script="One clay lamp. Samuel on a mat", dur=6, card="Ramah. Night.", sound="insects, a dog a long way off, the small sound of the flame")
 S("01-144", "The flame.", N1, ((5.80, 5.22, .50), (*LAMP, LAMP_Z + .05), 100), [sat("")], dur=3, match="Shiloh lamp bowl: flame in the middle of the frame, the same height")
 gap("01-145", "MATCH CUT. Shiloh, when Samuel was a boy: the lamp of God, the boy on his mat, GOD (V.O.) \"Samuel, / Samuel.\" [3:10], the boy's eyes open (01-145 to 01-147)")
-S("01-148", "The old man's eyes, in the same place in the frame. Ordinary night sounds come back.", N1, ((5.92, 4.86, .80), (5.84, 4.02, .80), 100),
-  [sat("coming back from fifty years ago", look=[(0, (*LAMP, LAMP_Z + .05))], blinkless=True, wide=.3)], dur=3, sound="insects, a dog", match="the boy's eyes")
+S("01-148", "The old man's eyes, in the same place in the frame. Ordinary night sounds come back.", N1, ((5.92, 4.86, .80), (5.84, 4.02, .785), 85),
+  [sat("coming back from fifty years ago", look=[(0, (*LAMP, LAMP_Z + .05))], blinkless=True, wide=.3)], script="MATCH CUT to the old man's eyes", dur=3, sound="insects, a dog", match="the boy's eyes in shiloh_boy.py B3: 55 % across, half-way down, the same size")
 S("01-149", "A long time before he speaks.", N1, ((5.25, 5.28, .82), (5.77, 3.98, .79), 85),
   [sat("the worst thing he knows about himself", look=[(0, (*LAMP, LAMP_Z + .05)), (1.7, (5.6, 5.6, .5))], brow=.4)], say=[("samuel", "I made them judges.", 1.0)], lead_in=2.2, slow=1.3)
 S("01-150", "He rubs the heel of his hand against his eyes.", N1, ((4.95, 5.75, .85), (5.76, 4.0, .62), 50),
