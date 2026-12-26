@@ -4,11 +4,12 @@ Run:  blender -b --factory-startup --python blender/sets/gibeah_kish_compound.py
 Plan coordinates follow the set sheet §3 (origin = compound back-left corner, y down the page toward
 Kish's facade). The root is rotated so the facade faces ~150° (SSE) in the world.
 """
-import math, os, sys
+import math, os, random, sys
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import *  # noqa: F401,F403
 import _common as C
+import _land as T
 
 sc = reset("Gibeah_KishCompound")
 set_root("GIBEAH_root", 30)  # kit faces -Y (180°); +30° ccw puts the facade at 150°
@@ -38,6 +39,17 @@ H = {"saul": 1.98, "kish": 1.68, "avg": 1.65, "servant": 1.58}
 
 def eye(h):
     return 0.936 * h
+
+
+def land(x, y):
+    """The summit is level under the village; the hill falls away all round it, then the ridges of Benjamin, terraced in places, rise again (sheet coordinates)."""
+    d = math.hypot(max(-34 - x, 0, x - 60), max(-24 - y, 0, y - 44)); fall = -46 * T.sm(d, 0, 330)
+    far = T.sm(d, 260, 1500) * (62 + 60 * T.n(x, y, 900, 2) + 26 * T.n(x, y, 330, 5)); wob = T.sm(d, 2, 60) * (1.6 * T.n(x, y, 38, 1) + .35 * T.n(x, y, 9, 2)); h = fall + far
+    if d > 25: st = 2.4; k = h / st + .8 * T.n(x, y, 120, 8); h += .55 * st * (T.sm(k % 1, .72, 1.) - (k % 1)) * max(0, min(1, .35 + 2 * T.n(x, y, 170, 11)))      # terraces, patchy
+    return h + wob + .012 * T.n(x, y, 1.3, 4) + .018 * T.n(x, y, 4.5, 6)
+
+
+T.begin(land)
 
 
 # ================================================================ KISH'S HOUSE  x 8-20, y 0-16
@@ -122,23 +134,22 @@ wall("Pen_W", 8.0, 16.0, 0.0, PEN_T, 0, PEN_H, "y", "fieldstone")
 wall("Pen_back", 0.0, 8.0, 8.0, 8.0 + PEN_T, 0, PEN_H, "x", "fieldstone")
 wall("Pen_front", 0.0, 8.0, 16.0 - PEN_T, 16.0, 0, PEN_H, "x", "fieldstone", [(GATE_OPEN[0], GATE_OPEN[1], 0, 9)])
 for i, (a0, a1) in enumerate([(0.0, GATE_OPEN[0]), (GATE_OPEN[1], 8.0)]):
-    box(f"Pen_thorns_front{i}", a0, a1, 15.35, 16.05, PEN_H, PEN_H + 0.18, "brush")
-box("Pen_thorns_W", -0.05, 0.65, 8.0, 16.0, PEN_H, PEN_H + 0.18, "brush")
-box("Pen_thorns_back", 0.0, 8.0, 7.95, 8.65, PEN_H, PEN_H + 0.18, "brush")
+    T.thorns(f"Pen_thorns_front{i}", a0 + .1, a1 - .1, 15.45, 15.95, PEN_H - .02, .3, int(16 * (a1 - a0)))
+T.thorns("Pen_thorns_W", .1, .5, 8.3, 15.7, PEN_H - .02, .3, 110)
+T.thorns("Pen_thorns_back", .2, 7.8, 8.1, 8.5, PEN_H - .02, .3, 110)
 cyl("Pen_gate_post", GATE_OPEN[1] + 0.1, 15.7, 0, 1.6, 0.1, "wood")  # oak post set in the wall end
 # the wattle hurdle: 1.3 x 1.1 m, hinged on the post by rope loops, swung ~40° into the pen
 hinge = bpy.data.objects.new("Pen_gate_hinge", None)
 C._link(hinge)
 hinge.location = (GATE_OPEN[1], -15.4, 0.0)
-hinge.rotation_euler = (0, 0, math.radians(-40))  # into the pen (toward the back of the page)
-hurdle = box("Pen_gate_hurdle", -1.25, 0.05, -0.03, 0.03, 0.1, 1.2, "wattle")
-hurdle.parent = hinge
+hinge.rotation_euler = (0, 0, math.radians(-14))  # into the pen (toward the back of the page)
+hurdle = T.hurdle("Pen_gate_hurdle", 1.3, .86, hinge)   # woven sticks (E01-93); the scene swings the hinge
 for i, z in enumerate((0.35, 0.95)):
     loop = cyl(f"Pen_gate_rope_loop{i}", 0.0, 0.0, z, 0.08, 0.06, "straw")
     loop.parent = hinge
 box("Pen_manger", 7.4, 8.0, 10.0, 12.0, 0, 0.6, "fieldstone")
 box("Pen_trough", 5.3, 6.2, 14.5, 15.1, 0, 0.4, "limestone")
-box("Pen_damp_ground", 4.8, 7.8, 13.8, 17.5, 0, 0.012, "mud_plaster_fresh")
+T.mound("Pen_damp_ground", 6.0, 14.7, 1.7, 1.0, .010, "damp", 9)
 # compound walls: low fieldstone 1.1 m; gate 1.5 m at x 18-19.5 on y = 26
 CW_H = 1.1
 wall("Compound_S", 0.0, 32.0, 25.75, 26.25, 0, CW_H, "x", "fieldstone", [(18.0, 19.5, 0, 9)])
@@ -150,23 +161,29 @@ for i, z in enumerate((0.3, 0.65, 1.0)):  # pole gate, standing open against the
 
 # ================================================================ GROUND & VILLAGE
 use(ground)
-box("Ground", -150, 180, -150, 180, -0.05, 0.0, "earth")
-box("Courtyard_bedrock_patch", 20.5, 23.5, 19.5, 21.0, 0, 0.02, "bedrock")
-box("Lane", -10, 45, 26.25, 29.0, 0, 0.01, "bedrock")
+T.grid("Ground", -20, 50, -10, 40, .25); T.grid("Ground_hill", -200, 230, -190, 210, 2.5, hole=(-17.5, 47.5, -7.5, 37.5), dz=-.02); T.grid("Ground_land", -3600, 3600, -3600, 3600, 30, hole=(-170, 190, -160, 170), dz=-.6)
+T.strip("Lane", [(-19, 30), (-8, 28.4), (4, 27.7), (18, 27.8), (30, 27.6), (40, 28.6), (49, 29)], 2.5, seed=3)
+T.strip("Yard_path_gate", [(14, 16.4), (14.6, 18.6), (16.4, 21.5), (18.5, 24.4), (18.8, 27.4)], 1.1, seed=8); T.strip("Yard_path_pen", [(14, 16.6), (11.2, 19.5), (9.0, 18.9), (7.0, 17.0), (7.0, 13.5)], .95, seed=12)   # worn: door to gate, door to pen
 for i, (x0, y0, w, d) in enumerate([(-18, -4, 10, 9), (-16, 30, 9, 9), (36, 2, 10, 10), (38, 32, 9, 8),
                                     (10, 33, 10, 9), (-30, 12, 8, 8), (48, 16, 9, 9), (20, -20, 10, 9)]):
     box(f"Village_house{i}", x0, x0 + w, y0, y0 + d, 0, 2.6, "mud_plaster")
-    box(f"Village_parapet{i}", x0, x0 + w, y0, y0 + 0.3, 2.6, 3.1, "mud_plaster")
+    T.box4(f"Village_parapet{i}", x0, x0 + w, y0, y0 + d, 2.55, 3.05)
+    s_ = 1 if y0 + d / 2 < 14 else -1; fy = y0 + d if s_ > 0 else y0; dx = x0 + w * (.35 + .06 * (i % 4))      # a door toward the lane, beam ends, a jar
+    box(f"Village_door{i}", dx - .5, dx + .5, fy - .03, fy + .03, 0, 1.75, "charred"); box(f"Village_lintel{i}", dx - .75, dx + .75, fy - .05, fy + .06, 1.75, 1.93, "wood")
+    for k in range(int(w / .8)): box(f"Village_beam{i}_{k}", x0 + .4 + k * .8, x0 + .56 + k * .8, fy - .02, fy + s_ * .24, 2.12, 2.28, "wood")
+    cyl(f"Village_jar{i}", dx + 1.1, fy + s_ * .35, 0, .62, .22, "pottery", r_top=.11)
 
 # ================================================================ EP01 DRESSING (baseline, late April morning)
 use(ep01)
 # tannur 0.7 m across, 0.8 m high, at (12.5, 18) in a horseshoe stone windbreak open toward the door
-cyl("Tannur", 12.5, 18.0, 0, 0.8, 0.35, "charred", r_top=0.26)
+C.PALETTE["oven"] = (.27, .19, .13)
+prof = [(0, .37), (.25, .38), (.55, .35), (.78, .28), (.82, .265), (.80, .235), (.55, .30), (.12, .33), (.10, 0.01)]   # an open clay jar without a bottom: bread goes on the inside wall
+T.mesh("Tannur", [(12.5 + r * math.cos(a / 28 * 6.2832) * (1 + .04 * T.n(a, h * 6, 3)), -18 + r * math.sin(a / 28 * 6.2832) * (1 + .04 * T.n(a, h * 6, 7)), h) for h, r in prof for a in range(28)], [(k * 28 + a, k * 28 + (a + 1) % 28, (k + 1) * 28 + (a + 1) % 28, (k + 1) * 28 + a) for k in range(len(prof) - 1) for a in range(28)], "oven", True)
 for i in range(9):
     a = math.radians(-30 - i * 30)  # skip the arc facing the door (north-east of the oven)
     x, y = 12.5 + 0.75 * math.cos(a), 18.0 - 0.75 * math.sin(a)
     box(f"Tannur_windbreak{i}", x - 0.15, x + 0.15, y - 0.15, y + 0.15, 0, 0.45, "fieldstone")
-box("Tannur_ash", 11.4, 12.2, 18.6, 19.3, 0, 0.04, "charred")
+T.mound("Tannur_ash", 11.7, 19.0, .62, .45, .05, "ash", 2)
 cyl("Tannur_loaves_basket", 13.4, 18.7, 0, 0.12, 0.28, "straw")
 for i, x in enumerate((9.0, 10.0)):  # two saddle querns against the facade
     box(f"Quern{i}", x - 0.3, x + 0.3, 16.6, 17.0, 0, 0.18, "fieldstone")
@@ -175,19 +192,24 @@ cyl("Grain_basket", 10.6, 17.4, 0, 0.3, 0.22, "straw")
 box("Bench", 15.0, 19.0, 16.0, 16.5, 0, 0.4, "limestone")
 for i, (x, y) in enumerate([(16.0, 18.5), (18.75, 18.5), (21.5, 18.5), (21.5, 16.2)]):
     cyl(f"Arbour_pole{i}", x, y, 0, 2.3, 0.06, "wood")
-box("Arbour_vine", 16.0, 21.5, 16.0, 18.5, 2.3, 2.42, "leaf")
+T.rods("Arbour_laths", [[(16 + k * .5, 15.95, 2.32), (16.1 + k * .5, 17.2, 2.30), (16 + k * .5, 18.7, 2.33)] for k in range(12)], .022, "wood")
+VL, VF = [], []
+for _ in range(1500):                                  # vine leaves, thicker toward the wall
+    a, b_, c_ = random.uniform(16, 21.5), 16.0 + 2.6 * random.random() ** 1.3, random.uniform(2.30, 2.46) - (.35 * random.random() if random.random() < .12 else 0); u = random.uniform(0, 6.28); t_ = random.uniform(-.5, .5); e = .075 * random.uniform(.7, 1.3); q = len(VL)
+    VL += [(a + e * math.cos(u + k * 1.2566), -b_ + e * math.sin(u + k * 1.2566), c_ + t_ * e * math.sin(k * 1.2566)) for k in range(5)]; VF.append(tuple(range(q, q + 5)))
+T.mesh("Arbour_vine", VL, VF, "leaf"); T.rods("Arbour_stem", [[(21.45, 18.55, 0), (21.4, 18.5, 1.2), (21.2, 18.2, 2.35), (18.5, 17.2, 2.40)]], .035, "wood")
 box("Loom_frame", 21.55, 21.75, 16.1, 17.4, 0, 2.0, "wood")
 box("Loom_cloth", 21.5, 21.56, 16.2, 17.3, 0.6, 1.8, "straw")
 cyl("Cistern_mouth", 13.0, 22.0, 0, 0.25, 0.45, "limestone")
 cyl("Cistern_hole", 13.0, 22.0, 0.0, 0.26, 0.3, "water")
 box("Cistern_cover", 13.6, 14.3, 21.6, 22.3, 0, 0.12, "limestone")
-box("Cistern_channel", 12.5, 12.7, 16.5, 21.6, 0, 0.015, "mud_plaster_fresh")
+T.strip("Cistern_channel", [(12.6, 18.9), (12.55, 20.2), (12.75, 21.6)], .22, "damp", .012, 6)
 for i, x in enumerate((24.8, 26.4)):
     cyl(f"Silo{i}_cover", x, 23.0, 0, 0.12, 0.6, "mud_plaster_fresh")
 cyl("Water_jar_door", 13.0, 16.55, 0, 0.7, 0.24, "pottery", r_top=0.12)
 cyl("Water_jar_juglet", 13.0, 16.55, 0.7, 0.15, 0.06, "pottery")
 box("Woodblock", 15.5, 16.0, 21.0, 21.5, 0, 0.45, "wood")
-box("Ash_heap", 9.5, 10.8, 23.0, 24.2, 0, 0.15, "charred")
+T.mound("Ash_heap", 10.1, 23.6, .95, .75, .17, "ash", 5)
 box("Woodpile", 0.5, 4.5, 0.5, 2.0, 0, 1.2, "wood")
 box("Thorn_bundles", 0.5, 3.0, 3.0, 5.0, 0, 0.8, "brush")
 for i in range(8):
@@ -196,14 +218,25 @@ box("Ard_leaning", 7.2, 7.35, 1.0, 2.6, 0, 1.6, "wood")
 box("Yoke_leaning", 7.25, 7.4, 3.0, 4.3, 0.2, 1.4, "wood")
 box("Threshing_sledge", 5.6, 5.8, 1.0, 3.0, 0, 0.9, "wood")
 box("Fleece_on_wall", 4.0, 5.0, 25.7, 26.3, CW_H, CW_H + 0.06, "straw")
-box("Midden", -4.5, -1.0, 17.0, 21.0, 0, 0.5, "dung")
-for i in range(9):  # hoofprints from the trough out through the gate
-    t = i / 8
-    x, y = 5.8 + t * 2.2, 14.9 + t * 4.0
-    cyl(f"Hoofprint{i}", x, y, 0, 0.015, 0.05, "charred", segs=8)
+T.mound("Midden", -2.8, 19.0, 1.8, 2.2, .55, "dung", 4)
+_r = random.Random(9); P_ = [(6.2, 13.2), (6.7, 14.4), (7.0, 15.6), (7.1, 17.0), (8.6, 19.6), (12.0, 23.2), (18.6, 26.6)]; _h = []      # hoofprints: four she-asses, one behind another, from the pen out through its gate and over the yard to the lane
+for i in range(96): u = i / 95 * (len(P_) - 1.001); k = int(u); a, b = P_[k], P_[k + 1]; _h.append((a[0] + (b[0] - a[0]) * (u - k) + _r.gauss(0, .13), a[1] + (b[1] - a[1]) * (u - k) + _r.gauss(0, .10), math.atan2(b[0] - a[0], -(b[1] - a[1])) + _r.gauss(0, .15)))
+T.prints("Hoofprints", _h)
 for i, (x, y) in enumerate([(26.5, 17.0), (27.6, 16.9)]):  # child's sling + knucklebones by Saul's door
     box(f"Child_toys{i}", x, x + 0.1, y, y + 0.06, 0, 0.03, "limestone")
-cyl("Milk_goat_standin", 28.4, 17.0, 0, 0.7, 0.18, "fieldstone")
+# ---------------- the land's growth (E01-93): olives on the slopes, thorn scrub, stones; the same places every time
+use(ground)
+_ol = [T.tree(f"Olive{i}", *q) for i, q in enumerate([(-14.5, 21.5), (39.0, 24.0), (-24.0, 36.0)])]; _sh = [T.shrub(f"Shrub{i}") for i in range(3)]
+for i, o in enumerate(_sh): o.location = (-12.0 - 2 * i, -(13.0 + 9 * i), land(-12.0 - 2 * i, 13.0 + 9 * i))
+_r = random.Random(4); _in = lambda x, y: -36 < x < 62 and -26 < y < 46
+for _ in range(1500):
+    a, d = _r.uniform(0, 6.28), 45 + 560 * _r.random() ** 1.5; x, y = 14 + d * math.cos(a), 10 + d * math.sin(a)
+    if _in(x, y): continue
+    if T.n(x, y, 90, 21) > .05 and _r.random() < .5: T.clone(_r.choice(_ol), x, y, _r.uniform(.8, 1.35), -.1 if d < 180 else -.7)
+    else: T.clone([_r.choice(_sh)], x, y, _r.uniform(.8, 2.4), -.1 if d < 180 else -.6)
+for i in range(90): x, y = _r.uniform(-34, 55), _r.uniform(29.5, 44); T.clone([_r.choice(_sh)], x, y, _r.uniform(.3, .8))
+T.roughen(("mud_plaster", "mud_plaster_fresh", "fieldstone", "clay_roof", "limestone", "brush"))
+use(ep01)
 
 # ================================================================ SCALE FIGURES (Ep 1 blocking + checks)
 use(figs)
@@ -272,7 +305,7 @@ check("Kish's head at Saul's shoulder", abs(H["kish"] - 0.818 * H["saul"]) < 0.0
       f"Kish head top {H['kish']} m, Saul shoulder {0.818*H['saul']:.2f} m, Kish eyes {eye(H['kish']):.2f} m")
 gw = 1.3
 check("Pen gate covers its opening", gw > GATE_OPEN[1] - GATE_OPEN[0] and 1.1 < PEN_H,
-      f"hurdle {gw} m over a {GATE_OPEN[1]-GATE_OPEN[0]:.1f} m opening ({(gw-(GATE_OPEN[1]-GATE_OPEN[0]))/2*100:.0f} cm overlap each side), 1.1 m high in a {PEN_H} m wall")
+      f"hurdle {gw} m over a {GATE_OPEN[1]-GATE_OPEN[0]:.1f} m opening ({(gw-(GATE_OPEN[1]-GATE_OPEN[0]))/2*100:.0f} cm overlap each side), 0.86 m high (Saul steps over it, script line 294) in a {PEN_H} m wall")
 for d in (8, 10, 14):  # upper-room sight line from a 1.6 m eye straight out from the facade
     seen = up_top - (1.6 + (PARA - 1.6) * (d + 11.6) / d)
     check(f"Upper room visible from {d} m", seen > 0 if d > 8 else True, f"{max(seen,0):.2f} m of it shows above the facade parapet")
