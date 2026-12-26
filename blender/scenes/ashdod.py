@@ -7,14 +7,14 @@ S.prop("ark_v1.blend", ("Ark hidden form (chest + cherubim)", "Ark cloth", "Ark 
 c, k = math.cos(math.radians(10)), math.sin(math.radians(10)); W = lambda x, y, *h: (x * c - y * k, x * k + y * c, *h)      # along the hall (doors at +), across it; the hall is turned ten degrees
 
 P.SPEC["dagon"] = dict(P.SPEC["philistine"], H=1.9, wide=1.12, beard=.030, blen=.07, hem=.08)      # the statue: a bearded man in a long robe, all bronze
-HEAD = dict(P.SPEC["dagon"], skin=BRONZE, hair=tuple(.8 * x for x in BRONZE), iris=tuple(.6 * x for x in BRONZE), blen=.04)
+HEAD = dict(P.SPEC["dagon"], skin=BRONZE, hair=tuple(.8 * x for x in BRONZE), iris=tuple(.6 * x for x in BRONZE), blen=.04, wrap=None)
 
 def dagon(m, s, broken=False):
     p = W(-8.15, 0); st = lambda q: S.act(q, s, "dagon", p, face=80, level=0., blink=0, mouth=0, still=0, left=(A(*W(-7.95, .34), 1.02), 0), right=(A(*W(-7.95, -.34), 1.02), 0))
     H = 1.9; neck = 1.60; S.laid(m, (*p, 0), S.fall(80, 90), st, shift=(0, 0, .17), tint=BRONZE, cut=neck if broken else None)
     if broken:                                     # head and both palms, on the threshold
-        f = P.unit(A(*W(-1, .22), .22) - A(*W(0, 0), 0)); up = P.unit(A(*W(.22, 1), 0)); side = np.cross(f, up); up = np.cross(side, f); c = A(*W(.50, .05), .245)      # on its ear, the face to the hall
-        P.head(m, HEAD, c, np.array([side, f, up]).T, {}); m.loft([c - up * .10 - f * .03, c - up * .155 - f * .03, c - up * .16 - f * .03], [.062, .066, .02], BRONZE, 0, side, 16, 3)
+        f = P.unit(A(*W(-1, .22), .22) - A(*W(0, 0), 0)); up = P.unit(A(*W(.22, 1), 0)); side = np.cross(f, up); up = np.cross(side, f); c = A(*W(.50, .05), .145)      # on its ear, the face to the hall
+        P.head(m, HEAD, c, np.array([side, f, up]).T, dict(blink=1.)); m.loft([c - up * .10 - f * .03, c - up * .155 - f * .03, c - up * .16 - f * .03], [.062, .066, .02], BRONZE, 0, side, 16, 3)
         for x, y, a in ((.66, -.34, 20), (.30, .56, -40)):
             u = P.Rz(a) @ A(1, 0, 0); P.hand(m, A(*W(x, y), .135), u, A(0, 0, -1), A(*BRONZE), .5, 1.12)
 

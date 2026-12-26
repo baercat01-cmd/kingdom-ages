@@ -218,6 +218,12 @@ Height note: Decided (Cody, 2026-12-18): Saul recast at **198 cm** and Kish at *
 
 **Built (2026-12-18):** `blender/sets/gibeah_kish_compound.py` makes `gibeah_kish_compound.blend` (Blender 5.3.1, `C:\Users\baerc\Blender\`). Geometry, flat colours, the four scale figures, cameras G1–G8 plus a top view and two check views, the Ep 1 sun, and empty `EP03`/`EP04` collections. Its checks: Kish clears the door by 7 cm, a 1.65 m man by 10 cm; Saul needs the ~45° bow above; Kish's head (1.68 m) is 6 cm above Saul's shoulder (1.62 m), so it reads as "at his shoulder"; the hurdle covers the 1.2 m opening with 5 cm each side; the upper room shows 0.44 m above the parapet from 10 m and 0.97 m from 14 m. Previews: `blender/previews/gibeah_*.jpg`.
 
+**Rehearsal pass (2026-12-25, E01-96):** the same plan, walls and houses, rebuilt with real ground and materials on `blender/sets/_land.py`; every Episode 1 shot in the compound is staged in `blender/scenes/gibeah.py` (32 dusk, 32a supper and pen gate, 32b dawn, 32c Night 2) and drawn by `blender/sets/stage.py`. What changed in the set:
+
+- **The hurdle is 0.86 m high, not 1.1 m** (it replaces §5.4), because Saul steps over it on Night 0 [DRAMA]. The thorn on the walls is what keeps the animals in.
+- **The hoofprints run from the pen through its gate and across the yard to the lane**, two half-rings each, four animals in file. The channel from the roof to the cistern stops at the oven's yard side.
+- At night the light comes from the oven, the lamp at the door and one small lamp on a stone among the family.
+
 ## 11. AI prompt block (stills)
 
 Use with the global suffix (`show-look` §9.2) and the cast identity blocks.
