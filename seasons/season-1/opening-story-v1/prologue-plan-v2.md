@@ -1,5 +1,7 @@
 # Episode 1 opening · the history prologue · plan v2 (PROPOSED)
 
+> SUPERSEDED for the opening by the 66-second version (2026-12-25, E01-85): `ep01-review-v8/script.md`, "Prologue". The girl at the well still follows it.
+
 2026-12-20 · Claude, for Cody and Codex review · Status: **APPROVED by Cody, 2026-12-20 (E01-52), with two changes:** the girl at the well stays, right after the prologue; and the book shot is generated first, not filmed. Applied in `ep01-review-v8/script.md`.
 
 ## What Cody asked for

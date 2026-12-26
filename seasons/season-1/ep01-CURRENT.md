@@ -2,14 +2,15 @@
 
 Every Claude and Codex session reads this file before doing any Episode 1 work. It names the one file of record for each thing. Anything not listed here, or listed as superseded, is history. Don't build from it. When a decision changes something here, update this file **in the same commit** (rules: `CLAUDE.md`, "Keep decisions in one place").
 
-Last updated 2026-12-25 (E01-76, the shot system).
+Last updated 2026-12-25 (E01-85, the short opening).
 
 ## Story
 - **Script of record:** `seasons/season-1/ep01-review-v8/script.md` (reading copy 8). Reading copy 7 plus the new opening (E01-52).
   - Superseded: `ep01-review-v7/script.md` (reading copy 7), `seasons/season-1/ep01-script.md` (draft 7) and `ep01-review-v6/script.md` (reading copy 6).
 - **Decisions log:** `seasons/season-1/ep01-review-v6/DECISIONS.md`. Every decision goes here, with a date and who made it.
 - **Opening pictures and clips (E01-82, 83):** looks, props, places and light are locked in `opening-sheet.toml`; pictures come only from `tools/shots/still.py`, clips only from `tools/shots/shot.py`. The Bible start is `P01-book`, `P01-page`, `P01-ink`; the clips are muted under the narration and music (E01-84).
-- **The opening (E01-52, Cody, 2026-12-20):** a history prologue of about 3 to 3½ minutes (a Bible on a table, the ink of Genesis 12 drawing the road into Canaan, then moving snapshots from Abraham to Samuel, ending "here at Beersheba, where Abraham dug his well"), then a hard cut to the girl at the well (O1–O2), then the road south with music only (O3), then Beersheba (O15–O16).
+- **THE OPENING (E01-85, Cody, 2026-12-25): the 66-second version.** Bible, ink road, Abraham walking, the well taken and the seven lambs, black ("About a thousand years later"), old Samuel, the well at Beersheba; then a hard cut to the girl at the well. Cut: `tools/opening_short.py` → `KingsData\prologue\cut\opening-short-v1.mp4`. Voice: Cody's take of 2026-12-20; no new recording. Still needs: music (licensed library music, no AI music), mix, grade, 4K. Clips not in it (stars, Isaac, Jacob to Gideon) stay in `KingsData\shots\for-cody\` for flashbacks or a separate backstory video; no more of them are made. **Where the lines below differ, this wins.**
+- **Older, superseded in length and content by E01-85: the opening (E01-52, Cody, 2026-12-20):** a history prologue of about 3 to 3½ minutes (a Bible on a table, the ink of Genesis 12 drawing the road into Canaan, then moving snapshots from Abraham to Samuel, ending "here at Beersheba, where Abraham dug his well"), then a hard cut to the girl at the well (O1–O2), then the road south with music only (O3), then Beersheba (O15–O16).
   - Source: `opening-story-v1/prologue-plan-v2.md` (beats, narration, Codex review). The book shot is generated first, not filmed. The eras' look: `opening-story-v1/eras-v1.md` (E01-38), except its rule 6 (no maps) for the one ink-map moment.
   - **Set first, whole scope (E01-56):** every place is one locked plan and Blender build on the real terrain with its scenes placed; images are made over its renders (`production-recipe.md` §4).
   - **Sets are locked like characters (E01-66):** one textured build per place, every shot rendered from it; the AI pass refines on top and never invents or repaints the set. Beersheba: `blender/sets/beersheba_look_v14.py`.
@@ -37,7 +38,7 @@ Last updated 2026-12-25 (E01-76, the shot system).
 
 ## Motion (E01-76, Cody, 2026-12-25)
 - **Method of record:** `tools/shots/shot.py` with the shot files in `seasons/season-1/shots/`; `production-recipe.md` §5. A paid online model makes the clips, not the laptop.
-- **Now:** the two-shot test is done and both clips are kept (E01-79), in `KingsData\shots\picks\`. Look targets: *The Revenant* and *The Nativity Story* (E01-78). The rest of the opening is approved on fal with a $20 cap (E01-80), but no clip is paid for until Cody approves the new story and narration, `ep01-prologue-read-v2.md` (PROPOSED).
+- **Now:** the two-shot test is done and both clips are kept (E01-79), in `KingsData\shots\picks\`. Look targets: *The Revenant* and *The Nativity Story* (E01-78). The opening was made on fal under a $20 cap (E01-80) and is settled at 66 seconds (E01-85); narration v2 is dropped.
 - **Before an episode is paid for (E01-77, Cody, 2026-12-25):** he has seen the finished quality, talking faces included, and the episode has a believable way to pay for itself: "I will need it to pay off".
 - Superseded: remaking P03 and P05 on the laptop (E01-75's last line) and the Wan TI2V-5B and frame-interpolation downloads. The quality bar in E01-75 stands.
 - **On hold until the test is judged:** the Samuel voice pick (test 3). The same model takes voice samples, so his voice may be tried there next.

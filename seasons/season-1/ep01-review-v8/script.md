@@ -2,7 +2,7 @@
 
 Episode 1 · Working reading copy 8 · For story review
 
-Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a history prologue from Abraham to Samuel, then the girl at the well, then the road south to the hearing. Plan and Codex review: [prologue-plan-v2](../opening-story-v1/prologue-plan-v2.md). Everything from "The hearing" on is unchanged from reading copy 7. Timings are provisional; the prologue's clip lengths are set from Cody's timed scratch read. Slashes mark breaths.
+Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a short prologue (E01-85: Abraham and the well at Beersheba, then Samuel), then the girl at the well, then the road south to the hearing. Plan and Codex review: [prologue-plan-v2](../opening-story-v1/prologue-plan-v2.md). Everything from "The hearing" on is unchanged from reading copy 7. Timings are provisional; the prologue's clip lengths are set from Cody's timed scratch read. Slashes mark breaths.
 
 **Settled (C1, 2026-12-19):** the younger son is **Abiah** (KJV).
 **Open for Cody (C2, E01-29):** voiced lines use our close rendering; on-screen cards stay KJV. The 1 Sam 8:3 card is split in two (show-look §8.4, about 15 words a card).
@@ -11,71 +11,27 @@ Reading copy 7 with the new opening (E01-52, Cody, 2026-12-20): a history prolog
 
 ## Prologue
 
-**NARRATOR • QUIETLY, TO ONE LISTENER • MUSIC UNDER, BUILDING**
+*66 seconds (E01-85, Cody, 2026-12-25). It replaces the 3-minute history from Abraham to Samuel, whose words are kept in [ep01-prologue-read](../ep01-prologue-read.md). The voice is Cody's take of 2026-12-20. Cut: `tools/opening_short.py`.*
 
-> An old, worn Bible on a plain wooden table, lamplight, an open window. A breath of wind turns the pages; they settle at Genesis 12. Push in on the text. [DRAMA: the book; generated, not filmed]
+**NARRATOR • QUIETLY, TO ONE LISTENER • MUSIC UNDER**
+
+> Today. An old, worn Bible lies open on a stand by a kitchen window. A breath of air lifts the pages; they settle. Push in to Genesis 12. [DRAMA: the book]
 
 *On screen and read aloud, Genesis 12:1–2 (KJV):* Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee: and I will make of thee a great nation. //
 
-> The ink of the verse runs off the page and draws a road from Haran south into Canaan. The camera dives into the drawing and it becomes real country seen from high above, descending. The only map in the opening (E01-52). An old man walks ahead of his flocks; a walled town far off on a hill. [Gen 12:5–6]
+> The ink of the verse runs together into one line and becomes a road; the paper becomes the hills of Canaan. Then Abram and his household walking with their flocks. [Gen 12:5–6]
 
 Abram went. / He came south into the land of Canaan, / and lived there in tents, / a stranger in it. [Gen 12:4–6]
 
-> Night. He stands outside his tent under a sky full of stars.
-
-One night God brought him outside. / Look up, he said. / Count the stars, if you can. / So shall your children be. // [Gen 15:5]
-
-He named him Abraham: / father of many nations. [Gen 17:5]
-
-> One brief wide: a boy with a bow walks off into the wilderness. Then a baby in an old man's arms.
-
-Abraham had sons. / Ishmael, the elder, grew up in the wilderness / and became an archer. / But the promise passed to Isaac, / the son of his old age. [Gen 21:1–7, 20]
-
-> Dawn on open steppe at Beersheba. A raw new well; the king's men standing at it. Abraham sets seven ewe lambs before a king and his commander. The king looks at the lambs, then at him. [eras-v1 O4–O5 look]
+> Black for a breath. A raw new well; a king's men drive a herdsman off it. Then Abraham sets lambs before the king, who listens.
 
 Here at Beersheba, / a king's servants seized a well that Abraham had dug. / Abraham set apart seven ewe lambs / as witness that the well was his. / And the king accepted his witness. // [Gen 21:22–31]
 
-> Night by the river Jabbok. A man wrestling in the dark, gripping, not letting go. The other figure is never clearly seen. First light. [Gen 32:24–30; show-look §6]
-
-Isaac's son Jacob / wrestled all night by the river Jabbok / and would not let go / until dawn. //
-
-Your name shall no longer be Jacob, / he was told, / but Israel. / For you have striven with God. // [Gen 32:28]
-
-> A family camp: sons of every age with the flocks, the youngest a small boy. Never twelve grown men in a row. [Gen 35:16–26; 37:2]
-
-Israel had twelve sons. / From them came the twelve tribes.
-
-> A young man pulled from a pit and sold to traders. Then Egypt: the same man in linen, running to an old man and holding him around the neck. [Gen 37:28; 46:29]
-
-His favourite, Joseph, / was sold by his own brothers / into Egypt. / Years later Joseph kept Pharaoh's grain, / and when famine came, / he brought his father and all his family down to Egypt / and kept them alive. [Gen 41; 45:4; 46]
-
-They stayed. / They grew into a people. / And a new king arose / who did not know Joseph. // [Ex 1:6–8]
-
-> Brick fields: mud and straw, a taskmaster's rod. A man straightens slowly before the next load. The music turns dark.
-
-He made them slaves. [Ex 1:11–14; 5]
-
-They cried out, / and God heard them. / He sent Moses. // [Ex 2:23–24; 3:10]
-
-> Night: blood brushed on a doorpost, a family eating standing, staffs in hand. Then people walking out between walls of water on dry ground. The music swells.
-
-They ate the Passover in haste, / ready to leave. / And the sea opened, / and they walked through on dry ground. [Ex 12:11; 14:21–22]
-
-> Dawn: a woman gathering manna. Sinai under cloud. The Ark, covered, carried on poles into the Jordan; the people cross. A man sets a boundary stone at the edge of a new field.
-
-At Sinai / God gave them his law. / Forty years they wandered in the wilderness, / until their children crossed the Jordan / into the land promised to Abraham, / and the tribes received their lands: / fields, / and boundary stones. // [Ex 19–20; Num 14:33; Josh 3; 13–19]
-
-> Deborah under her palm tree, listening to two men. Midianite raiders driving off flocks and trampling crops. Gideon threshing wheat down in a winepress, hiding.
-
-Then they forgot. / They served other gods, / and enemies came at harvest. / So God raised up judges / to save them. / But when a judge died, / the people turned away again. [Judg 2:11–19; 4:5; 6:3–6, 11]
-
-> Black for a beat.
+> Black. A card: *About a thousand years later.* It fades, and the black holds under the voice.
 
 In those days there was no king in Israel. / Every man did what was right in his own eyes. // [Judg 21:25]
 
-> Samuel, in his middle years, on the road between towns. Then old Samuel, in his courtyard at Ramah. Then high above Beersheba, descending.
-
-Samuel judged Israel all his life, / going from town to town. [1 Sam 7:15–17]
+> Old Samuel, listening to a woman. Then an old well at Beersheba, the village behind it.
 
 Now Samuel was old. / And he had made his sons judges, / here at Beersheba, / where Abraham dug his well. // [1 Sam 8:1–2]
 

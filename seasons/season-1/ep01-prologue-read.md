@@ -1,5 +1,7 @@
 # Episode 1 prologue: the narration, for Cody to read into his phone
 
+> SUPERSEDED for the opening by the 66-second version (2026-12-25, E01-85): `ep01-review-v8/script.md`, "Prologue". Kept: the short version uses lines from this recording, and the rest may serve flashbacks or a separate backstory video.
+
 Cody, this is the opening's voice track, and you are the narrator. Every clip is cut to your recording, and the trailer is cut from the same takes. Text from the script of record, `ep01-review-v8/script.md` (E01-52). About 400 words, about 3 to 3½ minutes.
 
 ## How to record

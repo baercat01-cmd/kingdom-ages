@@ -1,6 +1,6 @@
 # Episode 1 opening: narration, version 2
 
-> PROPOSED 2026-12-25. Waits for Cody's yes. Until then the file of record is `ep01-prologue-read.md`.
+> SUPERSEDED for the opening by the 66-second version (2026-12-25, E01-85): `ep01-review-v8/script.md`, "Prologue". It was a proposal and was never recorded.
 
 `/` is a breath. `//` is a longer pause.
 
