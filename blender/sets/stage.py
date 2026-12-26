@@ -258,7 +258,7 @@ def frame(q, t, path, prev={}):
 
 
 def glow():
-    m = bpy.data.materials.get("flame glow") or bpy.data.materials.new("flame glow"); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); e = t.nodes.new("ShaderNodeEmission"); e.inputs[0].default_value = (1, .36, .06, 1); e.inputs[1].default_value = 2.6; t.links.new(e.outputs[0], t.nodes.new("ShaderNodeOutputMaterial").inputs[0]); return m
+    m = bpy.data.materials.get("flame glow") or bpy.data.materials.new("flame glow"); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); e = t.nodes.new("ShaderNodeEmission"); e.inputs[0].default_value = (1, .36, .06, 1); e.inputs[1].default_value = 1.1; t.links.new(e.outputs[0], t.nodes.new("ShaderNodeOutputMaterial").inputs[0]); return m
 
 
 def run(name, shots):

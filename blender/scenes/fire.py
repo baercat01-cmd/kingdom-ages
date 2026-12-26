@@ -1,8 +1,8 @@
 """Episode 1, "Two fires": the elders round the fire at the spring below Ramah, dusk and night (script lines 246-497). The memories between are in aphek.py, shiloh_gate.py, ashdod.py and mizpah.py."""
 import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sets"))
-import stage as S, people as P
+import stage as S, people as P, animals as N
 from people import A
-S.load("ramah_spring_v1.blend", hide=("06 •", "07 •", "08 •", "Fire tongue"), ground=("Slope • al-Ram working location",), scatter=((0, 0, 14),))
+S.load("ramah_spring_v1.blend", hide=("06 •", "07 •", "08 •", "Fire tongue", "Barrel", "Belly", "Cannon", "Hoof", "Soft hobble", "Slack", "Neck", "Head", "Muzzle", "Ear", "Eye", "Tail"), ground=("Slope • al-Ram working location",), scatter=((0, 0, 14),))
 SEAT = {"ephraim": (-1.52, .43), "judah": (1.48, .35), "manasseh": (0, 1.62), "benjamin": (-1.05, 1.42), "father": (1.72, 1.72)}; F = (0, 0)
 FAR = [(-6, 2, 5), (6, 3.2, 4)]                                   # the other fires: x, y, how many men
 
@@ -27,6 +27,7 @@ def council(m, s, look={}, lean={}, cup=False, **k):
             if w == "judah": kw.update(right=(S.mix(c, A(1.30, .70, .62), back) - A(0, 0, .01), .7, None), look=SEAT["father"] + (1.1,))
             else: kw.update(left=(S.mix(A(1.50, 1.45, .62), c2 + A(.03, .05, -.01), S.ez(s.t, 1.4, 2.3)), .7, None), right=(A(1.62, 1.32, .60), .5, None), look=SEAT["judah"] + (1.1,), nod=10 * back)
         S.act(m, s, w, p, **kw, **k)
+    for i, (x, hd, c) in enumerate(((-5, 200, "brown"), (-3, 160, "grey"))): N.donkey(m, (x, 6), hd, S.z(x, 6), graze=(0, s.ease(1, 3))[i] * .9, look=-18 + 10 * s.u, sway=s.t * 1.3, coat=c, hobble=True)
     for j, (x, y, n) in enumerate(FAR):
         for i in range(n): a = 1.1 + i * 6.283 / n + j; q = (x + 1.35 * S.math.cos(a), y + 1.35 * S.math.sin(a)); S.act(m, s, f"elder#{10 + j * 10 + i}", q, face=(x, y), sit=.22, lean=8, look=(x, y, .3))
 
