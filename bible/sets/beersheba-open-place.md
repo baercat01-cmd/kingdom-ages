@@ -112,7 +112,9 @@ Cody: "we need to have the whole set layout and then where each of the scenes ta
 - The woman with the jar and her neighbour stand at the south-west edge, behind the landowner's servant. From there the servant's back hides Joel's belt, which is why nobody on the farmer's side sees the pouch. The neighbour's half step sideways is to see the old man's face; it does not clear the view.
 - The farmer and the landowner start about 2 m farther back and walk up, so the offer ("Drop this, and your daughter draws free") is made on the way to the bench.
 - The road home bends **round the east side of the west family's yard** (from (−30, −14) by (−33, −6) and (−36, 2) to (−44, 6)). v12's line for the road ran straight through that yard's walls.
-- The staff lies along the farmer's right, on the old man's line to the step, so that his sandal catches it.
+- The staff lies along the farmer's right, on the old man's line to the step, so that his sandal catches it. The farmer lifts it by its near end and draws it in to his own feet; it stays there until he takes it up again to leave.
+- On the step the old man stands at (1.34, −0.30), close enough for Abiah to hold his elbow without getting up.
+- The woman carries the jar on her hip until she sets it down in shot 03.
 - Everyone else keeps the v10 marks: brothers at ±0.52 m, farmer (1.45, −3.1), landowner (−1.5, −3.1), next man on the east side.
 
 **Light:** one time of day for the whole hearing (sun bearing 158°, high). The arrival uses the same light, a little earlier in the same midday; no shot jumps the clock.
