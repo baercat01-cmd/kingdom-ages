@@ -25,6 +25,8 @@ moses = "Moses: about eighty, seen from behind, thick loose white hair, broad st
 farmer = "The hiding farmer: about thirty, short dark beard, brown wool; his daughter about six, brown wavy hair, rust-brown wool tunic."
 gideon = "Gideon: about thirty, strong, short dark beard, dark curly hair with chaff in it, dark blue tunic dark with sweat."
 samuel = "Samuel: the face and hair locked in bible/cast/samuel.md section 3: long narrow face, long strong nose with a small bump, deep-set dark eyes, long combed grey-white hair tied at the nape, full beard, slight wiry build, cream-to-oatmeal wool mantle with one narrow dark-red band at the hem."
+well_girl = "The farmer's daughter: clearly a small child of nine or ten, never a teenager: only about 130 cm tall, narrow shoulders, thin neck and arms, a head that is large for her body, soft child's cheeks and chin, a small nose, narrow sun-browned face, heavy straight level dark brows, steady dark brown eyes, a small gap between the upper front teeth, thick black hair in one long braid, bare-headed, undyed oatmeal wool tunic to mid-calf with a cord belt, one dark stone bead on a cord at her throat, barefoot, a small clay water jar held on her hip."
+well_man = "The landowner's man: about thirty, lean, short dark beard, dark curly hair, plain dark brown wool tunic. The second man: older, grey-bearded, dull grey-brown wool."
 
 [props]
 joseph_coat = "Joseph's coat: a long fine cream-white wool coat with long sleeves and only a few narrow woven bands of madder red and dark blue. Never a bright rainbow or a yellow stripe."
@@ -41,6 +43,7 @@ wheat_field = "Ripe golden wheat on a broad valley floor, low hills in haze."
 winepress = "A shallow winepress cut into pale limestone, a square treading floor and a deeper round vat, under a big oak."
 beersheba = "Beersheba in Samuel's day: about ten small low flat-roofed mudbrick houses on rough stone footings, loosely spaced on a very slight rise, low stone yard walls, no town wall, gate or tower, pale loess ground, a few tamarisks. The wells are dug in the dry gravel stream bed about 300 metres south of it."
 old_well = "Abraham's well about a thousand years on: the same hole, now with a low, rough, sunken rim of worn field stones, deep rope grooves cut in them, a hollowed stone trough beside it."
+village_well = "The farmer's village well: a low ring of large rough unshaped stones about knee high, its mouth closed by one heavy flat round limestone slab, a small stunted tamarisk beside it, dry trampled chalky ground. Five or six small flat-roofed mud-plastered stone houses stand higher up the slope behind, one thread of smoke. No bucket, winch, frame or roof on the well."
 
 [light]
 night = "Night, exposed so it reads on a phone: a deep clear blue-grey sky, never pure black; the ground and faces visible in soft cold starlight; small warm firelight only where a fire is."

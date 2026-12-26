@@ -8,6 +8,7 @@ The shot file (seasons/season-1/shots/<id>.toml) needs:
   uses = ["samuel", "plain", "hard_day"]     names from seasons/season-1/opening-sheet.toml
   [still]
   shot = "lens, framing, who is doing what"  leave out what the sheet already says
+  like = ["concept-art/…png"]             optional: finished pictures of the same people and place to match
 A picture that fails isn't saved to the project, and shot.py won't pay for a clip that has no picture.
 """
 import json, shutil, subprocess, sys, tomllib
@@ -36,7 +37,8 @@ def rules(s):
 
 def prompt(s):
     checks = " ".join(f"{k}: {v}" for k, v in s["checks"].items())
-    return (f"# CHECKED {checks}\n{STYLE[STYLE.index('Use ONLY'):STYLE.index('SHOT:')]}SHOT: {s['still']['shot']}\n\n"
+    like = "\nThe attached pictures are finished frames of this same scene. Keep the same people, faces, hair, clothes, jar, well and village; make a new picture from the new camera position below.\n" if s["still"].get("like") else ""
+    return (f"# CHECKED {checks}\n{like}{STYLE[STYLE.index('Use ONLY'):STYLE.index('SHOT:')]}SHOT: {s['still']['shot']}\n\n"
             f"LOCKED: these must be exactly so, they match the rest of the film\n{rules(s)}\n\n{STYLE[STYLE.index('WHAT MAKES IT REAL'):]}")
 
 
@@ -68,7 +70,7 @@ def make(shot_id):
         folder = TRIES / shot_id / str(len(list((TRIES / shot_id).glob("*"))) + 1)
         folder.mkdir(parents=True)
         (folder / "prompt.txt").write_text(prompt(s) + fix, encoding="utf-8")
-        codex(["-m", "gpt-6.3-astra", "-s", "workspace-write"], prompt(s) + fix, folder, 560)
+        codex(["-m", "gpt-6.3-astra", "-s", "workspace-write", *(x for f in s["still"].get("like", []) for x in ("-i", str(REPO / f)))], prompt(s) + fix, folder, 560)
         if not (folder / "out.png").exists():
             continue
         ok, said = check(s, folder / "out.png", folder)

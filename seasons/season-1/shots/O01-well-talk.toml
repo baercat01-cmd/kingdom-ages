@@ -1,0 +1,57 @@
+# The first talking shot (E01-30 scene, E01-89 test): one take, both faces, three lines.
+id = "O01-well-talk"
+version = 1
+seconds = 10
+takes = 1
+uses = ["well_girl", "well_man", "village_well", "first_light"]
+never = "Anyone else talking, extra words, both talking at once, the wrong mouth moving, subtitles or any writing, smiling, touching, anyone standing up, extra fingers."
+physics = "Real people at real speed. Lips, jaw and throat move exactly with the words and are still when silent. They blink, breathe and shift their weight. Loose hairs and the tamarisk stir a little."
+look = "A real live-action feature film shot on location with only the light that is there: true skin with pores and dust, handwoven wool, natural contrast, the village softly out of focus."
+sound = "Clear, close voices recorded on set, plain natural English, no strong accent, nobody acting big. The man is low, flat and a little bored. The girl has a real ten-year-old's clear, quiet voice, puzzled, not cute. Faint morning air, one far goat. No music. The only words spoken are the three lines given."
+
+[[references]]
+file = "concept-art/ep01/slice/O01-well-talk-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 50
+height_m = 1.1
+move = "One very slow, perfectly smooth push straight in at one constant speed, about 40 centimetres in all. Both faces stay whole and inside the frame. No tilt, no shake."
+
+[[beats]]
+from = 0
+to = 3
+action = "The man looks up at the girl, his open hand held out, and says: \"Not without something for it.\" The girl listens with her mouth closed."
+
+[[beats]]
+from = 3
+to = 6.5
+action = "She looks down at his hand, then back at his face, and says quietly: \"We've always drawn here.\" The man listens with his mouth closed."
+
+[[beats]]
+from = 6.5
+to = 8.5
+action = "The man gives the smallest shake of his head and says: \"Not any more.\" His hand stays out."
+
+[[beats]]
+from = 8.5
+to = 10
+action = "Nobody speaks. She looks down at her empty jar and holds it closer."
+
+[checks]
+set = "farmer-village-well.md: rough stone ring, new slab on the mouth, tamarisk, houses up the slope."
+bible = "Invented for 1 Sam 8:3, the wrong that Samuel's sons will judge; girls draw water in Gen 24 and 1 Sam 9:11; girls driven from a well in Exod 2:16-17."
+historians = "control of a well was power over a village."
+archaeology = "unshaped stone kerb, stone cover, clay jar on a rope, handwoven wool, no metal bucket, no winch."
+context = "mid-April, first light, her daily chore; yesterday the well was open."
+human_life = "she is puzzled before she is afraid, because nobody has ever asked for anything here; he is doing a job and does not enjoy it much."
+
+[story]
+line = "Not without something for it. We've always drawn here. Not any more."
+before = "Old Samuel has made his sons judges at Beersheba."
+shows = "A man on a covered well holds out his hand for payment and a girl with an empty jar is refused water."
+after = "She goes home with the jar empty."
+
+[still]
+like = ["concept-art/ep01/slice/01-O01-1-codex-v1.png", "concept-art/ep01/slice/01-O01-2-codex-v1.png", "concept-art/ep01/slice/01-O02-3-codex-v1.png"]
+shot = "Keep the first attached picture almost exactly: same camera, same man, same second man, same well, houses, light and hand. Change only the girl: she is visibly younger and smaller, nine or ten years old, her shoulders narrower and the top of her standing head about level with the seated man's, and give the picture slightly more natural colour and contrast. 50 mm lens at the height of the girl's shoulder, a two-person shot from the side, both seen from the waist up and both faces clearly visible in three-quarter view, each face at least a sixth of the frame's height, clear space above both heads. Left: the girl stands with her small jar on her hip, mouth closed, looking at the man. Right: the landowner's man sits on the well's stone ring with the closing slab beside him, so his eyes are level with hers; he looks up at her, mouth closed, one open hand held out palm up between them. A clear gap of air between the two of them. Far behind and softly out of focus: the older second man sitting on the ring's far side, the tamarisk, the slope with the small houses. Nobody touches anybody. Exactly three people."

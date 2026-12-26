@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-Nothing is waiting.
+- 2026-12-25 **Do these talking faces look and sound real?** `KingsData\shots\for-cody\O01-well-talk-v1-air.mp4` (10 s, the girl at the well). Answer: keep, or what looks or sounds wrong. On a keep: the rest of the well scene, with its own yes for the money.
 
 ## Answered and older items
 
