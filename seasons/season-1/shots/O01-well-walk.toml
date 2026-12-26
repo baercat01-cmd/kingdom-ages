@@ -10,7 +10,7 @@ look = "A real live-action feature film shot on location with only the light tha
 sound = "Natural sound only, no voices, no music: bare feet on a dusty path, one far goat, a dove, faint air."
 
 [[references]]
-file = "concept-art/ep01/slice/O01-well-walk-codex-v5.png"
+file = "concept-art/ep01/slice/O01-well-walk-set-v1.png"
 role = "the opening frame"
 
 [camera]
@@ -43,5 +43,6 @@ shows = "A girl on her daily walk finds two men and a stone on her family's well
 after = "The man holds out his hand."
 
 [still]
-like = ["concept-art/ep01/slice/O01-well-talk-codex-v3.png"]
-shot = "The FIRST attached picture shows the place: the well far out in the open valley, the houses small and high on the ridge at the top of the long stony slope, the worn winding path, the tiny bush. The SECOND attached picture is the very next moment at the same well: keep its people, faces, hair, clothes, jar, slab, stone ring, bush, slope, path and houses exactly, and both men seated exactly where they sit there. Now, a few moments earlier: 40 mm lens, 1.4 m above the ground, a little further back on the same side. In the right third the man in dark brown sits on the stone ring beside the big flat slab, seen from the side, looking toward the path, his hands resting on his knees. The older man in the oatmeal cloak sits on his low boulder at the left, behind. In the open gap between them the girl walks toward us on the worn path, about eight metres away, alone, the empty jar on her hip, her tunic to the middle of her calves, bare feet, one foot mid-step, her whole body clear of everything. Far behind her the path climbs the long bare slope to the tiny houses on the ridge: she has plainly come a long way from the village. No house, wall, yard or oven near the well. Exactly three people."
+set = "walk"
+like = ["concept-art/ep01/slice/O01-well-walk-codex-v6.png", "concept-art/ep01/slice/frame-O02-askhim.png", "concept-art/ep01/slice/frame-O01-well-talk.png"]
+shot = "40 mm lens, 1.4 m above the ground, focus on the walking girl. The girl (small yellow stand-in) comes down the path toward us, mid-step, tired and unposed, the empty jar on her hip, looking at the stone on the well, tunic to mid-calf, bare dusty feet. The man in dark brown (brown stand-in) sits on the near right edge of the ring, seen from behind and the side, large and clearly out of focus, his head turned toward her. The older man in the dull grey-brown cloak (grey stand-in) sits on the low boulder at the left. The slab's near edge is out of focus; the ridge and houses a little soft in the morning haze. Soft cool light before sunrise. Exactly three people."

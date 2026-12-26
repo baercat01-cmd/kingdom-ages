@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- **2026-12-25 The well scene, outside the village:** look at `concept-art/ep01/slice/O01-well-talk-codex-v3.png`. Film the four shots again there for about $1.08? Then the scene is recut and sent. (E01-92)
+- **2026-12-25 The well scene rehearsal:** watch `KingsData\sets\farmer-valley\well-rehearsal-v1.mp4` (42 s, animated characters on the real set). Does the scene play right? Then the four shots are pictured on the set and filmed, about $1.08, on his yes. (E01-93, E01-94)
 
 ## Answered and older items
 

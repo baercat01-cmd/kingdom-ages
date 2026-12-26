@@ -6,6 +6,8 @@
 readable = "Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black."
 clear = "Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat."
 people = "Clothes cover children properly. Hands have five fingers. Only the number of people asked for."
+real = "A frame from a real film camera, never a drawing, render or game: only what the lens is focused on is crisp; nearer and farther things are soft. No outlines round stones, no repeated stones or weave, no even sharpness all over. Uneven sunburnt skin, dust, sweat, creased worn wool, chipped uneven stone. A picture that looks drawn, too clean or too sharp all over is wrong (Cody, 2026-12-25)."
+weight = "Things obey weight and make sense: a rope being pulled runs on past both hands and its slack hangs down and lies in a loose coil on the ground; no rope, strap or cord stops in mid-air; nobody stands in a pose that could not do the job (Cody, 2026-12-25)."
 period = "Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids."
 
 [people]
@@ -44,7 +46,7 @@ wheat_field = "Ripe golden wheat on a broad valley floor, low hills in haze."
 winepress = "A shallow winepress cut into pale limestone, a square treading floor and a deeper round vat, under a big oak."
 beersheba = "Beersheba in Samuel's day: about ten small low flat-roofed mudbrick houses on rough stone footings, loosely spaced on a very slight rise, low stone yard walls, no town wall, gate or tower, pale loess ground, a few tamarisks. The wells are dug in the dry gravel stream bed about 300 metres south of it."
 old_well = "Abraham's well about a thousand years on: the same hole, now with a low, rough, sunken rim of worn field stones, deep rope grooves cut in them, a hollowed stone trough beside it."
-village_well = "The farmer's village well, alone in the open dry valley OUTSIDE the village: about 125 metres from the nearest house and well below it (bible/sets/farmer-village-well.md, E01-32). A low ring of large rough unshaped stones about knee high, its mouth closed by one heavy flat round limestone slab, one tiny stunted bush with a short bent trunk near it, standing to the LEFT of the path as you look from the well up to the village, open trampled stony ground all around. No house, wall, yard, oven or fence anywhere near the well. The village is a small cluster of five or six low flat-roofed rough-stone houses far off and high up on the ridge, at the top of a long bare stony slope, tiny in the picture, one thread of smoke; a single worn path winds down from it. No bucket, winch, frame or roof on the well."
+village_well = "The farmer's village well, alone in the open dry valley OUTSIDE the village: about 125 metres from the nearest house and well below it (bible/sets/farmer-village-well.md, E01-32). A low ring of large rough unshaped stones about knee high, its mouth closed by one heavy flat round limestone slab (rolled off and leaning against the ring only when the girl draws water at the end), one tiny stunted bush with a short bent trunk near it, standing to the LEFT of the path as you look from the well up to the village, open trampled stony ground all around. No house, wall, yard, oven or fence anywhere near the well. The village is a small cluster of five or six low flat-roofed rough-stone houses far off and high up on the ridge, at the top of a long bare stony slope, tiny in the picture, one thread of smoke; a single worn path winds down from it. No bucket, winch, frame or roof on the well."
 farmer_yard = "The farmer's yard: beaten earth in front of a small house of rough pale fieldstone below and cracked mud plaster above, one low dark doorway with a raised stone sill, a clay oven, a big storage jar inside in the dark."
 
 [light]
@@ -55,6 +57,11 @@ early_sun = "Just after sunrise in the same place: low soft warm sun from one si
 sunrise = "Low warm sun just clear of the horizon, long shadows, blue shade."
 hard_day = "High hard sun, pale sky, bright dust, deep open shade."
 late_day = "Low warm late sun from one side, dust lit from behind."
+
+# One built set per place that more than one shot uses (Cody, 2026-12-25, E01-93). Render its cameras, then every shot names its camera: [still] set = "talk".
+# blender -b --factory-startup --python <script> -- <camera> --marks
+[sets]
+village_well = {script = "blender/sets/farmer_valley_v2.py", folder = "farmer-valley"}
 
 [place_pictures]   # the finished frame every other shot in that place must match (E01-92)
 village_well = "concept-art/ep01/slice/O01-well-home-codex-v1.png"

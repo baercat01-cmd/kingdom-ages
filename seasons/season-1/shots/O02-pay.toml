@@ -10,11 +10,11 @@ look = "A real live-action feature film shot on location with only the light tha
 sound = "Clear, close voice recorded on set, plain natural English, no strong accent, nobody acting big. The farmer is about forty-five: a low, plain, slow, slightly gravelly voice, tired but steady, quiet. Faint morning air. No music. The only words spoken are the line given."
 
 [[references]]
-file = "concept-art/ep01/slice/O02-pay-model-v2.png"
+file = "concept-art/ep01/slice/O02-pay-set-v1.png"
 role = "the opening frame"
 
 [camera]
-lens_mm = 75
+lens_mm = 60
 height_m = 1.5
 move = "One very slow, perfectly smooth push straight in at one constant speed, about 10 centimetres in all. It never moves sideways. His whole head stays inside the frame. No shake."
 
@@ -46,3 +46,8 @@ line = "Who told you to do this?"
 before = "He takes barley from the family's own store."
 shows = "He pays for his own water and asks who is behind it."
 after = "\"Ask him.\""
+
+[still]
+set = "pay"
+like = ["concept-art/ep01/slice/O02-pay-model-v2.png", "concept-art/ep01/southern-farmer-ref-v1.png", "concept-art/ep01/slice/frame-O02-askhim.png"]
+shot = "60 mm lens wide open, 1.5 m above the ground. The girl's father (yellow stand-in) stands on the path just behind the well, seen from the ribs up, facing just past the camera to the right, exactly the man in the reference pictures: same long lean hollow-cheeked face, brows, bony nose, short grey-black beard and hair. He holds the same small tied cloth bundle as in the reference picture in one raised hand at chest height, looking just past the camera to the right, steady and tired, mouth closed. Face and bundle crisp; the slope, path, bush and houses behind him soft but recognisable. Low warm sun just up from the right on one side of his face. Exactly one person."

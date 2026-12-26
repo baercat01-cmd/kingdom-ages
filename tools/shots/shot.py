@@ -20,6 +20,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SHOTS = REPO / "seasons/season-1/shots"
 OUT = Path(os.environ.get("KINGS_SHOTS", "C:/Users/baerc/KingsData/shots"))
+SETS = Path("C:/Users/baerc/KingsData/sets")      # renders of the built sets, one folder a place
 API = "https://queue.fal.run/"
 MODEL = "meta/muse-video-2/image-to-video"
 # The most it has ever cost. `make` asks fal for today's price first (0.04 until 2027-01-01, midnight Pacific: https://fal.ai/muse-video-2).
@@ -49,6 +50,12 @@ def prompt(s):
             f"{beats}\nMovement: {s['physics']}\nLook: {s['look']}\nSound: {s['sound']}")
 
 
+def set_view(s):
+    """The render of the built set from this shot's camera (E01-93): [still] set = "talk" -> KingsData/sets/<place>/talk.png."""
+    sets = tomllib.loads((REPO / "seasons/season-1/opening-sheet.toml").read_text(encoding="utf-8")).get("sets", {})
+    return [SETS / sets[u]["folder"] / f"{s['still']['set']}.png" for u in s.get("uses", []) if u in sets and s.get("still", {}).get("set")]
+
+
 def stamp(pic, frames):
     """One picture judged against these place frames: change either and it has to pass again."""
     return hashlib.sha256(b"".join(Path(f).read_bytes() for f in [pic, *(REPO / f for f in frames)])).hexdigest()
@@ -63,8 +70,13 @@ def same_place(s):
     for u in here:
         if u not in locked:
             sys.exit(f"{s['id']}: {u} has no finished frame yet. Put its best picture in opening-sheet.toml, [place_pictures], first. Nothing was spent.")
+        shared = [f.stem for f in SHOTS.glob("*.toml") if u in tomllib.loads(f.read_text(encoding="utf-8")).get("uses", [])]
+        if u not in sheet.get("sets", {}) and len(shared) > 1:
+            sys.exit(f"{s['id']}: {len(shared)} shots happen at {u}, so it needs one built set first (E01-93). Build it in blender/sets/ and name it in opening-sheet.toml, [sets]. Nothing was spent.")
+    if any(u in sheet.get("sets", {}) for u in here) and pic not in [locked[u] for u in here] and not all(f.is_file() for f in set_view(s) or [Path("-")]):
+        sys.exit(f"{s['id']}: its picture must start from the built set. Name the set camera in the shot file ([still] set = ...) and render it. Nothing was spent.")
     done = OUT / "stills/passed.txt"
-    if pic not in [locked[u] for u in here] and stamp(REPO / pic, [locked[u] for u in here]) not in (done.read_text() if done.exists() else ""):
+    if pic not in [locked[u] for u in here] and stamp(REPO / pic, [locked[u] for u in here] + set_view(s)) not in (done.read_text() if done.exists() else ""):
         sys.exit(f"{s['id']}: its picture hasn't passed against the finished frame of {', '.join(here)}. Run: still.py check {s['id']}. Nothing was spent.")
 
 
@@ -453,7 +465,7 @@ def selftest():
     assert (d / "t1.mp4").read_bytes() == b"clip" and sent_takes(s | {"version": 9}) == {1, 2} and ledger()[-1]["message"] == "boom"
     # a picture that never passed against its place is refused; the place's own frame is not
     pic = "concept-art/ep01/slice/O01-well-home-codex-v1.png"
-    for uses, file, good in ((["village_well"], pic, True), (["village_well"], "concept-art/ep01/slice/O01-well-walk-codex-v2.png", False), ([], pic, False)):
+    for uses, file, good in ((["village_well"], pic, True), (["village_well"], "concept-art/ep01/slice/O01-well-walk-codex-v2.png", False), ([], pic, False), (["brickfield"], pic, False)):
         try: same_place({"id": "x", "uses": uses, "references": [{"file": file}]}); ok = True
         except SystemExit: ok = False
         assert ok == good, (uses, file)

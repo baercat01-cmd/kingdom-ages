@@ -1,4 +1,5 @@
-"""The farmer's village and well (bible/sets/farmer-village-well.md). Episode 1 cold open O1-O3.
+"""SUPERSEDED by farmer_valley_v2.py (2026-12-25, E01-93).
+The farmer's village and well (bible/sets/farmer-village-well.md). Episode 1 cold open O1-O3.
 
 Run:  blender -b --factory-startup --python blender/sets/farmer_village_well.py -- [--previews]
 Plan coordinates follow the set sheet §3: north up, x east, y down the page (south), metres.
