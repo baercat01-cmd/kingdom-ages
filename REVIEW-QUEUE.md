@@ -6,10 +6,11 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
-- 2026-12-25 **Do these two look like a real film?** `concept-art/ep01/prologue/P03-abraham-walk-codex-v3.png` and `P05-jabbok-codex-v3.png`. Answer yes, or say what looks fake. A yes starts the paid test (about $4, inside the $5 cap).
+- 2026-12-25 **Keep or redo: the first two finished clips.** `KingsData\shots\for-cody\P03-abraham-walk-v2.mp4` and `P05-jabbok-v2.mp4` (sent in chat, play with sound). If kept, they go under the recorded narration (free), then the rest of the opening gets a price for Cody to decide.
 
 ## Answered and older items
 
+- ~~2026-12-25 New Abraham and Jabbok stills (v3)~~ **Yes, 2026-12-25:** "Yes, but will the movements look natural and proper and professional and long enough".
 - ~~2026-12-22 OK two free downloads for smooth 720p motion?~~ **No longer needed (E01-76, 2026-12-25):** the online model replaces the laptop for motion.
 - 2026-12-20 Samuel's voice (test 3): **on hold, no answer needed now** (E01-76). Files stay in `KingsData\voices\samuel-test\t3\`.
 - ~~2026-12-20 Your narration take for the opening~~ **Done 2026-12-20 17:01:** recorded (`Kings voice drop\WhatsApp Audio 2026-12-20 at 17.01.27.mp4`, untouched; working copy `KingsData\voices\narration\prologue-take1.m4a`, 194.7 s). Being cleaned and cut to picture.

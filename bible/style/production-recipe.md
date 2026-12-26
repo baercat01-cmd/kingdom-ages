@@ -131,6 +131,12 @@ A shot with no camera borrows the nearest still of its own scene **and set**, di
 
 **Checks, in order.** Measured: 720p, 24 fps, no stutter, no heavy grain or shake, a camera that moves. Then Codex compares eight frames of each take with the approved still. Only its best passing take goes to `KingsData\shots\for-cody\`. Eight still frames can't show everything about movement, so the session also watches for what the measurements say.
 
+**What the two-shot test showed (2026-12-25, six takes, $3.84; waiting on Cody):**
+- Two usable shots from six takes. The start is the weak part: a one-frame glitch, or a limb that moves oddly while the clip settles. Plan 8 seconds and expect to keep 6 to 7.
+- Look closely at the first 1.5 seconds frame by frame. Eight evenly spaced frames missed the odd arm in the Jabbok take.
+- A big camera rise changes the background (the far town grew). Fine in one shot; don't cut it next to a shot that shows the same town.
+- Trimmed picks are in `KingsData\shots\picks\`; full takes stay in each shot's folder.
+
 **Why the laptop stopped:** Wan 2.2 on 8 GB took about half an hour a clip and gave 832x480 at 16 fps. Cody rejected both clips (E01-75), and both fail the measured checks.
 
 ## 6. Picture lock
