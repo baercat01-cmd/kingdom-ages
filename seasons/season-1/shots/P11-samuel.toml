@@ -1,10 +1,10 @@
 # Opening v2 (E01-80, 81, 83).
 id = "P11-samuel"
-version = 1
-seconds = 8
+version = 2
+seconds = 6
 takes = 1
 uses = ["samuel"]
-never = "The old man speaking, smiling, looking into the camera, his face changing, a crowd."
+never = "The old man speaking, smiling, looking into the camera, his face changing, anyone else coming into the frame, camera shake, a sudden move."
 physics = "He sits heavily on the low stones, breathing slowly. His beard and loose hairs stir in light wind. His face hardly moves; the eyes do the work."
 look = "A real live-action film shot on location with only the light that is there, true skin, heavy handwoven wool, focus falling off softly behind the subject."
 sound = "Close, natural sound: A quiet village, a far goat, light wind, one slow breath. No words. No music."
@@ -16,17 +16,17 @@ role = "the opening frame"
 [camera]
 lens_mm = 50
 height_m = 1.1
-move = "One slow, continuous glide to the left of about one metre while easing in slightly, so the shoulder of the woman he is listening to comes softly into the left edge of the frame. It never stops moving."
+move = "The camera is on a tripod on rails: one very slow, perfectly smooth push straight in at one constant speed, about 30 centimetres in all. No sideways move, no tilt, no shake. His whole head stays inside the frame."
 
 [[beats]]
 from = 0
-to = 4
-action = "The old man looks up at someone standing just out of frame at the left, listening. He tilts his head and leans a little closer."
+to = 3
+action = "He listens to someone standing just out of frame at the left. His eyes stay on them. He breathes in slowly."
 
 [[beats]]
-from = 4
-to = 8
-action = "The covered head and stooped shoulder of a poor old woman come into the near left edge, out of focus. He keeps his eyes on her face and nods once, slowly."
+from = 3
+to = 6
+action = "His eyes lower for a moment, tired, then come back up to the same person. He breathes out. His head hardly moves."
 
 [checks]
 set = "a small hill-country town lane, no Blender set."
@@ -37,7 +37,7 @@ context = "an ordinary day on the circuit."
 human_life = "she has told this to other men who didn't listen; he does."
 
 [story]
-line = "Then came Samuel. Some judges had been fighters. Samuel listened."
-before = "The forgotten winepress, and black."
-shows = "An old man gives a poor woman his whole attention."
-after = "He makes his sons judges at Beersheba."
+line = "Now Samuel was old, and he had made his sons judges."
+before = "Black: in those days there was no king in Israel."
+shows = "An old man who has listened to people all his life, and is tired."
+after = "Beersheba, where his sons are judges, and Abraham's old well."

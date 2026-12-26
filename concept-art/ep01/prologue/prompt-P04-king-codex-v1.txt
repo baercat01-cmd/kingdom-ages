@@ -1,0 +1,29 @@
+# CHECKED set: the same raw well on the same plain. bible: Gen 21:28-31: he took the ewe lambs as a witness. historians: a treaty between a town ruler and a herdsman. archaeology: wool dress, no crown, no swords. context: early morning. human_life: he did not know about the theft and now he believes the old man.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: 75 mm lens at eye level. The town king stands facing us in the middle of the frame, seen from the thighs up, with clear space above his head, one hand at his beard, looking down at a cream lamb that the herd boy's arms hold up in front of him at the lower right edge (only the boy's forearms and grey-blue sleeves are in frame). At the left edge, close and softly out of focus, the back of the old man's white head and brown shoulder. Behind, far out of focus: the pale plain, the earth heap and beam of the well, the low sun just off to one side. Calm faces.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- Abraham: an old man, white hair and full white beard, strong but stiff, in a plain dark brown wool robe, with a plain wooden staff when walking.
+- The town king: about fifty, heavy, tired, short grey-black beard, deep red wool mantle with a plain narrow woven border, no crown.
+- Abraham's well: a raw hand-dug hole in flat ground, one worn log beam lying across it, a heap of pale chalky earth behind. No stone wall, curb or masonry.
+- A flat pale dusty plain near Beersheba with very low hills far off.
+- Low warm sun just clear of the horizon, long shadows, blue shade.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

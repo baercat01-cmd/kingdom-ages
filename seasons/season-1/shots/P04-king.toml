@@ -1,0 +1,46 @@
+# Opening, remade for better motion (E01-87): everyone is already moving in the first frame, heads stay in frame, one steady camera move.
+id = "P04-king"
+version = 1
+seconds = 6
+takes = 1
+uses = ["abraham", "town_king", "raw_well", "plain", "sunrise"]
+never = "The king's face changing, a crown, smiling, talking, extra hands or fingers, the old man turning to us, heads cut off by the frame."
+physics = "He moves like a heavy, tired man making up his mind. The mantle hangs and shifts with real weight. The lamb twitches its ear and turns its head."
+look = "A real live-action feature film shot on location on large-format film with only the light that is there: true skin, heavy handwoven wool, natural contrast, soft far distance. Real-time speed, never slow motion, never sped up."
+sound = "Close, natural sound: Wind on the plain, a lamb, wool rustling. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P04-king-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 75
+height_m = 1.4
+move = "One slow, perfectly smooth dolly straight in at one constant speed, about 50 centimetres in all. No tilt, no sideways drift, no shake. The king's whole head stays inside the frame."
+
+[[beats]]
+from = 0
+to = 3
+action = "The king looks down at the lamb, thinking, and breathes out. His hand comes down from his beard."
+
+[[beats]]
+from = 3
+to = 6
+action = "He bends slightly and lays his open hand on the lamb's head, then lifts his eyes to the old man and gives one small, slow nod."
+
+[checks]
+set = "the same raw well on the same plain."
+bible = "Gen 21:28-31: he took the ewe lambs as a witness."
+historians = "a treaty between a town ruler and a herdsman."
+archaeology = "wool dress, no crown, no swords."
+context = "early morning."
+human_life = "he did not know about the theft and now he believes the old man."
+
+[story]
+line = "And the king accepted his witness."
+before = "Abraham sets the lambs before the king."
+shows = "A king listens to a stranger and accepts that the well is his."
+after = "Black: a thousand years pass."
+
+[still]
+shot = "75 mm lens at eye level. The town king stands facing us in the middle of the frame, seen from the thighs up, with clear space above his head, one hand at his beard, looking down at a cream lamb that the herd boy's arms hold up in front of him at the lower right edge (only the boy's forearms and grey-blue sleeves are in frame). At the left edge, close and softly out of focus, the back of the old man's white head and brown shoulder. Behind, far out of focus: the pale plain, the earth heap and beam of the well, the low sun just off to one side. Calm faces."

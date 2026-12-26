@@ -35,9 +35,9 @@ def key(t, *k):                                                                 
 
 
 def camera(t):                                                                                    # page picture -> screen
-    f = ease((t - INK - .25) / 2.6)
-    L = np.array([612 + 9 * t, 352 + 2 * t]) * (1 - f) + np.array([1385, 330 - 26 * max(0, t - 8)]) * f
-    span, pitch, yaw = key(t, (0, 1290), (INK + .2, 1130), (T, 560)), np.radians(key(t, (0, 16), (INK, 21), (T, 66))), np.radians(key(t, (0, -2.5), (INK, .5), (T, 1)))
+    f = .5 - .5 * np.cos(np.pi * np.clip((t - 5.1) / (T - 5.1), 0, 1))                              # one long, even move (E01-87)
+    L = np.array([612 + 9 * t, 352 + 2 * t]) * (1 - f) + np.array([1235, 300]) * f
+    span, pitch, yaw = key(t, (0, 1290), (5.1, 1190), (T + .4, 560)), np.radians(key(t, (0, 16), (5.1, 20), (T + .4, 66))), np.radians(key(t, (0, -2.5), (5.1, 0), (T, 1)))
     L += [2.2 * np.sin(t * 1.3), 1.6 * np.sin(t * 1.9 + 1)]; d = F * span / W
     right = np.array([np.cos(yaw), np.sin(yaw), 0]); up = np.array([np.sin(yaw), -np.cos(yaw), 0]); n = np.array([0, 0, 1.])
     D = np.cos(pitch) * -n + np.sin(pitch) * up; down = -(np.cos(pitch) * up + np.sin(pitch) * n); C = np.r_[L, 0] - d * D
@@ -51,7 +51,7 @@ ROAD = np.float64([(775, 716, 150), (836, 640, 92), (815, 580, 84), (760, 546, 5
 Mi = np.linalg.inv(camera(T - .3)[0]); q = lambda x, y: (lambda v: v[:2] / v[2])(Mi @ [x, y, 1])
 road = [(*q(x, y), np.linalg.norm(q(x + v / 2, y) - q(x - v / 2, y)) / 2) for x, y, v in ROAD]
 x0, y0 = road[0][:2]
-K = np.float64([(860, 470, 3.2), (941, 489, 3.2), (1040, 512, 3.3), (1150, 556, 3.8), ((1150 + x0) / 2 + 12, max(570, y0 + 34), 7), *road, (2 * np.array(road[-1]) - road[-2])])
+K = np.float64([(860, 470, 3.2), (941, 489, 3.2), (1020, 508, 3.3), (1100, 545, 3.8), ((1100 + x0) / 2 + 8, max(560, y0 + 26), 7), *road, (2 * np.array(road[-1]) - road[-2])])
 pts = []
 for a, b, c, d in zip(K, K[1:], K[2:], K[3:]):
     for s in np.linspace(0, 1, 160, endpoint=False):
@@ -73,7 +73,6 @@ shade = cv2.GaussianBlur(noise(H * 3, W * 4, 330), (0, 0), 60); shade = (shade -
 def frame(t):
     s = arc[-1] * ease((t - INK) / (T - INK + 1.1)) ** 1.1                                          # how far the ink has run
     M, span, pitch = camera(t)
-    M = M @ np.array([[1 / Z, 0, -PAD], [0, 1 / Z, -PAD], [0, 0, 1]])
     if t <= INK - .15: a = WHOLE
     else: a = canvas
     left = 1 - .86 * np.clip((ease((t - INK + .15) / 3.4) * 1.9 - far) / .35, 0, 1) if t > INK - .15 else 1.
@@ -83,7 +82,9 @@ def frame(t):
         m = (np.clip((now - dist) / 3.2 + .5, 0, 1) * tip * tooth)[..., None]; b = (np.exp(-np.clip(dist - now, 0, None) / 9) * tip * .16)[..., None]
         if a is WHOLE or a is canvas: a = a.astype("float32")
         z = a[BY:BY + BH, BX:BX + BW]; z = z * (1 - b) + z * np.float32([.55, .66, .78]) * b; a[BY:BY + BH, BX:BX + BW] = z * (1 - m) + ink * m
-    v = cv2.warpPerspective(a if a is WHOLE else np.clip(a, 0, 255).astype("uint8"), M, (W, H), flags=cv2.INTER_AREA if span > 1000 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101).astype("float32")
+    src8 = a if a is WHOLE else np.clip(a, 0, 255).astype("uint8"); back = np.array([[1 / Z, 0, -PAD], [0, 1 / Z, -PAD], [0, 0, 1]]); n = 9 if t > 5.3 else 1
+    v = sum(cv2.warpPerspective(src8, camera(t + o / FPS)[0] @ back, (W, H), flags=cv2.INTER_AREA if span > 1000 else cv2.INTER_LINEAR if n > 1 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101).astype("float32")
+            for o in (np.linspace(-.25, .25, n) if n > 1 else [0])) / n                                 # half-frame shutter: natural motion blur
     r = (np.arange(H) - H / 2) / F; depth = 1 / np.clip(np.cos(pitch) * 1 - np.sin(pitch) * -r * 1, .05, None); depth *= np.cos(pitch)      # distance of each row, 1 = in focus
     coc = np.clip(np.abs(1 - 1 / np.clip(depth, .2, 9)) * 24 - .6, 0, 14)[:, None, None]
     lv = [v, *(cv2.GaussianBlur(v, (0, 0), q) for q in (2, 5, 10))]; at = [0, 2, 5, 10]

@@ -1,0 +1,46 @@
+# Opening, remade for better motion (E01-87): everyone is already moving in the first frame, heads stay in frame, one steady camera move.
+id = "P04-well-drive"
+version = 2
+seconds = 6
+takes = 1
+uses = ["raw_well", "plain", "kings_men", "hard_day"]
+never = "A bucket, a pail, anything made of metal, the rope being pulled up, the camera going back to the right, Hitting, anyone falling, swords, heads cut off by the frame, people appearing or vanishing, anyone smiling, limbs merging."
+physics = "Real bodies with weight: knees bend, sandals push dust, wool swings with each step. Sheep trot with quick small steps and bump each other. "
+look = "A real live-action feature film shot on location on large-format film with only the light that is there: true skin, heavy handwoven wool, natural contrast, soft far distance. Real-time speed, never slow motion, never sped up."
+sound = "Close, natural sound: Sandals in dust, sheep bleating, a rope creaking on wood, wind. No words. No music."
+
+[[references]]
+file = "concept-art/ep01/prologue/P04-well-drive-codex-v1.png"
+role = "the opening frame"
+
+[camera]
+lens_mm = 35
+height_m = 1.5
+move = "One smooth, level dolly move to the left at one constant walking speed, keeping pace with the men, everyone from head to foot inside the frame the whole time. As the man in rust red stops, the camera slows and settles with him. It never turns back to the right. No tilt, no zoom, no shake."
+
+[[beats]]
+from = 0
+to = 3
+action = "The man in rust red walks steadily forward to the left with his staff held level in both hands, and the two herdsmen in front of him walk backwards, giving ground. The sheep turn and trot away ahead of them."
+
+[[beats]]
+from = 3
+to = 6
+action = "The older herdsman takes the young one by the arm and turns him away, and they walk off to the left with their sheep. The man in rust red slows, stops, plants his staff upright in the dust and stands watching them go, breathing hard. The man in dark blue stays kneeling at the well and only holds his rope."
+
+[checks]
+set = "flat loess plain near Beersheba, raw new shaft well."
+bible = "Gen 21:25: Abimelech's servants had violently taken the well."
+historians = "wells were property and worth fighting for."
+archaeology = "hand-dug shaft, wooden beam and rope, spoil heap, skin bucket, wooden staffs."
+context = "morning watering, thirsty sheep."
+human_life = "the herdsmen dug this well with their own hands and there is nothing they can do against these men."
+
+[story]
+line = "Here at Beersheba, a king's servants seized a well that Abraham had dug."
+before = "Abraham lives in tents in the land, a stranger."
+shows = "Stronger men take over the well and send Abraham's herdsmen away from it."
+after = "Abraham brings seven lambs to the king."
+
+[still]
+shot = "35 mm lens at chest height, full figures, everyone seen from head to foot with clear space above every head and below the feet. On the right: the raw well with its log beam and pale earth heap, and the man in dark blue kneeling on one knee at the beam holding the rope that goes down into the hole. In the middle: the thickset man in rust red in mid-step walking to the left, his wooden staff held level across his body in both hands. On the left: two of Abraham's herdsmen, one about twenty in a cream tunic and one grey-bearded in dull grey-brown, in mid-step walking backwards away from him, open hands half raised, and about ten cream sheep turning to trot off to the left. Nobody touches anybody. Exactly four men. Wide flat plain behind, dust at their feet."

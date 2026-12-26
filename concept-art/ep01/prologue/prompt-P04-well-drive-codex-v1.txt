@@ -1,0 +1,28 @@
+# CHECKED set: flat loess plain near Beersheba, raw new shaft well. bible: Gen 21:25: Abimelech's servants had violently taken the well. historians: wells were property and worth fighting for. archaeology: hand-dug shaft, wooden beam and rope, spoil heap, skin bucket, wooden staffs. context: morning watering, thirsty sheep. human_life: the herdsmen dug this well with their own hands and there is nothing they can do against these men.
+Use ONLY your built-in image generation (image_gen). Do NOT edit, composite, patch or retouch pixels with code or any script; if a result is wrong, generate again. Make exactly one 16:9 landscape image at the highest quality you can.
+
+This must be mistaken for an unretouched frame from a real live-action feature film: real actors, real animals, a real place, photographed on a digital cinema camera with only the light that is there. It must not look like an illustration, a painting, concept art, a game or a composite.
+
+SHOT: 35 mm lens at chest height, full figures, everyone seen from head to foot with clear space above every head and below the feet. On the right: the raw well with its log beam and pale earth heap, and the man in dark blue kneeling on one knee at the beam holding the rope that goes down into the hole. In the middle: the thickset man in rust red in mid-step walking to the left, his wooden staff held level across his body in both hands. On the left: two of Abraham's herdsmen, one about twenty in a cream tunic and one grey-bearded in dull grey-brown, in mid-step walking backwards away from him, open hands half raised, and about ten cream sheep turning to trot off to the left. Nobody touches anybody. Exactly four men. Wide flat plain behind, dust at their feet.
+
+LOCKED: these must be exactly so, they match the rest of the film
+- Abraham's well: a raw hand-dug hole in flat ground, one worn log beam lying across it, a heap of pale chalky earth behind. No stone wall, curb or masonry.
+- A flat pale dusty plain near Beersheba with very low hills far off.
+- The king's men: one thickset in a rust-red tunic, one in dull dark blue; staffs or spears, never swords.
+- High hard sun, pale sky, bright dust, deep open shade.
+- Every important face, hand and object can be read at a glance on a phone, night scenes included. No area that matters is lost in black.
+- Someone who doesn't know the story would not mistake who is who: men read as men, women as women, a parent protecting a child never looks like a threat.
+- Clothes cover children properly. Hands have five fingers. Only the number of people asked for.
+- Nothing modern or medieval: no stirrups, coins, buckles, buttons, crossguard swords, turbans, corded headcloths, pyramids.
+
+WHAT MAKES IT REAL
+- A lens sees one distance sharply. The focus subject is crisp; nearer and farther things fall softly out of focus. Do not make every hair, thread and stone equally detailed.
+- One exposure: some highlights are nearly lost and some shadows go fully dark. Light comes from one direction only and every shadow agrees with it. No glow, halo, HDR or teal-and-orange grade.
+- Caught in the middle of the action, slightly awkward and off balance. People overlap and block each other and the frame edge cuts through someone. Nobody is arranged, spaced out or posing.
+- People are ordinary Levantine working people of different ages, builds and heights, no two alike: uneven sunburnt skin, matted or flattened hair, real wrinkles, tired posture. No model looks, no gym muscles.
+- Clothes are plain handwoven wool worn for years: heavy, creased, sweat-darkened at the neck, dusty at the hem, darned in places, with whole hems. No rags, no fringes, no shredded edges, no costume-shop burlap. Colours differ from person to person: off-white, grey, brown, faded rust, dull dark blue.
+- Leather sandals or bare feet. No turbans, headcloths with cords, camels, metal buckles, modern stitching or jewellery.
+- Hands have one thumb and four fingers; every leg, animal and foot belongs to a whole body.
+- Clean image with no added grain.
+
+Save the result in the current directory as out.png.

@@ -7,7 +7,7 @@ The one list of things that need Cody's eye. Everything else keeps moving on res
 Read this first. Each line says what to look at, what to answer, and what moves once Cody answers. Rule: CLAUDE.md, "When work waits on Cody".
 
 
-- 2026-12-25 **Keep this opening?** `KingsData\prologue\cut\opening-short-v2.mp4` (67 s, no music yet): the Bible page and the ink road are remade and the land is now dry like Abraham's walk. Answer: keep, or say what still looks wrong. On a keep: music, then the girl at the well.
+- 2026-12-25 **Which opening?** New: `KingsData\prologue\cut\opening-nolan-v1.mp4` (67 s, Nolan-like style, better motion, temporary music). Before: `opening-short-v2.mp4` in the same folder. Answer: new or old, and anything that still moves wrong. On an answer: licensed music for that one, then the girl at the well.
 
 ## Answered and older items
 
